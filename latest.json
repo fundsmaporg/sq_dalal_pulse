@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-28T18:00:22+05:30",
+ "generated_at": "2026-11-28T21:00:02+05:30",
  "date": "2026-11-28",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Weekend outlook",
- "asof": "2026-11-28T18:05:00+05:30",
+ "asof": "2026-11-28T21:05:00+05:30",
  "nifty": {
   "value": 25607.2,
   "pct": -1.07,
@@ -15,43 +15,94 @@
  },
  "mood": {
   "label": "Cautious into Monday",
-  "score": 0.0,
-  "summary": "Monday's session sets up as a balance between solid foreign buying and a strong Wall Street lead, and the oil risk from Gulf tensions and a contested OPEC+ meeting on Sunday.",
+  "score": -0.1,
+  "summary": "Monday's session sets up under a cloud of Gulf shipping risk, with fresh tanker and blockade claims threatening oil, offset by strong foreign buying and Wall Street's best week in over a year.",
   "detail": {
-   "leaders": "Defence names, which led last week as Gulf tensions rose; IT on Wall Street's tech rebound",
-   "laggards": "Oil-sensitive sectors such as paints and airlines if Sunday's OPEC+ outcome lifts crude",
-   "tone": "A look-ahead to Monday 30 November. A quiet afternoon since the previous note: the main addition is Iraq's push for a bigger OPEC quota, which raises the odds of a messy meeting on Sunday.",
+   "leaders": "Defence names, which outperformed last week as Gulf tensions rose; IT on Wall Street's tech rebound",
+   "laggards": "Oil-sensitive sectors such as paints, airlines and oil marketers if crude jumps on the open",
+   "tone": "A look-ahead to Monday 30 November, a shade more cautious than the previous note as Saturday evening brought fresh claims of tanker strikes in Hormuz and a Houthi blockade on Saudi shipping.",
    "watch": [
-    "Whether OPEC+ agrees 2027 quotas on Sunday or defers",
+    "How Brent opens after the weekend's shipping attacks and Sunday's OPEC+ meeting",
     "India's Q2 GDP data on Monday 30 November",
-    "RBI policy decision on 4 December"
+    "Any India-US trade deal announcement"
    ],
    "src": {
-    "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting",
-    "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712"
+    "title": "Two Tankers Hit Mines in Hormuz, Saudi Arabia Intercepts Houthi Missile, Child Wounded in Gaza",
+    "url": "https://world-today-journal.com/two-tankers-hit-mines-in-hormuz-saudi-arabia-intercepts-houthi-missile-child-wounded-in-gaza/"
    }
   }
  },
  "insights": [
   {
-   "key": "opec-meeting",
+   "key": "crude-iran-war",
    "tag": "Global",
-   "impact": "watch",
-   "title": "Iraq pushes OPEC+ for a bigger quota",
-   "line": "Baghdad is seeking a higher ceiling ahead of Sunday's meetings on 2027 output",
+   "impact": "neg",
+   "title": "Iran claims two tankers hit Hormuz mines",
+   "line": "Iran's Revolutionary Guard Navy says two tankers struck mines; the claim is unverified",
    "more": [
-    "Iraq's quota is 4.431 million bpd; it says it can pump 5.2 million",
-    "An OPEC+ review puts Iraq's capacity at about 4.9 million bpd, which Baghdad disputes",
-    "The group's output framework expires on 31 December 2026"
+    "One vessel was reportedly near the Omani port of Khasab",
+    "The Houthis reportedly struck two Saudi tankers and declared a blockade on Saudi ships",
+    "US Central Command called some Iranian navy claims fabricated"
    ],
    "src": {
-    "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting",
-    "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712"
+    "title": "Two Tankers Hit Mines in Hormuz, Saudi Arabia Intercepts Houthi Missile, Child Wounded in Gaza",
+    "url": "https://world-today-journal.com/two-tankers-hit-mines-in-hormuz-saudi-arabia-intercepts-houthi-missile-child-wounded-in-gaza/"
    },
    "thread": "crude-iran-war",
    "date": "2026-11-28",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-22",
+    "slot": "1400"
+   }
+  },
+  {
+   "key": "us-tariffs",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Trade deal near, but frictions remain",
+   "line": "Goyal says a deal is close; a US Section 301 probe and sanctions law add friction",
+   "more": [
+    "The US proposes 25% tariffs on Indian goods, or 17% with a deal",
+    "India rejects the US charge of excess manufacturing capacity",
+    "An interim deal in February cut US tariffs on India to 18%"
+   ],
+   "src": {
+    "title": "India-US Trade Deal Nears Culmination, Tariffs Loom",
+    "url": "https://www.briefs.co/news/india-says-us-trade-deal-is-close-to-culmination-as-tariff-p/"
+   },
+   "thread": "global-markets",
+   "date": "2026-11-28",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "opec-meeting",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "OPEC+ holds four meetings on Sunday",
+   "line": "Ministers meet by videoconference with Iraq contesting its quota and capacity rating",
+   "more": [
+    "Iraq has warned it could leave OPEC if its quota is not raised",
+    "Without a deal, OPEC+ would enter 2027 with no agreed quotas"
+   ],
+   "src": {
+    "title": "Iraq Presses OPEC to Lift Production Quota Before Sunday Meeting",
+    "url": "https://discoveryalert.com/news/iraq-opec-production-quota-capacity-baselines-november-2026/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-11-28",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -77,7 +128,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-28",
     "slot": "1800"
@@ -101,36 +152,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-28",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Houthi missile at Riyadh intercepted",
-   "line": "The Saudi-led coalition says it destroyed a Houthi cruise missile aimed at Riyadh",
-   "more": [
-    "The Houthis reportedly took Mokha, giving them Yemen's whole Red Sea coastline",
-    "Iran's Revolutionary Guards say a gas carrier hit a mine in Hormuz; Reuters could not verify it",
-    "The US condemned attacks on Saudi energy infrastructure"
-   ],
-   "src": {
-    "title": "Saudi-led coalition intercepts, destroys Houthi cruise missile targeting Riyadh",
-    "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-28-2026"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-11-28",
-   "slot": "1400",
-   "when": "14:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-22",
-    "slot": "1400"
    }
   },
   {
@@ -427,31 +452,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "us-tariffs",
-   "tag": "Policy",
-   "impact": "pos",
-   "title": "Goyal: US trade deal close to culmination",
-   "line": "The commerce minister says the path to finalising the India-US deal is taking shape",
-   "more": [
-    "USTR said on Wednesday tariffs would be capped at 17% with a deal, versus 25% without",
-    "The deal has slipped several times since a first tranche was targeted for November 2025"
-   ],
-   "src": {
-    "title": "India-US Trade Deal Talks Close to Culmination, Goyal Says",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/india-us-trade-deal-talks-close-to-culmination-goyal-says"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-27",
-   "slot": "1435",
-   "when": "Fri · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "0700"
    }
   },
   {
