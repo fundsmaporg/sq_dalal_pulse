@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-28T21:00:02+05:30",
- "date": "2026-11-28",
- "slot": "2100",
- "slot_label": "21:00",
+ "generated_at": "2026-11-29T08:00:44+05:30",
+ "date": "2026-11-29",
+ "slot": "0800",
+ "slot_label": "8:00",
  "stage": "Weekend outlook",
- "asof": "2026-11-28T21:05:00+05:30",
+ "asof": "2026-11-29T08:05:00+05:30",
  "nifty": {
   "value": 25607.2,
   "pct": -1.07,
@@ -16,47 +16,96 @@
  "mood": {
   "label": "Cautious into Monday",
   "score": -0.1,
-  "summary": "Monday's session sets up under a cloud of Gulf shipping risk, with fresh tanker and blockade claims threatening oil, offset by strong foreign buying and Wall Street's best week in over a year.",
+  "summary": "Monday's session hinges on today's OPEC+ decision and the Gulf conflict's pull on oil, with foreign buying and a strong Wall Street week offering support ahead of GDP data.",
   "detail": {
-   "leaders": "Defence names, which outperformed last week as Gulf tensions rose; IT on Wall Street's tech rebound",
-   "laggards": "Oil-sensitive sectors such as paints, airlines and oil marketers if crude jumps on the open",
-   "tone": "A look-ahead to Monday 30 November, a shade more cautious than the previous note as Saturday evening brought fresh claims of tanker strikes in Hormuz and a Houthi blockade on Saudi shipping.",
+   "leaders": "Defence names on persistent Gulf tensions; IT on Wall Street's tech rebound",
+   "laggards": "Oil-sensitive sectors such as paints, airlines and oil marketers if crude rises",
+   "tone": "A look-ahead to Monday 30 November. A quiet night since Saturday's notes, with Saudi-Houthi strikes continuing and OPEC+ due to decide later today.",
    "watch": [
-    "How Brent opens after the weekend's shipping attacks and Sunday's OPEC+ meeting",
-    "India's Q2 GDP data on Monday 30 November",
-    "Any India-US trade deal announcement"
+    "The OPEC+ outcome later today and Brent's reaction",
+    "India's Q2 GDP data on Monday",
+    "Any fresh attacks on Gulf shipping or Saudi energy sites"
    ],
    "src": {
-    "title": "Two Tankers Hit Mines in Hormuz, Saudi Arabia Intercepts Houthi Missile, Child Wounded in Gaza",
-    "url": "https://world-today-journal.com/two-tankers-hit-mines-in-hormuz-saudi-arabia-intercepts-houthi-missile-child-wounded-in-gaza/"
+    "title": "Iran War Updates: Saudi and Houthi forces continue to trade strikes",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
    }
   }
  },
  "insights": [
   {
-   "key": "crude-iran-war",
+   "key": "opec-meeting",
    "tag": "Global",
-   "impact": "neg",
-   "title": "Iran claims two tankers hit Hormuz mines",
-   "line": "Iran's Revolutionary Guard Navy says two tankers struck mines; the claim is unverified",
+   "impact": "watch",
+   "title": "OPEC+ decides 2027 output today",
+   "line": "OPEC+ is expected to roll over first-quarter targets; no decision reported yet",
    "more": [
-    "One vessel was reportedly near the Omani port of Khasab",
-    "The Houthis reportedly struck two Saudi tankers and declared a blockade on Saudi ships",
-    "US Central Command called some Iranian navy claims fabricated"
+    "Rapidan expects bigger quota decisions to be postponed to next year",
+    "Iraq and Kazakhstan want higher capacity ratings",
+    "The UAE left OPEC and OPEC+ earlier this year"
    ],
    "src": {
-    "title": "Two Tankers Hit Mines in Hormuz, Saudi Arabia Intercepts Houthi Missile, Child Wounded in Gaza",
-    "url": "https://world-today-journal.com/two-tankers-hit-mines-in-hormuz-saudi-arabia-intercepts-houthi-missile-child-wounded-in-gaza/"
+    "title": "OPEC+ may roll over current oil output targets at its Sunday meeting",
+    "url": "https://www.business-standard.com/amp/world-news/opec-may-roll-over-current-oil-output-targets-at-its-sunday-meeting-126112601024_1.html"
    },
    "thread": "crude-iran-war",
-   "date": "2026-11-28",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-11-29",
+   "slot": "0800",
+   "when": "8:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-22",
-    "slot": "1400"
+    "date": "2026-11-26",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Another vessel disabled in Gulf of Oman",
+   "line": "US Central Command reports a new vessel disabled as Saudi-Houthi strikes continue",
+   "more": [
+    "The Houthis have stepped up attacks on Saudi airports and energy sites since July",
+    "Saudi Arabia has replied with air strikes on rebel-held Yemen"
+   ],
+   "src": {
+    "title": "Iran War Updates: Saudi and Houthi forces continue to trade strikes",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-11-29",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-23",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Q2 GDP data due Monday",
+   "line": "Polls see July–September growth at 7.6–7.8%, against the RBI's 7.2% projection",
+   "more": [
+    "Growth was 7.8% in the previous quarter",
+    "The RBI announces its policy decision on 4 December"
+   ],
+   "src": {
+    "title": "India's second-quarter GDP growth forecast to ease to 7.6%",
+    "url": "https://web.matrixnews.in/news/2bgk27iockfqi/indias-second-quarter-gdp-growth-forecast-to-ease-to-7-6-percent"
+   },
+   "date": "2026-11-29",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
    }
   },
   {
@@ -77,37 +126,12 @@
    "thread": "global-markets",
    "date": "2026-11-28",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Sat · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "opec-meeting",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "OPEC+ holds four meetings on Sunday",
-   "line": "Ministers meet by videoconference with Iraq contesting its quota and capacity rating",
-   "more": [
-    "Iraq has warned it could leave OPEC if its quota is not raised",
-    "Without a deal, OPEC+ would enter 2027 with no agreed quotas"
-   ],
-   "src": {
-    "title": "Iraq Presses OPEC to Lift Production Quota Before Sunday Meeting",
-    "url": "https://discoveryalert.com/news/iraq-opec-production-quota-capacity-baselines-november-2026/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-11-28",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1800"
    }
   },
   {
@@ -126,7 +150,7 @@
    },
    "date": "2026-11-28",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Sat · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -150,7 +174,7 @@
    },
    "date": "2026-11-28",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Sat · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -176,7 +200,7 @@
    "thread": "fii-flows",
    "date": "2026-11-28",
    "slot": "1400",
-   "when": "14:00",
+   "when": "Sat · 14:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -201,12 +225,12 @@
    "thread": "fii-flows",
    "date": "2026-11-28",
    "slot": "1400",
-   "when": "14:00",
+   "when": "Sat · 14:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-22",
-    "slot": "0800"
+    "date": "2026-11-23",
+    "slot": "0845"
    }
   },
   {
@@ -227,36 +251,12 @@
    "thread": "global-markets",
    "date": "2026-11-28",
    "slot": "0800",
-   "when": "8:00",
+   "when": "Sat · 8:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-22",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP data due Monday",
-   "line": "July–September growth figures land on 30 November; polls expect around 7.6%",
-   "more": [
-    "Growth was 7.8% in the previous quarter",
-    "The RBI announces its policy decision on 4 December"
-   ],
-   "src": {
-    "title": "India's second-quarter GDP growth forecast to ease to 7.6%",
-    "url": "https://web.matrixnews.in/news/2bgk27iockfqi/indias-second-quarter-gdp-growth-forecast-to-ease-to-7-6-percent"
-   },
-   "date": "2026-11-28",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
+    "date": "2026-11-23",
+    "slot": "1335"
    }
   },
   {
@@ -1848,8 +1848,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-22",
-    "slot": "0800"
+    "date": "2026-11-23",
+    "slot": "1005"
    }
   },
   {
@@ -1893,59 +1893,11 @@
    "date": "2026-11-23",
    "slot": "0700",
    "when": "Mon · 7:00",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-22",
-    "slot": "outlook"
-   }
-  },
-  {
-   "key": "week-ahead",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Expiry Monday, holiday Tuesday, US data later",
-   "line": "NSE monthly expiry Monday; markets shut Tue 24 Nov; US PCE, GDP and PMIs due",
-   "more": [
-    "Next session after Monday is Wednesday 25 November",
-    "US markets shut Thursday for Thanksgiving"
-   ],
-   "src": {
-    "title": "Week ahead: NIFTY monthly expiry, crude oil prices and FIIs activity among key market triggers to watch",
-    "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-monthly-expiry-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-203810/"
-   },
-   "date": "2026-11-22",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-22",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "nifty-technicals",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Longest weekly win streak in five months",
-   "line": "Previews call the trend strong but overbought, with breadth lagging",
-   "more": [
-    "Anand Rathi flags negative RSI divergence on daily charts",
-    "Goodreturns: midcaps flat and smallcaps lower last week"
-   ],
-   "src": {
-    "title": "Stock market outlook: Nifty posts longest weekly winning streak in 5 months; will rally survive next week, Nov 23-27?",
-    "url": "https://www.indiaipo.in/news/detail/stock-market-outlook-nifty-posts-longest-weekly-winning-streak-in-5-months-will-rally-survive-next-week-nov-23-27"
-   },
-   "date": "2026-11-22",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-22",
-    "slot": "1800"
+    "date": "2026-11-23",
+    "slot": "0700"
    }
   }
  ]
