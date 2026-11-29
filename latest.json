@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-29T08:00:44+05:30",
+ "generated_at": "2026-11-29T14:00:29+05:30",
  "date": "2026-11-29",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-11-29T08:05:00+05:30",
+ "asof": "2026-11-29T14:05:00+05:30",
  "nifty": {
   "value": 25607.2,
   "pct": -1.07,
@@ -15,48 +15,97 @@
  },
  "mood": {
   "label": "Cautious into Monday",
-  "score": -0.1,
-  "summary": "Monday's session hinges on today's OPEC+ decision and the Gulf conflict's pull on oil, with foreign buying and a strong Wall Street week offering support ahead of GDP data.",
+  "score": -0.05,
+  "summary": "Monday's session sets up with heavy foreign buying in the background and a strong Wall Street lead, weighed against Gulf supply risks and an OPEC+ decision still due tonight.",
   "detail": {
-   "leaders": "Defence names on persistent Gulf tensions; IT on Wall Street's tech rebound",
+   "leaders": "Large caps favoured by foreign investors, such as banks and IT; defence names on Gulf tensions",
    "laggards": "Oil-sensitive sectors such as paints, airlines and oil marketers if crude rises",
-   "tone": "A look-ahead to Monday 30 November. A quiet night since Saturday's notes, with Saudi-Houthi strikes continuing and OPEC+ due to decide later today.",
+   "tone": "A look-ahead to Monday 30 November. A quiet Sunday so far: OPEC+ has not met yet, and the main addition since the morning note is a report of record foreign buying in November.",
    "watch": [
-    "The OPEC+ outcome later today and Brent's reaction",
+    "The OPEC+ outcome tonight and Brent's reaction",
     "India's Q2 GDP data on Monday",
-    "Any fresh attacks on Gulf shipping or Saudi energy sites"
+    "Whether foreign buying continues into December"
    ],
    "src": {
-    "title": "Iran War Updates: Saudi and Houthi forces continue to trade strikes",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+    "title": "OPEC+ expected to hold Q1 2027 output steady amid disputes",
+    "url": "https://www.al-monitor.com/originals/2026/11/opec-expected-hold-q1-2027-output-steady-amid-disputes"
    }
   }
  },
  "insights": [
   {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FPIs make record November investment",
+   "line": "Foreign investors put a reported ₹1.54 trillion into Indian equities in November",
+   "more": [
+    "The inflow follows net selling in September and October",
+    "Other trackers give smaller totals measured at earlier dates",
+    "One puts FPI buying at ₹94,230 crore through 18 November"
+   ],
+   "src": {
+    "title": "Pulse by Zerodha - Latest financial and market news",
+    "url": "https://pulse.zerodha.com/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-29",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-23",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "opec-meeting",
    "tag": "Global",
    "impact": "watch",
-   "title": "OPEC+ decides 2027 output today",
-   "line": "OPEC+ is expected to roll over first-quarter targets; no decision reported yet",
+   "title": "OPEC+ talks begin at 6:30 pm IST",
+   "line": "Ministers hold four meetings tonight; a Q1 2027 rollover is expected but not yet official",
    "more": [
-    "Rapidan expects bigger quota decisions to be postponed to next year",
-    "Iraq and Kazakhstan want higher capacity ratings",
-    "The UAE left OPEC and OPEC+ earlier this year"
+    "Disputes over capacity estimates have delayed new baselines",
+    "Rystad sees a 2027 surplus of about 5 million bpd, roughly 5% of demand"
    ],
    "src": {
-    "title": "OPEC+ may roll over current oil output targets at its Sunday meeting",
-    "url": "https://www.business-standard.com/amp/world-news/opec-may-roll-over-current-oil-output-targets-at-its-sunday-meeting-126112601024_1.html"
+    "title": "OPEC+ expected to hold Q1 2027 output steady amid disputes",
+    "url": "https://www.al-monitor.com/originals/2026/11/opec-expected-hold-q1-2027-output-steady-amid-disputes"
    },
    "thread": "crude-iran-war",
    "date": "2026-11-29",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "india-russian-oil",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "India cuts Russian oil imports",
+   "line": "Refiners are shifting toward Saudi Arabia and Iraq as Hormuz flows improve, a report says",
+   "more": [
+    "The shift comes as a new US sanctions law on Russian oil complicates trade talks",
+    "The government also revised terms for deepwater oil block auctions"
+   ],
+   "src": {
+    "title": "Pulse by Zerodha - Latest financial and market news",
+    "url": "https://pulse.zerodha.com/"
+   },
+   "date": "2026-11-29",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-29",
+    "slot": "1400"
    }
   },
   {
@@ -78,7 +127,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-23",
     "slot": "0700"
@@ -102,7 +151,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
@@ -206,31 +255,6 @@
    "first_seen": {
     "date": "2026-11-28",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "Foreign buying dominates November",
-   "line": "FPIs bought ₹94,230 crore in November through the 18th while DIIs sold ₹55,570 crore",
-   "more": [
-    "Another tracker puts the month's FII net at ₹79,302 crore, DIIs at −₹49,089 crore",
-    "Trackers measure at different dates, so the totals differ"
-   ],
-   "src": {
-    "title": "Domestic Institutions Sell ₹55,570 Crore in November as Foreign Investors Buy ₹94,230 Crore",
-    "url": "https://www.5paisa.com/blog/domestic-institutions-sell-55570-crore-fpi-buy-94230-crore-november-2026"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-28",
-   "slot": "1400",
-   "when": "Sat · 14:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0845"
    }
   },
   {
