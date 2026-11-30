@@ -1,78 +1,55 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T12:38:10+05:30",
+ "generated_at": "2026-11-30T13:07:10+05:30",
  "date": "2026-11-30",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-11-30T12:37:00+05:30",
- "nifty": {
-  "value": 25874.2,
-  "chg": 267,
-  "pct": 1.04,
-  "approx": true,
-  "asof_quote": "12:05"
- },
+ "asof": "2026-11-30T13:07:00+05:30",
  "mood": {
-  "label": "Fresh highs",
+  "label": "Holding near highs",
   "score": 0.55,
-  "summary": "Indian shares have pushed to fresh intraday highs around midday, with every bank in the banking index higher, private lenders in front and foreign buying underpinning a broad rally.",
+  "summary": "Indian shares are holding close to the day's highs into early afternoon, with almost every Sensex stock higher and banks still setting the pace ahead of this evening's GDP data.",
   "detail": {
    "leaders": "Banks — Nifty Bank, ICICI Bank, Kotak Mahindra Bank",
-   "laggards": "IT — Nifty IT, the only sector in the red early",
-   "tone": "Firmer than the previous note, with the rally pushing on to new intraday highs rather than fading into lunch. This is a live read; the structured level carries its own print time.",
+   "laggards": "Very little in the red — just one Sensex stock declining at midday",
+   "tone": "Steady since the previous note: the rally is consolidating near its highs rather than fading. This is a read on live market behaviour; no fresh Nifty print newer than the last one was found.",
    "watch": [
-    "Q2 GDP data due later today",
+    "Q2 GDP print later today against a 7.6–7.7% consensus",
     "Whether foreign buying holds into the close",
     "RBI policy decision on 4 December"
    ],
    "src": {
-    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
-    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+    "title": "Angel One: BSE Sensex climbs above 84,200 mark in intraday trade on November 30, 2026",
+    "url": "https://www.angelone.in/news/market-updates/bse-sensex-index-climbs-above-84-200-mark-in-intraday-trade-on-november-30-2026"
    },
    "movers": {
     "up": {
-     "summary": "Banks lead, with all 14 banking-index names higher and big private lenders in front",
+     "summary": "Banks lead, with every banking-index stock higher and private lenders in front",
      "why": "Record foreign inflows are going first into large lenders, the most liquid way to buy India.",
      "names": [
       {
        "name": "Nifty Bank",
        "dir": "up",
        "move": "up ~1.5%",
-       "line": "All 14 constituents in the green at midday"
+       "line": "All 14 constituents trading in the green"
       },
       {
        "name": "ICICI Bank",
        "dir": "up",
        "move": "+2%+",
-       "line": "Among the two biggest gainers in the banking pack"
+       "line": "One of two heavyweight lenders up more than 2%"
       },
       {
        "name": "Kotak Mahindra Bank",
        "dir": "up",
        "move": "+2%+",
-       "line": "Up more than 2% alongside ICICI as private lenders lead"
+       "line": "Up over 2% alongside ICICI as private banks lead"
       }
      ],
      "src": {
       "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
       "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
-     }
-    },
-    "down": {
-     "summary": "IT is the one sector not joining in",
-     "why": "Tech has been the only sector in the red this morning, extending last week's weakness in large IT names.",
-     "names": [
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "move": "-0.05% (early trade)",
-       "line": "Only sector index in negative territory in early trade"
-      }
-     ],
-     "src": {
-      "title": "Kotak Neo: Stock Market Update 30 November 2026",
-      "url": "https://www.kotakneo.com/news/market-news/stock-market-update-30-november-2026-sensex-nifty/"
      }
     }
    }
@@ -80,23 +57,76 @@
  },
  "insights": [
   {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Q2 GDP due today; polls see 7.6–7.7%",
+   "line": "Reuters poll median 7.6%, Bloomberg 7.7%; forecasts span 7.2% to 8%",
+   "more": [
+    "Reuters poll of 43 economists: 7.6% year on year",
+    "Bloomberg and Informist medians: 7.7%",
+    "RBI projects 7.2% for the quarter; Finance Ministry 7.35%",
+    "SBI Research sees about 7.8%"
+   ],
+   "src": {
+    "title": "Business Standard: GDP Q2FY27 due today, institutions project 7.5-8%",
+    "url": "https://www.business-standard.com/amp/economy/news/gdp-q2fy27-due-today-institutions-project-growth-in-the-range-of-7-5-8-126113000283_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI decides on 4 Dec: 25 or 50 bp hike?",
+   "line": "Repo at 5.50% after October's hike; economists split on December's size",
+   "more": [
+    "SBI Research keeps its call for a 50 bp hike",
+    "Societe Generale expects another 25 bp hike in December",
+    "Governor has said rate cuts are off the table near term"
+   ],
+   "src": {
+    "title": "NewKerala: SBI Research retains call for 50 bps December rate hike",
+    "url": "https://www.newkerala.com/news/a/sbi-research-retains-call-50-bps-december-rate-hike-889.htm"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
    "key": "bank-rally",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Banks drive Sensex to 1,000-pt intraday gain",
-   "line": "All 14 Nifty Bank names higher; ICICI Bank and Kotak each up over 2%",
+   "title": "Rally broadens: 29 of 30 Sensex stocks up",
+   "line": "Almost the whole Sensex pack is higher at midday, with banks in front",
    "more": [
-    "Sensex touched an intraday high of 84,411, up more than 1,000 points",
-    "Nifty Bank up about 1.5%, every constituent in the green",
-    "Business Standard ties the move to bank buying and FII inflows"
+    "29 of 30 Sensex constituents advancing at midday (Angel One)",
+    "Nifty Bank up about 1.5% with all 14 names green",
+    "ICICI Bank and Kotak Mahindra Bank each up over 2%"
    ],
    "src": {
-    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
-    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+    "title": "Angel One: BSE Sensex climbs above 84,200 mark in intraday trade on November 30, 2026",
+    "url": "https://www.angelone.in/news/market-updates/bse-sensex-index-climbs-above-84-200-mark-in-intraday-trade-on-november-30-2026"
    },
    "date": "2026-11-30",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -124,36 +154,10 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-24",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP print due today",
-   "line": "Markets look to today's GDP data, then the RBI decision on 4 December",
-   "more": [
-    "GDP numbers due for release later today",
-    "RBI policy decision on 4 December",
-    "Both cited as the next cues for the rally"
-   ],
-   "src": {
-    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
-    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
@@ -425,31 +429,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI decision on Friday 4 December",
-   "line": "The MPC meets 2–4 December with inflation above the RBI's band and the repo at 5.50%",
-   "more": [
-    "Views are split between a 25 bp hike and a pause",
-    "The rupee near 93 per dollar adds pressure, one outlook notes"
-   ],
-   "src": {
-    "title": "RBI Policy December 2026: Date & What to Watch",
-    "url": "https://www.genvest.ai/events/rbi-monetary-policy-december-2026"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-29",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
    }
   },
   {
