@@ -1,61 +1,164 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T13:07:10+05:30",
+ "generated_at": "2026-11-30T13:36:53+05:30",
  "date": "2026-11-30",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-11-30T13:07:00+05:30",
+ "asof": "2026-11-30T13:37:00+05:30",
+ "nifty": {
+  "value": 25910,
+  "chg": 301.9,
+  "pct": 1.18,
+  "approx": true,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Holding near highs",
-  "score": 0.55,
-  "summary": "Indian shares are holding close to the day's highs into early afternoon, with almost every Sensex stock higher and banks still setting the pace ahead of this evening's GDP data.",
+  "label": "Rally extends",
+  "score": 0.6,
+  "summary": "Indian shares have pushed on to new intraday highs into the afternoon, with private banks and financials in charge, volatility easing and IT the one sector going the other way.",
   "detail": {
-   "leaders": "Banks — Nifty Bank, ICICI Bank, Kotak Mahindra Bank",
-   "laggards": "Very little in the red — just one Sensex stock declining at midday",
-   "tone": "Steady since the previous note: the rally is consolidating near its highs rather than fading. This is a read on live market behaviour; no fresh Nifty print newer than the last one was found.",
+   "leaders": "Private banks and financials — Nifty Private Bank, Nifty Financial Services, ICICI Bank, Kotak Mahindra Bank",
+   "laggards": "IT — Nifty IT, the weakest sector",
+   "tone": "Firmer than the previous note: the market has broken out to fresh intraday highs rather than stalling, and the fear gauge is easing. A live read with a fresh 1 pm print.",
    "watch": [
-    "Q2 GDP print later today against a 7.6–7.7% consensus",
-    "Whether foreign buying holds into the close",
+    "Q2 GDP data due later today",
+    "Whether the push holds into the close or fades on GDP positioning",
     "RBI policy decision on 4 December"
    ],
    "src": {
-    "title": "Angel One: BSE Sensex climbs above 84,200 mark in intraday trade on November 30, 2026",
-    "url": "https://www.angelone.in/news/market-updates/bse-sensex-index-climbs-above-84-200-mark-in-intraday-trade-on-november-30-2026"
+    "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks lead, with every banking-index stock higher and private lenders in front",
-     "why": "Record foreign inflows are going first into large lenders, the most liquid way to buy India.",
+     "summary": "Private banks and financial services lead the afternoon push",
+     "why": "Record foreign inflows are being put to work in the large private lenders and financials first.",
      "names": [
       {
-       "name": "Nifty Bank",
+       "name": "Nifty Private Bank",
        "dir": "up",
-       "move": "up ~1.5%",
-       "line": "All 14 constituents trading in the green"
+       "line": "Among the sector indices outperforming at 1 pm"
+      },
+      {
+       "name": "Nifty Financial Services",
+       "dir": "up",
+       "line": "Financials broadly bid alongside the banks"
       },
       {
        "name": "ICICI Bank",
        "dir": "up",
        "move": "+2%+",
-       "line": "One of two heavyweight lenders up more than 2%"
+       "line": "Heavyweight lender up more than 2%, carrying the banking index"
       },
       {
        "name": "Kotak Mahindra Bank",
        "dir": "up",
        "move": "+2%+",
-       "line": "Up over 2% alongside ICICI as private banks lead"
+       "line": "Up over 2% with ICICI as private banks lead"
       }
      ],
      "src": {
-      "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
-      "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+      "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+     }
+    },
+    "down": {
+     "summary": "IT is the one sector falling while the rest of the market climbs",
+     "why": "Tech is sitting out the rally, after profit-booking hit the sector on Friday.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "Biggest sectoral decliner at 1 pm; Friday saw TCS, Infosys, HCL Tech drop 2.4%+"
+      }
+     ],
+     "src": {
+      "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "volatility",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "India VIX drops about 5% as rally extends",
+   "line": "The fear gauge is easing as stocks push to fresh intraday highs",
+   "more": [
+    "India VIX down about 5% (Business Standard live, early afternoon)",
+    "Falling VIX signals cheaper hedging and calmer option markets",
+    "GDP data and RBI meeting are the next event risks"
+   ],
+   "src": {
+    "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "thread": "volatility",
+   "date": "2026-11-30",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT is the only sector falling",
+   "line": "Nifty IT the biggest sectoral decliner while banks and realty outperform",
+   "more": [
+    "Nifty IT declined the most among sector indices at 1 pm",
+    "On Friday HCL Tech, TCS and Infosys each fell over 2.4%",
+    "Friday's slide was put down to profit-booking after a sharp recovery"
+   ],
+   "src": {
+    "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-11-30",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "bank-rally",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Private banks, financials keep leading",
+   "line": "Nifty Bank, Private Bank and Financial Services outperform into the afternoon",
+   "more": [
+    "Nifty Bank, Private Bank and Financial Services among top sectors at 1 pm",
+    "Nifty Realty also outperforming",
+    "Rally tied to bank buying and record FII inflows"
+   ],
+   "src": {
+    "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "date": "2026-11-30",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0925"
+   }
+  },
   {
    "key": "india-gdp-q2",
    "tag": "Macro",
@@ -77,7 +180,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
@@ -103,35 +206,10 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "bank-rally",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Rally broadens: 29 of 30 Sensex stocks up",
-   "line": "Almost the whole Sensex pack is higher at midday, with banks in front",
-   "more": [
-    "29 of 30 Sensex constituents advancing at midday (Angel One)",
-    "Nifty Bank up about 1.5% with all 14 names green",
-    "ICICI Bank and Kotak Mahindra Bank each up over 2%"
-   ],
-   "src": {
-    "title": "Angel One: BSE Sensex climbs above 84,200 mark in intraday trade on November 30, 2026",
-    "url": "https://www.angelone.in/news/market-updates/bse-sensex-index-climbs-above-84-200-mark-in-intraday-trade-on-november-30-2026"
-   },
-   "date": "2026-11-30",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "0925"
    }
   },
   {
@@ -1822,31 +1900,6 @@
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1235"
-   }
-  },
-  {
-   "key": "volatility",
-   "tag": "Opening",
-   "impact": "pos",
-   "title": "Fear gauge eases sharply",
-   "line": "India VIX falls sharply as the market rebounds, per Business Standard",
-   "more": [
-    "VIX had risen on Monday ahead of expiry and the holiday",
-    "Business Standard flags the drop in its live-blog headline"
-   ],
-   "src": {
-    "title": "Stock Market LIVE: Sensex soars 1,500 pts, Nifty around 25,750; VIX drops 7%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-25-gift-nifty-bse-sensex-today-nifty50-crude-oil-prices-ipo-today-126112500069_1.html"
-   },
-   "thread": "volatility",
-   "date": "2026-11-25",
-   "slot": "1005",
-   "when": "Wed · 10:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1005"
    }
   },
   {
