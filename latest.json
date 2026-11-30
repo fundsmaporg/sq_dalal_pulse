@@ -1,65 +1,178 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T16:36:39+05:30",
+ "generated_at": "2026-11-30T18:00:58+05:30",
  "date": "2026-11-30",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-11-30T16:37:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-11-30T18:02:00+05:30",
  "nifty": {
   "value": 26150.55,
   "chg": 543.35,
   "pct": 2.12
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 91.24,
+   "asof": "30 Nov, 11:32 UK time (February contract)",
+   "approx": false,
+   "src": {
+    "title": "Invezz: Brent rises as OPEC+ delays 2027 output decision",
+    "url": "https://invezz.com/news/2026/11/30/oil-price-today-brent-opec-delays-2027-output-decision/"
+   }
+  }
+ },
  "mood": {
-  "label": "Strong close",
-  "score": 0.75,
-  "summary": "Indian shares closed at the day's highs near an 11-month high after a broad bank-led rally, and a stronger-than-expected growth print after the bell adds support into tomorrow.",
+  "label": "Firm into Tuesday",
+  "score": 0.55,
+  "summary": "Indian equities go into Tuesday on a firm footing after a broad bank-led rally to near an 11-month high, with a strong growth print, softer crude and firmer US futures behind them.",
   "detail": {
-   "leaders": "Banks and IT — Kotak Mahindra Bank, ICICI Bank, Nifty IT",
-   "laggards": "Very few decliners on a broad up-day; no clear laggard sourced",
-   "tone": "Reads the finished session: the close is unchanged from the previous note, but the GDP beat since then strengthens the setup for tomorrow.",
+   "leaders": "Banks and financials carried the rally; IT joined late",
+   "laggards": "Rate-sensitive pockets if a December RBI hike gets priced in",
+   "tone": "Forward-looking: the GDP beat and calmer crude support risk appetite, while a likely RBI hike on 4 December keeps a lid on rate-sensitive names.",
    "watch": [
-    "How the market digests the GDP beat at tomorrow's open",
-    "Provisional FII/DII figures for today, still awaited",
-    "RBI policy decision on 4 December"
+    "Today's provisional FII/DII figures, swollen by index-rebalancing trades",
+    "How Wall Street closes overnight",
+    "Any legal challenge to the Tata Sons board decisions"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
-   },
-   "movers": {
-    "up": {
-     "summary": "Private banks led the whole session, and IT turned higher late",
-     "why": "Strong foreign buying flowed into the big private lenders all day, and a late swing in tech added fuel into the close.",
-     "names": [
-      {
-       "name": "Kotak Mahindra Bank",
-       "dir": "up",
-       "move": "+2.58% (2:52 pm)",
-       "line": "Top Nifty gainer through the afternoon as private banks led"
-      },
-      {
-       "name": "ICICI Bank",
-       "dir": "up",
-       "move": "+2%+",
-       "line": "Heavyweight lender among the main drivers of the index gain"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "up",
-       "line": "The day's weakest sector until 3 pm, then joined the late surge"
-      }
-     ],
-     "src": {
-      "title": "HDFC Sky: Top gainers & losers today, November 30, 2026",
-      "url": "https://hdfcsky.com/news/top-gainers-losers-november-30-2026-at-12-pm"
-     }
-    }
+    "title": "Marketcalls: India Q2 GDP growth hits 7.9%, above the RBI's 7.2% path",
+    "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "GDP beat strengthens case for a December hike",
+   "line": "Kotak and DBS economists say 7.9% growth could justify a 25 bp repo hike",
+   "more": [
+    "Q2 growth ran 0.7 points above the RBI's 7.2% path",
+    "Most economists in Reuters' November poll expected a hike to 5.75%",
+    "Hawkish guidance possible alongside a hike",
+    "MPC decision due 4 December"
+   ],
+   "src": {
+    "title": "Marketcalls: India Q2 GDP growth hits 7.9%, above the RBI's 7.2% path",
+    "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "tata-sons-board",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Tata Sons board backs listing plan",
+   "line": "Board clears IPO resolution and an EGM on Chandrasekaran; Noel Tata opposes",
+   "more": [
+    "Listing proposal in line with the RBI mandate for the holding company",
+    "Board also cleared an EGM on Chandrasekaran's reappointment, per reports",
+    "Noel Tata voted against both resolutions",
+    "Decisions remain subject to the Bombay High Court's final ruling"
+   ],
+   "src": {
+    "title": "Business Standard: Tata Sons board backs listing; Noel opposes resolution in marathon meeting",
+    "url": "https://www.business-standard.com/companies/news/tata-sons-board-approves-proposal-to-list-holding-company-report-126113000818_1.html"
+   },
+   "date": "2026-11-30",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Crude heads for first monthly fall since June",
+   "line": "Brent and WTI on track for a roughly 20% drop in November",
+   "more": [
+    "February Brent at $91.24 at 11:32 UK time, up 0.4% on the day",
+    "OPEC+ failed to agree production baselines and pushed the decision to June",
+    "Expiring January Brent traded about $4.73 above February"
+   ],
+   "src": {
+    "title": "CNBC: Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-11-30",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US futures higher, Nasdaq leads",
+   "line": "Wall Street futures point to gains as stocks build on last week's bounce",
+   "more": [
+    "Early reports had Nasdaq-100 futures up 0.8%, S&P 500 futures up 0.4%",
+    "A later CNBC update showed smaller gains: Nasdaq-100 +0.3%, S&P +0.1%",
+    "Dow futures around flat"
+   ],
+   "src": {
+    "title": "Yahoo Finance: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-11-30",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Index rebalancing may swell today's FII figure",
+   "line": "Index changes take effect 1 December, so passive funds typically trade at today's close",
+   "more": [
+    "Today's provisional FII/DII data not yet published",
+    "FIIs bought about ₹1.30 lakh crore through 27 November, per one tracker",
+    "Another source puts November's inflow near a record ₹1.54 lakh crore"
+   ],
+   "src": {
+    "title": "FII And DII Data: key market dates for FII flows",
+    "url": "https://fiianddiidata.com/fii-dii-calendar/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-30",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
   {
    "key": "india-gdp-q2",
    "tag": "Macro",
@@ -81,62 +194,10 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Strong GDP sets up RBI's 4 Dec decision",
-   "line": "Growth well above the RBI's own projection leaves room to focus on inflation",
-   "more": [
-    "Q2 growth beat the RBI's 7.2% projection by a wide margin",
-    "Business Standard frames growth near 8% as RBI prepares for rate hikes",
-    "MPC decision due on 4 December"
-   ],
-   "src": {
-    "title": "Business Standard: GDP Q2FY27 due today: institutions project 7.5-8%",
-    "url": "https://www.business-standard.com/economy/news/gdp-q2fy27-due-today-institutions-project-growth-in-the-range-of-7-5-8-126113000283_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "Today's FII figure awaited after rally",
-   "line": "Provisional data not yet out; FIIs were net buyers again on Friday",
-   "more": [
-    "Friday: FIIs bought about ₹1,634 cr, DIIs sold about ₹556 cr",
-    "Trackers count 13 to 19 straight sessions of FII buying",
-    "Today's rally was tied to strong foreign interest"
-   ],
-   "src": {
-    "title": "Kalpi: FII & DII data today",
-    "url": "https://kalpi.ai/research/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-30",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
    }
   },
   {
@@ -391,31 +452,6 @@
    }
   },
   {
-   "key": "tata-sons-board",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Tata Sons board meets after court go-ahead",
-   "line": "Bombay High Court declined to stop the meeting; decisions stay subject to its orders",
-   "more": [
-    "The agenda includes an IPO roadmap, funding and Chairman Chandrasekaran's continuation",
-    "Noel Tata opposes parts of the plan; the next hearing is on 21 January 2027",
-    "Tata Sons must tell the RBI its plan within a three-month timeline"
-   ],
-   "src": {
-    "title": "Tata Sons board meets today as court defers Noel Tata dispute to January",
-    "url": "https://www.business-standard.com/companies/news/tata-sons-board-meets-today-as-court-defers-noel-tata-dispute-to-january-126113000141_1.html"
-   },
-   "date": "2026-11-30",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "it-rebound",
    "tag": "Stocks",
    "impact": "neg",
@@ -613,31 +649,6 @@
    }
   },
   {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Another vessel disabled in Gulf of Oman",
-   "line": "US Central Command reports a new vessel disabled as Saudi-Houthi strikes continue",
-   "more": [
-    "The Houthis have stepped up attacks on Saudi airports and energy sites since July",
-    "Saudi Arabia has replied with air strikes on rebel-held Yemen"
-   ],
-   "src": {
-    "title": "Iran War Updates: Saudi and Houthi forces continue to trade strikes",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-11-29",
-   "slot": "0800",
-   "when": "Sun · 8:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1135"
-   }
-  },
-  {
    "key": "us-tariffs",
    "tag": "Policy",
    "impact": "watch",
@@ -711,32 +722,6 @@
    "first_seen": {
     "date": "2026-11-28",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street ends its best week in over a year",
-   "line": "US stocks jumped on Friday as AI shares rebounded; the S&P 500 rose 1.60%",
-   "more": [
-    "Friday close: Dow +1.2% to 50,774.94; Nasdaq +2.31% to 24,129.50",
-    "Reuters-based reports put the S&P 500's weekly gain at 5.6%",
-    "Yahoo Finance's live blog gave a much smaller weekly figure"
-   ],
-   "src": {
-    "title": "U.S. stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
-    "url": "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-28",
-   "slot": "0800",
-   "when": "Sat · 8:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
    }
   },
   {
