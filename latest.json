@@ -1,32 +1,39 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T10:37:01+05:30",
+ "generated_at": "2026-11-30T11:06:57+05:30",
  "date": "2026-11-30",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-11-30T10:38:00+05:30",
+ "asof": "2026-11-30T11:08:00+05:30",
+ "nifty": {
+  "value": 25836.5,
+  "pct": 0.9,
+  "chg": 229.3,
+  "approx": false,
+  "asof_quote": "11:00"
+ },
  "mood": {
-  "label": "Financials lead rally",
-  "score": 0.45,
-  "summary": "Indian shares are holding solid gains led by banks and financials, with realty and smallcaps also firm, while IT stocks lag the broad rebound.",
+  "label": "Rally extends",
+  "score": 0.5,
+  "summary": "Indian shares have extended their gains through the morning, with banks leading and midcaps and smallcaps firmly higher, while IT remains the weak spot ahead of GDP data.",
   "detail": {
-   "leaders": "Banks, led by ICICI Bank and Kotak Bank; Adani Ports; UltraTech Cement",
-   "laggards": "IT, led by TCS, Tech Mahindra and HCL Tech",
-   "tone": "A read of market behaviour rather than a fresh print: the rally is holding much as in the previous note, with leadership clearly in financials and IT the main drag.",
+   "leaders": "Banks such as ICICI Bank and Kotak Bank; Adani Ports; ITC Hotels; smallcaps",
+   "laggards": "IT, led by TCS and Tech Mahindra",
+   "tone": "A live read of the session: firmer than the previous note, with the benchmarks pushing higher and breadth improving as midcaps and smallcaps join in.",
    "watch": [
-    "India's Q2 GDP data later today",
-    "Whether IT selling spreads or eases",
-    "Bank stocks holding their gains into the afternoon"
+    "India's Q2 GDP data, due today",
+    "Whether IT selling eases",
+    "Bank stocks holding their gains into the close"
    ],
    "src": {
     "title": "Stock Market LIVE: Sensex jumps 800 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks and select heavyweights drive the rebound",
-     "why": "Financials are recovering after leading Friday's selling, helped by strong global cues and a rally across Asia.",
+     "summary": "Banks and select heavyweights keep driving the rebound",
+     "why": "Financials are recovering after leading Friday's selling, helped by strong global cues, and the broader market is joining in.",
      "names": [
       {
        "name": "ICICI Bank",
@@ -44,24 +51,25 @@
        "line": "Among the top gainers on both the Nifty and Sensex"
       },
       {
-       "name": "UltraTech Cement",
+       "name": "ITC Hotels",
        "dir": "up",
-       "line": "Among the top Sensex gainers at the open"
+       "move": "up as much as 7.09%",
+       "line": "BAT's block sale is read as clearing a stake overhang"
       }
      ],
      "src": {
       "title": "Stock Market LIVE: Sensex jumps 800 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
      }
     },
     "down": {
-     "summary": "IT stocks lag as profit-taking in the sector continues",
-     "why": "IT, the strongest sector earlier last week, is still being sold as money rotates to financials.",
+     "summary": "IT stocks lag as money rotates into financials",
+     "why": "IT, the strongest sector earlier last week, is still being sold as investors favour banks.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "The worst-performing sector this morning"
+       "line": "The worst-performing sector in the session"
       },
       {
        "name": "TCS",
@@ -72,11 +80,6 @@
        "name": "Tech Mahindra",
        "dir": "down",
        "line": "Among the top Sensex losers in the IT pack"
-      },
-      {
-       "name": "HCL Tech",
-       "dir": "down",
-       "line": "Among the top Sensex losers after last week's sharp swings"
       }
      ],
      "src": {
@@ -88,6 +91,80 @@
   }
  },
  "insights": [
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "GDP estimates range from 7.35% to 7.8%",
+   "line": "Q2 GDP is due today; the Finance Ministry's nowcast is 7.35%, SBI Research sees 7.8%",
+   "more": [
+    "A rating agency says growth may hit a five-quarter low of 7.5%",
+    "Growth was 7.8% in the previous quarter",
+    "Reports differ on the RBI's projection: 7.2% or 6.4%"
+   ],
+   "src": {
+    "title": "GDP growth may moderate to 7.35% in Q2 of FY27: Finance Ministry",
+    "url": "https://www.deccanherald.com/business/gdp-growth-may-moderate-to-735-in-q2-of-fy27-finance-ministry-4200394"
+   },
+   "date": "2026-11-30",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Midcaps and smallcaps join the rally",
+   "line": "The broader market is firmly higher alongside the benchmarks",
+   "more": [
+    "Banks, financial services and realty are outperforming",
+    "IT is the weakest sector"
+   ],
+   "src": {
+    "title": "Stock Market LIVE: Sensex jumps 800 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "date": "2026-11-30",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "it-rebound",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT stays the weak spot",
+   "line": "TCS, Tech Mahindra and HCL Tech remain among the top Sensex losers",
+   "more": [
+    "IT was also the weakest sector on Friday",
+    "Money is rotating into banks and financials"
+   ],
+   "src": {
+    "title": "BT Opening Bell: Sensex rises 700 pts, Nifty crosses 25,800 as Asian markets rally",
+    "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30"
+   },
+   "thread": "it-sector",
+   "date": "2026-11-30",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1005"
+   }
+  },
   {
    "key": "bank-rally",
    "tag": "Stocks",
@@ -106,59 +183,10 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "0925"
-   }
-  },
-  {
-   "key": "it-rebound",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT lags again as rotation continues",
-   "line": "TCS, Tech Mahindra and HCL Tech are among the top Sensex losers",
-   "more": [
-    "IT was the weakest sector on Friday too",
-    "IndiGo is also among the top Sensex losers"
-   ],
-   "src": {
-    "title": "BT Opening Bell: Sensex rises 700 pts, Nifty crosses 25,800 as Asian markets rally",
-    "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30"
-   },
-   "thread": "it-sector",
-   "date": "2026-11-30",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP data due later today",
-   "line": "Market participants expect July–September growth of about 7.6% year on year",
-   "more": [
-    "Growth was 7.8% in the previous quarter",
-    "The RBI announces its policy decision on Friday 4 December"
-   ],
-   "src": {
-    "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
-    "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
-   },
-   "date": "2026-11-30",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
@@ -184,30 +212,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Smallcaps lead the broad rebound",
-   "line": "The Nifty Smallcap index is outpacing the benchmarks after Friday's sell-off",
-   "more": [
-    "Midcaps are also higher",
-    "Banks rallied from the open"
-   ],
-   "src": {
-    "title": "Sensex & Nifty 50 live updates, 30 November",
-    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-30-november-gift-nifty-gains-08-gdp-data-power-grid-and-tata-steel-in-focus-12852183"
-   },
-   "date": "2026-11-30",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1105"
    }
   },
   {
