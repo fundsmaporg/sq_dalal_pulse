@@ -1,37 +1,157 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T08:46:59+05:30",
+ "generated_at": "2026-11-30T09:26:45+05:30",
  "date": "2026-11-30",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-11-30T08:50:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-11-30T09:28:00+05:30",
  "nifty": {
-  "value": 25607.2,
-  "pct": -1.07,
-  "chg": -277.3,
-  "approx": false
+  "value": 25785.7,
+  "pct": 0.7,
+  "chg": 178.5,
+  "approx": false,
+  "asof_quote": "09:15"
  },
  "mood": {
-  "label": "Firmer open likely",
-  "score": 0.2,
-  "summary": "Indian shares look set to open steady to slightly higher, helped by Wall Street's strong week and a rally in Asia, with Tata Group news and GDP data in focus.",
+  "label": "Strong rebound open",
+  "score": 0.45,
+  "summary": "Indian shares opened with a broad gap-up, with banks, autos and realty leading as buyers return after Friday's sell-off on the back of strong global cues.",
   "detail": {
-   "leaders": "IT on the global tech rebound; Siemens Energy India after a JP Morgan upgrade",
-   "laggards": "Tata Steel after an HSBC downgrade; ITC Hotels ahead of a possible BAT stake sale",
-   "tone": "A forward-looking read for the open, in line with the earlier note: the pre-open signals lean positive, though GIFT Nifty readings differ on the size of the move.",
+   "leaders": "Banks, autos and realty",
+   "laggards": "ITC Hotels after a large block sale; Tata Steel after an HSBC downgrade",
+   "tone": "A live read just after the open: firmer than the pre-open note expected, with the gap-up broad-based across sectors.",
    "watch": [
-    "India's Q2 GDP data later today",
-    "Tata Sons board meeting and its read-through to Tata stocks",
-    "Whether foreign buyers return after last week's slowdown"
+    "Whether the early gains hold into GDP data later today",
+    "Bank stocks' follow-through after Friday's selling",
+    "Oil prices after OPEC+ failed to agree 2027 quotas"
    ],
    "src": {
-    "title": "Green start for Indian markets today? GIFT NIFTY futures hint gap-up open on Nov 30",
-    "url": "https://upstox.com/news/market-news/stocks/green-start-for-indian-markets-today-gift-nifty-futures-hint-gap-up-open-on-nov-30-key-things-investors-need-to-track/article-204126/"
+    "title": "Stock Market LIVE: Sensex jumps 700 pts, Nifty tops 25,800; realty, bank shares advance",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "Banks, autos and realty lead a broad opening rally",
+     "why": "Buyers are returning after Friday's sell-off, encouraged by Wall Street's best week in over a year and a rally in Asia.",
+     "names": [
+      {
+       "name": "Nifty Bank",
+       "dir": "up",
+       "line": "Banks rebound after leading Friday's profit-taking"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "up",
+       "line": "Autos are among the early leaders ahead of November sales data"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "up",
+       "line": "Realty is among the sectors advancing in the opening trades"
+      }
+     ],
+     "src": {
+      "title": "Stock Market Today: Sensex opens above 83,900, Nifty crosses 25,750; Auto, Banks shine",
+      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-above-83900-nifty-crosses-25750-auto-banks-shine-406146"
+     }
+    },
+    "down": {
+     "summary": "Stock-specific selling in ITC Hotels and Tata Steel",
+     "why": "A big block deal and a broker downgrade weigh on two names despite the broad rally.",
+     "names": [
+      {
+       "name": "ITC Hotels",
+       "dir": "down",
+       "line": "₹2,367 crore of shares changed hands at ₹184.66, below Friday's close"
+      },
+      {
+       "name": "Tata Steel",
+       "dir": "down",
+       "line": "HSBC cut it to Hold, citing dilution from the APL Apollo deal"
+      }
+     ],
+     "src": {
+      "title": "ITC Hotels: Rs 2,367 crore worth shares change hands in block deals; BAT likely seller",
+      "url": "https://www.businesstoday.in/markets/stocks/story/itc-hotels-rs-2367-crore-worth-shares-change-hands-in-block-deals-bat-likely-seller-570184-2026-11-30"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "itc-hotels-block",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "₹2,367 crore ITC Hotels block deal",
+   "line": "13.07 crore shares changed hands at ₹184.66 each; BAT is the likely seller",
+   "more": [
+    "The price was a discount to Friday's close",
+    "BAT was reported to be selling its entire 6.3% stake"
+   ],
+   "src": {
+    "title": "ITC Hotels: Rs 2,367 crore worth shares change hands in block deals; BAT likely seller",
+    "url": "https://www.businesstoday.in/markets/stocks/story/itc-hotels-rs-2367-crore-worth-shares-change-hands-in-block-deals-bat-likely-seller-570184-2026-11-30"
+   },
+   "date": "2026-11-30",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "opening-1130",
+   "tag": "Opening",
+   "impact": "pos",
+   "title": "Broad gap-up as buyers return",
+   "line": "Benchmarks opened higher on strong global cues; banks, autos and realty lead",
+   "more": [
+    "GIFT Nifty had pointed to a firm start before the open",
+    "Wall Street ended its best week in over a year on Friday"
+   ],
+   "src": {
+    "title": "Stock Market Today: Sensex opens above 83,900, Nifty crosses 25,750; Auto, Banks shine",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-above-83900-nifty-crosses-25750-auto-banks-shine-406146"
+   },
+   "date": "2026-11-30",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "tata-steel-apl",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Tata Steel, APL Apollo weigh feedback",
+   "line": "The companies will review stakeholder feedback on the proposed acquisition",
+   "more": [
+    "Tata Steel's board meets on 1 December on the open offer",
+    "HSBC cut Tata Steel to Hold with a ₹185 target"
+   ],
+   "src": {
+    "title": "Sensex & Nifty 50 live updates, 30 November: GIFT Nifty gains 0.8%; GDP data, Power Grid and Tata Steel in focus",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-30-november-gift-nifty-gains-08-gdp-data-power-grid-and-tata-steel-in-focus-12852183"
+   },
+   "date": "2026-11-30",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0845"
+   }
+  },
   {
    "key": "tata-sons-board",
    "tag": "Stocks",
@@ -50,55 +170,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "tata-steel-apl",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "HSBC cuts Tata Steel to Hold",
-   "line": "HSBC sets a ₹185 target, citing dilution from the proposed APL Apollo acquisition",
-   "more": [
-    "Tata Steel's board meets on 1 December on the open offer for about 26% of APL Apollo",
-    "Tata Steel says it is taking note of stakeholder feedback"
-   ],
-   "src": {
-    "title": "Top stocks to watch on brokerages today: Tata Steel, Siemens Energy, BPCL, Hero MotoCorp, L&T and more",
-    "url": "https://businessupturn.com/finance/stock-market/brokerages/stocks-to-watch-on-brokerages-november-30-2026-tata-steel-siemens-energy-bpcl-hero-lt/"
-   },
-   "date": "2026-11-30",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "itc-hotels-block",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "BAT may sell its ITC Hotels stake",
-   "line": "British American Tobacco reportedly plans to sell its entire 6.3% stake via a block deal",
-   "more": [
-    "The stake sale was reported ahead of the open",
-    "Lupin separately got US FDA approval to launch Sitagliptin tablets"
-   ],
-   "src": {
-    "title": "Stocks to watch, Nov 30: Tata Group stocks, APL Apollo Tubes, Lupin, ITC Hotels, Premier Energies, IREDA",
-    "url": "https://upstox.com/news/market-news/stocks/stocks-to-watch-nov-30-tata-group-stocks-apl-apollo-tubes-lupin-itc-hotels-premier-energies-ireda/article-204133/"
-   },
-   "date": "2026-11-30",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -122,7 +194,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -146,7 +218,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
