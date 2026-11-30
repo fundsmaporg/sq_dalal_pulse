@@ -1,38 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T16:06:30+05:30",
+ "generated_at": "2026-11-30T16:36:39+05:30",
  "date": "2026-11-30",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-11-30T16:07:00+05:30",
+ "asof": "2026-11-30T16:37:00+05:30",
  "nifty": {
   "value": 26150.55,
   "chg": 543.35,
   "pct": 2.12
  },
- "metrics": {
-  "usd_inr": {
-   "value": 92.29,
-   "asof": "30 Nov, late session",
-   "approx": true,
-   "src": {
-    "title": "Marketcalls: Rupee gains 69 paise into RBI policy week",
-    "url": "https://www.marketcalls.in/forex/rupee-gains-69-paise-into-rbi-policy-week-as-dollar-index-rises.html"
-   }
-  }
- },
  "mood": {
   "label": "Strong close",
   "score": 0.75,
-  "summary": "Indian shares closed at the day's best levels near an 11-month high after a broad, bank-led rally that picked up speed in the final half hour, with IT joining in late.",
+  "summary": "Indian shares closed at the day's highs near an 11-month high after a broad bank-led rally, and a stronger-than-expected growth print after the bell adds support into tomorrow.",
   "detail": {
    "leaders": "Banks and IT — Kotak Mahindra Bank, ICICI Bank, Nifty IT",
    "laggards": "Very few decliners on a broad up-day; no clear laggard sourced",
-   "tone": "Firmer than the previous note's read: the market broke out of its afternoon range in the final half hour and closed at the highs. This reads the finished session.",
+   "tone": "Reads the finished session: the close is unchanged from the previous note, but the GDP beat since then strengthens the setup for tomorrow.",
    "watch": [
-    "Q2 GDP data due around 5 pm",
-    "Provisional FII/DII figures for today",
+    "How the market digests the GDP beat at tomorrow's open",
+    "Provisional FII/DII figures for today, still awaited",
     "RBI policy decision on 4 December"
    ],
    "src": {
@@ -72,6 +61,85 @@
  },
  "insights": [
   {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Q2 GDP grows 7.9%, beats 7.6% estimate",
+   "line": "July–September growth tops forecasts and the RBI's 7.2% projection",
+   "more": [
+    "Real GDP up 7.9% vs 7.8% in Q1 and 8.1% a year ago",
+    "Nominal GDP up 12.5% to ₹89.84 lakh crore",
+    "Manufacturing and services drove growth; farm output hit by weather",
+    "First-half growth also at 7.9%"
+   ],
+   "src": {
+    "title": "Zee Business: India GDP Q2 FY27: Economy grows at 7.9%, beats estimate of 7.6%",
+    "url": "https://www.zeebiz.com/economy-infra/news-india-gdp-q2-fy27-economy-grows-at-79-beats-estimate-of-76-406185"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Strong GDP sets up RBI's 4 Dec decision",
+   "line": "Growth well above the RBI's own projection leaves room to focus on inflation",
+   "more": [
+    "Q2 growth beat the RBI's 7.2% projection by a wide margin",
+    "Business Standard frames growth near 8% as RBI prepares for rate hikes",
+    "MPC decision due on 4 December"
+   ],
+   "src": {
+    "title": "Business Standard: GDP Q2FY27 due today: institutions project 7.5-8%",
+    "url": "https://www.business-standard.com/economy/news/gdp-q2fy27-due-today-institutions-project-growth-in-the-range-of-7-5-8-126113000283_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "Today's FII figure awaited after rally",
+   "line": "Provisional data not yet out; FIIs were net buyers again on Friday",
+   "more": [
+    "Friday: FIIs bought about ₹1,634 cr, DIIs sold about ₹556 cr",
+    "Trackers count 13 to 19 straight sessions of FII buying",
+    "Today's rally was tied to strong foreign interest"
+   ],
+   "src": {
+    "title": "Kalpi: FII & DII data today",
+    "url": "https://kalpi.ai/research/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-30",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "rupee",
    "tag": "Macro",
    "impact": "pos",
@@ -91,36 +159,10 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP due around 5 pm",
-   "line": "Economists see 7.4%–7.6%, slowing from 7.8% in April–June",
-   "more": [
-    "NSO release expected around 5 pm",
-    "Consensus around 7.6%, above the RBI's 7.2%",
-    "Weak monsoon, softer services and slower government spending seen as drags"
-   ],
-   "src": {
-    "title": "Forbes India: India GDP LIVE updates, growth seen at 7.4-7.6% for Q2",
-    "url": "https://www.forbesindia.com/business/economy/india-gdp-live-updates-growth-seen-at-7-4-7-6-percent-for-q2-liveblog/3001137"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
@@ -143,7 +185,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1435"
@@ -298,58 +340,6 @@
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI decides on 4 Dec: 25 or 50 bp hike?",
-   "line": "Repo at 5.50% after October's hike; economists split on December's size",
-   "more": [
-    "SBI Research keeps its call for a 50 bp hike",
-    "Societe Generale expects another 25 bp hike in December",
-    "Governor has said rate cuts are off the table near term"
-   ],
-   "src": {
-    "title": "NewKerala: SBI Research retains call for 50 bps December rate hike",
-    "url": "https://www.newkerala.com/news/a/sbi-research-retains-call-50-bps-december-rate-hike-889.htm"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "Record FII inflows cited for the rally",
-   "line": "Foreign buyers favour India as a diversified, non-AI market amid global swings",
-   "more": [
-    "Business Standard says record foreign inflows are driving gains",
-    "India pitched as a hedge against AI-heavy global markets",
-    "No provisional figure for today yet"
-   ],
-   "src": {
-    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
-    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-30",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
    }
   },
   {
