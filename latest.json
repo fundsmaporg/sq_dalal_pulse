@@ -1,79 +1,62 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T09:26:45+05:30",
+ "generated_at": "2026-11-30T10:07:05+05:30",
  "date": "2026-11-30",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-11-30T09:28:00+05:30",
+ "asof": "2026-11-30T10:08:00+05:30",
  "nifty": {
-  "value": 25785.7,
-  "pct": 0.7,
-  "chg": 178.5,
-  "approx": false,
-  "asof_quote": "09:15"
+  "value": 25804,
+  "pct": 0.8,
+  "chg": 205,
+  "approx": true,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Strong rebound open",
+  "label": "Broad rebound",
   "score": 0.45,
-  "summary": "Indian shares opened with a broad gap-up, with banks, autos and realty leading as buyers return after Friday's sell-off on the back of strong global cues.",
+  "summary": "Indian shares are holding a firm gap-up, with smallcaps and banks joining a broad rebound from Friday's sell-off as investors await GDP data.",
   "detail": {
-   "leaders": "Banks, autos and realty",
-   "laggards": "ITC Hotels after a large block sale; Tata Steel after an HSBC downgrade",
-   "tone": "A live read just after the open: firmer than the pre-open note expected, with the gap-up broad-based across sectors.",
+   "leaders": "ITC Hotels after a block deal cleared a stake overhang; banks; smallcaps",
+   "laggards": "No clear sector laggards in the early rebound",
+   "tone": "A live read of the session: the opening gains are holding, as firm as the previous note. Correction: ITC Hotels rose after its block deal rather than falling, as the previous note implied.",
    "watch": [
-    "Whether the early gains hold into GDP data later today",
-    "Bank stocks' follow-through after Friday's selling",
+    "India's Q2 GDP data later today",
+    "Whether bank buying holds through the session",
     "Oil prices after OPEC+ failed to agree 2027 quotas"
    ],
    "src": {
-    "title": "Stock Market LIVE: Sensex jumps 700 pts, Nifty tops 25,800; realty, bank shares advance",
+    "title": "Stock Market LIVE: Sensex jumps 700 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks, autos and realty lead a broad opening rally",
-     "why": "Buyers are returning after Friday's sell-off, encouraged by Wall Street's best week in over a year and a rally in Asia.",
-     "names": [
-      {
-       "name": "Nifty Bank",
-       "dir": "up",
-       "line": "Banks rebound after leading Friday's profit-taking"
-      },
-      {
-       "name": "Nifty Auto",
-       "dir": "up",
-       "line": "Autos are among the early leaders ahead of November sales data"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "up",
-       "line": "Realty is among the sectors advancing in the opening trades"
-      }
-     ],
-     "src": {
-      "title": "Stock Market Today: Sensex opens above 83,900, Nifty crosses 25,750; Auto, Banks shine",
-      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-above-83900-nifty-crosses-25750-auto-banks-shine-406146"
-     }
-    },
-    "down": {
-     "summary": "Stock-specific selling in ITC Hotels and Tata Steel",
-     "why": "A big block deal and a broker downgrade weigh on two names despite the broad rally.",
+     "summary": "ITC Hotels, banks and smallcaps lead a broad-based rebound",
+     "why": "Buyers are returning after Friday's sell-off on strong global cues, and a large block deal removed an overhang in ITC Hotels.",
      "names": [
       {
        "name": "ITC Hotels",
-       "dir": "down",
-       "line": "₹2,367 crore of shares changed hands at ₹184.66, below Friday's close"
+       "dir": "up",
+       "move": "up as much as 7.09%",
+       "line": "BAT's 6.3% stake sale via block deal is read as clearing an overhang"
       },
       {
-       "name": "Tata Steel",
-       "dir": "down",
-       "line": "HSBC cut it to Hold, citing dilution from the APL Apollo deal"
+       "name": "Nifty Bank",
+       "dir": "up",
+       "move": "+0.85%",
+       "line": "Banks bounce after leading Friday's profit-taking"
+      },
+      {
+       "name": "Nifty Smallcap",
+       "dir": "up",
+       "move": "up ~1%",
+       "line": "Smallcaps are outpacing the benchmarks in the rebound"
       }
      ],
      "src": {
-      "title": "ITC Hotels: Rs 2,367 crore worth shares change hands in block deals; BAT likely seller",
-      "url": "https://www.businesstoday.in/markets/stocks/story/itc-hotels-rs-2367-crore-worth-shares-change-hands-in-block-deals-bat-likely-seller-570184-2026-11-30"
+      "title": "Stock Market LIVE: Sensex jumps 700 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
      }
     }
    }
@@ -83,25 +66,74 @@
   {
    "key": "itc-hotels-block",
    "tag": "Stocks",
-   "impact": "neg",
-   "title": "₹2,367 crore ITC Hotels block deal",
-   "line": "13.07 crore shares changed hands at ₹184.66 each; BAT is the likely seller",
+   "impact": "pos",
+   "title": "ITC Hotels rises after BAT block deal",
+   "line": "Shares rose as much as 7.09% as the ₹2,367 crore block deal cleared an overhang",
    "more": [
-    "The price was a discount to Friday's close",
-    "BAT was reported to be selling its entire 6.3% stake"
+    "The deal was priced at ₹184.66, a 1.98% discount to Friday's close",
+    "That was above the ₹175 floor price in the term sheet",
+    "Economic Times could not independently verify the buyers and sellers"
    ],
    "src": {
-    "title": "ITC Hotels: Rs 2,367 crore worth shares change hands in block deals; BAT likely seller",
-    "url": "https://www.businesstoday.in/markets/stocks/story/itc-hotels-rs-2367-crore-worth-shares-change-hands-in-block-deals-bat-likely-seller-570184-2026-11-30"
+    "title": "Why did ITC Hotels shares rally over 7% today? Here's what's driving the stock",
+    "url": "https://businessupturn.com/finance/stock-market/why-did-itc-hotels-shares-rally-over-7-percent-today-bat-block-deal/"
    },
    "date": "2026-11-30",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Smallcaps lead the broad rebound",
+   "line": "The Nifty Smallcap index is outpacing the benchmarks after Friday's sell-off",
+   "more": [
+    "Midcaps are also higher",
+    "Banks rallied from the open"
+   ],
+   "src": {
+    "title": "Sensex & Nifty 50 live updates, 30 November",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-30-november-gift-nifty-gains-08-gdp-data-power-grid-and-tata-steel-in-focus-12852183"
+   },
+   "date": "2026-11-30",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Q2 GDP data due later today",
+   "line": "Market participants expect July–September growth of about 7.6% year on year",
+   "more": [
+    "Growth was 7.8% in the previous quarter",
+    "The RBI announces its policy decision on Friday 4 December"
+   ],
+   "src": {
+    "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
+    "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
+   },
+   "date": "2026-11-30",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
    }
   },
   {
@@ -122,7 +154,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0925"
@@ -146,7 +178,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -198,30 +230,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP data due today",
-   "line": "Market participants expect July–September growth of about 7.6% year on year",
-   "more": [
-    "Growth was 7.8% in the previous quarter",
-    "The RBI announces its policy decision on Friday 4 December"
-   ],
-   "src": {
-    "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
-    "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
-   },
-   "date": "2026-11-30",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
@@ -597,30 +605,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Metals, chemicals, durables close higher",
-   "line": "A handful of sectors finished in the green despite the broad sell-off",
-   "more": [
-    "Nifty Chemicals, Metal, Consumer Durables, MidSmall IT & Telecom and Media closed higher",
-    "Defence and order-driven stocks also outperformed"
-   ],
-   "src": {
-    "title": "Sensex tanks nearly 1,000 points, Nifty slips below 25,650 as geopolitical tensions, rising oil prices weigh",
-    "url": "https://www.tribuneindia.com/news/bse/sensex-tanks-nearly-1000-points-nifty-slips-below-25650-as-geopolitical-tensions-rising-oil-prices-weigh"
-   },
-   "date": "2026-11-27",
-   "slot": "1605",
-   "when": "Fri · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
     "slot": "1105"
    }
   },
