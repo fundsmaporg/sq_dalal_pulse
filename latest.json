@@ -1,47 +1,134 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T18:00:58+05:30",
+ "generated_at": "2026-11-30T21:00:50+05:30",
  "date": "2026-11-30",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-11-30T18:02:00+05:30",
+ "asof": "2026-11-30T21:02:00+05:30",
  "nifty": {
   "value": 26150.55,
   "chg": 543.35,
   "pct": 2.12
  },
  "metrics": {
-  "brent_usd": {
-   "value": 91.24,
-   "asof": "30 Nov, 11:32 UK time (February contract)",
-   "approx": false,
+  "fii_net_cr": {
+   "value": 6305,
+   "asof": "30 Nov provisional",
+   "approx": true,
    "src": {
-    "title": "Invezz: Brent rises as OPEC+ delays 2027 output decision",
-    "url": "https://invezz.com/news/2026/11/30/oil-price-today-brent-opec-delays-2027-output-decision/"
+    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
+    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+   }
+  },
+  "dii_net_cr": {
+   "value": -2306,
+   "asof": "30 Nov provisional",
+   "approx": true,
+   "src": {
+    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
+    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
    }
   }
  },
  "mood": {
-  "label": "Firm into Tuesday",
+  "label": "Steady into Tuesday",
   "score": 0.55,
-  "summary": "Indian equities go into Tuesday on a firm footing after a broad bank-led rally to near an 11-month high, with a strong growth print, softer crude and firmer US futures behind them.",
+  "summary": "Indian equities head into Tuesday on firm ground after a broad bank-led rally to near an 11-month high, with heavy foreign buying at the close and US stocks trading higher.",
   "detail": {
-   "leaders": "Banks and financials carried the rally; IT joined late",
+   "leaders": "Banks and financials, backed by heavy foreign buying",
    "laggards": "Rate-sensitive pockets if a December RBI hike gets priced in",
-   "tone": "Forward-looking: the GDP beat and calmer crude support risk appetite, while a likely RBI hike on 4 December keeps a lid on rate-sensitive names.",
+   "tone": "Forward-looking and a shade firmer than the previous note: confirmed foreign buying and a positive US session support the open, though hedging activity shows some caution.",
    "watch": [
-    "Today's provisional FII/DII figures, swollen by index-rebalancing trades",
-    "How Wall Street closes overnight",
-    "Any legal challenge to the Tata Sons board decisions"
+    "How Wall Street finishes the last session of November",
+    "November auto sales data on 1 December",
+    "RBI policy decision on 4 December"
    ],
    "src": {
-    "title": "Marketcalls: India Q2 GDP growth hits 7.9%, above the RBI's 7.2% path",
-    "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
+    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
+    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
    }
   }
  },
  "insights": [
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs buy ₹6,305 cr on MSCI rebalance day",
+   "line": "20th straight session of FII cash buying; DIIs net sellers of ₹2,306 cr",
+   "more": [
+    "FII gross buys about ₹75,861 cr vs sales about ₹69,556 cr",
+    "Total gross trade was 5.4 times Friday's on MSCI rebalance day",
+    "FIIs also rebuilt put hedges in derivatives, per Marketcalls",
+    "Figures are provisional; final data comes from NSDL"
+   ],
+   "src": {
+    "title": "Marketcalls: MSCI rebalance day: FII gross trade swells, puts rebuilt",
+    "url": "https://www.marketcalls.in/futures-and-options/fiis-rebuild-put-hedges-as-msci-rebalance-day-swells-gross-fii-trade.html"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-30",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US stocks higher as AI rebound holds",
+   "line": "Wall Street trades up in the last session of November; Nvidia lags",
+   "more": [
+    "Early trade: S&P 500 +0.33%, Nasdaq +0.55%, Dow +0.21%",
+    "Major indexes each gained over 5% last week",
+    "Nasdaq still down about 5% for November; Nvidia weak on China chip worries"
+   ],
+   "src": {
+    "title": "Stock Market Today: Dow up about 105 points, Nasdaq gains 0.55% as AI rebound holds, Nvidia lags",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-up-about-105-points-nasdaq-gains-0-55-as-ai-rebound"
+   },
+   "thread": "global-markets",
+   "date": "2026-11-30",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "November auto sales due on 1 December",
+   "line": "Carmakers report monthly sales tomorrow after a weak October retail print",
+   "more": [
+    "October car retail sales fell 14.23% year on year",
+    "Maruti held a 41.75% retail share in October",
+    "Tata edged past Mahindra for second place in October"
+   ],
+   "src": {
+    "title": "DriveSpark: October 2026 car retail sales dip 14.23% YoY",
+    "url": "https://www.drivespark.com/four-wheelers/2026/car-retail-sales-october-2026-down-14-23-per-cent-yoy-088509.html"
+   },
+   "date": "2026-11-30",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "2100"
+   }
+  },
   {
    "key": "rbi-policy",
    "tag": "Policy",
@@ -63,7 +150,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
@@ -89,7 +176,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -115,62 +202,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "US futures higher, Nasdaq leads",
-   "line": "Wall Street futures point to gains as stocks build on last week's bounce",
-   "more": [
-    "Early reports had Nasdaq-100 futures up 0.8%, S&P 500 futures up 0.4%",
-    "A later CNBC update showed smaller gains: Nasdaq-100 +0.3%, S&P +0.1%",
-    "Dow futures around flat"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-30",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Index rebalancing may swell today's FII figure",
-   "line": "Index changes take effect 1 December, so passive funds typically trade at today's close",
-   "more": [
-    "Today's provisional FII/DII data not yet published",
-    "FIIs bought about ₹1.30 lakh crore through 27 November, per one tracker",
-    "Another source puts November's inflow near a record ₹1.54 lakh crore"
-   ],
-   "src": {
-    "title": "FII And DII Data: key market dates for FII flows",
-    "url": "https://fiianddiidata.com/fii-dii-calendar/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-30",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
    }
   },
   {
