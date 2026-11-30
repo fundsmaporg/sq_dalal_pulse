@@ -1,89 +1,161 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T12:07:08+05:30",
+ "generated_at": "2026-11-30T12:38:10+05:30",
  "date": "2026-11-30",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-11-30T12:09:00+05:30",
+ "asof": "2026-11-30T12:37:00+05:30",
+ "nifty": {
+  "value": 25874.2,
+  "chg": 267,
+  "pct": 1.04,
+  "approx": true,
+  "asof_quote": "12:05"
+ },
  "mood": {
-  "label": "Gains holding",
-  "score": 0.45,
-  "summary": "Indian shares are holding firm gains around midday, with banks, realty and autos leading and smallcaps active, while IT continues to lag ahead of GDP data.",
+  "label": "Fresh highs",
+  "score": 0.55,
+  "summary": "Indian shares have pushed to fresh intraday highs around midday, with every bank in the banking index higher, private lenders in front and foreign buying underpinning a broad rally.",
   "detail": {
-   "leaders": "Siemens Energy India, Lupin, Union Bank of India and ICICI Bank",
-   "laggards": "IT, led by TCS and Tech Mahindra",
-   "tone": "A read of market behaviour rather than a fresh print: the market has held its gains since the previous note after touching a morning high.",
+   "leaders": "Banks — Nifty Bank, ICICI Bank, Kotak Mahindra Bank",
+   "laggards": "IT — Nifty IT, the only sector in the red early",
+   "tone": "Firmer than the previous note, with the rally pushing on to new intraday highs rather than fading into lunch. This is a live read; the structured level carries its own print time.",
    "watch": [
-    "India's Q2 GDP data, due today",
-    "Any outcome from the Tata Sons board meeting",
-    "Whether IT selling eases in the afternoon"
+    "Q2 GDP data due later today",
+    "Whether foreign buying holds into the close",
+    "RBI policy decision on 4 December"
    ],
    "src": {
-    "title": "Stock Market LIVE: Sensex surges; Cupid, Force Motors shares lead SmallCap gains",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
+    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Broker calls, drug approvals and banks drive the gainers",
-     "why": "Stock-specific news is adding to a broad rebound led by financials after Friday's sell-off.",
+     "summary": "Banks lead, with all 14 banking-index names higher and big private lenders in front",
+     "why": "Record foreign inflows are going first into large lenders, the most liquid way to buy India.",
      "names": [
       {
-       "name": "Siemens Energy India",
+       "name": "Nifty Bank",
        "dir": "up",
-       "line": "Among the top Nifty gainers after a JP Morgan upgrade"
-      },
-      {
-       "name": "Lupin",
-       "dir": "up",
-       "move": "+2.46%",
-       "line": "Got US FDA approval to launch Sitagliptin tablets"
-      },
-      {
-       "name": "Union Bank of India",
-       "dir": "up",
-       "line": "Among the top Nifty gainers as PSU banks outperform"
+       "move": "up ~1.5%",
+       "line": "All 14 constituents in the green at midday"
       },
       {
        "name": "ICICI Bank",
        "dir": "up",
-       "line": "Among the top gainers as private banks lead the rebound"
+       "move": "+2%+",
+       "line": "Among the two biggest gainers in the banking pack"
+      },
+      {
+       "name": "Kotak Mahindra Bank",
+       "dir": "up",
+       "move": "+2%+",
+       "line": "Up more than 2% alongside ICICI as private lenders lead"
       }
      ],
      "src": {
-      "title": "Stock Market Update 30 November 2026: Sensex, Nifty 50 Continue to Trade Higher in Early Trading",
-      "url": "https://www.kotakneo.com/news/market-news/stock-market-update-30-november-2026-sensex-nifty/"
+      "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
+      "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
      }
     },
     "down": {
-     "summary": "IT stocks remain the main drag",
-     "why": "IT, the strongest sector earlier last week, is still out of favour as money moves into banks.",
+     "summary": "IT is the one sector not joining in",
+     "why": "Tech has been the only sector in the red this morning, extending last week's weakness in large IT names.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "The weakest sector through the morning"
-      },
-      {
-       "name": "TCS",
-       "dir": "down",
-       "line": "Among the top Sensex losers as IT extends Friday's fall"
-      },
-      {
-       "name": "Tech Mahindra",
-       "dir": "down",
-       "line": "Among the top Sensex losers in the IT pack"
+       "move": "-0.05% (early trade)",
+       "line": "Only sector index in negative territory in early trade"
       }
      ],
      "src": {
-      "title": "BT Opening Bell: Sensex rises 700 pts, Nifty crosses 25,800 as Asian markets rally",
-      "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30"
+      "title": "Kotak Neo: Stock Market Update 30 November 2026",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-update-30-november-2026-sensex-nifty/"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "bank-rally",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Banks drive Sensex to 1,000-pt intraday gain",
+   "line": "All 14 Nifty Bank names higher; ICICI Bank and Kotak each up over 2%",
+   "more": [
+    "Sensex touched an intraday high of 84,411, up more than 1,000 points",
+    "Nifty Bank up about 1.5%, every constituent in the green",
+    "Business Standard ties the move to bank buying and FII inflows"
+   ],
+   "src": {
+    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
+    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+   },
+   "date": "2026-11-30",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "Record FII inflows cited for the rally",
+   "line": "Foreign buyers favour India as a diversified, non-AI market amid global swings",
+   "more": [
+    "Business Standard says record foreign inflows are driving gains",
+    "India pitched as a hedge against AI-heavy global markets",
+    "No provisional figure for today yet"
+   ],
+   "src": {
+    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
+    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-30",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Q2 GDP print due today",
+   "line": "Markets look to today's GDP data, then the RBI decision on 4 December",
+   "more": [
+    "GDP numbers due for release later today",
+    "RBI policy decision on 4 December",
+    "Both cited as the next cues for the rally"
+   ],
+   "src": {
+    "title": "Business Standard: Sensex zooms 1000 pts intraday as bank stocks, record FII flows drive gains",
+    "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
   {
    "key": "lupin-fda",
    "tag": "Regulation",
@@ -102,7 +174,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1205"
@@ -126,34 +198,9 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "Foreign buying cited behind the rally",
-   "line": "Continued buying by foreign investors and positive global cues are lifting shares today",
-   "more": [
-    "FIIs had bought for five straight weeks, though last week's pace slowed",
-    "Friday's provisional flow figures have not been confirmed"
-   ],
-   "src": {
-    "title": "Sensex Soars Over 650 Points, Nifty Skyrockets: Why Stock Market Is Rising Today?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-news-on-november-30-bse-sensex-nifty-top-stocks-crude-oil-prices-fii-buying-enn26113001103"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-30",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-24",
     "slot": "0845"
    }
   },
@@ -180,54 +227,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "bank-rally",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks join the bank rally",
-   "line": "State-run lenders outperform alongside private banks as financials lead the rebound",
-   "more": [
-    "ICICI Bank and Kotak Bank are among the top Sensex gainers",
-    "Banks had led Friday's profit-taking"
-   ],
-   "src": {
-    "title": "Stock Market Update 30 November 2026: Sensex, Nifty 50 Continue to Trade Higher in Early Trading",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-30-november-2026-sensex-nifty/"
-   },
-   "date": "2026-11-30",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "GDP data due today",
-   "line": "Estimates for July–September growth range from 7.35% to 7.8%",
-   "more": [
-    "The Finance Ministry's nowcast is 7.35%; SBI Research sees 7.8%",
-    "Growth was 7.8% in the previous quarter"
-   ],
-   "src": {
-    "title": "GDP growth may moderate to 7.35% in Q2 of FY27: Finance Ministry",
-    "url": "https://www.deccanherald.com/business/gdp-growth-may-moderate-to-735-in-q2-of-fy27-finance-ministry-4200394"
-   },
-   "date": "2026-11-30",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
