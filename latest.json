@@ -1,68 +1,166 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T10:07:17+05:30",
+ "generated_at": "2026-11-30T10:37:01+05:30",
  "date": "2026-11-30",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-11-30T10:08:00+05:30",
- "nifty": {
-  "value": 25804,
-  "pct": 0.8,
-  "chg": 205,
-  "approx": true,
-  "asof_quote": "10:00"
- },
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-11-30T10:38:00+05:30",
  "mood": {
-  "label": "Broad rebound",
+  "label": "Financials lead rally",
   "score": 0.45,
-  "summary": "Indian shares are holding a firm gap-up, with smallcaps and banks joining a broad rebound from Friday's sell-off as investors await GDP data.",
+  "summary": "Indian shares are holding solid gains led by banks and financials, with realty and smallcaps also firm, while IT stocks lag the broad rebound.",
   "detail": {
-   "leaders": "ITC Hotels after a block deal cleared a stake overhang; banks; smallcaps",
-   "laggards": "No clear sector laggards in the early rebound",
-   "tone": "A live read of the session: the opening gains are holding, as firm as the previous note. Correction: ITC Hotels rose after its block deal rather than falling, as the previous note implied.",
+   "leaders": "Banks, led by ICICI Bank and Kotak Bank; Adani Ports; UltraTech Cement",
+   "laggards": "IT, led by TCS, Tech Mahindra and HCL Tech",
+   "tone": "A read of market behaviour rather than a fresh print: the rally is holding much as in the previous note, with leadership clearly in financials and IT the main drag.",
    "watch": [
     "India's Q2 GDP data later today",
-    "Whether bank buying holds through the session",
-    "Oil prices after OPEC+ failed to agree 2027 quotas"
+    "Whether IT selling spreads or eases",
+    "Bank stocks holding their gains into the afternoon"
    ],
    "src": {
-    "title": "Stock Market LIVE: Sensex jumps 700 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
+    "title": "Stock Market LIVE: Sensex jumps 800 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
    },
    "movers": {
     "up": {
-     "summary": "ITC Hotels, banks and smallcaps lead a broad-based rebound",
-     "why": "Buyers are returning after Friday's sell-off on strong global cues, and a large block deal removed an overhang in ITC Hotels.",
+     "summary": "Banks and select heavyweights drive the rebound",
+     "why": "Financials are recovering after leading Friday's selling, helped by strong global cues and a rally across Asia.",
      "names": [
       {
-       "name": "ITC Hotels",
+       "name": "ICICI Bank",
        "dir": "up",
-       "move": "up as much as 7.09%",
-       "line": "BAT's 6.3% stake sale via block deal is read as clearing an overhang"
+       "line": "Among the top Nifty gainers as private banks outperform"
       },
       {
-       "name": "Nifty Bank",
+       "name": "Kotak Bank",
        "dir": "up",
-       "move": "+0.85%",
-       "line": "Banks bounce after leading Friday's profit-taking"
+       "line": "Among the top Sensex gainers in the financials rebound"
       },
       {
-       "name": "Nifty Smallcap",
+       "name": "Adani Ports",
        "dir": "up",
-       "move": "up ~1%",
-       "line": "Smallcaps are outpacing the benchmarks in the rebound"
+       "line": "Among the top gainers on both the Nifty and Sensex"
+      },
+      {
+       "name": "UltraTech Cement",
+       "dir": "up",
+       "line": "Among the top Sensex gainers at the open"
       }
      ],
      "src": {
-      "title": "Stock Market LIVE: Sensex jumps 700 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
+      "title": "Stock Market LIVE: Sensex jumps 800 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
       "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+     }
+    },
+    "down": {
+     "summary": "IT stocks lag as profit-taking in the sector continues",
+     "why": "IT, the strongest sector earlier last week, is still being sold as money rotates to financials.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "The worst-performing sector this morning"
+      },
+      {
+       "name": "TCS",
+       "dir": "down",
+       "line": "Among the top Sensex losers as IT extends Friday's fall"
+      },
+      {
+       "name": "Tech Mahindra",
+       "dir": "down",
+       "line": "Among the top Sensex losers in the IT pack"
+      },
+      {
+       "name": "HCL Tech",
+       "dir": "down",
+       "line": "Among the top Sensex losers after last week's sharp swings"
+      }
+     ],
+     "src": {
+      "title": "BT Opening Bell: Sensex rises 700 pts, Nifty crosses 25,800 as Asian markets rally",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "bank-rally",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Banks lead Monday's rebound",
+   "line": "Private banks and financials outperform; ICICI Bank and Kotak Bank among top gainers",
+   "more": [
+    "Nifty Realty is also outperforming",
+    "Banks had led Friday's profit-taking"
+   ],
+   "src": {
+    "title": "Stock Market LIVE: Sensex jumps 800 pts, Nifty tops 25,800; Nifty SmallCap rises 1%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "date": "2026-11-30",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "it-rebound",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT lags again as rotation continues",
+   "line": "TCS, Tech Mahindra and HCL Tech are among the top Sensex losers",
+   "more": [
+    "IT was the weakest sector on Friday too",
+    "IndiGo is also among the top Sensex losers"
+   ],
+   "src": {
+    "title": "BT Opening Bell: Sensex rises 700 pts, Nifty crosses 25,800 as Asian markets rally",
+    "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30"
+   },
+   "thread": "it-sector",
+   "date": "2026-11-30",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Q2 GDP data due later today",
+   "line": "Market participants expect July–September growth of about 7.6% year on year",
+   "more": [
+    "Growth was 7.8% in the previous quarter",
+    "The RBI announces its policy decision on Friday 4 December"
+   ],
+   "src": {
+    "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
+    "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
+   },
+   "date": "2026-11-30",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
   {
    "key": "itc-hotels-block",
    "tag": "Stocks",
@@ -82,7 +180,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -106,34 +204,10 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP data due later today",
-   "line": "Market participants expect July–September growth of about 7.6% year on year",
-   "more": [
-    "Growth was 7.8% in the previous quarter",
-    "The RBI announces its policy decision on Friday 4 December"
-   ],
-   "src": {
-    "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
-    "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
-   },
-   "date": "2026-11-30",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
@@ -776,31 +850,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "it-rebound",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT unwinds part of a four-session run",
-   "line": "TCS, HCL Tech and Infosys are the top Nifty losers on profit-booking",
-   "more": [
-    "The IT pack had rallied strongly over the previous four sessions",
-    "Business Standard also cites firm oil prices on West Asia tensions"
-   ],
-   "src": {
-    "title": "Sensex, Nifty decline in early trade as IT stocks witness profit-booking",
-    "url": "https://psuwatch.com/newsupdates/market-updates/sensex-nifty-decline-in-early-trade-as-it-stocks-witness-profit-booking"
-   },
-   "thread": "it-sector",
-   "date": "2026-11-27",
-   "slot": "1205",
-   "when": "Fri · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1005"
    }
   },
   {
@@ -1589,30 +1638,6 @@
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "bank-rally",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Banks join FMCG in leading the recovery",
-   "line": "DSIJ names FMCG and banking stocks as the leaders of the day's rebound",
-   "more": [
-    "Banks were the main drag in Monday's sell-off",
-    "Bajaj Finserv and HDFC Life were among the top Nifty gainers"
-   ],
-   "src": {
-    "title": "Closing Bell: Sensex Surges 1,500 Points, Nifty 50 Gains 1.85% as FMCG and Banking Stocks Lead Market Recovery",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-surges-1500-points-nifty-50-gains-185-as-fmcg-and-banking-stocks-lead-market-recovery-60621"
-   },
-   "date": "2026-11-25",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "0925"
    }
   },
   {
