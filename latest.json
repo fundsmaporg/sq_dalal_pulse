@@ -1,38 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T14:06:23+05:30",
+ "generated_at": "2026-11-30T14:37:05+05:30",
  "date": "2026-11-30",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-11-30T14:07:00+05:30",
- "nifty": {
-  "value": 25946.55,
-  "chg": 339.35,
-  "pct": 1.33,
-  "asof_quote": "13:38"
- },
+ "asof": "2026-11-30T14:37:00+05:30",
  "mood": {
-  "label": "Grinding higher",
-  "score": 0.6,
-  "summary": "Indian shares are still grinding higher into the final hours, at fresh intraday highs with banks in charge, stock-specific buying in deal and order names, and only IT lagging.",
+  "label": "Holding the rally",
+  "score": 0.55,
+  "summary": "Indian shares are holding a broad, bank-led rally into the last hour, sitting close to the day's highs with nearly everything outside IT in the green ahead of evening GDP data.",
   "detail": {
    "leaders": "Banks and deal names — ICICI Bank, Kotak Mahindra Bank, BEML, ITC Hotels",
    "laggards": "IT — Nifty IT, the weakest sector",
-   "tone": "A shade firmer than the previous note, still edging to new highs rather than fading into the final hours. A live read with a fresh early-afternoon print.",
+   "tone": "Little changed from the previous note: the market is consolidating near its highs rather than pushing on or fading. This is a read on market behaviour; no fresh index print newer than the last one was found.",
    "watch": [
-    "Q2 GDP data due after the close",
-    "Whether gains hold through the final hour",
+    "Q2 GDP data after the close",
+    "Whether gains hold through the final half hour",
     "RBI policy decision on 4 December"
    ],
    "src": {
-    "title": "Upstox: NIFTY50 above 25,900, SENSEX gains 1.5% in noon deals; BEML, Raymond, Lupin among buzzing stocks",
-    "url": "https://upstox.com/news/market-news/stocks/nifty-50-above-25-900-sensex-gains-1-5-in-noon-deals-beml-raymond-lupin-among-buzzing-stocks/article-204167/"
+    "title": "The Open Press: Stock Market Today: Sensex jumps over 1,000 points",
+    "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-2"
    },
    "movers": {
     "up": {
      "summary": "Large private banks lead, with order and deal news lifting individual names",
-     "why": "Foreign buying is flowing into heavyweight lenders, while company-specific news adds pockets of sharper gains.",
+     "why": "Foreign buying keeps flowing into heavyweight lenders, while company news adds sharper gains in a few names.",
      "names": [
       {
        "name": "ICICI Bank",
@@ -44,13 +38,13 @@
        "name": "Kotak Mahindra Bank",
        "dir": "up",
        "move": "+2%+",
-       "line": "Up over 2% with ICICI; all 14 banking-index names higher"
+       "line": "Up over 2% with ICICI; every banking-index name higher"
       },
       {
        "name": "BEML",
        "dir": "up",
        "move": "up to 4%",
-       "line": "Hit a 52-week high of ₹2,444 on a ₹320 cr order from Coal India"
+       "line": "52-week high on a ₹320 crore order from Coal India"
       },
       {
        "name": "ITC Hotels",
@@ -71,7 +65,7 @@
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "Biggest sectoral decliner in early afternoon; TCS, Infosys, HCL Tech fell 2.4%+ Friday"
+       "line": "Biggest sectoral decliner this afternoon; TCS, Infosys, HCL Tech fell 2.4%+ Friday"
       }
      ],
      "src": {
@@ -83,6 +77,83 @@
   }
  },
  "insights": [
+  {
+   "key": "november-rally",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Benchmarks on track for best month since 2020",
+   "line": "November is set to be the strongest month for Sensex and Nifty since April 2020",
+   "more": [
+    "Gains this month driven by record foreign inflows",
+    "Today's bounce follows Friday's sharp fall",
+    "Business Standard flags the best monthly run since April 2020"
+   ],
+   "src": {
+    "title": "Business Standard Stock Market LIVE, 30 Nov",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-30",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "GDP risks: monsoon, rural demand",
+   "line": "Economists see Q2 above 7% but expect growth to moderate in the second half",
+   "more": [
+    "Weak monsoon and uneven rural demand flagged as risks",
+    "Several forecasters expect H2 FY27 growth to slow",
+    "Previous quarter's growth was 7.8%"
+   ],
+   "src": {
+    "title": "BusinessToday: India's GDP growth likely to stay above 7% in Q2FY27 despite headwinds",
+    "url": "https://www.businesstoday.in/latest/economy/story/indias-gdp-growth-likely-to-stay-above-7-in-q2fy27-despite-headwinds-569788-2026-11-27"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "bank-rally",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Banks extend a record-setting month",
+   "line": "Today's bank-led gains build on Nifty Bank's first close above 64,000 on 20 Nov",
+   "more": [
+    "Nifty Bank crossed 64,000 for the first time on 20 November",
+    "It hit record highs four times in five sessions that week",
+    "Today all 14 banking-index names are higher"
+   ],
+   "src": {
+    "title": "BusinessToday: Nifty Bank hits record high, crosses 64,000 for first time",
+    "url": "https://www.businesstoday.in/markets/stocks/story/nifty-bank-hits-record-high-crosses-64000-mark-for-first-time-568708-2026-11-20"
+   },
+   "date": "2026-11-30",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0925"
+   }
+  },
   {
    "key": "beml-coal-india-order",
    "tag": "Stocks",
@@ -101,7 +172,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1405"
@@ -126,7 +197,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -152,7 +223,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -182,58 +253,6 @@
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "bank-rally",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Private banks, financials keep leading",
-   "line": "Nifty Bank, Private Bank and Financial Services outperform into the afternoon",
-   "more": [
-    "Nifty Bank, Private Bank and Financial Services among top sectors at 1 pm",
-    "Nifty Realty also outperforming",
-    "Rally tied to bank buying and record FII inflows"
-   ],
-   "src": {
-    "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
-   },
-   "date": "2026-11-30",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP due today; polls see 7.6–7.7%",
-   "line": "Reuters poll median 7.6%, Bloomberg 7.7%; forecasts span 7.2% to 8%",
-   "more": [
-    "Reuters poll of 43 economists: 7.6% year on year",
-    "Bloomberg and Informist medians: 7.7%",
-    "RBI projects 7.2% for the quarter; Finance Ministry 7.35%",
-    "SBI Research sees about 7.8%"
-   ],
-   "src": {
-    "title": "Business Standard: GDP Q2FY27 due today, institutions project 7.5-8%",
-    "url": "https://www.business-standard.com/amp/economy/news/gdp-q2fy27-due-today-institutions-project-growth-in-the-range-of-7-5-8-126113000283_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
