@@ -1,53 +1,53 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T11:36:12+05:30",
+ "generated_at": "2026-11-30T12:07:08+05:30",
  "date": "2026-11-30",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-11-30T11:38:00+05:30",
+ "asof": "2026-11-30T12:09:00+05:30",
  "mood": {
-  "label": "Near day's high",
-  "score": 0.5,
-  "summary": "Indian shares are trading near the day's high, with banks, PSU lenders and realty leading a broad rally while IT stays subdued ahead of GDP data.",
+  "label": "Gains holding",
+  "score": 0.45,
+  "summary": "Indian shares are holding firm gains around midday, with banks, realty and autos leading and smallcaps active, while IT continues to lag ahead of GDP data.",
   "detail": {
-   "leaders": "Banks, led by ICICI Bank and Kotak Bank; PSU banks; Adani Ports",
+   "leaders": "Siemens Energy India, Lupin, Union Bank of India and ICICI Bank",
    "laggards": "IT, led by TCS and Tech Mahindra",
-   "tone": "A read of market behaviour rather than a fresh print: the rally has held and pushed toward the day's high since the previous note.",
+   "tone": "A read of market behaviour rather than a fresh print: the market has held its gains since the previous note after touching a morning high.",
    "watch": [
     "India's Q2 GDP data, due today",
     "Any outcome from the Tata Sons board meeting",
-    "Whether IT selling eases"
+    "Whether IT selling eases in the afternoon"
    ],
    "src": {
-    "title": "Stock Market LIVE: Sensex at day's high, jumps 900; Nifty tops 25,800",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+    "title": "Stock Market LIVE: Sensex surges; Cupid, Force Motors shares lead SmallCap gains",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Private and state-run banks lead the advance",
-     "why": "Financials are recovering after leading Friday's selling, helped by strong global cues and a rally across Asia.",
+     "summary": "Broker calls, drug approvals and banks drive the gainers",
+     "why": "Stock-specific news is adding to a broad rebound led by financials after Friday's sell-off.",
      "names": [
       {
-       "name": "Nifty PSU Bank",
+       "name": "Siemens Energy India",
        "dir": "up",
-       "move": "+1.54%",
-       "line": "State-run lenders are among the strongest sectors in early trade"
+       "line": "Among the top Nifty gainers after a JP Morgan upgrade"
+      },
+      {
+       "name": "Lupin",
+       "dir": "up",
+       "move": "+2.46%",
+       "line": "Got US FDA approval to launch Sitagliptin tablets"
+      },
+      {
+       "name": "Union Bank of India",
+       "dir": "up",
+       "line": "Among the top Nifty gainers as PSU banks outperform"
       },
       {
        "name": "ICICI Bank",
        "dir": "up",
-       "line": "Among the top Nifty gainers as private banks outperform"
-      },
-      {
-       "name": "Kotak Bank",
-       "dir": "up",
-       "line": "Among the top Sensex gainers in the financials rebound"
-      },
-      {
-       "name": "Adani Ports",
-       "dir": "up",
-       "line": "Among the top gainers on both the Nifty and Sensex"
+       "line": "Among the top gainers as private banks lead the rebound"
       }
      ],
      "src": {
@@ -56,13 +56,13 @@
      }
     },
     "down": {
-     "summary": "IT stocks lag as money rotates into financials",
-     "why": "IT, the strongest sector earlier last week, is still out of favour as investors buy banks.",
+     "summary": "IT stocks remain the main drag",
+     "why": "IT, the strongest sector earlier last week, is still out of favour as money moves into banks.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "The weakest sector, roughly flat to lower"
+       "line": "The weakest sector through the morning"
       },
       {
        "name": "TCS",
@@ -85,6 +85,79 @@
  },
  "insights": [
   {
+   "key": "lupin-fda",
+   "tag": "Regulation",
+   "impact": "pos",
+   "title": "Lupin gains on US FDA approval",
+   "line": "Lupin rose 2.46% to ₹2,065.60 after US FDA approval to launch Sitagliptin tablets",
+   "more": [
+    "It is among the top pharma gainers",
+    "Strides Pharma fell 1.45% in the same sector snapshot"
+   ],
+   "src": {
+    "title": "Pharma sector stocks today, November 30: Lupin jumps 2.46%, Sudeep Pharma gains 2.28%, Strides Pharma falls 1.45%",
+    "url": "https://businessupturn.com/finance/stock-market/pharma-sector-stocks-today-november-30-lupin-jumps-2-46-sudeep-pharma-gains-2-28-strides-pharma-falls-1-45/"
+   },
+   "date": "2026-11-30",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "siemens-energy-q4",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Siemens Energy India extends rally",
+   "line": "The stock is among the top Nifty gainers after a JP Morgan upgrade",
+   "more": [
+    "Last week it reported an 81% rise in September-quarter profit",
+    "Bosch, Shriram Finance and Union Bank were also top Nifty gainers early"
+   ],
+   "src": {
+    "title": "Stock Market Update 30 November 2026: Sensex, Nifty 50 Continue to Trade Higher in Early Trading",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-30-november-2026-sensex-nifty/"
+   },
+   "date": "2026-11-30",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "Foreign buying cited behind the rally",
+   "line": "Continued buying by foreign investors and positive global cues are lifting shares today",
+   "more": [
+    "FIIs had bought for five straight weeks, though last week's pace slowed",
+    "Friday's provisional flow figures have not been confirmed"
+   ],
+   "src": {
+    "title": "Sensex Soars Over 650 Points, Nifty Skyrockets: Why Stock Market Is Rising Today?",
+    "url": "https://www.etvbharat.com/en/business/stock-market-news-on-november-30-bse-sensex-nifty-top-stocks-crude-oil-prices-fii-buying-enn26113001103"
+   },
+   "thread": "fii-flows",
+   "date": "2026-11-30",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-24",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "tata-sons-board",
    "tag": "Stocks",
    "impact": "watch",
@@ -103,7 +176,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -127,7 +200,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "0925"
@@ -151,7 +224,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
@@ -378,31 +451,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FII buying slows after five-week run",
-   "line": "Net purchases nearly halved to about ₹17,600 crore last week",
-   "more": [
-    "FIIs have bought Indian equities for five straight weeks",
-    "One outlook says flows matter more than index levels this week"
-   ],
-   "src": {
-    "title": "Markets Next Week: Sensex, Nifty snap four week winning run; crude oil, RBI policy, GDP data in focus",
-    "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-29",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
    }
   },
   {
@@ -1019,38 +1067,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "siemens-energy-q4",
-   "tag": "Results",
-   "impact": "pos",
-   "title": "Siemens Energy India: ₹653 cr profit",
-   "line": "September-quarter profit rose 81%, with a ₹12 dividend; shares rose as much as 9.12%",
-   "more": [
-    "Net profit was ₹653 crore for the quarter",
-    "The board declared a dividend of ₹12 a share"
-   ],
-   "src": {
-    "title": "Siemens Energy jumps 9% as Sept qtr PAT rises 81%; ₹12 dividend declared",
-    "url": "https://business-standard.com/amp/markets/news/siemens-energy-jumps-9-as-sept-qtr-pat-rises-81-12-dividend-declared-126112600125_1.html"
-   },
-   "results": {
-    "company": "Siemens Energy India",
-    "quarter": "Q4 FY26",
-    "reaction_asof": "2026-11-26 intraday high",
-    "profit_cr": 653,
-    "profit_yoy_pct": 81,
-    "reaction_pct": 9.12
-   },
-   "date": "2026-11-26",
-   "slot": "2100",
-   "when": "Thu · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
     "slot": "0845"
    }
   },
