@@ -1,25 +1,35 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T15:37:18+05:30",
+ "generated_at": "2026-11-30T16:06:30+05:30",
  "date": "2026-11-30",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-11-30T15:37:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-11-30T16:07:00+05:30",
  "nifty": {
   "value": 26150.55,
   "chg": 543.35,
-  "pct": 2.12,
-  "asof_quote": "15:30"
+  "pct": 2.12
+ },
+ "metrics": {
+  "usd_inr": {
+   "value": 92.29,
+   "asof": "30 Nov, late session",
+   "approx": true,
+   "src": {
+    "title": "Marketcalls: Rupee gains 69 paise into RBI policy week",
+    "url": "https://www.marketcalls.in/forex/rupee-gains-69-paise-into-rbi-policy-week-as-dollar-index-rises.html"
+   }
+  }
  },
  "mood": {
-  "label": "Strong finish",
+  "label": "Strong close",
   "score": 0.75,
-  "summary": "Indian shares finished with a powerful late surge, closing at the day's best levels near an 11-month high as banks, financials and a late turn in IT powered a broad rally.",
+  "summary": "Indian shares closed at the day's best levels near an 11-month high after a broad, bank-led rally that picked up speed in the final half hour, with IT joining in late.",
   "detail": {
-   "leaders": "Banks, financials and IT — Nifty Bank, Nifty Financial Services, Nifty IT",
-   "laggards": "Few clear laggards sourced on a broad up-day",
-   "tone": "Much firmer than the previous note: the market broke out of its afternoon range in the final half hour and closed at the highs. This reads the finished session.",
+   "leaders": "Banks and IT — Kotak Mahindra Bank, ICICI Bank, Nifty IT",
+   "laggards": "Very few decliners on a broad up-day; no clear laggard sourced",
+   "tone": "Firmer than the previous note's read: the market broke out of its afternoon range in the final half hour and closed at the highs. This reads the finished session.",
    "watch": [
     "Q2 GDP data due around 5 pm",
     "Provisional FII/DII figures for today",
@@ -31,28 +41,30 @@
    },
    "movers": {
     "up": {
-     "summary": "Banks and financials led all day; IT turned higher late to join the rally",
-     "why": "Strong foreign buying kept flowing into the big lenders, and a late swing in tech added fuel into the close.",
+     "summary": "Private banks led the whole session, and IT turned higher late",
+     "why": "Strong foreign buying flowed into the big private lenders all day, and a late swing in tech added fuel into the close.",
      "names": [
       {
-       "name": "Nifty Bank",
+       "name": "Kotak Mahindra Bank",
        "dir": "up",
-       "line": "Led the gains from the open on heavy foreign interest in lenders"
+       "move": "+2.58% (2:52 pm)",
+       "line": "Top Nifty gainer through the afternoon as private banks led"
       },
       {
-       "name": "Nifty Financial Services",
+       "name": "ICICI Bank",
        "dir": "up",
-       "line": "Financials bid alongside the banks through the session"
+       "move": "+2%+",
+       "line": "Heavyweight lender among the main drivers of the index gain"
       },
       {
        "name": "Nifty IT",
        "dir": "up",
-       "line": "Turned from the day's weakest sector to among the leaders by the close"
+       "line": "The day's weakest sector until 3 pm, then joined the late surge"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+      "title": "HDFC Sky: Top gainers & losers today, November 30, 2026",
+      "url": "https://hdfcsky.com/news/top-gainers-losers-november-30-2026-at-12-pm"
      }
     }
    }
@@ -60,15 +72,67 @@
  },
  "insights": [
   {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee gains 69 paise into RBI week",
+   "line": "Rupee firms to about 92.29 per dollar despite a stronger dollar index",
+   "more": [
+    "Up 69 paise to about 92.29 per dollar",
+    "Previous close was 92.98",
+    "Comes days before the RBI decision on 4 December"
+   ],
+   "src": {
+    "title": "Marketcalls: Rupee gains 69 paise into RBI policy week",
+    "url": "https://www.marketcalls.in/forex/rupee-gains-69-paise-into-rbi-policy-week-as-dollar-index-rises.html"
+   },
+   "thread": "rupee",
+   "date": "2026-11-30",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "india-gdp-q2",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Q2 GDP due around 5 pm",
+   "line": "Economists see 7.4%–7.6%, slowing from 7.8% in April–June",
+   "more": [
+    "NSO release expected around 5 pm",
+    "Consensus around 7.6%, above the RBI's 7.2%",
+    "Weak monsoon, softer services and slower government spending seen as drags"
+   ],
+   "src": {
+    "title": "Forbes India: India GDP LIVE updates, growth seen at 7.4-7.6% for Q2",
+    "url": "https://www.forbesindia.com/business/economy/india-gdp-live-updates-growth-seen-at-7-4-7-6-percent-for-q2-liveblog/3001137"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-11-30",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1800"
+   }
+  },
+  {
    "key": "november-rally",
    "tag": "Macro",
    "impact": "pos",
-   "title": "Benchmarks close near 11-month high",
-   "line": "A late surge lifts the market to its best close in about 11 months",
+   "title": "Realty, banks top the closing sector table",
+   "line": "Gains spanned banks, financials, realty, IT and metals into the close",
    "more": [
-    "Gains led by banks, financial services, realty and IT",
-    "Rally tied to strong foreign investor interest",
-    "Reverses Friday's sharp fall"
+    "Banks, financial services, realty and IT led the closing gains",
+    "Kotak Bank, HDFC Life, ICICI Bank, HUL among top Nifty gainers",
+    "Market closed near an 11-month high"
    ],
    "src": {
     "title": "Business Standard: Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine",
@@ -76,8 +140,8 @@
    },
    "thread": "fii-flows",
    "date": "2026-11-30",
-   "slot": "1535",
-   "when": "15:35",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -105,36 +169,10 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Q2 GDP due around 5 pm",
-   "line": "Consensus near 7.6%, above the RBI's 7.2% projection",
-   "more": [
-    "NSO release expected around 5 pm",
-    "Economists see 7.4%–7.8%; prior quarter was 7.8%",
-    "Investment and manufacturing seen as drivers"
-   ],
-   "src": {
-    "title": "NewsBytes: India's economy seen rising 7.6% in Q2, beating RBI forecast",
-    "url": "https://www.newsbytesapp.com/news/business/indias-economy-seen-rising-76-in-q2-beating-rbi-forecast/tldr"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1800"
    }
   },
   {
@@ -758,32 +796,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee slumps 60 paise to 92.98",
-   "line": "Crude, a firmer dollar and the equity sell-off pushed the rupee lower",
-   "more": [
-    "It touched a low of 93.01 after opening at 92.44",
-    "Reports differ on Thursday's close: 92.38 or 92.44",
-    "It is still about 5% above its record low close of 96.88 on 8 October"
-   ],
-   "src": {
-    "title": "Strong dollar, rising crude prices drag rupee down to 92.98",
-    "url": "https://telanganatoday.com/strong-dollar-rising-crude-prices-drag-rupee-down-to-92-98"
-   },
-   "thread": "rupee",
-   "date": "2026-11-27",
-   "slot": "1635",
-   "when": "Fri · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1205"
    }
   },
   {
