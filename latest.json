@@ -1,34 +1,44 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-29T21:00:34+05:30",
- "date": "2026-11-29",
- "slot": "outlook",
- "slot_label": "Outlook",
- "stage": "Weekend outlook",
- "asof": "2026-11-29T21:05:00+05:30",
+ "generated_at": "2026-11-30T07:00:28+05:30",
+ "date": "2026-11-30",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-11-30T07:05:00+05:30",
  "nifty": {
   "value": 25607.2,
   "pct": -1.07,
   "chg": -277.3,
-  "approx": false,
-  "asof_quote": "Fri 27 Nov close"
+  "approx": false
+ },
+ "metrics": {
+  "brent_usd": {
+   "value": 90.7,
+   "asof": "2026-11-30 Asia trade, February contract",
+   "approx": false,
+   "src": {
+    "title": "Asia shares extend rally, Nvidia remains a risk",
+    "url": "https://finwire.io/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk"
+   }
+  }
  },
  "mood": {
-  "label": "Cautious into Monday",
-  "score": 0.0,
-  "summary": "The new week opens with a busy calendar of GDP data, auto sales and an RBI decision, as steady foreign buying and an OPEC+ supply hold are weighed against Gulf risks and a weak rupee.",
+  "label": "Firmer start likely",
+  "score": 0.25,
+  "summary": "Indian shares look set for a firmer start, with Asian markets rallying on a chip-stock rebound, oil slightly softer and Wall Street fresh off its best week in over a year.",
   "detail": {
-   "leaders": "Large caps favoured by foreign investors; defence names on Gulf tensions; autos ahead of November sales data",
-   "laggards": "Rate-sensitive banks and NBFCs ahead of a possible RBI hike; oil importers if Gulf attacks lift crude",
-   "tone": "The week ahead from Monday 30 November. Indian shares snapped a four-week winning run last week; over the weekend OPEC+ moved to hold output flat, while Gulf attacks continued.",
+   "leaders": "IT and tech-linked names, tracking the global chip and AI rebound",
+   "laggards": "Rate-sensitive banks and NBFCs ahead of Friday's RBI decision",
+   "tone": "A forward-looking read for today's open, more upbeat than the weekend notes: Asia has opened strongly and oil is slightly lower after OPEC+ failed to settle 2027 quotas.",
    "watch": [
-    "Q2 GDP data on Monday and the market's read on it",
-    "November auto sales and PMI readings early in the week",
-    "RBI policy decision on Friday 4 December"
+    "India's Q2 GDP data due today",
+    "Whether oil stays soft as Gulf attacks continue",
+    "Foreign flows after last week's slowdown"
    ],
    "src": {
-    "title": "Markets Next Week: Sensex, Nifty snap four week winning run; crude oil, RBI policy, GDP data in focus",
-    "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29"
+    "title": "Asia shares extend rally, Nvidia remains a risk",
+    "url": "https://finwire.io/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk"
    }
   }
  },
@@ -37,20 +47,21 @@
    "key": "opec-meeting",
    "tag": "Global",
    "impact": "watch",
-   "title": "OPEC+ agrees in principle to hold output",
-   "line": "Q1 2027 targets stay unchanged; formal approval was due at tonight's online meetings",
+   "title": "OPEC+ fails to agree 2027 quotas",
+   "line": "Iraq held up the capacity assessment needed to set new production targets",
    "more": [
-    "Iraq and Kazakhstan challenged their capacity assessments as too low",
-    "Most members already pump close to maximum capacity, analysts say"
+    "February Brent eased 0.2% to $90.70 in early Asian trade",
+    "US crude rose 0.2% to $83.25",
+    "The group's current framework expires on 31 December"
    ],
    "src": {
-    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-    "url": "https://www.thestandard.com.hk/finance/article/349951/OPEC-set-to-keep-oil-output-unchanged-as-Iran-war-capacity-rifts-persist"
+    "title": "Asia shares extend rally, Nvidia remains a risk",
+    "url": "https://finwire.io/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk"
    },
    "thread": "crude-iran-war",
-   "date": "2026-11-29",
-   "slot": "outlook",
-   "when": "Outlook",
+   "date": "2026-11-30",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -59,22 +70,48 @@
    }
   },
   {
+   "key": "asia-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Asia rallies on chip rebound",
+   "line": "Japanese and Korean stocks opened higher, led by AI and memory-chip names",
+   "more": [
+    "SK Hynix, SoftBank and Kioxia gained 4–5%",
+    "South Korea is speeding up its stock market stabilisation fund",
+    "Wall Street ended its best week in more than a year on Friday"
+   ],
+   "src": {
+    "title": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain",
+    "url": "https://tradingkey.com/analysis/stocks/more/262326775-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+   },
+   "thread": "global-markets",
+   "date": "2026-11-30",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "india-gdp-q2",
    "tag": "Macro",
    "impact": "watch",
-   "title": "Q2 GDP due Monday; 7.6% expected",
-   "line": "Market participants estimate July–September growth at 7.6% year on year",
+   "title": "Q2 GDP data due today",
+   "line": "Market participants expect July–September growth of about 7.6% year on year",
    "more": [
     "Growth was 7.8% in the previous quarter",
-    "SBI Research estimates 7.8%, above the RBI's 7.2% projection"
+    "The RBI announces its policy decision on Friday 4 December"
    ],
    "src": {
     "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
     "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
    },
-   "date": "2026-11-29",
-   "slot": "outlook",
-   "when": "Outlook",
+   "date": "2026-11-30",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -99,9 +136,9 @@
    "thread": "rbi-policy",
    "date": "2026-11-29",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
@@ -124,11 +161,11 @@
    "thread": "fii-flows",
    "date": "2026-11-29",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
+    "date": "2026-11-24",
     "slot": "0845"
    }
   },
@@ -148,9 +185,9 @@
    },
    "date": "2026-11-29",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-28",
     "slot": "1800"
@@ -172,7 +209,7 @@
    },
    "date": "2026-11-29",
    "slot": "1400",
-   "when": "14:00",
+   "when": "Sun · 14:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -197,12 +234,12 @@
    "thread": "crude-iran-war",
    "date": "2026-11-29",
    "slot": "0800",
-   "when": "8:00",
+   "when": "Sun · 8:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0700"
+    "date": "2026-11-25",
+    "slot": "1135"
    }
   },
   {
@@ -303,8 +340,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1335"
+    "date": "2026-11-24",
+    "slot": "0845"
    }
   },
   {
@@ -378,8 +415,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1235"
+    "date": "2026-11-25",
+    "slot": "1205"
    }
   },
   {
@@ -522,7 +559,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
+    "date": "2026-11-27",
     "slot": "1105"
    }
   },
@@ -621,8 +658,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1035"
+    "date": "2026-11-25",
+    "slot": "1005"
    }
   },
   {
@@ -1285,7 +1322,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
+    "date": "2026-11-25",
     "slot": "0845"
    }
   },
@@ -1333,8 +1370,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0845"
+    "date": "2026-11-25",
+    "slot": "1305"
    }
   },
   {
@@ -1359,7 +1396,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
+    "date": "2026-11-25",
     "slot": "0700"
    }
   },
@@ -1433,8 +1470,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1035"
+    "date": "2026-11-25",
+    "slot": "0925"
    }
   },
   {
@@ -1502,11 +1539,11 @@
    "date": "2026-11-25",
    "slot": "1405",
    "when": "Wed · 14:05",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1005"
+    "date": "2026-11-25",
+    "slot": "1405"
    }
   },
   {
@@ -1648,11 +1685,11 @@
    "date": "2026-11-25",
    "slot": "1005",
    "when": "Wed · 10:05",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1405"
+    "date": "2026-11-25",
+    "slot": "1005"
    }
   },
   {
@@ -1720,11 +1757,11 @@
    "date": "2026-11-25",
    "slot": "0845",
    "when": "Wed · 8:45",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0700"
+    "date": "2026-11-25",
+    "slot": "0845"
    }
   },
   {
@@ -1747,8 +1784,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1635"
+    "date": "2026-11-24",
+    "slot": "0845"
    }
   },
   {
@@ -1775,151 +1812,6 @@
    "first_seen": {
     "date": "2026-11-24",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-futures",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "US futures rebound hard after AI rout",
-   "line": "Dow futures up about 958 points; S&P 500 futures up 2.6% to 2.8%, Nasdaq-100 3% to 3.6%",
-   "more": [
-    "Nvidia rose 8.7% premarket after its worst weekly streak since 2008",
-    "Analysts caution a bounce is hard to read as a recovery while volatility stays high"
-   ],
-   "src": {
-    "title": "Wall Street futures rebound after rough week for AI-linked shares",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-rebound-rough-075444520.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-23",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "sensex-rejig",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Shriram Finance to replace Trent in Sensex",
-   "line": "Shriram Finance gained on news of its inclusion in the Sensex from 21 December",
-   "more": [
-    "Trent will exit the index",
-    "Index changes can bring passive-fund flows"
-   ],
-   "src": {
-    "title": "Closing Bell: Sensex Tanks 1,484 Pts, Bank Nifty Down 3%",
-    "url": "https://univest.in/blogs/closing-bell-sensex-nifty-bank-nifty-23-november-2026"
-   },
-   "date": "2026-11-23",
-   "slot": "1605",
-   "when": "Mon · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "metals",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Metals and PSU banks bleed into the close",
-   "line": "Tata Steel, Hindalco and Axis Bank were the top Nifty losers",
-   "more": [
-    "Metals were the worst sector of the day",
-    "Tata Steel fell on its asset sale to APL Apollo"
-   ],
-   "src": {
-    "title": "Stock Market Close: Sensex tanks 1,484 pts, Nifty ends at 25,350; metal, PSU bank bleed",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112300084_1.html"
-   },
-   "date": "2026-11-23",
-   "slot": "1535",
-   "when": "Mon · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "broader-market",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Midcaps and smallcaps hold up better",
-   "line": "Business Standard's 11:00 update has midcaps up 0.3% and smallcaps up 0.2%",
-   "more": [
-    "Its 10:00 update had both lower, so the read is mixed",
-    "Selling is concentrated in large banks and metals"
-   ],
-   "src": {
-    "title": "Stock Market LIVE: Sensex down 600 pts, Nifty below 25,600; Nifty Defence drops 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112300084_1.html"
-   },
-   "date": "2026-11-23",
-   "slot": "1135",
-   "when": "Mon · 11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "waaree-energies",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Waaree unit signs 700 MW SECI deal",
-   "line": "Solar plus 2,800 MWh storage project in Solapur under a power purchase agreement",
-   "more": [
-    "Agreement signed on Friday, 20 November",
-    "Includes 700 MW of battery storage"
-   ],
-   "src": {
-    "title": "Stocks to watch, Nov 23: Waaree Energies, Tata Steel, APL Apollo, Maruti, Chalet Hotels, Marico, NATCO Pharma",
-    "url": "https://upstox.com/news/market-news/stocks/stocks-to-watch-nov-23-waaree-energies-tata-steel-apl-apollo-maruti-chalet-hotels-marico-natco-pharma/article-203830/"
-   },
-   "date": "2026-11-23",
-   "slot": "0845",
-   "when": "Mon · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "mahanadi-coalfields-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Mahanadi Coalfields IPO's last day",
-   "line": "Coal India unit's ₹129–136 offer-for-sale closes today",
-   "more": [
-    "Day 1 subscription was 0.38x overall, QIB 1.26x",
-    "Final-day bids from institutions are the swing factor"
-   ],
-   "src": {
-    "title": "Mahanadi Coalfields IPO subscription status day 1",
-    "url": "https://www.mstock.com/articles/mahanadi-coalfields-ltd-ipo-subscription-status-day-1"
-   },
-   "date": "2026-11-23",
-   "slot": "0700",
-   "when": "Mon · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-23",
-    "slot": "0700"
    }
   }
  ]
