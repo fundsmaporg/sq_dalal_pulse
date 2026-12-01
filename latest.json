@@ -1,61 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T08:46:33+05:30",
+ "generated_at": "2026-12-01T09:26:19+05:30",
  "date": "2026-12-01",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-01T08:47:00+05:30",
- "nifty": {
-  "value": 26150.55,
-  "chg": 543.35,
-  "pct": 2.12
- },
- "metrics": {
-  "usd_inr": {
-   "value": 92.4,
-   "asof": "2026-11-30 close",
-   "approx": false,
-   "src": {
-    "title": "ThePrint: Rupee rebounds 60 paise to close at 92.40 against US dollar on FII inflows",
-    "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/"
-   }
-  },
-  "fii_net_cr": {
-   "value": 6305,
-   "asof": "2026-11-30 provisional",
-   "approx": true,
-   "src": {
-    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
-    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
-   }
-  },
-  "dii_net_cr": {
-   "value": -2306,
-   "asof": "2026-11-30 provisional",
-   "approx": true,
-   "src": {
-    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
-    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
-   }
-  }
- },
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-01T09:27:00+05:30",
  "mood": {
-  "label": "Mildly soft open",
-  "score": 0.25,
-  "summary": "Indian equities look set for a slightly softer open after a powerful rally to near an 11-month high, with overnight futures a touch lower and Asian markets mixed.",
+  "label": "Cautious open",
+  "score": 0.2,
+  "summary": "Indian shares are opening on a cautious note after a powerful rally to near an 11-month high, with profit-taking expected and traders watching this week's RBI decision.",
   "detail": {
-   "leaders": "Stock-specific names with fresh news — Power Grid, NCC, Grasim",
-   "laggards": "Rate-sensitive stocks ahead of this week's RBI decision",
-   "tone": "Forward-looking: after a big up-day, early futures point to a pause rather than a reversal, with foreign buying still a strong support.",
+   "leaders": "Not yet sourced in the first minutes of trade",
+   "laggards": "Not yet sourced; rate-sensitive stocks in focus ahead of the RBI",
+   "tone": "A live read in the first minutes of trade, without a fresh index print: the market is expected to give back a little of Monday's surge rather than extend it.",
    "watch": [
-    "Whether foreign buying continues after the MSCI rebalance",
-    "November auto sales figures due today",
-    "RBI policy decision on 4 December"
+    "Whether dips are bought after Monday's surge",
+    "Weekly F&O settlement volatility",
+    "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "The Reader: GIFT Nifty signals weak start after Monday's massive rally",
-    "url": "https://thereader.ai/news/market/sensex-nifty-today-live-gift-nifty-signals-weak-start-after-mondays-massive-rally-6b0e2454495a7b48d3f7eec9"
+    "title": "Urgent.news: Sensex, Nifty may open lower as profit-booking continues; RBI policy in focus",
+    "url": "https://urgent.news/2026/12/01/sensex-nifty-may-open-lower-as-profit-booking-continues-rbi-policy-in"
    }
   }
  },
@@ -64,21 +30,21 @@
    "key": "opening-1201",
    "tag": "Opening",
    "impact": "watch",
-   "title": "GIFT Nifty points to a slightly lower start",
-   "line": "Futures trade at a small discount after Monday's rally; Asia mixed early",
+   "title": "Profit-taking expected after Monday's surge",
+   "line": "Pre-open signals pointed to a modestly lower start; weekly F&O settlement adds volatility",
    "more": [
-    "Pre-market reports flag a cautious, muted opening",
-    "Asian markets mixed in early trade",
-    "Monday's gains were led by banks and financials"
+    "GIFT Nifty indicated a gap-down of up to about 80 points before the open",
+    "Analysts flag volatility around the weekly F&O settlement",
+    "Caution cited over West Asia tensions and energy prices"
    ],
    "src": {
-    "title": "The Open Press: Stock Market Today: Sensex, Nifty 50 in focus after big rally",
-    "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-gift-nifty-december-1-2026"
+    "title": "Urgent.news: Sensex, Nifty may open lower as profit-booking continues; RBI policy in focus",
+    "url": "https://urgent.news/2026/12/01/sensex-nifty-may-open-lower-as-profit-booking-continues-rbi-policy-in"
    },
    "date": "2026-12-01",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-01",
@@ -86,24 +52,50 @@
    }
   },
   {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs bought ₹6,305 cr on Monday",
-   "line": "Heavy foreign buying on MSCI rebalance day; DIIs sold ₹2,306 cr",
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI decision Friday keeps rate-sensitives in focus",
+   "line": "Strong 7.9% GDP print frames a week dominated by the policy call",
    "more": [
-    "Provisional NSE data for 30 November",
-    "Marketcalls counts 20 straight sessions of FII cash buying",
-    "Final figures come from NSDL"
+    "Q2 GDP growth of 7.9% beat the 7.6% forecast",
+    "Rate-sensitive stocks flagged as most exposed to the decision",
+    "One analyst sees GDP and institutional buying supporting equities"
    ],
    "src": {
-    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
-    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+    "title": "Urgent.news: Sensex, Nifty may open lower as profit-booking continues; RBI policy in focus",
+    "url": "https://urgent.news/2026/12/01/sensex-nifty-may-open-lower-as-profit-booking-continues-rbi-policy-in"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-01",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Can foreign buying keep this pace?",
+   "line": "Sustainability of FII flows after a massive November is a key question",
+   "more": [
+    "Previews list FII follow-through among the main risks",
+    "November saw record foreign inflows by several counts",
+    "Monday's buying was boosted by the MSCI rebalance"
+   ],
+   "src": {
+    "title": "The Reader: GIFT Nifty signals weak start after Monday's massive rally",
+    "url": "https://thereader.ai/news/market/sensex-nifty-today-live-gift-nifty-signals-weak-start-after-mondays-massive-rally-6b0e2454495a7b48d3f7eec9"
    },
    "thread": "fii-flows",
    "date": "2026-12-01",
-   "slot": "0845",
-   "when": "8:45",
+   "slot": "0925",
+   "when": "9:25",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -130,7 +122,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
@@ -156,7 +148,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0845"
@@ -180,7 +172,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0845"
@@ -204,7 +196,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "2100"
@@ -338,33 +330,6 @@
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "GDP beat strengthens case for a December hike",
-   "line": "Kotak and DBS economists say 7.9% growth could justify a 25 bp repo hike",
-   "more": [
-    "Q2 growth ran 0.7 points above the RBI's 7.2% path",
-    "Most economists in Reuters' November poll expected a hike to 5.75%",
-    "Hawkish guidance possible alongside a hike",
-    "MPC decision due 4 December"
-   ],
-   "src": {
-    "title": "Marketcalls: India Q2 GDP growth hits 7.9%, above the RBI's 7.2% path",
-    "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
    }
   },
   {
