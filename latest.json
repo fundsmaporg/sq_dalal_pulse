@@ -1,61 +1,65 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T15:35:58+05:30",
+ "generated_at": "2026-12-01T16:06:37+05:30",
  "date": "2026-12-01",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-01T15:37:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-01T16:07:00+05:30",
  "nifty": {
-  "value": 25989.7,
-  "chg": -160.85,
-  "pct": -0.62,
-  "approx": true,
-  "asof_quote": "15:30"
+  "value": 25893.25,
+  "chg": -257.3,
+  "pct": -0.98
  },
  "mood": {
-  "label": "Late recovery",
-  "score": -0.15,
-  "summary": "Indian shares ended well off the day's lows after a late recovery, though IT, autos and banks still finished in the red as traders booked profits from Monday's rally.",
+  "label": "Weak close",
+  "score": -0.4,
+  "summary": "Indian shares closed near the day's lows as profit-taking after Monday's rally hit autos, realty and banks, with firmer oil prices adding to the caution ahead of the RBI decision.",
   "detail": {
-   "leaders": "Realty and smaller stocks — Nifty Realty, Nifty Smallcap 100",
-   "laggards": "Autos and IT — TVS Motor, Bajaj Auto, Maruti Suzuki, Nifty IT",
-   "tone": "Firmer than the previous note: buyers stepped in during the final hour and the market recovered a good part of the day's loss. Reads the closing auction; final figures pending.",
+   "leaders": "Tata Motors CV, the lone auto sales beat",
+   "laggards": "Autos, realty and banks — Nifty Auto, Nifty Realty, TVS Motor, Nifty Bank",
+   "tone": "Weaker than the previous note suggested: the late bounce in the closing auction did not hold, and the market finished close to its lows. This reads the finished session.",
    "watch": [
     "Today's provisional FII/DII figures",
-    "US markets overnight",
+    "Oil prices and US markets overnight",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 290 points, Nifty at 25,990 in closing auction session",
+    "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Realty and smallcaps held up through the session",
-     "why": "Selling was concentrated in large heavyweights; realty, media and some smaller stocks posted marginal gains.",
+     "summary": "Tata Motors CV held up after the only November sales beat",
+     "why": "Commercial vehicle demand surprised to the upside while the rest of the auto pack missed.",
      "names": [
       {
-       "name": "Nifty Realty",
+       "name": "Tata Motors CV",
        "dir": "up",
-       "line": "Among the few sectors in the green; developers rallied Monday on launches"
-      },
-      {
-       "name": "Nifty Smallcap 100",
-       "dir": "up",
-       "move": "+0.6% (2 pm)",
-       "line": "Smallcaps rose even as midcaps and large caps slipped"
+       "line": "CV sales up 18% and exports up 128%; only maker to beat estimates"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex falls 290 points, Nifty at 25,990 in closing auction session",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+      "title": "Business Upturn: Tata Motors commercial vehicle sales rise 18% YoY to 42,028 units in November 2026",
+      "url": "https://businessupturn.com/business/tata-motors-commercial-vehicle-sales-rise-18-yoy-to-42-028-units-in-november-2026-exports-jump-128/"
      }
     },
     "down": {
-     "summary": "Autos and IT were the main drags on the day",
-     "why": "Disappointing November sales hit autos, while IT gave back Monday's late gains in a broad round of profit-taking.",
+     "summary": "Autos and realty fell over 1% each; banks also weighed",
+     "why": "Disappointing November sales and profit-taking after Monday's surge hit autos, while realty gave up its early outperformance.",
      "names": [
+      {
+       "name": "Nifty Auto",
+       "dir": "down",
+       "move": "down 1%+",
+       "line": "Seven of eight November sales prints missed estimates"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "down",
+       "move": "down 1%+",
+       "line": "Reversed early gains to end among the weakest sectors"
+      },
       {
        "name": "TVS Motor",
        "dir": "down",
@@ -63,33 +67,95 @@
        "line": "November sales up 12%, short of the 19% expected"
       },
       {
-       "name": "Bajaj Auto",
+       "name": "Nifty Bank",
        "dir": "down",
-       "move": "down up to 3.25%",
-       "line": "Total sales flat; domestic volumes down 11%"
-      },
-      {
-       "name": "Maruti Suzuki",
-       "dir": "down",
-       "move": "down 1%+",
-       "line": "Sales up 3% but below estimates; exports fell 23%"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "move": "down ~1.3–1.4%",
-       "line": "Gave back Monday's late surge as profit-taking hit tech"
+       "line": "Banks weighed as Monday's leaders saw profit-taking"
       }
      ],
      "src": {
-      "title": "Upstox: TVS Motor shares plunge over 6%, Maruti and M&M also decline",
-      "url": "https://upstox.com/news/market-news/stocks/tvs-motor-shares-sink-over-6-maruti-m-and-m-fall-too-after-november-sales-data-why-are-auto-stocks-falling/article-204250/"
+      "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Autos among the day's weakest sectors",
+   "line": "Nifty Auto falls over 1% as most November sales numbers miss estimates",
+   "more": [
+    "Seven of eight sales prints below estimates (Nirmal Bang)",
+    "TVS down over 6%; Bajaj, Maruti and M&M lower",
+    "Tata Motors CV the only beat"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+   },
+   "date": "2026-12-01",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Firmer oil adds to the caution",
+   "line": "An advance in oil prices weighed on sentiment alongside profit-taking",
+   "more": [
+    "Business Standard cites higher oil as a drag on the close",
+    "Realty and autos fell over 1% each",
+    "Banks also weighed"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-01",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "realty-stocks",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty reverses to end lower",
+   "line": "Property stocks gave up their morning outperformance to fall over 1%",
+   "more": [
+    "Nifty Realty among the day's weakest sectors at the close",
+    "It had been one of the few outperformers through midday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+   },
+   "date": "2026-12-01",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1035"
+   }
+  },
   {
    "key": "market-pullback-1201",
    "tag": "Stocks",
@@ -109,35 +175,10 @@
    "slot": "1535",
    "when": "15:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1535"
-   }
-  },
-  {
-   "key": "auto-sales",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Autos end lower on November sales misses",
-   "line": "Seven of eight November sales prints came in below estimates",
-   "more": [
-    "Nifty Auto fall reported at 1.41% in one wrap and 2.10% earlier in the day",
-    "TVS fell over 6%; Bajaj and Maruti also lower",
-    "Tata Motors CV the only beat"
-   ],
-   "src": {
-    "title": "Business Upturn: November auto sales miss estimates; only Tata Motors CV beats",
-    "url": "https://businessupturn.com/finance/stock-market/november-2026-auto-sales-miss-estimates-mahindra-tata-motors-tvs-maruti/"
-   },
-   "date": "2026-12-01",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "2100"
    }
   },
   {
@@ -160,7 +201,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -391,30 +432,6 @@
    }
   },
   {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Realty, media buck the selling",
-   "line": "Property and media stocks hold gains as the broader market slips",
-   "more": [
-    "Nifty Realty and Nifty Media outperforming",
-    "Developers rallied Monday on new launches and pre-sales"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, slumps nearly 700 pts, Nifty below 25,900; IT & banks weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-   },
-   "date": "2026-12-01",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "1035"
-   }
-  },
-  {
    "key": "rbi-policy",
    "tag": "Policy",
    "impact": "watch",
@@ -490,32 +507,6 @@
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Brent edges up on West Asia supply worries",
-   "line": "Brent near $90.72, up 0.3% in early Asian trade",
-   "more": [
-    "West Asian supply concerns support prices",
-    "Investing.com links the weaker open partly to higher crude",
-    "Brent fell about 20% in November"
-   ],
-   "src": {
-    "title": "Investing.com: Nifty 50 and Sensex open lower on higher crude oil prices; rupee gains",
-    "url": "https://in.investing.com/news/stock-market-news/nifty-50-and-sensex-open-lower-on-higher-crude-oil-prices-rupee-gains-5731613"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-01",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1135"
    }
   },
   {
