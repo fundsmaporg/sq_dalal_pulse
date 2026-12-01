@@ -1,56 +1,186 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-11-30T21:00:50+05:30",
- "date": "2026-11-30",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-11-30T21:02:00+05:30",
+ "generated_at": "2026-12-01T07:00:47+05:30",
+ "date": "2026-12-01",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-01T07:02:00+05:30",
  "nifty": {
   "value": 26150.55,
   "chg": 543.35,
   "pct": 2.12
  },
  "metrics": {
-  "fii_net_cr": {
-   "value": 6305,
-   "asof": "30 Nov provisional",
+  "brent_usd": {
+   "value": 91.6,
+   "asof": "2026-11-30",
    "approx": true,
    "src": {
-    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
-    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+    "title": "CommodityPriceAPI: Brent crude futures price table",
+    "url": "https://commoditypriceapi.com/tools/brentoil-fut-dec26/prices"
    }
   },
-  "dii_net_cr": {
-   "value": -2306,
-   "asof": "30 Nov provisional",
-   "approx": true,
+  "usd_inr": {
+   "value": 92.4,
+   "asof": "2026-11-30 close",
+   "approx": false,
    "src": {
-    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
-    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+    "title": "ThePrint: Rupee rebounds 60 paise to close at 92.40 against US dollar on FII inflows",
+    "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/"
    }
   }
  },
  "mood": {
-  "label": "Steady into Tuesday",
-  "score": 0.55,
-  "summary": "Indian equities head into Tuesday on firm ground after a broad bank-led rally to near an 11-month high, with heavy foreign buying at the close and US stocks trading higher.",
+  "label": "Steady start likely",
+  "score": 0.35,
+  "summary": "Indian equities face a steady-to-soft start after a sharp rally to near an 11-month high, with Wall Street and Asia firmer but overnight GIFT Nifty trade a touch lower.",
   "detail": {
-   "leaders": "Banks and financials, backed by heavy foreign buying",
-   "laggards": "Rate-sensitive pockets if a December RBI hike gets priced in",
-   "tone": "Forward-looking and a shade firmer than the previous note: confirmed foreign buying and a positive US session support the open, though hedging activity shows some caution.",
+   "leaders": "Tech and AI-linked names, after a strong overnight lead from the US and Korea",
+   "laggards": "Rate-sensitive stocks ahead of a possible RBI hike this week",
+   "tone": "Forward-looking: global cues are supportive, but after a big up-day and with the RBI meeting this week, some consolidation at the open would not be surprising.",
    "watch": [
-    "How Wall Street finishes the last session of November",
-    "November auto sales data on 1 December",
-    "RBI policy decision on 4 December"
+    "November auto sales data today",
+    "RBI policy meeting starting this week, decision on 4 December",
+    "US jobs data later this week"
    ],
    "src": {
-    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
-    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+    "title": "Fox Business: Stocks end final trading session of November higher",
+    "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street ends November higher",
+   "line": "Nasdaq up 1.45% on Monday as AI stocks rebound; S&P 500 up 0.65%",
+   "more": [
+    "Dow +0.10%, S&P 500 +0.65%, Nasdaq +1.45%",
+    "Still the worst November for S&P 500 and Nasdaq since 2008",
+    "Reuters puts November losses at 3.1% for S&P 500, 3.8% for Nasdaq"
+   ],
+   "src": {
+    "title": "Motley Fool: Stock Market Today, Nov. 30: AI stocks rebound, but S&P 500 and Nasdaq post worst November since 2008",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "asia-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Asia rallies on AI trade; Kospi jumps",
+   "line": "Kospi up 4.84% and Nikkei up 2.18% in early Tuesday trade",
+   "more": [
+    "Kospi +4.84%, Nikkei +2.18%, Hang Seng +0.84% early",
+    "Gains led by AI-related shares",
+    "Overnight GIFT Nifty trade was slightly lower"
+   ],
+   "src": {
+    "title": "Time News: Asian stocks rise on AI trade as Kospi surges 4.84%",
+    "url": "https://time.news/asian-stocks-rise-on-ai-trade-as-kospi-surges-4-84/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee closes 60 paise stronger at 92.40",
+   "line": "Foreign inflows lift the rupee into RBI policy week",
+   "more": [
+    "Closed at 92.40 per dollar vs 93 on Friday (PTI)",
+    "An earlier provisional figure was 92.35",
+    "FIIs bought about ₹1.30 lakh crore in November, supporting the currency"
+   ],
+   "src": {
+    "title": "ThePrint: Rupee rebounds 60 paise to close at 92.40 against US dollar on FII inflows",
+    "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/"
+   },
+   "thread": "rupee",
+   "date": "2026-12-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US 10-year yield steady near 4.93%",
+   "line": "Treasury yields mixed on the last day of November ahead of jobs data",
+   "more": [
+    "10-year yield about 4.928%, down less than 1 bp (CNBC)",
+    "Yield roughly flat for November in a 4.80%–5.17% range",
+    "US jobs data due later this week"
+   ],
+   "src": {
+    "title": "CNBC: Treasury yields mixed on final November trading day as markets await jobs data",
+    "url": "https://www.cnbc.com/amp/2026/11/30/us-treasurys-bonds-yields.html"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Brent ends November down about 20%",
+   "line": "First monthly fall since June; Brent around $91–92 a barrel",
+   "more": [
+    "Brent near $91.60 on 30 November, range $90.19–$92.39",
+    "Both Brent and WTI fell about 20% in November",
+    "2026 peak was $136 a barrel"
+   ],
+   "src": {
+    "title": "FXEmpire: Crude oil prices face 20% monthly loss as supply concerns grow",
+    "url": "https://fxempire.com/forecasts/article/crude-oil-prices-face-20-monthly-loss-as-supply-concerns-grow-1648509"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1135"
+   }
+  },
   {
    "key": "fii-flows",
    "tag": "Flows",
@@ -70,38 +200,12 @@
    "thread": "fii-flows",
    "date": "2026-11-30",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Mon · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "US stocks higher as AI rebound holds",
-   "line": "Wall Street trades up in the last session of November; Nvidia lags",
-   "more": [
-    "Early trade: S&P 500 +0.33%, Nasdaq +0.55%, Dow +0.21%",
-    "Major indexes each gained over 5% last week",
-    "Nasdaq still down about 5% for November; Nvidia weak on China chip worries"
-   ],
-   "src": {
-    "title": "Stock Market Today: Dow up about 105 points, Nasdaq gains 0.55% as AI rebound holds, Nvidia lags",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-up-about-105-points-nasdaq-gains-0-55-as-ai-rebound"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-30",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
+    "date": "2026-11-25",
+    "slot": "1135"
    }
   },
   {
@@ -121,9 +225,9 @@
    },
    "date": "2026-11-30",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Mon · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "2100"
@@ -148,7 +252,7 @@
    "thread": "rbi-policy",
    "date": "2026-11-30",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Mon · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -174,38 +278,12 @@
    },
    "date": "2026-11-30",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Mon · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Crude heads for first monthly fall since June",
-   "line": "Brent and WTI on track for a roughly 20% drop in November",
-   "more": [
-    "February Brent at $91.24 at 11:32 UK time, up 0.4% on the day",
-    "OPEC+ failed to agree production baselines and pushed the decision to June",
-    "Expiring January Brent traded about $4.73 above February"
-   ],
-   "src": {
-    "title": "CNBC: Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-11-30",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1135"
    }
   },
   {
@@ -227,38 +305,12 @@
    "thread": "rbi-policy",
    "date": "2026-11-30",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Mon · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee gains 69 paise into RBI week",
-   "line": "Rupee firms to about 92.29 per dollar despite a stronger dollar index",
-   "more": [
-    "Up 69 paise to about 92.29 per dollar",
-    "Previous close was 92.98",
-    "Comes days before the RBI decision on 4 December"
-   ],
-   "src": {
-    "title": "Marketcalls: Rupee gains 69 paise into RBI policy week",
-    "url": "https://www.marketcalls.in/forex/rupee-gains-69-paise-into-rbi-policy-week-as-dollar-index-rises.html"
-   },
-   "thread": "rupee",
-   "date": "2026-11-30",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1205"
    }
   },
   {
@@ -279,7 +331,7 @@
    "thread": "fii-flows",
    "date": "2026-11-30",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Mon · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -305,7 +357,7 @@
    "thread": "it-sector",
    "date": "2026-11-30",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Mon · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -330,7 +382,7 @@
    },
    "date": "2026-11-30",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Mon · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -355,7 +407,7 @@
    },
    "date": "2026-11-30",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Mon · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -379,7 +431,7 @@
    },
    "date": "2026-11-30",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Mon · 14:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -404,7 +456,7 @@
    },
    "date": "2026-11-30",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Mon · 14:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -430,7 +482,7 @@
    "thread": "volatility",
    "date": "2026-11-30",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Mon · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -454,7 +506,7 @@
    },
    "date": "2026-11-30",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Mon · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -478,7 +530,7 @@
    },
    "date": "2026-11-30",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Mon · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -503,7 +555,7 @@
    "thread": "it-sector",
    "date": "2026-11-30",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Mon · 11:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -527,7 +579,7 @@
    },
    "date": "2026-11-30",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Mon · 9:25",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -551,7 +603,7 @@
    },
    "date": "2026-11-30",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Mon · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -575,7 +627,7 @@
    },
    "date": "2026-11-30",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Mon · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -601,38 +653,12 @@
    "thread": "crude-iran-war",
    "date": "2026-11-30",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Mon · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "asia-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Asia rallies on chip rebound",
-   "line": "Japanese and Korean stocks opened higher, led by AI and memory-chip names",
-   "more": [
-    "SK Hynix, SoftBank and Kioxia gained 4–5%",
-    "South Korea is speeding up its stock market stabilisation fund",
-    "Wall Street ended its best week in more than a year on Friday"
-   ],
-   "src": {
-    "title": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain",
-    "url": "https://tradingkey.com/analysis/stocks/more/262326775-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-30",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0700"
    }
   },
   {
@@ -1709,32 +1735,6 @@
    }
   },
   {
-   "key": "us-rates",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Hot US core inflation backs a Fed hike",
-   "line": "Core PCE rose 3.3% in October, above the 3.2% expected; headline PCE was 3.8%",
-   "more": [
-    "Q3 GDP was revised up to 4.3% from 3.4%",
-    "Kalshi priced a 93% chance of a December hike, per one report",
-    "Monthly core inflation was about 0.3%"
-   ],
-   "src": {
-    "title": "PCE Inflation Hits 3.8% as Expected, 3Q GDP Growth Revised Up to 4.3%",
-    "url": "https://www.benzinga.com/markets/economic-data/26/11/63619838/pce-inflation-october-gdp-second-estimate"
-   },
-   "thread": "us-rates",
-   "date": "2026-11-25",
-   "slot": "2100",
-   "when": "Wed · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1800"
-   }
-  },
-  {
    "key": "zee-buyback",
    "tag": "Stocks",
    "impact": "neg",
@@ -2040,37 +2040,11 @@
    "date": "2026-11-25",
    "slot": "0700",
    "when": "Wed · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "asia-rebound",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Asian chip stocks soar on Huang's return",
-   "line": "Taiwan up 9.1%, Kospi up over 7% and Nikkei up 4.5% on Tuesday",
-   "more": [
-    "TSMC and MediaTek each rose about 10%",
-    "Samsung Electronics and SK Hynix both gained over 7%",
-    "Oil fell while yields and the dollar rose"
-   ],
-   "src": {
-    "title": "Asian shares rally as Huang returns to Nvidia, sparking Wall Street rebound",
-    "url": "https://www.business-standard.com/amp/markets/news/asian-shares-rally-as-huang-returns-to-nvidia-sparking-wall-street-rebound-126112400069_1.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-24",
-   "slot": "0845",
-   "when": "Tue · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-24",
-    "slot": "0845"
+    "date": "2026-11-25",
+    "slot": "0700"
    }
   }
  ]
