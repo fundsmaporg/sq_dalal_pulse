@@ -1,79 +1,79 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T13:36:43+05:30",
+ "generated_at": "2026-12-01T14:06:10+05:30",
  "date": "2026-12-01",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-01T13:37:00+05:30",
+ "asof": "2026-12-01T14:07:00+05:30",
+ "nifty": {
+  "value": 25893.65,
+  "chg": -256.9,
+  "pct": -0.98,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Subdued afternoon",
-  "score": -0.35,
-  "summary": "Indian shares are holding near the day's lows in subdued afternoon trade, with autos, IT and banks under pressure and realty one of the few areas still in favour.",
+  "label": "Split market",
+  "score": -0.25,
+  "summary": "Indian large caps remain under pressure into the afternoon while smallcaps quietly push higher, leaving the market split between heavyweight selling and pockets of buying lower down.",
   "detail": {
-   "leaders": "Realty and Tata Motors PV",
-   "laggards": "Autos, IT and banks — Nifty Auto, Tech Mahindra, ICICI Bank, Power Grid",
-   "tone": "Little changed from the previous note, holding a narrow range near the lows. This is a read on market behaviour; no index print newer than the last one was found.",
+   "leaders": "Smallcaps and realty — Nifty Smallcap 100, Nifty Realty",
+   "laggards": "Autos, IT and banks — Nifty Auto, Nifty IT, Nifty Bank",
+   "tone": "Little changed from the previous note at the headline level, but breadth is improving as smallcaps turn higher. A live read with a 2 pm print.",
    "watch": [
-    "Whether the market finds buyers before the close",
-    "Maruti and Tata Motors' official November filings",
+    "Whether smallcap buying spreads to large caps before the close",
+    "Remaining November sales from Maruti, Bajaj and Eicher",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Realty and Tata Motors PV buck the weakness",
-     "why": "Developers are supported by launches and pre-sales, and Tata Motors PV has strong November registrations behind it.",
+     "summary": "Smallcaps and realty buck the heavyweight selling",
+     "why": "Profit-taking is concentrated in large index heavyweights, leaving room for buying in smaller stocks and property names.",
      "names": [
+      {
+       "name": "Nifty Smallcap 100",
+       "dir": "up",
+       "move": "+0.6%",
+       "line": "Rising even as midcaps (-0.52%) and large caps slip"
+      },
       {
        "name": "Nifty Realty",
        "dir": "up",
        "line": "Outperforming; developers rallied Monday on new launches and pre-sales"
-      },
-      {
-       "name": "Tata Motors PV",
-       "dir": "up",
-       "move": "+4.47%",
-       "line": "November retail registrations up 16.4%, ahead of Mahindra"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     },
     "down": {
-     "summary": "Autos, IT and lenders lead the losses",
-     "why": "Mixed November sales weigh on autos while profit-taking continues in IT and banks after Monday's rally.",
+     "summary": "Autos, IT and banks remain the heaviest drags",
+     "why": "Mixed November sales weigh on autos, while profit-taking after Monday's rally continues in IT and banks.",
      "names": [
       {
        "name": "Nifty Auto",
        "dir": "down",
        "move": "down nearly 2%",
-       "line": "Mixed November numbers; TVS growth fell short of estimates"
+       "line": "Mixed November sales; TVS growth fell short of estimates"
       },
       {
-       "name": "Tech Mahindra",
+       "name": "Nifty IT",
        "dir": "down",
-       "line": "Top Nifty loser as IT leads the sector declines"
+       "line": "Among the biggest sectoral decliners after a late jump on Monday"
       },
       {
-       "name": "ICICI Bank",
+       "name": "Nifty Bank",
        "dir": "down",
-       "line": "Gives back part of Monday's 5.75% jump"
-      },
-      {
-       "name": "Power Grid",
-       "dir": "down",
-       "move": "down up to 3%",
-       "line": "Lower after its board cleared ₹45,000 crore of FY27 borrowing"
+       "line": "Banks led Monday's rally and are giving part of it back"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     }
@@ -82,54 +82,78 @@
  },
  "insights": [
   {
-   "key": "auto-sales",
+   "key": "breadth",
    "tag": "Stocks",
-   "impact": "watch",
-   "title": "TVS sales up 12%, short of estimates",
-   "line": "TVS Motor sold 5.81 lakh units in November; a preview had expected 19% growth",
+   "impact": "pos",
+   "title": "Smallcaps rise as large caps slip",
+   "line": "Nifty Smallcap 100 up 0.6% at 2 pm while Midcap 100 falls 0.52%",
    "more": [
-    "Total 5,81,063 units vs 5,19,508 a year earlier",
-    "Electric two-wheelers up 54% to 58,950",
-    "Pre-release estimate was 6.15 lakh units",
-    "Nifty Auto down nearly 2% on mixed numbers"
+    "Smallcaps gaining despite the benchmark decline",
+    "Midcaps lower alongside the heavyweights",
+    "Selling concentrated in IT, banks and autos"
    ],
    "src": {
-    "title": "Business Upturn: TVS Motor November 2026 sales rise 12% to 5.81 lakh units, EV sales surge 54%",
-    "url": "https://businessupturn.com/business/tvs-motor-november-2026-sales-rise-12-to-5-81-lakh-units-ev-sales-surge-54/"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "date": "2026-12-01",
-   "slot": "1335",
-   "when": "13:35",
+   "slot": "1405",
+   "when": "14:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "2100"
+    "date": "2026-11-25",
+    "slot": "1105"
    }
   },
   {
    "key": "ev-two-wheelers",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Ola Electric drops out of EV top five",
-   "line": "Greaves takes its place; Bajaj narrows the gap to TVS in November",
+   "title": "Bajaj posts best EV month of 2026",
+   "line": "52,342 Bajaj electric two-wheelers registered in November, up 95% on the year",
    "more": [
-    "Bajaj had 52,342 EV registrations, a 23.41% share",
-    "TVS remains the electric two-wheeler leader",
-    "Greaves Electric overtakes Ola Electric"
+    "Bajaj's share of electric two-wheelers is 23.41%",
+    "Bajaj nearly halved its gap to leader TVS",
+    "TVS EV sales up 54% to 58,950 units"
    ],
    "src": {
-    "title": "YourStory: Ola Electric slips out of top 5 in EV sales in November; Greaves grabs its spot",
-    "url": "https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november"
+    "title": "EVelectree: Electric two-wheeler sales in November 2026: Bajaj nearly halves the gap to TVS, Greaves passes Ola",
+    "url": "https://evelectree.com/article/electric-two-wheeler-sales-november-2026-1397"
    },
    "date": "2026-12-01",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": false,
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1335"
+   }
+  },
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Auto index stays down on sales mix",
+   "line": "Nifty Auto still down nearly 2% as November numbers come in mixed",
+   "more": [
+    "TVS sales up 12% vs a 19% estimate",
+    "Bajaj's official November total still awaited",
+    "M&M up 14%, Hyundai up 5.6%"
+   ],
+   "src": {
+    "title": "Business Upturn: TVS Motor November 2026 sales rise 12% to 5.81 lakh units",
+    "url": "https://businessupturn.com/business/tvs-motor-november-2026-sales-rise-12-to-5-81-lakh-units-ev-sales-surge-54/"
+   },
+   "date": "2026-12-01",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "2100"
    }
   },
   {
@@ -152,7 +176,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -589,31 +613,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Smallcaps, midcaps join the late push",
-   "line": "Nifty Smallcap 100 up 1.16% and Midcap 100 up 0.84% at 3 pm",
-   "more": [
-    "Smallcap 100 +1.16%, Midcap 100 +0.84% at 3 pm",
-    "Broader gains suggest buying beyond the large banks",
-    "Realty and financials also outperforming"
-   ],
-   "src": {
-    "title": "Business Standard Stock Market LIVE: Kotak Bank, HUL lead 1,200-pt rally in Sensex; Nifty Private Bank up nearly 2%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
-   },
-   "date": "2026-11-30",
-   "slot": "1505",
-   "when": "Mon · 15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1105"
    }
   },
   {
