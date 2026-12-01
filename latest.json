@@ -1,32 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T10:36:56+05:30",
+ "generated_at": "2026-12-01T11:06:48+05:30",
  "date": "2026-12-01",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-01T10:37:00+05:30",
+ "asof": "2026-12-01T11:07:00+05:30",
+ "nifty": {
+  "value": 25900.35,
+  "chg": -250.2,
+  "pct": -0.96,
+  "asof_quote": "11:00"
+ },
  "mood": {
-  "label": "Mild selling",
-  "score": -0.2,
-  "summary": "Indian shares remain under mild pressure through mid-morning, with IT and banks leading a round of profit-taking while realty quietly outperforms.",
+  "label": "Selling deepens",
+  "score": -0.35,
+  "summary": "Indian shares are extending their slide into late morning as profit-taking spreads through banks and IT, with only pockets such as realty holding up ahead of the RBI decision.",
   "detail": {
    "leaders": "Realty — Nifty Realty",
-   "laggards": "IT and banks — Nifty IT, Nifty Bank",
-   "tone": "Slightly weaker than the previous note, with the dip extending rather than being bought. This is a read on market behaviour; no index print newer than the last one was found.",
+   "laggards": "Banks, IT and auto news — Nifty Bank, Nifty IT, SML Mahindra",
+   "tone": "Weaker than the previous note: the early dip has deepened rather than drawn in buyers. A live read with an 11 am print.",
    "watch": [
-    "Whether buyers step in after the pullback",
-    "RBI policy meeting starting tomorrow",
-    "Foreign flows after Monday's MSCI-day buying"
+    "Whether the selling eases into the afternoon",
+    "November auto sales from the bigger carmakers",
+    "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 400 pts, Nifty below 26,000; Rupee hits near 9-month high",
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 600 pts, Nifty tests 25,900; Nifty Bank down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Realty is bucking the dip as developers extend recent gains",
-     "why": "Property names have been supported by new launches and strong pre-sales, even with rates rising.",
+     "summary": "Realty is one of the few corners still holding up",
+     "why": "Developers have been supported by new launches and strong pre-sales.",
      "names": [
       {
        "name": "Nifty Realty",
@@ -35,27 +41,35 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 400 pts, Nifty below 26,000; Rupee hits near 9-month high",
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 600 pts, Nifty tests 25,900; Nifty Bank down 1%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     },
     "down": {
-     "summary": "IT and banks are the heaviest drags as traders book profits",
-     "why": "The sectors that led Monday's surge are the first to see profit-taking.",
+     "summary": "Banks and IT lead the decline; auto data hits SML Mahindra",
+     "why": "Traders are booking profits in the sectors that led Monday's rally, and caution before the RBI decision is adding to the selling.",
      "names": [
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "line": "Declining the most among sectors after joining Monday's late surge"
-      },
       {
        "name": "Nifty Bank",
        "dir": "down",
-       "line": "Banks led Monday's rally and are now giving back part of it"
+       "move": "down ~1%",
+       "line": "Banks led Monday's surge and are now the heaviest drag"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "move": "-1.7%",
+       "line": "Worst sector this morning after a late jump on Monday"
+      },
+      {
+       "name": "SML Mahindra",
+       "dir": "down",
+       "move": "down 2%+",
+       "line": "November sales fell 6% year on year to 1,021 vehicles"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 400 pts, Nifty below 26,000; Rupee hits near 9-month high",
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 600 pts, Nifty tests 25,900; Nifty Bank down 1%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     }
@@ -63,6 +77,84 @@
   }
  },
  "insights": [
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Strong GDP keeps RBI hike bets alive",
+   "line": "7.9% growth gives the RBI room to fight inflation, which hit 6.09% in October",
+   "more": [
+    "Caution ahead of Friday's decision is weighing on stocks",
+    "October inflation was 6.09%",
+    "Rising oil prices also cited as a drag"
+   ],
+   "src": {
+    "title": "ETV Bharat: Why are Sensex, Nifty falling despite strong GDP figures?",
+    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-1-2026-bse-sensex-nifty-top-stocks-fii-buying-enn26120101098"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-01",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "November auto sales start rolling in",
+   "line": "SML Mahindra sales fall 6%; Tata and M&M expected to post double-digit growth",
+   "more": [
+    "SML Mahindra sold 1,021 vehicles vs 1,087 a year earlier",
+    "Estimate: Tata Motors PV up 13% to about 67,000 units",
+    "Estimate: M&M utility vehicles up 14% to about 65,000",
+    "Maruti expected to show slower growth"
+   ],
+   "src": {
+    "title": "Business Upturn: SML Mahindra shares fall over 2% as November 2026 sales decline 6% YoY",
+    "url": "https://businessupturn.com/finance/stock-market/sml-mahindra-shares-fall-over-2-as-november-2026-sales-decline-6-yoy/"
+   },
+   "date": "2026-12-01",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "DIIs sell for a second day",
+   "line": "Domestic institutions keep selling while foreign buying supports the trend",
+   "more": [
+    "ETV Bharat says DIIs were net sellers for a second session",
+    "Fresh FII buying still cited as underpinning the market",
+    "Indices had their strongest November since 2020"
+   ],
+   "src": {
+    "title": "ETV Bharat: Why are Sensex, Nifty falling despite strong GDP figures?",
+    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-1-2026-bse-sensex-nifty-top-stocks-fii-buying-enn26120101098"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-01",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1135"
+   }
+  },
   {
    "key": "it-sector",
    "tag": "Stocks",
@@ -83,35 +175,9 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI rate meeting starts tomorrow",
-   "line": "MPC meets 2–4 December with the repo rate at 5.50% after October's hike",
-   "more": [
-    "Decision due Friday, 4 December",
-    "Economists debate a further 25 bp hike after the 7.9% GDP print",
-    "Rate-sensitive sectors in focus"
-   ],
-   "src": {
-    "title": "Univest: Real estate stocks rise on new launches as rates climb",
-    "url": "https://univest.in/blogs/real-estate-stocks-new-launches-pre-sales-interest-rates-climb-sobha-lodha-oberoi-prestige-30-november-2026"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-01",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
     "slot": "1335"
    }
   },
@@ -134,7 +200,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1035"
@@ -218,32 +284,6 @@
    }
   },
   {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Can foreign buying keep this pace?",
-   "line": "Sustainability of FII flows after a massive November is a key question",
-   "more": [
-    "Previews list FII follow-through among the main risks",
-    "November saw record foreign inflows by several counts",
-    "Monday's buying was boosted by the MSCI rebalance"
-   ],
-   "src": {
-    "title": "The Reader: GIFT Nifty signals weak start after Monday's massive rally",
-    "url": "https://thereader.ai/news/market/sensex-nifty-today-live-gift-nifty-signals-weak-start-after-mondays-massive-rally-6b0e2454495a7b48d3f7eec9"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-01",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1135"
-   }
-  },
-  {
    "key": "tata-sons-board",
    "tag": "Stocks",
    "impact": "watch",
@@ -316,30 +356,6 @@
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "auto-sales",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "November auto sales due today",
-   "line": "Carmakers and two-wheeler makers report monthly sales through the day",
-   "more": [
-    "Force Motors rose about 5.66% on Monday ahead of the data",
-    "October car retail sales had fallen year on year"
-   ],
-   "src": {
-    "title": "Business Upturn: Top stocks to watch today, December 1: NCC, HDFC Bank, Force Motors, Tata Chemicals, RBL Bank, BPCL",
-    "url": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-1-ncc-hdfc-bank-force-motors-tata-chemicals-rbl-bank-bpcl-and-more/"
-   },
-   "date": "2026-12-01",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "2100"
    }
   },
   {
