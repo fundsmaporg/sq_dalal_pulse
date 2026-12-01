@@ -1,65 +1,72 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T15:06:23+05:30",
+ "generated_at": "2026-12-01T15:35:58+05:30",
  "date": "2026-12-01",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-01T15:07:00+05:30",
+ "asof": "2026-12-01T15:37:00+05:30",
+ "nifty": {
+  "value": 25989.7,
+  "chg": -160.85,
+  "pct": -0.62,
+  "approx": true,
+  "asof_quote": "15:30"
+ },
  "mood": {
-  "label": "Weak into close",
-  "score": -0.4,
-  "summary": "Indian shares stay in the red heading into the close, with autos the weakest pocket after a run of disappointing November sales and large caps broadly heavy.",
+  "label": "Late recovery",
+  "score": -0.15,
+  "summary": "Indian shares ended well off the day's lows after a late recovery, though IT, autos and banks still finished in the red as traders booked profits from Monday's rally.",
   "detail": {
-   "leaders": "Tata Motors CV and smallcaps — Nifty Smallcap 100",
-   "laggards": "Autos — TVS Motor, Bajaj Auto, Maruti Suzuki, Mahindra & Mahindra",
-   "tone": "Little changed from the previous note: the market is drifting lower into the final half hour without a fresh trigger. This is a read on market behaviour; no index print newer than the last one was found.",
+   "leaders": "Realty and smaller stocks — Nifty Realty, Nifty Smallcap 100",
+   "laggards": "Autos and IT — TVS Motor, Bajaj Auto, Maruti Suzuki, Nifty IT",
+   "tone": "Firmer than the previous note: buyers stepped in during the final hour and the market recovered a good part of the day's loss. Reads the closing auction; final figures pending.",
    "watch": [
-    "Whether the market recovers any ground in the final half hour",
     "Today's provisional FII/DII figures",
+    "US markets overnight",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Upturn: November auto sales: M&M, Tata Motors PV, TVS and Maruti all miss estimates; only Tata Motors CV beats",
-    "url": "https://businessupturn.com/finance/stock-market/november-2026-auto-sales-miss-estimates-mahindra-tata-motors-tvs-maruti/"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 290 points, Nifty at 25,990 in closing auction session",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Tata Motors CV and smallcaps resist the selling",
-     "why": "Tata Motors CV was the lone automaker to beat November estimates, and selling has been concentrated in large caps.",
+     "summary": "Realty and smallcaps held up through the session",
+     "why": "Selling was concentrated in large heavyweights; realty, media and some smaller stocks posted marginal gains.",
      "names": [
       {
-       "name": "Tata Motors CV",
+       "name": "Nifty Realty",
        "dir": "up",
-       "line": "Only automaker to beat estimates; CV sales up 18%, exports up 128%"
+       "line": "Among the few sectors in the green; developers rallied Monday on launches"
       },
       {
        "name": "Nifty Smallcap 100",
        "dir": "up",
        "move": "+0.6% (2 pm)",
-       "line": "Rising even as midcaps and large caps slip"
+       "line": "Smallcaps rose even as midcaps and large caps slipped"
       }
      ],
      "src": {
-      "title": "Business Upturn: Tata Motors commercial vehicle sales rise 18% YoY to 42,028 units in November 2026",
-      "url": "https://businessupturn.com/business/tata-motors-commercial-vehicle-sales-rise-18-yoy-to-42-028-units-in-november-2026-exports-jump-128/"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 290 points, Nifty at 25,990 in closing auction session",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     },
     "down": {
-     "summary": "Automakers slide after November sales miss estimates",
-     "why": "Seven of eight November sales numbers came in below analyst estimates, after the auto index rallied over 10% last month.",
+     "summary": "Autos and IT were the main drags on the day",
+     "why": "Disappointing November sales hit autos, while IT gave back Monday's late gains in a broad round of profit-taking.",
      "names": [
       {
        "name": "TVS Motor",
        "dir": "down",
        "move": "down 6%+",
-       "line": "Sales up 12%, short of the 19% growth expected"
+       "line": "November sales up 12%, short of the 19% expected"
       },
       {
        "name": "Bajaj Auto",
        "dir": "down",
        "move": "down up to 3.25%",
-       "line": "Total sales flat; domestic volumes fell 11%"
+       "line": "Total sales flat; domestic volumes down 11%"
       },
       {
        "name": "Maruti Suzuki",
@@ -68,9 +75,10 @@
        "line": "Sales up 3% but below estimates; exports fell 23%"
       },
       {
-       "name": "Mahindra & Mahindra",
+       "name": "Nifty IT",
        "dir": "down",
-       "line": "Sales up 14% but missed estimates by 9.72%, per Nirmal Bang"
+       "move": "down ~1.3–1.4%",
+       "line": "Gave back Monday's late surge as profit-taking hit tech"
       }
      ],
      "src": {
@@ -83,28 +91,79 @@
  },
  "insights": [
   {
+   "key": "market-pullback-1201",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "₹2.3 lakh crore wiped out at the day's low",
+   "line": "Profit-taking after Monday's rally erased investor wealth before a late recovery",
+   "more": [
+    "Univest puts the loss in market value at about ₹2.3 lakh crore at the low",
+    "Realty, media, chemicals and consumer durables posted marginal gains",
+    "Late buying trimmed most of the decline"
+   ],
+   "src": {
+    "title": "Univest: Nifty below 26,000: Sensex falls 789 points, Rs 2.3 lakh crore wiped out, 5 reasons",
+    "url": "https://univest.in/blogs/nifty-below-26000-sensex-789-points-low-rs-2-3-lakh-crore-wiped-out-5-reasons-levels-1-december-2026"
+   },
+   "date": "2026-12-01",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1535"
+   }
+  },
+  {
    "key": "auto-sales",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Seven of eight auto sales prints miss",
-   "line": "Nirmal Bang: M&M missed by 9.72%; only Tata Motors CV beat, by 4.55%",
+   "title": "Autos end lower on November sales misses",
+   "line": "Seven of eight November sales prints came in below estimates",
    "more": [
-    "M&M, Tata Motors PV, TVS and Maruti all below estimates",
-    "Nearly ₹45,000 crore of auto market value wiped out",
-    "Auto index had rallied over 10% in November"
+    "Nifty Auto fall reported at 1.41% in one wrap and 2.10% earlier in the day",
+    "TVS fell over 6%; Bajaj and Maruti also lower",
+    "Tata Motors CV the only beat"
    ],
    "src": {
-    "title": "Business Upturn: November auto sales: M&M, Tata Motors PV, TVS and Maruti all miss estimates; only Tata Motors CV beats",
+    "title": "Business Upturn: November auto sales miss estimates; only Tata Motors CV beats",
     "url": "https://businessupturn.com/finance/stock-market/november-2026-auto-sales-miss-estimates-mahindra-tata-motors-tvs-maruti/"
    },
    "date": "2026-12-01",
-   "slot": "1505",
-   "when": "15:05",
+   "slot": "1535",
+   "when": "15:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "2100"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT among the day's biggest losers",
+   "line": "Nifty IT down about 1.3–1.4% as tech gives back Monday's late gains",
+   "more": [
+    "Tech Mahindra among the top Nifty losers",
+    "Bank Nifty down 0.3%–0.8% depending on the report",
+    "Inflation at 6.09% keeps RBI hike bets alive"
+   ],
+   "src": {
+    "title": "Univest: Nifty below 26,000: Sensex falls 789 points, Rs 2.3 lakh crore wiped out, 5 reasons",
+    "url": "https://univest.in/blogs/nifty-below-26000-sensex-789-points-low-rs-2-3-lakh-crore-wiped-out-5-reasons-levels-1-december-2026"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-01",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
    }
   },
   {
@@ -126,7 +185,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1505"
@@ -151,7 +210,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1505"
@@ -254,32 +313,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Tech Mahindra, ICICI, NTPC top losers",
-   "line": "IT and bank heavyweights continue to lead the Nifty's declines",
-   "more": [
-    "Tech Mahindra, ICICI Bank and NTPC the top Nifty losers at 1 pm",
-    "Nifty IT and Nifty Bank the weakest sectors",
-    "Realty and media outperform"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-01",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
     "slot": "1335"
    }
   },
