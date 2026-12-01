@@ -1,26 +1,17 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T07:00:47+05:30",
+ "generated_at": "2026-12-01T08:46:33+05:30",
  "date": "2026-12-01",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-01T07:02:00+05:30",
+ "asof": "2026-12-01T08:47:00+05:30",
  "nifty": {
   "value": 26150.55,
   "chg": 543.35,
   "pct": 2.12
  },
  "metrics": {
-  "brent_usd": {
-   "value": 91.6,
-   "asof": "2026-11-30",
-   "approx": true,
-   "src": {
-    "title": "CommodityPriceAPI: Brent crude futures price table",
-    "url": "https://commoditypriceapi.com/tools/brentoil-fut-dec26/prices"
-   }
-  },
   "usd_inr": {
    "value": 92.4,
    "asof": "2026-11-30 close",
@@ -29,28 +20,196 @@
     "title": "ThePrint: Rupee rebounds 60 paise to close at 92.40 against US dollar on FII inflows",
     "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/"
    }
+  },
+  "fii_net_cr": {
+   "value": 6305,
+   "asof": "2026-11-30 provisional",
+   "approx": true,
+   "src": {
+    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
+    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+   }
+  },
+  "dii_net_cr": {
+   "value": -2306,
+   "asof": "2026-11-30 provisional",
+   "approx": true,
+   "src": {
+    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
+    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+   }
   }
  },
  "mood": {
-  "label": "Steady start likely",
-  "score": 0.35,
-  "summary": "Indian equities face a steady-to-soft start after a sharp rally to near an 11-month high, with Wall Street and Asia firmer but overnight GIFT Nifty trade a touch lower.",
+  "label": "Mildly soft open",
+  "score": 0.25,
+  "summary": "Indian equities look set for a slightly softer open after a powerful rally to near an 11-month high, with overnight futures a touch lower and Asian markets mixed.",
   "detail": {
-   "leaders": "Tech and AI-linked names, after a strong overnight lead from the US and Korea",
-   "laggards": "Rate-sensitive stocks ahead of a possible RBI hike this week",
-   "tone": "Forward-looking: global cues are supportive, but after a big up-day and with the RBI meeting this week, some consolidation at the open would not be surprising.",
+   "leaders": "Stock-specific names with fresh news — Power Grid, NCC, Grasim",
+   "laggards": "Rate-sensitive stocks ahead of this week's RBI decision",
+   "tone": "Forward-looking: after a big up-day, early futures point to a pause rather than a reversal, with foreign buying still a strong support.",
    "watch": [
-    "November auto sales data today",
-    "RBI policy meeting starting this week, decision on 4 December",
-    "US jobs data later this week"
+    "Whether foreign buying continues after the MSCI rebalance",
+    "November auto sales figures due today",
+    "RBI policy decision on 4 December"
    ],
    "src": {
-    "title": "Fox Business: Stocks end final trading session of November higher",
-    "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+    "title": "The Reader: GIFT Nifty signals weak start after Monday's massive rally",
+    "url": "https://thereader.ai/news/market/sensex-nifty-today-live-gift-nifty-signals-weak-start-after-mondays-massive-rally-6b0e2454495a7b48d3f7eec9"
    }
   }
  },
  "insights": [
+  {
+   "key": "opening-1201",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "GIFT Nifty points to a slightly lower start",
+   "line": "Futures trade at a small discount after Monday's rally; Asia mixed early",
+   "more": [
+    "Pre-market reports flag a cautious, muted opening",
+    "Asian markets mixed in early trade",
+    "Monday's gains were led by banks and financials"
+   ],
+   "src": {
+    "title": "The Open Press: Stock Market Today: Sensex, Nifty 50 in focus after big rally",
+    "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-gift-nifty-december-1-2026"
+   },
+   "date": "2026-12-01",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs bought ₹6,305 cr on Monday",
+   "line": "Heavy foreign buying on MSCI rebalance day; DIIs sold ₹2,306 cr",
+   "more": [
+    "Provisional NSE data for 30 November",
+    "Marketcalls counts 20 straight sessions of FII cash buying",
+    "Final figures come from NSDL"
+   ],
+   "src": {
+    "title": "AIR News: FIIs pump ₹6,305 crore into Indian equities as DIIs offload ₹2,306 crore",
+    "url": "https://www.airnews.in/articles/9625418252-fiis-pump-6-305-crore-into-indian-equities-as-diis-offload-2-306-crore?feed=stocks"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-01",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "tata-sons-board",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Tata Sons to send IPO plan to RBI",
+   "line": "Board approved submitting an IPO implementation plan to the central bank",
+   "more": [
+    "Follows Monday's board meeting backing the listing",
+    "Noel Tata opposed the listing resolution",
+    "Tata Group stocks in focus"
+   ],
+   "src": {
+    "title": "News24: Stocks to watch on December 1, 2026 — Tata Group, BPCL, Grasim",
+    "url": "https://hindi.news24online.com/business/stocks-to-watch-on-1-december-2026-tata-group-bpcl-grasim-ncc-puravankara-arkade/1860811"
+   },
+   "date": "2026-12-01",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "stocks-in-news-1201",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Power Grid, NCC, Grasim, HDFC Bank in focus",
+   "line": "Fund-raising, orders and a block deal put several names in focus at the open",
+   "more": [
+    "Power Grid board approves borrowing up to ₹45,000 cr via private placement in FY27",
+    "NCC wins an order worth ₹448.32 crore",
+    "Grasim buys about 0.71% of Aditya Birla Capital for about ₹799 crore",
+    "HDFC Bank's new CFO Puneet Sharma takes charge today"
+   ],
+   "src": {
+    "title": "Angel One: Stocks to watch today: HDFC Bank, Delta Corp, Power Grid and others (December 1, 2026)",
+    "url": "https://www.angelone.in/news/market-updates/stocks-to-watch-today-hdfc-bank-delta-corp-power-grid-corporation-and-others-december-1-2026"
+   },
+   "date": "2026-12-01",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "bank-strike",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Bank unions give strike notice for 3 Dec",
+   "line": "Bank of Baroda flags a strike notice from bank unions for Thursday",
+   "more": [
+    "Strike notice for 3 December",
+    "Could disrupt branch services at public sector banks"
+   ],
+   "src": {
+    "title": "Business Upturn: Top stocks to watch today, December 1: NCC, HDFC Bank, Force Motors, Tata Chemicals, RBL Bank, BPCL",
+    "url": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-1-ncc-hdfc-bank-force-motors-tata-chemicals-rbl-bank-bpcl-and-more/"
+   },
+   "date": "2026-12-01",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "November auto sales due today",
+   "line": "Carmakers and two-wheeler makers report monthly sales through the day",
+   "more": [
+    "Force Motors rose about 5.66% on Monday ahead of the data",
+    "October car retail sales had fallen year on year"
+   ],
+   "src": {
+    "title": "Business Upturn: Top stocks to watch today, December 1: NCC, HDFC Bank, Force Motors, Tata Chemicals, RBL Bank, BPCL",
+    "url": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-1-ncc-hdfc-bank-force-motors-tata-chemicals-rbl-bank-bpcl-and-more/"
+   },
+   "date": "2026-12-01",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "2100"
+   }
+  },
   {
    "key": "us-markets",
    "tag": "Global",
@@ -71,7 +230,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "0700"
@@ -97,7 +256,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0700"
@@ -123,7 +282,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1205"
@@ -149,7 +308,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1800"
@@ -175,62 +334,10 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs buy ₹6,305 cr on MSCI rebalance day",
-   "line": "20th straight session of FII cash buying; DIIs net sellers of ₹2,306 cr",
-   "more": [
-    "FII gross buys about ₹75,861 cr vs sales about ₹69,556 cr",
-    "Total gross trade was 5.4 times Friday's on MSCI rebalance day",
-    "FIIs also rebuilt put hedges in derivatives, per Marketcalls",
-    "Figures are provisional; final data comes from NSDL"
-   ],
-   "src": {
-    "title": "Marketcalls: MSCI rebalance day: FII gross trade swells, puts rebuilt",
-    "url": "https://www.marketcalls.in/futures-and-options/fiis-rebuild-put-hedges-as-msci-rebalance-day-swells-gross-fii-trade.html"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-30",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "auto-sales",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "November auto sales due on 1 December",
-   "line": "Carmakers report monthly sales tomorrow after a weak October retail print",
-   "more": [
-    "October car retail sales fell 14.23% year on year",
-    "Maruti held a 41.75% retail share in October",
-    "Tata edged past Mahindra for second place in October"
-   ],
-   "src": {
-    "title": "DriveSpark: October 2026 car retail sales dip 14.23% YoY",
-    "url": "https://www.drivespark.com/four-wheelers/2026/car-retail-sales-october-2026-down-14-23-per-cent-yoy-088509.html"
-   },
-   "date": "2026-11-30",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "2100"
    }
   },
   {
@@ -258,32 +365,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "tata-sons-board",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Tata Sons board backs listing plan",
-   "line": "Board clears IPO resolution and an EGM on Chandrasekaran; Noel Tata opposes",
-   "more": [
-    "Listing proposal in line with the RBI mandate for the holding company",
-    "Board also cleared an EGM on Chandrasekaran's reappointment, per reports",
-    "Noel Tata voted against both resolutions",
-    "Decisions remain subject to the Bombay High Court's final ruling"
-   ],
-   "src": {
-    "title": "Business Standard: Tata Sons board backs listing; Noel opposes resolution in marathon meeting",
-    "url": "https://www.business-standard.com/companies/news/tata-sons-board-approves-proposal-to-list-holding-company-report-126113000818_1.html"
-   },
-   "date": "2026-11-30",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
    }
   },
   {
