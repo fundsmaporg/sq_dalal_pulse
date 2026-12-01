@@ -1,38 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T12:06:08+05:30",
+ "generated_at": "2026-12-01T12:37:03+05:30",
  "date": "2026-12-01",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-01T12:07:00+05:30",
- "nifty": {
-  "value": 25882.3,
-  "chg": -268.25,
-  "pct": -1.03,
-  "asof_quote": "12:00"
- },
+ "asof": "2026-12-01T12:37:00+05:30",
  "mood": {
-  "label": "Pressure persists",
-  "score": -0.4,
-  "summary": "Indian shares are trading near the day's lows at midday, with banks, IT and Adani group names under pressure while strong November sales lift select carmakers.",
+  "label": "Losses trimmed slightly",
+  "score": -0.3,
+  "summary": "Indian shares are trimming their losses a little past midday but remain firmly lower, with utilities, IT and Adani names weighing while carmakers with strong November sales hold up.",
   "detail": {
-   "leaders": "Carmakers on November sales — Tata Motors PV; realty — Nifty Realty",
-   "laggards": "Adani group, banks and IT — Adani Green, Adani Energy Solutions, ICICI Bank, Tech Mahindra",
-   "tone": "A shade weaker than the previous note, with the market hugging the day's lows rather than recovering. A live read with a 12 pm print.",
+   "leaders": "Carmakers and realty — Tata Motors PV, Nifty Realty",
+   "laggards": "Power Grid, Tech Mahindra, Adani Green",
+   "tone": "Slightly firmer than the previous note as the market claws back a little from its low, but the bias is still to the downside. This is a read on market behaviour; no index print newer than the last one was found.",
    "watch": [
-    "Whether the market holds the day's low into the afternoon",
-    "Maruti and Tata Motors' official November sales",
+    "Whether the bounce off the low extends",
+    "Official November sales from Maruti and Tata Motors",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Nifty below 25,900, IT & banks weigh",
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts, Nifty tests 25,900; Power Grid, Tech Mahindra top losers",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "movers": {
     "up": {
      "summary": "Tata Motors PV rallies on November sales; realty holds up",
-     "why": "Monthly sales data is giving carmakers a reason to buck the dip, and developers remain supported by launches and pre-sales.",
+     "why": "Monthly sales data gives carmakers a reason to buck the dip, and developers stay supported by launches and pre-sales.",
      "names": [
       {
        "name": "Tata Motors PV",
@@ -47,40 +41,35 @@
       }
      ],
      "src": {
-      "title": "Upstox: November Auto Sales 2026 live updates: M&M overall sales rise 14% YoY to 1.05 lakh vehicles",
+      "title": "Upstox: November Auto Sales 2026 live updates",
       "url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/"
      }
     },
     "down": {
-     "summary": "Adani stocks, ICICI Bank and Tech Mahindra lead the losses",
-     "why": "Profit-taking after Monday's rally is hitting banks and IT, while Adani group stocks extend a week-long slide.",
+     "summary": "Power Grid and Tech Mahindra are now the top Nifty losers",
+     "why": "Stock-specific news and continued profit-taking in IT keep the heavyweights under pressure.",
      "names": [
+      {
+       "name": "Power Grid",
+       "dir": "down",
+       "move": "down up to 3%",
+       "line": "Slides after its board cleared ₹45,000 crore of borrowing for FY27"
+      },
+      {
+       "name": "Tech Mahindra",
+       "dir": "down",
+       "line": "Among the top Nifty losers as IT leads sector declines"
+      },
       {
        "name": "Adani Green Energy",
        "dir": "down",
        "move": "-4.71%",
        "line": "Extends a 13.6% weekly slide; fell as much as 6% early"
-      },
-      {
-       "name": "Adani Energy Solutions",
-       "dir": "down",
-       "move": "-3.51%",
-       "line": "Falls with Adani Green as group stocks weaken"
-      },
-      {
-       "name": "ICICI Bank",
-       "dir": "down",
-       "line": "Top Nifty loser after jumping 5.75% on Monday"
-      },
-      {
-       "name": "Tech Mahindra",
-       "dir": "down",
-       "line": "Among top Nifty losers as IT leads the sector declines"
       }
      ],
      "src": {
-      "title": "Business Upturn: Adani Group stocks today, December 1: Adani Green falls 4.71%, Adani Energy down 3.51%",
-      "url": "https://businessupturn.com/finance/stock-market/adani-group-stocks-today-december-1-adani-green-falls-4-71-adani-energy-down-3-51-adani-enterprises-declines-0-59/"
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts, Nifty tests 25,900; Power Grid, Tech Mahindra top losers",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     }
    }
@@ -88,29 +77,80 @@
  },
  "insights": [
   {
-   "key": "auto-sales",
+   "key": "power-grid-borrowing",
    "tag": "Stocks",
-   "impact": "pos",
-   "title": "M&M sales up 14%; Tata Motors PV jumps",
-   "line": "Strong November numbers lift carmakers against a weak market",
+   "impact": "neg",
+   "title": "Power Grid slides after ₹45,000 cr borrow plan",
+   "line": "Shares fall as much as 3% a day after the board approved FY27 borrowing",
    "more": [
-    "M&M overall November sales up 14% to 1.05 lakh vehicles",
-    "Tata Motors PV shares up 4.47% to ₹272.50",
-    "Tata's November retail registrations up 16.4% to 66,116 (VAHAN)",
-    "Hyundai sales up 5.6% to 70,550 units"
+    "Board cleared up to ₹45,000 crore, including privately placed bonds",
+    "Day low of ₹269.75 after opening at ₹283",
+    "Among the top Nifty losers with Tech Mahindra"
    ],
    "src": {
-    "title": "Upstox: November Auto Sales 2026 live updates: M&M overall sales rise 14% YoY to 1.05 lakh vehicles",
-    "url": "https://upstox.com/news/market-news/stocks/november-auto-sales-2026-live-updates-maruti-suzuki-hyundai-m-and-m-tata-motors-pv-eicher-motors-force-tvs-hero-moto-corp-share-price/liveblog-204209/"
+    "title": "Equitypandit: Power Grid slides 3% after Rs 45,000 cr borrowing nod",
+    "url": "https://www.equitypandit.com/power-grid-slides-3-after-rs-45000-cr-borrowing-nod/"
    },
    "date": "2026-12-01",
-   "slot": "1205",
-   "when": "12:05",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Maruti's November sales seen up 2.8%",
+   "line": "One report puts Maruti at 235,478 units; exports fall sharply",
+   "more": [
+    "Total 235,478 units vs 229,021 a year earlier, per a blog report",
+    "Exports 35,319 vs 46,057 a year earlier",
+    "Official exchange filing not yet seen",
+    "October was a record 276,120 units"
+   ],
+   "src": {
+    "title": "Perivis: Maruti Suzuki November 2026 sales update",
+    "url": "https://blog.perivis.com/2026/12/01/maruti-suzuki-november-2026-sales-update/"
+   },
+   "date": "2026-12-01",
+   "slot": "1235",
+   "when": "12:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "2100"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Tech Mahindra among top Nifty losers",
+   "line": "IT stays under pressure as profit-taking from Monday's rally continues",
+   "more": [
+    "Tech Mahindra and Power Grid lead Nifty losers in Business Standard's update",
+    "IT and banks led the morning's decline",
+    "Midcaps also weak, with Radico Khaitan and Prestige among losers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts, Nifty tests 25,900; Power Grid, Tech Mahindra top losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-01",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
    }
   },
   {
@@ -132,7 +172,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1205"
@@ -157,36 +197,10 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "0925"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT and banks drag market to day's low",
-   "line": "The two heavyweight sectors remain the biggest decliners into late morning",
-   "more": [
-    "Nifty IT and Nifty Bank declining the most",
-    "Profit-taking follows Monday's broad rally",
-    "Realty and media the only outperformers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, slumps nearly 700 pts, Nifty below 25,900; IT & banks weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-01",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
