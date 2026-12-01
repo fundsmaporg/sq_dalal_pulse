@@ -1,38 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T13:06:32+05:30",
+ "generated_at": "2026-12-01T13:36:43+05:30",
  "date": "2026-12-01",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-01T13:07:00+05:30",
- "nifty": {
-  "value": 25896.25,
-  "chg": -254.3,
-  "pct": -0.97,
-  "asof_quote": "13:00"
- },
+ "asof": "2026-12-01T13:37:00+05:30",
  "mood": {
-  "label": "Heavy, rangebound",
+  "label": "Subdued afternoon",
   "score": -0.35,
-  "summary": "Indian shares are stuck in negative territory into the afternoon, with autos joining IT and banks on the losing side while realty and a few carmakers with strong sales hold up.",
+  "summary": "Indian shares are holding near the day's lows in subdued afternoon trade, with autos, IT and banks under pressure and realty one of the few areas still in favour.",
   "detail": {
    "leaders": "Realty and Tata Motors PV",
-   "laggards": "Autos, IT and banks — Nifty Auto, Nifty IT, Nifty Bank, Power Grid",
-   "tone": "Little changed from the previous note: the market is holding a tight range near its lows rather than recovering or breaking down. A live read with a 1 pm print.",
+   "laggards": "Autos, IT and banks — Nifty Auto, Tech Mahindra, ICICI Bank, Power Grid",
+   "tone": "Little changed from the previous note, holding a narrow range near the lows. This is a read on market behaviour; no index print newer than the last one was found.",
    "watch": [
-    "Whether the market can climb out of its range in the last two hours",
-    "Official November sales from Maruti, Tata Motors and two-wheeler makers",
+    "Whether the market finds buyers before the close",
+    "Maruti and Tata Motors' official November filings",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "movers": {
     "up": {
      "summary": "Realty and Tata Motors PV buck the weakness",
-     "why": "Developers are supported by launches and pre-sales, and Tata Motors PV has a strong November registration number behind it.",
+     "why": "Developers are supported by launches and pre-sales, and Tata Motors PV has strong November registrations behind it.",
      "names": [
       {
        "name": "Nifty Realty",
@@ -47,39 +41,39 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+      "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     },
     "down": {
-     "summary": "Autos join IT and banks among the biggest decliners",
-     "why": "Mixed November sales are weighing on autos, while profit-taking continues in the heavyweight IT and banking sectors.",
+     "summary": "Autos, IT and lenders lead the losses",
+     "why": "Mixed November sales weigh on autos while profit-taking continues in IT and banks after Monday's rally.",
      "names": [
       {
        "name": "Nifty Auto",
        "dir": "down",
        "move": "down nearly 2%",
-       "line": "Investors weigh mixed November sales numbers"
+       "line": "Mixed November numbers; TVS growth fell short of estimates"
       },
       {
-       "name": "Nifty IT",
+       "name": "Tech Mahindra",
        "dir": "down",
-       "line": "Among the biggest sectoral decliners after a late jump on Monday"
+       "line": "Top Nifty loser as IT leads the sector declines"
       },
       {
-       "name": "Nifty Bank",
+       "name": "ICICI Bank",
        "dir": "down",
-       "line": "Banks led Monday's rally and are giving part of it back"
+       "line": "Gives back part of Monday's 5.75% jump"
       },
       {
        "name": "Power Grid",
        "dir": "down",
        "move": "down up to 3%",
-       "line": "Slides after its board cleared ₹45,000 crore of FY27 borrowing"
+       "line": "Lower after its board cleared ₹45,000 crore of FY27 borrowing"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+      "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
      }
     }
@@ -90,21 +84,22 @@
   {
    "key": "auto-sales",
    "tag": "Stocks",
-   "impact": "neg",
-   "title": "Nifty Auto slides on mixed November sales",
-   "line": "Auto index down nearly 2% as investors weigh the monthly numbers",
+   "impact": "watch",
+   "title": "TVS sales up 12%, short of estimates",
+   "line": "TVS Motor sold 5.81 lakh units in November; a preview had expected 19% growth",
    "more": [
-    "Hyundai November sales up 5.6% to 70,550 units",
-    "M&M overall sales up 14%; Tata Motors PV shares up",
-    "Two-wheeler numbers from TVS and Bajaj still awaited"
+    "Total 5,81,063 units vs 5,19,508 a year earlier",
+    "Electric two-wheelers up 54% to 58,950",
+    "Pre-release estimate was 6.15 lakh units",
+    "Nifty Auto down nearly 2% on mixed numbers"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    "title": "Business Upturn: TVS Motor November 2026 sales rise 12% to 5.81 lakh units, EV sales surge 54%",
+    "url": "https://businessupturn.com/business/tvs-motor-november-2026-sales-rise-12-to-5-81-lakh-units-ev-sales-surge-54/"
    },
    "date": "2026-12-01",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -113,23 +108,49 @@
    }
   },
   {
+   "key": "ev-two-wheelers",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Ola Electric drops out of EV top five",
+   "line": "Greaves takes its place; Bajaj narrows the gap to TVS in November",
+   "more": [
+    "Bajaj had 52,342 EV registrations, a 23.41% share",
+    "TVS remains the electric two-wheeler leader",
+    "Greaves Electric overtakes Ola Electric"
+   ],
+   "src": {
+    "title": "YourStory: Ola Electric slips out of top 5 in EV sales in November; Greaves grabs its spot",
+    "url": "https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november"
+   },
+   "date": "2026-12-01",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1335"
+   }
+  },
+  {
    "key": "it-sector",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "IT and banks still the heaviest drags",
-   "line": "The two sectors continue to decline the most into the afternoon",
+   "title": "Tech Mahindra, ICICI, NTPC top losers",
+   "line": "IT and bank heavyweights continue to lead the Nifty's declines",
    "more": [
-    "Nifty IT and Nifty Bank down the most at 1 pm",
-    "Realty and media remain the only outperformers"
+    "Tech Mahindra, ICICI Bank and NTPC the top Nifty losers at 1 pm",
+    "Nifty IT and Nifty Bank the weakest sectors",
+    "Realty and media outperform"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex drops nearly 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
    },
    "thread": "it-sector",
    "date": "2026-12-01",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -155,7 +176,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1235"
