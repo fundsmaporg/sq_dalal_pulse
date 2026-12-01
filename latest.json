@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-01T18:00:53+05:30",
+ "generated_at": "2026-12-01T21:00:33+05:30",
  "date": "2026-12-01",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-01T18:02:00+05:30",
+ "asof": "2026-12-01T21:02:00+05:30",
  "nifty": {
   "value": 25893.25,
   "chg": -257.3,
@@ -23,21 +23,21 @@
   }
  },
  "mood": {
-  "label": "Cautious into Wednesday",
-  "score": -0.1,
-  "summary": "Indian equities head into Wednesday on a cautious footing after a broad pullback from near an 11-month high, with the RBI's policy meeting starting and US futures firmer.",
+  "label": "Steadier into Wednesday",
+  "score": 0.05,
+  "summary": "Indian equities head into Wednesday steadier after a day of profit-taking, with US stocks edging higher on a chip rebound and the RBI's three-day policy meeting under way.",
   "detail": {
-   "leaders": "Tata Motors PV, after strong November registrations",
+   "leaders": "Tata Steel and APL Apollo in focus after the deal rework",
    "laggards": "Autos after November sales misses; rate-sensitives ahead of the RBI",
-   "tone": "Forward-looking: after giving back part of Monday's rally, the setup is cautious, with the RBI decision and foreign flows the main swing factors.",
+   "tone": "Forward-looking and a little firmer than the previous note: a positive US session helps, but caution before Friday's RBI decision should keep any rebound measured.",
    "watch": [
+    "How Tata Steel and APL Apollo open after the deal changes",
     "Today's provisional FII/DII figures, still awaited",
-    "How Tata Steel and APL Apollo shares react to the deal termination",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    "title": "Deccan Herald: Tata Steel reworks APL Apollo deal; scraps Rs 28,000 cr asset sales, scales down stake buy",
+    "url": "https://www.deccanherald.com/business/companies/tata-steel-reworks-apl-apollo-deal-scraps-rs-28000-cr-asset-sales-scales-down-stake-buy-4237896"
    }
   }
  },
@@ -46,26 +46,78 @@
    "key": "tata-steel-apl",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Tata Steel ends ₹28,000 cr APL Apollo deals",
-   "line": "Board terminates the sale of its tubes business and Tata Steel Colors, per one report",
+   "title": "Tata Steel scraps APL asset sales, cuts stake buy",
+   "line": "₹28,000 crore of asset sales terminated; share purchase reduced after investor pushback",
    "more": [
-    "Share purchase pact for Tata Steel Colors (₹16,300 cr) terminated",
-    "Tubes business transfer (₹11,700 cr) will not proceed",
-    "Follows shareholder pushback and SEBI scrutiny of the deal",
-    "Single-source report; exchange filing not yet seen"
+    "Colors sale (₹16,300 cr) and tubes transfer (up to ₹11,700 cr) ended",
+    "Share purchase cut to 4.61 crore shares from 7.39 crore",
+    "Investors had raised concerns over debt, valuations and promoter-linked contracts",
+    "SEBI had sought clarifications on the arrangement"
    ],
    "src": {
-    "title": "Business Upturn: Tata Steel terminates agreements worth ₹28,000 crore with APL Apollo",
-    "url": "https://businessupturn.com/business/tata-steel-terminates-agreements-worth-rs28-000-crore-with-apl-apollo/"
+    "title": "Deccan Herald: Tata Steel reworks APL Apollo deal; scraps Rs 28,000 cr asset sales, scales down stake buy",
+    "url": "https://www.deccanherald.com/business/companies/tata-steel-reworks-apl-apollo-deal-scraps-rs-28000-cr-asset-sales-scales-down-stake-buy-4237896"
    },
    "date": "2026-12-01",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US stocks edge up as chips rebound",
+   "line": "Nasdaq up about 0.5% in early trade; Nvidia rises about 3% as Huang testifies",
+   "more": [
+    "Early trade: S&P 500 +0.37%, Nasdaq +0.53%, Dow flat",
+    "Nvidia CEO Jensen Huang testifying in Washington",
+    "Follows the worst November for S&P 500 and Nasdaq since 2008"
+   ],
+   "src": {
+    "title": "Stock Market Today: Dow flat, S&P 500 up 0.37%, Nasdaq gains 0.53% as Nvidia leads chip rebound",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-flat-s-p-500-up-0-37-nasdaq-gains-0-53-as-nvidia-leads"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-01",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Today's FII figures still awaited",
+   "line": "NSE's provisional data for 1 December had not been published by evening",
+   "more": [
+    "FIIs had bought for 20 straight sessions through 30 November",
+    "Monday's provisional buying was ₹6,305 crore",
+    "Provisional figures can be revised by custodians"
+   ],
+   "src": {
+    "title": "NSE: FII/FPI & DII trading activity",
+    "url": "https://www.nseindia.in/reports/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-01",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-25",
+    "slot": "1135"
    }
   },
   {
@@ -88,62 +140,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-25",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "US futures higher as AI trade steadies",
-   "line": "Nasdaq futures lead gains after S&P 500's third straight monthly loss",
-   "more": [
-    "Yahoo: S&P 500 futures up about 0.7%, Nasdaq-100 about 1%",
-    "Other reports show smaller gains of about 0.25%",
-    "Nvidia CEO testimony and ISM, JOLTS data in focus"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-01",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FPIs bought ₹1.52 trillion in November",
-   "line": "Record month for foreign buying; DIIs sold ₹57,759 crore, per BSE data",
-   "more": [
-    "Figure from provisional BSE data cited by Business Standard",
-    "Other trackers gave ₹1.30–1.54 lakh crore",
-    "Today's provisional figures not yet published"
-   ],
-   "src": {
-    "title": "Business Standard: Markets roar back in November; Nifty reclaims 26K after 11 months",
-    "url": "https://www.business-standard.com/markets/news/markets-roar-back-in-november-nifty-reclaims-26k-after-11-months-126113001298_1.html"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-01",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-25",
-    "slot": "1135"
    }
   },
   {
