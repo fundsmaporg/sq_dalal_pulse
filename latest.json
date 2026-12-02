@@ -1,91 +1,80 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T09:26:26+05:30",
+ "generated_at": "2026-12-02T10:06:14+05:30",
  "date": "2026-12-02",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-02T09:27:00+05:30",
+ "asof": "2026-12-02T10:07:00+05:30",
  "nifty": {
-  "value": 25724.8,
-  "chg": -168.45,
-  "pct": -0.65,
-  "asof_quote": "09:15"
- },
- "metrics": {
-  "brent_usd": {
-   "value": 94.79,
-   "asof": "2026-12-01 settlement",
-   "approx": false,
-   "src": {
-    "title": "BigGo Finance: Brent settles at $94.79 after tankers hit mines in Strait of Hormuz",
-    "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
-   }
-  }
+  "value": 25632.5,
+  "chg": -260.75,
+  "pct": -1.01,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Weak open",
-  "score": -0.45,
-  "summary": "Indian shares opened lower and extended losses in the first minutes, with IT, FMCG and paint makers under pressure as oil jumps, while APL Apollo rallies on its revised Tata Steel deal.",
+  "label": "Oil-led selling",
+  "score": -0.5,
+  "summary": "Indian shares are sliding through the first hour as a jump in oil hits consumer, paint and aviation stocks, with IT and FMCG among the weakest sectors and few pockets of buying.",
   "detail": {
    "leaders": "APL Apollo Tubes",
-   "laggards": "Paints, IT and FMCG — Asian Paints, TCS, Nifty IT, Nifty FMCG",
-   "tone": "Weaker than the pre-open read: the market opened lower and slipped further in early deals. A live read with an opening print.",
+   "laggards": "Oil-sensitive and IT names — Asian Paints, Titan, IndiGo, Tech Mahindra",
+   "tone": "Weaker than the previous note: the opening dip has deepened into a broader sell-off rather than steadying. A live read with a 10 am print.",
    "watch": [
-    "Whether the market finds support after the gap-down",
-    "Crude and the rupee after the Hormuz attacks",
+    "Brent's move after the Hormuz attacks",
+    "Whether IT and FMCG stabilise",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls nearly 700 pts; Nifty drops below 25,750",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-nearly-700-pts-nifty-drops-below-25750-406290"
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty around 25,650; Nifty IT, FMCG down over 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "APL Apollo rallies after Tata Steel reworks their deal",
-     "why": "Investors welcomed the scrapping of the asset purchases that had worried shareholders.",
+     "summary": "APL Apollo bucks the selling on its revised Tata Steel deal",
+     "why": "Shareholders welcomed Tata Steel scrapping the asset purchases that had raised concerns.",
      "names": [
       {
        "name": "APL Apollo Tubes",
        "dir": "up",
-       "move": "+5%+",
+       "move": "+5%+ (early)",
        "line": "Tata Steel scrapped ₹28,000 cr of asset sales and cut its share purchase"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+      "title": "Trendlyne: Market opens lower, Tata Steel terminates Rs 28,000 crore APL Apollo deal",
+      "url": "https://trendlyne.com/posts/5971538/market-opens-lower-tata-steel-terminates-rs-28000-crore-apl-apollo-deal"
      }
     },
     "down": {
-     "summary": "Paints, IT and FMCG lead the early selling",
-     "why": "A sharp jump in oil hurts input-cost-sensitive consumer names, and IT continues to see profit-taking.",
+     "summary": "Paints, consumer, aviation and IT names lead the losses",
+     "why": "Oil near $95 raises input and fuel costs for paints and airlines, while IT profit-taking continues.",
      "names": [
       {
        "name": "Asian Paints",
        "dir": "down",
-       "line": "Top Sensex loser as oil, a key input cost, jumps after Hormuz attacks"
+       "move": "down ~2.5%",
+       "line": "Top Nifty loser as oil, a key raw material, jumps"
       },
       {
-       "name": "TCS",
+       "name": "Titan",
        "dir": "down",
-       "line": "Among top Sensex losers as IT selling continues"
+       "move": "down ~2.5%",
+       "line": "Among the top Nifty losers in a broad consumer sell-off"
       },
       {
-       "name": "Nifty IT",
+       "name": "IndiGo",
        "dir": "down",
-       "move": "down 1%+",
-       "line": "Among the two weakest sectors in early trade"
+       "line": "Among top losers as higher crude raises fuel cost worries"
       },
       {
-       "name": "Nifty FMCG",
+       "name": "Tech Mahindra",
        "dir": "down",
-       "move": "down 1%+",
-       "line": "Consumer staples sold alongside IT at the open"
+       "line": "IT selling continues; Nifty IT down over 1%"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty around 25,650; Nifty IT, FMCG down over 1% each",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     }
@@ -94,53 +83,78 @@
  },
  "insights": [
   {
-   "key": "tata-steel-apl",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "APL Apollo jumps 5% on deal rework",
-   "line": "Shares rally after Tata Steel scraps the asset sales and cuts its stake purchase",
-   "more": [
-    "APL Apollo up over 5% in early trade",
-    "Tata Steel terminated ₹28,000 crore of asset agreements",
-    "Changes followed shareholder concerns over the deal structure"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "date": "2026-12-02",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Oil spike weighs on the open",
-   "line": "Business Standard ties the early fall to a sharp jump in oil prices",
+   "title": "Oil at $95 spooks investors",
+   "line": "Crude near $95 after the Hormuz tanker attacks drives the morning sell-off",
    "more": [
-    "Brent settled at $94.79 after tankers hit mines in Hormuz",
-    "Paint and consumer stocks among the early losers",
-    "AI-led rally abroad did not carry over"
+    "Brent settled at $94.79 on Tuesday, up 4.8%",
+    "Paints, aviation and consumer stocks hit hardest",
+    "Higher oil is a headwind for India's import bill and the rupee"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+    "title": "Upstox: Oil at $95 spooks investors: NIFTY50 falls 200 points, SENSEX breaks below 84,000",
+    "url": "https://upstox.com/news/market-news/stocks/oil-at-95-spooks-investors-nifty-50-falls-200-points-sensex-breaks-below-84-000/article-204301/"
    },
    "thread": "crude-iran-war",
    "date": "2026-12-02",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-26",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT and FMCG each fall over 1%",
+   "line": "The two sectors lead the declines despite the AI rally overseas",
+   "more": [
+    "Nifty IT and Nifty FMCG down over 1% each",
+    "Tech Mahindra among top Nifty losers",
+    "Adani Ports and NTPC among the few gainers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty around 25,650; Nifty IT, FMCG down over 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-02",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "tata-steel-apl",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "APL Apollo up 5% on Tata Steel deal rework",
+   "line": "Shares rise as Tata Steel drops the asset sales and buys fewer shares",
+   "more": [
+    "Tata Steel terminated ₹28,000 crore of asset agreements",
+    "Share purchase cut to 4.61 crore shares from 7.39 crore"
+   ],
+   "src": {
+    "title": "Trendlyne: Market opens lower, Tata Steel terminates Rs 28,000 crore APL Apollo deal",
+    "url": "https://trendlyne.com/posts/5971538/market-opens-lower-tata-steel-terminates-rs-28000-crore-apl-apollo-deal"
+   },
+   "date": "2026-12-02",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
     "slot": "0845"
    }
   },
@@ -163,7 +177,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0925"
@@ -420,32 +434,6 @@
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1535"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT among the day's biggest losers",
-   "line": "Nifty IT down about 1.3–1.4% as tech gives back Monday's late gains",
-   "more": [
-    "Tech Mahindra among the top Nifty losers",
-    "Bank Nifty down 0.3%–0.8% depending on the report",
-    "Inflation at 6.09% keeps RBI hike bets alive"
-   ],
-   "src": {
-    "title": "Univest: Nifty below 26,000: Sensex falls 789 points, Rs 2.3 lakh crore wiped out, 5 reasons",
-    "url": "https://univest.in/blogs/nifty-below-26000-sensex-789-points-low-rs-2-3-lakh-crore-wiped-out-5-reasons-levels-1-december-2026"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-01",
-   "slot": "1535",
-   "when": "Tue · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
