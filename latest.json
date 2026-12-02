@@ -1,90 +1,166 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T11:37:01+05:30",
+ "generated_at": "2026-12-02T12:06:40+05:30",
  "date": "2026-12-02",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-02T11:38:00+05:30",
+ "asof": "2026-12-02T12:08:00+05:30",
+ "metrics": {
+  "brent_usd": {
+   "value": 95,
+   "asof": "2 Dec intraday",
+   "approx": true,
+   "src": {
+    "title": "Moneycontrol via TradingView: Sensex falls 1,200 pts, Nifty near 25,550: Higher crude prices among 8 key factors behind market crash",
+    "url": "https://www.tradingview.com/news/moneycontrol:2556bf9c9094b:0-sensex-falls-1-200-pts-nifty-near-25-550-higher-crude-prices-among-8-key-factors-behind-market-crash/"
+   }
+  }
+ },
  "mood": {
-  "label": "Banks join selling",
-  "score": -0.55,
-  "summary": "The market is stuck near its lows as selling spreads into banks alongside IT and consumer stocks, with realty and media the only sectors finding buyers.",
+  "label": "Broad sell-off",
+  "score": -0.6,
+  "summary": "Selling is broad and persistent into midday, with every major sector in the red and the market hovering near its lows as oil, rate-hike worries and profit-taking combine.",
   "detail": {
-   "leaders": "Realty and media; ONGC",
-   "laggards": "Banks, TCS, Asian Paints; metals such as Vedanta",
-   "tone": "Little changed from the previous note: the market is holding near the day's low rather than bouncing, with banks now adding to the pressure. This is a read on market behaviour rather than a fresh timed print.",
+   "leaders": "Few holdouts — ONGC, Hindalco",
+   "laggards": "IT and banks lead a sell-off across all sectors",
+   "tone": "Much like the previous note: the market is holding near the day's low with no sign of a bounce, and breadth has worsened to all sectors in the red. This is a read on market behaviour rather than a fresh timed print.",
    "watch": [
-    "Whether banks extend losses ahead of the RBI decision",
+    "Whether bargain hunting emerges in the afternoon",
     "Brent's move after the Hormuz attacks",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,000 pts; Nifty below 25,600; Nifty Bank falls 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+    "title": "Moneycontrol via TradingView: Sensex falls 1,200 pts, Nifty near 25,550: Higher crude prices among 8 key factors behind market crash",
+    "url": "https://www.tradingview.com/news/moneycontrol:2556bf9c9094b:0-sensex-falls-1-200-pts-nifty-near-25-550-higher-crude-prices-among-8-key-factors-behind-market-crash/"
    },
    "movers": {
     "up": {
-     "summary": "Realty, media and ONGC are the rare pockets of buying",
-     "why": "With oil and rate worries hitting most sectors, buyers are confined to a few corners of the market.",
+     "summary": "Only a handful of stocks, led by ONGC and Hindalco, are holding gains",
+     "why": "With every sectoral index lower, buying is limited to a few stocks with their own support.",
      "names": [
-      {
-       "name": "Nifty Realty",
-       "dir": "up",
-       "line": "One of only two sectors bucking the broad sell-off"
-      },
-      {
-       "name": "Nifty Media",
-       "dir": "up",
-       "line": "The other sector exception to the mid-morning decline"
-      },
       {
        "name": "ONGC",
        "dir": "up",
        "line": "Among top Nifty gainers; an oil producer gains from dearer crude"
+      },
+      {
+       "name": "Hindalco",
+       "dir": "up",
+       "line": "Among top Nifty gainers despite weakness in other metal stocks"
       }
      ],
      "src": {
-      "title": "Business Standard Hindi: Stock Market LIVE, 2 December",
-      "url": "https://hindi.business-standard.com/markets/stock-market/stock-market-live-update-2nd-december-nifty-sensex-rbi-mpc-meeting-crude-oil-id-17950532564"
+      "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
+      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
      }
     },
     "down": {
-     "summary": "Banks, IT, paints and metals lead the slide",
-     "why": "Dearer oil, high US yields and bets on an RBI rate hike are weighing on rate-sensitive banks as well as IT and consumer stocks.",
+     "summary": "IT and banks lead losses as all major sectors trade lower",
+     "why": "Profit-taking after a record-setting November meets oil near $95, high US yields and RBI hike worries.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "move": "-1.76% (early)",
+       "line": "The weakest sector as profit-taking continues"
+      },
       {
        "name": "Nifty Bank",
        "dir": "down",
        "move": "down ~1%",
-       "line": "Banks join the selling as RBI rate-hike bets build"
+       "line": "Rate-sensitive lenders sold on RBI hike worries"
       },
       {
        "name": "TCS",
        "dir": "down",
-       "line": "Top loser as IT selling continues"
-      },
-      {
-       "name": "Asian Paints",
-       "dir": "down",
-       "line": "Major laggard; crude is a key raw-material cost"
-      },
-      {
-       "name": "Vedanta",
-       "dir": "down",
-       "move": "-2.51%",
-       "line": "Leads metal losses, with NALCO and Tata Steel also lower"
+       "line": "Top loser as IT selling leads the decline"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,000 pts; Nifty below 25,600; Nifty Bank falls 1%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+      "title": "Moneycontrol via TradingView: Sensex falls 1,200 pts, Nifty near 25,550: Higher crude prices among 8 key factors behind market crash",
+      "url": "https://www.tradingview.com/news/moneycontrol:2556bf9c9094b:0-sensex-falls-1-200-pts-nifty-near-25-550-higher-crude-prices-among-8-key-factors-behind-market-crash/"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "november-rally",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Profit-taking after best month in 6 years",
+   "line": "Two straight days of selling follow November's strongest gain in over six years",
+   "more": [
+    "Benchmarks have lost nearly 2% over two sessions",
+    "Business Standard cites profit-taking after the November rally",
+    "RBI rate-hike worries add to the selling"
+   ],
+   "src": {
+    "title": "Business Standard: Sensex plunges 1,000 points intraday, Nifty below 25,650: 5 reasons",
+    "url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html"
+   },
+   "date": "2026-12-02",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "All 16 sectoral indices in the red",
+   "line": "The selling spreads beyond IT and FMCG to every major sector",
+   "more": [
+    "All 16 major sectoral indices traded lower around 10:50 am",
+    "Earlier reports had realty and media gaining",
+    "Nifty IT the weakest sector"
+   ],
+   "src": {
+    "title": "Moneycontrol via TradingView: Sensex falls 1,200 pts, Nifty near 25,550: Higher crude prices among 8 key factors behind market crash",
+    "url": "https://www.tradingview.com/news/moneycontrol:2556bf9c9094b:0-sensex-falls-1-200-pts-nifty-near-25-550-higher-crude-prices-among-8-key-factors-behind-market-crash/"
+   },
+   "date": "2026-12-02",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent holds near $95",
+   "line": "Oil edges up as investors weigh attacks on shipping in the Strait of Hormuz",
+   "more": [
+    "Brent up 0.22% at about $95 a barrel intraday",
+    "Moneycontrol lists higher crude among 8 factors behind the fall"
+   ],
+   "src": {
+    "title": "Moneycontrol via TradingView: Sensex falls 1,200 pts, Nifty near 25,550: Higher crude prices among 8 key factors behind market crash",
+    "url": "https://www.tradingview.com/news/moneycontrol:2556bf9c9094b:0-sensex-falls-1-200-pts-nifty-near-25-550-higher-crude-prices-among-8-key-factors-behind-market-crash/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-02",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "0845"
+   }
+  },
   {
    "key": "rbi-policy",
    "tag": "Policy",
@@ -105,7 +181,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
@@ -130,7 +206,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -155,61 +231,10 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Smallcaps rise as large caps fall",
-   "line": "Selling is concentrated in heavyweights; the broader market is steadier",
-   "more": [
-    "Nifty Smallcap up 0.12% at 11 am",
-    "Nifty MidCap 100 down only 0.2% at 11 am",
-    "Losses led by consumer, IT and financial heavyweights"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "date": "2026-12-02",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil keeps sellers in charge",
-   "line": "The jump in oil after the Hormuz tanker attacks remains the main drag",
-   "more": [
-    "Business Standard cites sharply higher oil as a key driver",
-    "Paints and aviation among the hardest hit",
-    "ONGC among the few Nifty gainers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-02",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
    }
   },
   {
@@ -838,32 +863,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "november-rally",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Realty, banks top the closing sector table",
-   "line": "Gains spanned banks, financials, realty, IT and metals into the close",
-   "more": [
-    "Banks, financial services, realty and IT led the closing gains",
-    "Kotak Bank, HDFC Life, ICICI Bank, HUL among top Nifty gainers",
-    "Market closed near an 11-month high"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-30",
-   "slot": "1605",
-   "when": "Mon · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1435"
    }
   },
   {
