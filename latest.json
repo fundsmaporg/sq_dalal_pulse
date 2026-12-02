@@ -1,32 +1,43 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T16:07:11+05:30",
+ "generated_at": "2026-12-02T16:36:53+05:30",
  "date": "2026-12-02",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-02T16:08:00+05:30",
+ "asof": "2026-12-02T16:38:00+05:30",
  "nifty": {
   "value": 25670.0,
   "chg": -223.25,
   "pct": -0.86
  },
+ "metrics": {
+  "usd_inr": {
+   "value": 92.98,
+   "asof": "2 Dec close",
+   "approx": false,
+   "src": {
+    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
+    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
+   }
+  }
+ },
  "mood": {
-  "label": "Second day down",
+  "label": "Broad two-day slide",
   "score": -0.5,
-  "summary": "Indian shares ended a second straight losing session lower across the board, led by IT and consumer names, though a late pickup lifted the close off the day's lows.",
+  "summary": "Indian shares closed lower for a second session in a broad sell-off, with every sector in the red, midcaps falling harder than smallcaps and the rupee weakening.",
   "detail": {
    "leaders": "Trent, ONGC",
-   "laggards": "TCS, IndiGo, HCL Tech, Titan",
-   "tone": "Firmer than the previous note: a late recovery lifted the market off its lows, so the final fall was smaller than the closing-auction reading suggested. A read on the finished session.",
+   "laggards": "TCS, IndiGo, HCL Tech; midcaps",
+   "tone": "Same picture as the previous note, with the full breadth and currency data now in: the selling was broad and the rupee weakened. A read on the finished session; provisional FII and DII data were not yet out.",
    "watch": [
-    "Provisional FII and DII flows for the session",
+    "Provisional FII and DII flows, still awaited",
     "Brent's move after the Hormuz attacks",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
+    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
    },
    "movers": {
     "up": {
@@ -51,8 +62,8 @@
      }
     },
     "down": {
-     "summary": "IT, aviation and consumer names led the losses",
-     "why": "IT fell as the global AI trade rebounded, and oil near $95 hit airline and consumer stocks.",
+     "summary": "IT and aviation led the losses as midcaps fell hard too",
+     "why": "IT fell as the global AI trade rebounded, oil near $95 hit airlines, and the selling spread to midcaps.",
      "names": [
       {
        "name": "TCS",
@@ -73,21 +84,96 @@
        "line": "Fell with the IT index, the day's weakest sector"
       },
       {
-       "name": "Titan",
+       "name": "Nifty Midcap 100",
        "dir": "down",
-       "move": "-2.47%",
-       "line": "Consumer stocks sold through the session"
+       "move": "-1.04%",
+       "line": "Fell further than the benchmarks; Godfrey Phillips and Paytm among top losers"
       }
      ],
      "src": {
-      "title": "Zee Business: Closing Bell: Sensex falls 852 points, Nifty slips below 25,700 for second straight session; IT stocks drag",
-      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+      "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
+      "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Rupee weakens to 92.98",
+   "line": "The rupee ended at 92.98 per dollar, from 92.50, as oil jumped",
+   "more": [
+    "Previous close given as 92.50; an earlier note had 92.40 provisional",
+    "Higher oil raises India's import bill"
+   ],
+   "src": {
+    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
+    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
+   },
+   "thread": "rupee",
+   "date": "2026-12-02",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Every sector ends in the red",
+   "line": "Midcaps fell harder than the benchmarks; smallcaps fell less",
+   "more": [
+    "Nifty Midcap 100 down 1.04%, Smallcap 100 down 0.42% (another report: -1.2% and -0.6%)",
+    "IT the weakest sector, down 2.3%",
+    "Banking and IT the biggest drags"
+   ],
+   "src": {
+    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
+    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
+   },
+   "date": "2026-12-02",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "volatility",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "India VIX readings conflict",
+   "line": "Reports differ on whether the fear gauge rose or eased by the close",
+   "more": [
+    "One report: VIX up 1.96% to 16.08",
+    "Another: VIX down 2.41% to 15.77"
+   ],
+   "src": {
+    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
+    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
+   },
+   "thread": "volatility",
+   "date": "2026-12-02",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
   {
    "key": "it-sector",
    "tag": "Stocks",
@@ -108,7 +194,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -133,7 +219,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "0845"
@@ -157,7 +243,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1405"
@@ -181,7 +267,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1605"
@@ -209,30 +295,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Midcaps join the selling",
-   "line": "Godfrey Phillips and Paytm top the midcap losers in the afternoon",
-   "more": [
-    "Business Standard names Godfrey Phillips and Paytm as top MidCap losers",
-    "Earlier in the day smaller stocks had held up better than large caps"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; Godfrey, Paytm top MidCap losers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "date": "2026-12-02",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
    }
   },
   {
@@ -286,32 +348,6 @@
    }
   },
   {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee weaker near 92.68",
-   "line": "The rupee eased in early trade as Brent topped $95",
-   "more": [
-    "Rupee around 92.68 per dollar in early trade",
-    "Brent above $95 on Middle East disruptions",
-    "RBI decision due Friday"
-   ],
-   "src": {
-    "title": "NewsBytes: Sensex falls over 750 points as Brent crude tops $95",
-    "url": "https://www.newsbytesapp.com/news/business/sensex-falls-over-750-points-as-brent-crude-tops-95/tldr"
-   },
-   "thread": "rupee",
-   "date": "2026-12-02",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "0700"
-   }
-  },
-  {
    "key": "november-rally",
    "tag": "Stocks",
    "impact": "neg",
@@ -333,31 +369,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "volatility",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "India VIX rises as selling builds",
-   "line": "The fear gauge climbed during the morning slide",
-   "more": [
-    "India VIX up about 1.9% at 16.07 at 10:17 am",
-    "Higher volatility ahead of Friday's RBI decision"
-   ],
-   "src": {
-    "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
-    "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
-   },
-   "thread": "volatility",
-   "date": "2026-12-02",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
