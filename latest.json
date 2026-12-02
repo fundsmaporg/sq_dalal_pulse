@@ -1,15 +1,16 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T08:46:56+05:30",
+ "generated_at": "2026-12-02T09:26:26+05:30",
  "date": "2026-12-02",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-02T08:47:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-02T09:27:00+05:30",
  "nifty": {
-  "value": 25893.25,
-  "chg": -257.3,
-  "pct": -0.98
+  "value": 25724.8,
+  "chg": -168.45,
+  "pct": -0.65,
+  "asof_quote": "09:15"
  },
  "metrics": {
   "brent_usd": {
@@ -20,46 +21,154 @@
     "title": "BigGo Finance: Brent settles at $94.79 after tankers hit mines in Strait of Hormuz",
     "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
    }
-  },
-  "fii_net_cr": {
-   "value": 604.06,
-   "asof": "2026-12-01 provisional",
-   "approx": false,
-   "src": {
-    "title": "AIR News: FIIs buy ₹604 crore as DII selling eases on December 1",
-    "url": "https://www.airnews.in/articles/796ddfb446-fiis-buy-604-crore-as-dii-selling-eases-on-december-1"
-   }
-  },
-  "dii_net_cr": {
-   "value": -119.36,
-   "asof": "2026-12-01 provisional",
-   "approx": false,
-   "src": {
-    "title": "AIR News: FIIs buy ₹604 crore as DII selling eases on December 1",
-    "url": "https://www.airnews.in/articles/796ddfb446-fiis-buy-604-crore-as-dii-selling-eases-on-december-1"
-   }
   }
  },
  "mood": {
-  "label": "Muted open likely",
-  "score": -0.1,
-  "summary": "Indian equities look set for a muted to soft open, with a jump in crude and higher US yields offsetting a strong tech-led lead from Wall Street and Asia, as the RBI meeting runs.",
+  "label": "Weak open",
+  "score": -0.45,
+  "summary": "Indian shares opened lower and extended losses in the first minutes, with IT, FMCG and paint makers under pressure as oil jumps, while APL Apollo rallies on its revised Tata Steel deal.",
   "detail": {
-   "leaders": "Tech-linked names after the global AI rally; stock-specific gainers on deal news",
-   "laggards": "Oil-sensitive sectors as crude jumps; autos after weak November sales",
-   "tone": "Forward-looking: futures point to a soft start, with crude the main headwind and foreign buying the main support.",
+   "leaders": "APL Apollo Tubes",
+   "laggards": "Paints, IT and FMCG — Asian Paints, TCS, Nifty IT, Nifty FMCG",
+   "tone": "Weaker than the pre-open read: the market opened lower and slipped further in early deals. A live read with an opening print.",
    "watch": [
+    "Whether the market finds support after the gap-down",
     "Crude and the rupee after the Hormuz attacks",
-    "How Tata Steel and APL Apollo trade after the deal rework",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 2 December 2026: GIFT Nifty signals a flat start; RBI policy and crude oil in focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-2-december-2026-gift-nifty-hints-at-flat/"
+    "title": "Zee Business: Stock Market Today: Sensex falls nearly 700 pts; Nifty drops below 25,750",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-nearly-700-pts-nifty-drops-below-25750-406290"
+   },
+   "movers": {
+    "up": {
+     "summary": "APL Apollo rallies after Tata Steel reworks their deal",
+     "why": "Investors welcomed the scrapping of the asset purchases that had worried shareholders.",
+     "names": [
+      {
+       "name": "APL Apollo Tubes",
+       "dir": "up",
+       "move": "+5%+",
+       "line": "Tata Steel scrapped ₹28,000 cr of asset sales and cut its share purchase"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+     }
+    },
+    "down": {
+     "summary": "Paints, IT and FMCG lead the early selling",
+     "why": "A sharp jump in oil hurts input-cost-sensitive consumer names, and IT continues to see profit-taking.",
+     "names": [
+      {
+       "name": "Asian Paints",
+       "dir": "down",
+       "line": "Top Sensex loser as oil, a key input cost, jumps after Hormuz attacks"
+      },
+      {
+       "name": "TCS",
+       "dir": "down",
+       "line": "Among top Sensex losers as IT selling continues"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "move": "down 1%+",
+       "line": "Among the two weakest sectors in early trade"
+      },
+      {
+       "name": "Nifty FMCG",
+       "dir": "down",
+       "move": "down 1%+",
+       "line": "Consumer staples sold alongside IT at the open"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "tata-steel-apl",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "APL Apollo jumps 5% on deal rework",
+   "line": "Shares rally after Tata Steel scraps the asset sales and cuts its stake purchase",
+   "more": [
+    "APL Apollo up over 5% in early trade",
+    "Tata Steel terminated ₹28,000 crore of asset agreements",
+    "Changes followed shareholder concerns over the deal structure"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "date": "2026-12-02",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Oil spike weighs on the open",
+   "line": "Business Standard ties the early fall to a sharp jump in oil prices",
+   "more": [
+    "Brent settled at $94.79 after tankers hit mines in Hormuz",
+    "Paint and consumer stocks among the early losers",
+    "AI-led rally abroad did not carry over"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 800 pts, Nifty below 25,700; APL Apollo shares gain over 5%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-02",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "meesho-block",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "SoftBank may sell 5.2% of Meesho",
+   "line": "Vision Fund reportedly looking to sell a ₹1,406 crore stake via block deal",
+   "more": [
+    "Stake of about 5.2% in Meesho",
+    "Deal size about ₹1,406 crore",
+    "Reported ahead of the open"
+   ],
+   "src": {
+    "title": "Stocks in news: Tata Steel, Lenskart, Meesho, Info Edge, Welspun, Emcure Pharma",
+    "url": "https://fvbb.com/ns/stocks-in-news-tata-steel-lenskart-meesho/333779"
+   },
+   "date": "2026-12-02",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0925"
+   }
+  },
   {
    "key": "opening-1202",
    "tag": "Opening",
@@ -79,34 +188,9 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "tata-steel-apl",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Tata Steel, APL Apollo in focus after rework",
-   "line": "₹28,000 crore of asset sales scrapped; Tata Steel's share purchase cut",
-   "more": [
-    "Colors sale and tubes transfer agreements terminated",
-    "Share purchase reduced to 4.61 crore shares from 7.39 crore",
-    "First full session since the changes"
-   ],
-   "src": {
-    "title": "Deccan Herald: Tata Steel reworks APL Apollo deal; scraps Rs 28,000 cr asset sales, scales down stake buy",
-    "url": "https://www.deccanherald.com/business/companies/tata-steel-reworks-apl-apollo-deal-scraps-rs-28000-cr-asset-sales-scales-down-stake-buy-4237896"
-   },
-   "date": "2026-12-02",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
     "slot": "0845"
    }
   },
@@ -130,7 +214,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0845"
@@ -155,37 +239,10 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Brent jumps 4.8% on Hormuz tanker attacks",
-   "line": "Three tankers struck mines in the Strait of Hormuz; Brent settles at $94.79",
-   "more": [
-    "Brent up 4.81%, WTI up 4.87% to $86.41",
-    "Reports tie the attacks to Iran",
-    "Brent had fallen more than 18% in November",
-    "Higher oil is a headwind for India's import bill and the rupee"
-   ],
-   "src": {
-    "title": "BigGo Finance: Oil prices surge 5% after tankers hit mines in Strait of Hormuz; Brent settles at $94.79",
-    "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-02",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
-    "slot": "0845"
+    "slot": "0700"
    }
   },
   {
