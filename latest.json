@@ -1,38 +1,49 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T12:37:11+05:30",
+ "generated_at": "2026-12-02T13:06:08+05:30",
  "date": "2026-12-02",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-02T12:38:00+05:30",
+ "asof": "2026-12-02T13:08:00+05:30",
  "nifty": {
-  "value": 25570.05,
-  "chg": -323.2,
-  "pct": -1.25,
-  "asof_quote": "12:00"
+  "value": 25625.2,
+  "chg": -268.45,
+  "pct": -1.04,
+  "asof_quote": "13:00"
+ },
+ "metrics": {
+  "india_vix": {
+   "value": 16.07,
+   "asof": "10:17",
+   "approx": false,
+   "src": {
+    "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
+    "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
+   }
+  }
  },
  "mood": {
-  "label": "Grinding lower",
-  "score": -0.6,
-  "summary": "Indian shares are grinding lower into the afternoon, setting fresh lows as IT and aviation stocks lead a broad sell-off with almost no sector offering support.",
+  "label": "Off the lows",
+  "score": -0.5,
+  "summary": "The market has clawed back a little from its lows but remains firmly in the red, with IT and aviation stocks still under heavy selling and smaller stocks holding up better than the leaders.",
   "detail": {
-   "leaders": "Few holdouts — ONGC, Hindalco",
-   "laggards": "TCS, IndiGo; IT and banks",
-   "tone": "Weaker than the previous note: the slide has extended to fresh lows rather than stabilising, with no sign of bargain hunting yet. A live read with a 12 noon print.",
+   "leaders": "ONGC, Hindalco; autos steady",
+   "laggards": "TCS, IndiGo; Nifty IT the worst sector",
+   "tone": "Slightly firmer than the previous note: the market has lifted off the day's low but there is no real recovery, and IT selling has deepened. A live read with a 1 pm print.",
    "watch": [
-    "Whether the market finds support into the afternoon",
-    "Brent's move after the Hormuz attacks",
+    "Whether the bounce off the lows holds into the close",
+    "Whether IT selling eases",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,100 pts; Nifty around 25,550; TCS, IndiGo top losers",
+    "title": "Business Standard: Stock Market LIVE: TCS, IndiGo lead 1,000-pt loss in Sensex; Nifty IT declines over 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "ONGC and Hindalco are among the few stocks still in the green",
-     "why": "Buying is confined to a handful of stocks with their own support while every major sector falls.",
+     "summary": "ONGC and Hindalco gain while autos hold steady",
+     "why": "A few stocks with their own support, and autos close to flat, are cushioning the fall.",
      "names": [
       {
        "name": "ONGC",
@@ -43,40 +54,42 @@
        "name": "Hindalco",
        "dir": "up",
        "line": "Holding gains even as other metal stocks slip"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "flat",
+       "move": "~flat (10:17)",
+       "line": "Barely moved after November sales data, while other sectors fell"
       }
      ],
      "src": {
-      "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+      "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
+      "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
      }
     },
     "down": {
-     "summary": "TCS and IndiGo top the losers as IT and banks drag",
-     "why": "Oil near $95 hurts fuel-heavy businesses, while IT profit-taking and RBI hike worries weigh on tech and lenders.",
+     "summary": "IT and aviation stocks remain the heaviest drags",
+     "why": "IT profit-taking deepens as the AI trade reverses, and oil near $95 keeps pressure on fuel-heavy airlines.",
      "names": [
       {
        "name": "TCS",
        "dir": "down",
-       "line": "A top loser as IT profit-taking continues"
+       "line": "Leads the Sensex loss as IT selling deepens"
       },
       {
        "name": "IndiGo",
        "dir": "down",
-       "line": "A top loser; jet fuel costs climb with crude"
+       "line": "A lead drag; jet fuel costs rise with crude"
       },
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "The weakest sector since the open"
-      },
-      {
-       "name": "Nifty Bank",
-       "dir": "down",
-       "line": "Lenders sold ahead of an expected RBI rate hike"
+       "move": "down over 2%",
+       "line": "The worst-performing sector of the day"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,100 pts; Nifty around 25,550; TCS, IndiGo top losers",
+      "title": "Business Standard: Stock Market LIVE: TCS, IndiGo lead 1,000-pt loss in Sensex; Nifty IT declines over 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     }
@@ -84,6 +97,82 @@
   }
  },
  "insights": [
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty IT slides over 2%",
+   "line": "IT deepens its fall as TCS leads the Sensex losers",
+   "more": [
+    "Nifty IT down over 2% by early afternoon",
+    "TCS and IndiGo lead the Sensex decline",
+    "Business Standard links the slide to the AI trade"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: TCS, IndiGo lead 1,000-pt loss in Sensex; Nifty IT declines over 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-02",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "volatility",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "India VIX rises as selling builds",
+   "line": "The fear gauge climbed during the morning slide",
+   "more": [
+    "India VIX up about 1.9% at 16.07 at 10:17 am",
+    "Higher volatility ahead of Friday's RBI decision"
+   ],
+   "src": {
+    "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
+    "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
+   },
+   "thread": "volatility",
+   "date": "2026-12-02",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Smallcaps and autos hold up better",
+   "line": "The selling is heaviest in IT, FMCG and financials",
+   "more": [
+    "At 10:17 am, IT fell 1.64%, FMCG 1.26%, financials 1.01%",
+    "Autos were nearly flat and smallcaps lost only 0.24%",
+    "Nifty Midcap 100 was down 0.86% at that time"
+   ],
+   "src": {
+    "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
+    "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
+   },
+   "date": "2026-12-02",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "1235"
+   }
+  },
   {
    "key": "rbi-policy",
    "tag": "Policy",
@@ -104,34 +193,9 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "TCS among the top losers",
-   "line": "IT stays the weakest sector as the AI trade reverses",
-   "more": [
-    "Business Standard names TCS and IndiGo the top losers",
-    "Business Standard ties the slide to dearer oil and the AI trade"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,100 pts; Nifty around 25,550; TCS, IndiGo top losers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-02",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
     "slot": "1335"
    }
   },
@@ -154,7 +218,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "0845"
@@ -183,31 +247,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "All 16 sectoral indices in the red",
-   "line": "The selling spreads beyond IT and FMCG to every major sector",
-   "more": [
-    "All 16 major sectoral indices traded lower around 10:50 am",
-    "Earlier reports had realty and media gaining",
-    "Nifty IT the weakest sector"
-   ],
-   "src": {
-    "title": "Moneycontrol via TradingView: Sensex falls 1,200 pts, Nifty near 25,550: Higher crude prices among 8 key factors behind market crash",
-    "url": "https://www.tradingview.com/news/moneycontrol:2556bf9c9094b:0-sensex-falls-1-200-pts-nifty-near-25-550-higher-crude-prices-among-8-key-factors-behind-market-crash/"
-   },
-   "date": "2026-12-02",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
    }
   },
   {
@@ -910,32 +949,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "volatility",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "India VIX drops about 5% as rally extends",
-   "line": "The fear gauge is easing as stocks push to fresh intraday highs",
-   "more": [
-    "India VIX down about 5% (Business Standard live, early afternoon)",
-    "Falling VIX signals cheaper hedging and calmer option markets",
-    "GDP data and RBI meeting are the next event risks"
-   ],
-   "src": {
-    "title": "Business Standard Stock Market LIVE: Sensex soars 1,200 pts, Nifty tops 25,900; VIX drops 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
-   },
-   "thread": "volatility",
-   "date": "2026-11-30",
-   "slot": "1335",
-   "when": "Mon · 13:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
