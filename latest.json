@@ -1,77 +1,85 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T10:37:05+05:30",
+ "generated_at": "2026-12-02T11:06:30+05:30",
  "date": "2026-12-02",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-02T10:38:00+05:30",
+ "asof": "2026-12-02T11:08:00+05:30",
+ "nifty": {
+  "value": 25591.7,
+  "chg": -301.55,
+  "pct": -1.16,
+  "asof_quote": "11:00"
+ },
  "mood": {
-  "label": "Selling deepens",
-  "score": -0.55,
-  "summary": "Selling has deepened into mid-morning, with the market pressed near its lows as dearer oil weighs on consumer, paint and IT stocks; only energy, metal and realty pockets see buying.",
+  "label": "Large-cap selling",
+  "score": -0.5,
+  "summary": "Large caps are still sliding to fresh lows on dearer oil and rate worries, but the selling is narrow: midcaps are only slightly lower and smallcaps are edging up.",
   "detail": {
-   "leaders": "ONGC; metals and realty — Hindalco",
-   "laggards": "Asian Paints, Titan, TCS; Nifty IT the weakest sector",
-   "tone": "Weaker than the previous note: the market has slipped to the day's low rather than finding support. This is a read on market behaviour rather than a fresh timed print.",
+   "leaders": "Smallcaps and midcaps holding up; ONGC, Hindalco",
+   "laggards": "Asian Paints, Titan, IndiGo; IT, FMCG and financials",
+   "tone": "Weaker than the previous note for the benchmarks, which have slipped to fresh day's lows, but breadth is far better than the headline fall suggests. A live read with an 11 am print.",
    "watch": [
-    "Whether Brent pushes past $95",
-    "Whether energy and metal buying broadens",
+    "Whether the selling spreads into midcaps and smallcaps",
+    "Brent's move after the Hormuz attacks",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,000 pts; Nifty near 25,600",
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Oil producer ONGC and metal names hold up as the market slides",
-     "why": "Dearer crude helps upstream producers, while metal and realty indices outperform the broader sell-off.",
+     "summary": "Smaller stocks and a few energy and metal names resist the slide",
+     "why": "The selling is concentrated in heavyweight consumer, IT and financial stocks, leaving the broader market steadier.",
      "names": [
+      {
+       "name": "Nifty Smallcap",
+       "dir": "up",
+       "move": "+0.12% (11 am)",
+       "line": "Edging higher even as the benchmarks hit the day's low"
+      },
+      {
+       "name": "Nifty Midcap 100",
+       "dir": "down",
+       "move": "-0.2% (11 am)",
+       "line": "Falling far less than the large-cap benchmarks"
+      },
       {
        "name": "ONGC",
        "dir": "up",
-       "line": "Upstream producer; a higher oil price lifts its realisations"
+       "line": "Among top Nifty gainers; an oil producer gains from dearer crude"
       },
       {
        "name": "Hindalco",
        "dir": "up",
-       "line": "Among top Nifty gainers as the metal index outperforms"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "up",
-       "line": "One of the few sectors outperforming the slide"
+       "line": "Among top Nifty gainers as metals outperform"
       }
      ],
      "src": {
-      "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     },
     "down": {
-     "summary": "Paints, consumer and IT names lead the losses",
-     "why": "Oil near $95 lifts input costs for paints and consumer firms, and IT keeps falling despite the AI rally overseas.",
+     "summary": "Paints, consumer, aviation and IT heavyweights drag",
+     "why": "Higher oil lifts input and fuel costs, and global rate worries weigh on IT, FMCG and financials.",
      "names": [
       {
        "name": "Asian Paints",
        "dir": "down",
-       "line": "Top Nifty loser; crude is a key raw-material cost"
+       "line": "Major Nifty laggard; crude is a key raw-material cost"
       },
       {
        "name": "Titan",
        "dir": "down",
-       "line": "Among the top losers in a broad consumer sell-off"
+       "line": "Major laggard as consumer stocks are sold"
       },
       {
-       "name": "TCS",
+       "name": "IndiGo",
        "dir": "down",
-       "line": "Leads IT lower as Nifty IT is the weakest sector"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "line": "Falls the most among sectors on continued profit-taking"
+       "line": "Major laggard; jet fuel costs rise with crude"
       }
      ],
      "src": {
@@ -84,29 +92,79 @@
  },
  "insights": [
   {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Smallcaps rise as large caps fall",
+   "line": "Selling is concentrated in heavyweights; the broader market is steadier",
+   "more": [
+    "Nifty Smallcap up 0.12% at 11 am",
+    "Nifty MidCap 100 down only 0.2% at 11 am",
+    "Losses led by consumer, IT and financial heavyweights"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "date": "2026-12-02",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "1235"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Oil pushes market to the day's low",
-   "line": "Crude near $95 after the Hormuz tanker attacks keeps sellers in charge",
+   "title": "Oil keeps sellers in charge",
+   "line": "The jump in oil after the Hormuz tanker attacks remains the main drag",
    "more": [
-    "Brent settled at $94.79 on Tuesday, up 4.8%",
-    "Higher US yields and caution before the RBI policy add to pressure",
+    "Business Standard cites sharply higher oil as a key driver",
+    "Paints and aviation among the hardest hit",
     "ONGC among the few Nifty gainers"
    ],
    "src": {
-    "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "thread": "crude-iran-war",
    "date": "2026-12-02",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Global rate worries weigh on stocks",
+   "line": "Concern over global interest rates adds to pressure on IT, FMCG and financials",
+   "more": [
+    "ETV Bharat cites global interest-rate concerns",
+    "IT, FMCG and financials among the weakest sectors"
+   ],
+   "src": {
+    "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
+    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-02",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
    }
   },
   {
@@ -128,7 +186,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -152,7 +210,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1035"
@@ -332,31 +390,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US 10-year yield back above 5%",
-   "line": "Stronger US labour data pushes yields higher, a risk for valuations",
-   "more": [
-    "10-year Treasury yield tops 5%",
-    "Higher US yields can weigh on emerging-market flows"
-   ],
-   "src": {
-    "title": "Vistap: Wall Street opens December higher as AI rebound lifts the Nasdaq 1.3% and the 10-year yield tops 5%",
-    "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-02",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
     "slot": "0700"
    }
   },
@@ -558,31 +591,6 @@
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Smallcaps rise as large caps slip",
-   "line": "Nifty Smallcap 100 up 0.6% at 2 pm while Midcap 100 falls 0.52%",
-   "more": [
-    "Smallcaps gaining despite the benchmark decline",
-    "Midcaps lower alongside the heavyweights",
-    "Selling concentrated in IT, banks and autos"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-   },
-   "date": "2026-12-01",
-   "slot": "1405",
-   "when": "Tue · 14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
    }
   },
   {
