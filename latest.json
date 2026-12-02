@@ -1,78 +1,85 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T15:06:13+05:30",
+ "generated_at": "2026-12-02T15:36:23+05:30",
  "date": "2026-12-02",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-02T15:08:00+05:30",
+ "asof": "2026-12-02T15:38:00+05:30",
+ "nifty": {
+  "value": 25597.85,
+  "chg": -295.4,
+  "pct": -1.14,
+  "approx": true,
+  "asof_quote": "15:30"
+ },
  "mood": {
-  "label": "Slight late recovery",
-  "score": -0.5,
-  "summary": "Indian shares head into the final half hour a little off the day's low but still sharply lower, with banks, IT and aviation weighing and selling spreading into midcaps.",
+  "label": "Weak finish",
+  "score": -0.6,
+  "summary": "Indian shares end the session close to the day's lows after a broad, oil-led sell-off, with IT the weakest sector and only realty and metals holding up relatively well.",
   "detail": {
-   "leaders": "Trent, ONGC",
-   "laggards": "IndusInd Bank, Union Bank, TCS, IndiGo",
-   "tone": "Marginally firmer than the previous note as losses narrow a touch into the last hour, though there is no real recovery. This is a read on market behaviour rather than a fresh timed print.",
+   "leaders": "Nifty Realty, Nifty Metal; Trent",
+   "laggards": "Nifty IT, TCS; banks — IndusInd Bank",
+   "tone": "Weaker than the previous note: the slight afternoon recovery faded and the market slipped back toward its lows in the closing auction. A read on the finished session, with a closing-auction print that may be revised.",
    "watch": [
-    "Whether the market closes off its lows",
-    "Provisional FII and DII flow data after the close",
+    "Official closing figures and provisional FII and DII flows",
+    "Brent's move after the Hormuz attacks",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; Godfrey, Paytm top MidCap losers",
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Trent and ONGC are among the few gainers in a weak market",
-     "why": "Stock-specific strength and dearer crude support a handful of names while most sectors stay lower.",
+     "summary": "Realty, metals and Trent held up better than the rest of the market",
+     "why": "A few sectors and stock-specific stories resisted a sell-off driven by oil, yields and rate-hike worries.",
      "names": [
+      {
+       "name": "Nifty Realty",
+       "dir": "flat",
+       "line": "Among the better-performing sectors into the close"
+      },
+      {
+       "name": "Nifty Metal",
+       "dir": "flat",
+       "line": "Held up better, helped by Hindalco's gains"
+      },
       {
        "name": "Trent",
        "dir": "up",
        "move": "+4%",
-       "line": "Hits a new high, extending a 32% rise over two months"
-      },
-      {
-       "name": "ONGC",
-       "dir": "up",
-       "line": "An oil producer that gains from dearer crude"
+       "line": "Hit a new high, extending a 32% rise over two months"
       }
      ],
      "src": {
-      "title": "Business Standard: Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
-      "url": "https://www.business-standard.com/markets/news/trent-jumps-4-in-weak-market-hits-new-high-stock-up-32-in-two-months-126120200468_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     },
     "down": {
-     "summary": "Banks, IT and aviation remain the heaviest drags",
-     "why": "Oil near $95, high US yields and RBI rate-hike worries keep pressure on lenders, tech and airlines.",
+     "summary": "IT ends as the weakest sector, with banks also heavy",
+     "why": "IT profit-taking as the AI trade rebounds, plus RBI rate-hike worries for lenders, drove the losses.",
      "names": [
       {
-       "name": "IndusInd Bank",
+       "name": "Nifty IT",
        "dir": "down",
-       "line": "Leads the losses in Nifty Bank"
-      },
-      {
-       "name": "Union Bank of India",
-       "dir": "down",
-       "line": "Among the biggest Nifty Bank losers as PSU lenders fall"
+       "line": "The weakest sector of the session"
       },
       {
        "name": "TCS",
        "dir": "down",
        "move": "-4% (morning)",
-       "line": "Leads IT lower in the sector sell-off"
+       "line": "Led IT lower in the sector sell-off"
       },
       {
-       "name": "IndiGo",
+       "name": "IndusInd Bank",
        "dir": "down",
-       "line": "Jet fuel costs rise with crude"
+       "line": "Led the losses in Nifty Bank"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,000 pts; IndusInd Bank, Union Bank lead losses in Nifty Bank",
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     }
@@ -80,6 +87,80 @@
   }
  },
  "insights": [
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Oil-led sell-off runs to the close",
+   "line": "Business Standard ties the day's fall to the sharp jump in oil and the AI trade",
+   "more": [
+    "Brent above $95 after the Hormuz tanker attacks",
+    "A second straight losing session for the benchmarks"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-02",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT ends as the weakest sector",
+   "line": "Nifty IT finishes at the bottom of the sector table",
+   "more": [
+    "TCS fell about 4% in the morning with no company trigger",
+    "Selling came as the global AI trade rebounded"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-02",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "metals-realty-1202",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Realty and metals outperform at close",
+   "line": "The two sectors held up better than the rest of the market",
+   "more": [
+    "Nifty Realty and Nifty Metal among the better performers",
+    "Earlier reports had Vedanta, NALCO and Tata Steel lower"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "date": "2026-12-02",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1035"
+   }
+  },
   {
    "key": "breadth",
    "tag": "Stocks",
@@ -98,7 +179,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "1235"
@@ -123,35 +204,10 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil stays the main drag",
-   "line": "Brent above $95 after the Hormuz attacks keeps oil-sensitive stocks down",
-   "more": [
-    "Oil cited as the key driver of the day's fall",
-    "Airlines and paint makers among the hardest hit"
-   ],
-   "src": {
-    "title": "DSIJ: Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge",
-    "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-1025-points-nifty-50-declines-279-points-as-oil-prices-surge-60739"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-02",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
    }
   },
   {
@@ -177,31 +233,6 @@
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "AI trade rebound weighs on IT",
-   "line": "Indian IT keeps falling as the global AI trade rebounds",
-   "more": [
-    "DSIJ links the selling to a rebound in the AI trade",
-    "TCS among the biggest losers of the day"
-   ],
-   "src": {
-    "title": "DSIJ: Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge",
-    "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-1025-points-nifty-50-declines-279-points-as-oil-prices-surge-60739"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-02",
-   "slot": "1435",
-   "when": "14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
@@ -301,31 +332,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "metals-realty-1202",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Metals turn lower; realty holds up",
-   "line": "Vedanta, NALCO and Tata Steel fall while realty and media still gain",
-   "more": [
-    "Vedanta down 2.51%, NALCO down 1.63%, Tata Steel down 1.33%",
-    "Earlier reports had metals outperforming; Hindalco among Nifty gainers",
-    "Realty and media the only sectors bucking the decline"
-   ],
-   "src": {
-    "title": "Business Upturn: Metal sector stocks today, December 2: Vedanta falls 2.51%, NALCO down 1.63%, Tata Steel slips 1.33%",
-    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-2-vedanta-falls-2-51-nalco-down-1-63-tata-steel-slips-1-33/"
-   },
-   "date": "2026-12-02",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1035"
    }
   },
   {
