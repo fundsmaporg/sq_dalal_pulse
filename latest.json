@@ -1,78 +1,88 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T13:36:46+05:30",
+ "generated_at": "2026-12-02T14:06:38+05:30",
  "date": "2026-12-02",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-02T13:38:00+05:30",
+ "asof": "2026-12-02T14:08:00+05:30",
+ "metrics": {
+  "usd_inr": {
+   "value": 92.68,
+   "asof": "2 Dec early trade",
+   "approx": true,
+   "src": {
+    "title": "NewsBytes: Sensex falls over 750 points as Brent crude tops $95",
+    "url": "https://www.newsbytesapp.com/news/business/sensex-falls-over-750-points-as-brent-crude-tops-95/tldr"
+   }
+  }
+ },
  "mood": {
-  "label": "Heavy but steadier",
-  "score": -0.5,
-  "summary": "Indian shares are holding above the midday low but stay deep in the red, with IT, banks and realty weighing and only a handful of stocks managing gains.",
+  "label": "Banks drag",
+  "score": -0.55,
+  "summary": "Selling is still heavy in the afternoon as banks join IT and aviation at the bottom, with only a few stock-specific stories such as Trent managing to buck the trend.",
   "detail": {
-   "leaders": "ONGC, Hindalco",
-   "laggards": "TCS, IndiGo; IT, banks and realty",
-   "tone": "Steadier than the previous note: the market is holding above the midday low without a real recovery. This is a read on market behaviour rather than a fresh timed print.",
+   "leaders": "Trent, ONGC",
+   "laggards": "IndusInd Bank, Union Bank, TCS, IndiGo",
+   "tone": "Broadly unchanged from the previous note: the market remains near its lows with banks now leading the decline. This is a read on market behaviour rather than a fresh timed print.",
    "watch": [
-    "Whether the market holds above the day's low into the close",
-    "Whether IT selling eases",
+    "Whether bank selling deepens into the close",
+    "Brent's move after the Hormuz attacks",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; IT, bank, realty shares weigh",
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,000 pts; IndusInd Bank, Union Bank lead losses in Nifty Bank",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "ONGC and Hindalco are among the few stocks still higher",
-     "why": "Buying is confined to a few stocks with their own support while most sectors stay lower.",
+     "summary": "Trent hits a record and ONGC gains against the falling market",
+     "why": "Stock-specific strength and dearer crude support a handful of names while most sectors fall.",
      "names": [
+      {
+       "name": "Trent",
+       "dir": "up",
+       "move": "+4%",
+       "line": "Hits a new high, extending a 32% rise over two months"
+      },
       {
        "name": "ONGC",
        "dir": "up",
        "line": "An oil producer that gains from dearer crude"
-      },
-      {
-       "name": "Hindalco",
-       "dir": "up",
-       "line": "Holding gains even as other metal stocks slip"
       }
      ],
      "src": {
-      "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+      "title": "Business Standard: Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
+      "url": "https://www.business-standard.com/markets/news/trent-jumps-4-in-weak-market-hits-new-high-stock-up-32-in-two-months-126120200468_1.html"
      }
     },
     "down": {
-     "summary": "TCS, IndiGo and the IT, bank and realty sectors weigh most",
-     "why": "Crude near $95 and high US yields drive the sell-off, with RBI hike worries hitting banks and realty.",
+     "summary": "Bank stocks lead the afternoon losses alongside IT and aviation",
+     "why": "Rate-hike worries before Friday's RBI decision weigh on lenders, while oil near $95 and IT profit-taking hit the rest.",
      "names": [
+      {
+       "name": "IndusInd Bank",
+       "dir": "down",
+       "line": "Leads the losses in Nifty Bank"
+      },
+      {
+       "name": "Union Bank of India",
+       "dir": "down",
+       "line": "Among the biggest Nifty Bank losers as PSU lenders fall"
+      },
       {
        "name": "TCS",
        "dir": "down",
-       "move": "-4% (morning)",
-       "line": "Leads IT lower; no company-specific trigger in its filings"
+       "line": "Leads IT lower in the sector sell-off"
       },
       {
        "name": "IndiGo",
        "dir": "down",
-       "move": "-2% (early)",
        "line": "Jet fuel costs rise with crude"
-      },
-      {
-       "name": "Nifty Bank",
-       "dir": "down",
-       "line": "Lenders sold ahead of an expected RBI rate hike"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "down",
-       "line": "Turned lower after early gains as rate-hike worries build"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; IT, bank, realty shares weigh",
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,000 pts; IndusInd Bank, Union Bank lead losses in Nifty Bank",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     }
@@ -80,6 +90,81 @@
   }
  },
  "insights": [
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "Banks lead losses before RBI",
+   "line": "IndusInd Bank and Union Bank top Nifty Bank's losers ahead of Friday's decision",
+   "more": [
+    "Business Standard names IndusInd Bank and Union Bank as the lead drags",
+    "MPC meeting runs from 2 to 4 December"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,000 pts; IndusInd Bank, Union Bank lead losses in Nifty Bank",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-02",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "trent-high",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Trent hits a new high in a weak market",
+   "line": "The retailer jumps 4%, taking its two-month gain to 32%",
+   "more": [
+    "Trent up 4% and at a new high",
+    "Stock up 32% in two months"
+   ],
+   "src": {
+    "title": "Business Standard: Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
+    "url": "https://www.business-standard.com/markets/news/trent-jumps-4-in-weak-market-hits-new-high-stock-up-32-in-two-months-126120200468_1.html"
+   },
+   "date": "2026-12-02",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Rupee weaker near 92.68",
+   "line": "The rupee eased in early trade as Brent topped $95",
+   "more": [
+    "Rupee around 92.68 per dollar in early trade",
+    "Brent above $95 on Middle East disruptions",
+    "RBI decision due Friday"
+   ],
+   "src": {
+    "title": "NewsBytes: Sensex falls over 750 points as Brent crude tops $95",
+    "url": "https://www.newsbytesapp.com/news/business/sensex-falls-over-750-points-as-brent-crude-tops-95/tldr"
+   },
+   "thread": "rupee",
+   "date": "2026-12-02",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "0700"
+   }
+  },
   {
    "key": "it-sector",
    "tag": "Stocks",
@@ -100,35 +185,9 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "neg",
-   "title": "Banks and realty weigh before RBI",
-   "line": "Rate-sensitive sectors are among the biggest drags ahead of Friday's decision",
-   "more": [
-    "Business Standard names IT, bank and realty shares as the main drags",
-    "Realty had been among the few gainers earlier in the morning",
-    "Policy decision due Friday, 4 December"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; IT, bank, realty shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-02",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
     "slot": "1335"
    }
   },
@@ -150,7 +209,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1435"
@@ -455,32 +514,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Rupee flat at 92.40 after volatile day",
-   "line": "Currency gives up early gains as equities slip, despite foreign inflows",
-   "more": [
-    "Settled unchanged at 92.40 (provisional)",
-    "Touched a low of 92.54 during the day",
-    "Expected to trade with a positive bias on strong macro data"
-   ],
-   "src": {
-    "title": "ETV Bharat: Rupee settles unchanged at 92.40 against USD",
-    "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-1-2026-enn26120101044"
-   },
-   "thread": "rupee",
-   "date": "2026-12-01",
-   "slot": "1800",
-   "when": "Tue · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
     "slot": "0700"
    }
   },
