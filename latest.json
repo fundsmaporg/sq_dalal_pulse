@@ -1,96 +1,166 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T11:06:30+05:30",
+ "generated_at": "2026-12-02T11:37:01+05:30",
  "date": "2026-12-02",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-02T11:08:00+05:30",
- "nifty": {
-  "value": 25591.7,
-  "chg": -301.55,
-  "pct": -1.16,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-02T11:38:00+05:30",
  "mood": {
-  "label": "Large-cap selling",
-  "score": -0.5,
-  "summary": "Large caps are still sliding to fresh lows on dearer oil and rate worries, but the selling is narrow: midcaps are only slightly lower and smallcaps are edging up.",
+  "label": "Banks join selling",
+  "score": -0.55,
+  "summary": "The market is stuck near its lows as selling spreads into banks alongside IT and consumer stocks, with realty and media the only sectors finding buyers.",
   "detail": {
-   "leaders": "Smallcaps and midcaps holding up; ONGC, Hindalco",
-   "laggards": "Asian Paints, Titan, IndiGo; IT, FMCG and financials",
-   "tone": "Weaker than the previous note for the benchmarks, which have slipped to fresh day's lows, but breadth is far better than the headline fall suggests. A live read with an 11 am print.",
+   "leaders": "Realty and media; ONGC",
+   "laggards": "Banks, TCS, Asian Paints; metals such as Vedanta",
+   "tone": "Little changed from the previous note: the market is holding near the day's low rather than bouncing, with banks now adding to the pressure. This is a read on market behaviour rather than a fresh timed print.",
    "watch": [
-    "Whether the selling spreads into midcaps and smallcaps",
+    "Whether banks extend losses ahead of the RBI decision",
     "Brent's move after the Hormuz attacks",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
+    "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,000 pts; Nifty below 25,600; Nifty Bank falls 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Smaller stocks and a few energy and metal names resist the slide",
-     "why": "The selling is concentrated in heavyweight consumer, IT and financial stocks, leaving the broader market steadier.",
+     "summary": "Realty, media and ONGC are the rare pockets of buying",
+     "why": "With oil and rate worries hitting most sectors, buyers are confined to a few corners of the market.",
      "names": [
       {
-       "name": "Nifty Smallcap",
+       "name": "Nifty Realty",
        "dir": "up",
-       "move": "+0.12% (11 am)",
-       "line": "Edging higher even as the benchmarks hit the day's low"
+       "line": "One of only two sectors bucking the broad sell-off"
       },
       {
-       "name": "Nifty Midcap 100",
-       "dir": "down",
-       "move": "-0.2% (11 am)",
-       "line": "Falling far less than the large-cap benchmarks"
+       "name": "Nifty Media",
+       "dir": "up",
+       "line": "The other sector exception to the mid-morning decline"
       },
       {
        "name": "ONGC",
        "dir": "up",
        "line": "Among top Nifty gainers; an oil producer gains from dearer crude"
-      },
-      {
-       "name": "Hindalco",
-       "dir": "up",
-       "line": "Among top Nifty gainers as metals outperform"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+      "title": "Business Standard Hindi: Stock Market LIVE, 2 December",
+      "url": "https://hindi.business-standard.com/markets/stock-market/stock-market-live-update-2nd-december-nifty-sensex-rbi-mpc-meeting-crude-oil-id-17950532564"
      }
     },
     "down": {
-     "summary": "Paints, consumer, aviation and IT heavyweights drag",
-     "why": "Higher oil lifts input and fuel costs, and global rate worries weigh on IT, FMCG and financials.",
+     "summary": "Banks, IT, paints and metals lead the slide",
+     "why": "Dearer oil, high US yields and bets on an RBI rate hike are weighing on rate-sensitive banks as well as IT and consumer stocks.",
      "names": [
+      {
+       "name": "Nifty Bank",
+       "dir": "down",
+       "move": "down ~1%",
+       "line": "Banks join the selling as RBI rate-hike bets build"
+      },
+      {
+       "name": "TCS",
+       "dir": "down",
+       "line": "Top loser as IT selling continues"
+      },
       {
        "name": "Asian Paints",
        "dir": "down",
-       "line": "Major Nifty laggard; crude is a key raw-material cost"
+       "line": "Major laggard; crude is a key raw-material cost"
       },
       {
-       "name": "Titan",
+       "name": "Vedanta",
        "dir": "down",
-       "line": "Major laggard as consumer stocks are sold"
-      },
-      {
-       "name": "IndiGo",
-       "dir": "down",
-       "line": "Major laggard; jet fuel costs rise with crude"
+       "move": "-2.51%",
+       "line": "Leads metal losses, with NALCO and Tata Steel also lower"
       }
      ],
      "src": {
-      "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
+      "title": "Business Standard: Stock Market LIVE: Sensex plunges 1,000 pts; Nifty below 25,600; Nifty Bank falls 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "RBI rate-hike bets weigh on banks",
+   "line": "Expectations of a hike at Friday's policy add to the oil-led selling",
+   "more": [
+    "Univest cites RBI hike bets alongside crude and US yields",
+    "Nifty Bank down about 1% in mid-morning trade",
+    "Policy decision due Friday, 4 December"
+   ],
+   "src": {
+    "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
+    "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-02",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "TCS is the top Sensex loser",
+   "line": "IT remains the weakest pocket as TCS leads the declines",
+   "more": [
+    "Business Standard Hindi names TCS the top loser",
+    "Selling comes despite the AI trade rebounding overseas"
+   ],
+   "src": {
+    "title": "Business Standard Hindi: Stock Market LIVE, 2 December",
+    "url": "https://hindi.business-standard.com/markets/stock-market/stock-market-live-update-2nd-december-nifty-sensex-rbi-mpc-meeting-crude-oil-id-17950532564"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-02",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "metals-realty-1202",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Metals turn lower; realty holds up",
+   "line": "Vedanta, NALCO and Tata Steel fall while realty and media still gain",
+   "more": [
+    "Vedanta down 2.51%, NALCO down 1.63%, Tata Steel down 1.33%",
+    "Earlier reports had metals outperforming; Hindalco among Nifty gainers",
+    "Realty and media the only sectors bucking the decline"
+   ],
+   "src": {
+    "title": "Business Upturn: Metal sector stocks today, December 2: Vedanta falls 2.51%, NALCO down 1.63%, Tata Steel slips 1.33%",
+    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-2-vedanta-falls-2-51-nalco-down-1-63-tata-steel-slips-1-33/"
+   },
+   "date": "2026-12-02",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1035"
+   }
+  },
   {
    "key": "breadth",
    "tag": "Stocks",
@@ -110,7 +180,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "1235"
@@ -136,7 +206,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-26",
     "slot": "0845"
@@ -161,59 +231,10 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT is the weakest sector",
-   "line": "Nifty IT falls the most as TCS joins the top Nifty losers",
-   "more": [
-    "TCS among the top Nifty losers with Asian Paints and Titan",
-    "Selling comes despite the AI trade rebounding overseas"
-   ],
-   "src": {
-    "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-02",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "metals-realty-1202",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Metals and realty buck the slide",
-   "line": "Nifty Metal and Nifty Realty outperform; Hindalco and Coal India gain",
-   "more": [
-    "ONGC, Hindalco and Coal India among Nifty gainers",
-    "Media and realty named among the few gaining sectors"
-   ],
-   "src": {
-    "title": "ETV Bharat: Sensex Tumbles Over 1000 Points; Nifty Plummets 1%: Why Is Stock Market Falling Today?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-2-2026-bse-sensex-nifty-top-stocks-fii-buying-crude-oil-prices-enn26120201240"
-   },
-   "date": "2026-12-02",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1035"
    }
   },
   {
@@ -690,32 +711,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Strong GDP keeps RBI hike bets alive",
-   "line": "7.9% growth gives the RBI room to fight inflation, which hit 6.09% in October",
-   "more": [
-    "Caution ahead of Friday's decision is weighing on stocks",
-    "October inflation was 6.09%",
-    "Rising oil prices also cited as a drag"
-   ],
-   "src": {
-    "title": "ETV Bharat: Why are Sensex, Nifty falling despite strong GDP figures?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-1-2026-bse-sensex-nifty-top-stocks-fii-buying-enn26120101098"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-01",
-   "slot": "1105",
-   "when": "Tue · 11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
    }
   },
   {
