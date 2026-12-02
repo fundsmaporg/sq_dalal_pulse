@@ -1,33 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T14:36:32+05:30",
+ "generated_at": "2026-12-02T15:06:13+05:30",
  "date": "2026-12-02",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-02T14:38:00+05:30",
- "nifty": {
-  "value": 25614.2,
-  "chg": -279.05,
-  "pct": -1.08,
-  "asof_quote": "14:00"
- },
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-02T15:08:00+05:30",
  "mood": {
-  "label": "Stuck near lows",
-  "score": -0.55,
-  "summary": "Indian shares are stuck in a tight range near the day's low through the afternoon, with banks, IT and aviation still weighing and buyers showing little appetite ahead of the RBI decision.",
+  "label": "Slight late recovery",
+  "score": -0.5,
+  "summary": "Indian shares head into the final half hour a little off the day's low but still sharply lower, with banks, IT and aviation weighing and selling spreading into midcaps.",
   "detail": {
    "leaders": "Trent, ONGC",
    "laggards": "IndusInd Bank, Union Bank, TCS, IndiGo",
-   "tone": "Little changed from the previous note: the market has moved sideways near its low for most of the afternoon, with no bounce and no fresh leg down. A live read with a 2 pm print.",
+   "tone": "Marginally firmer than the previous note as losses narrow a touch into the last hour, though there is no real recovery. This is a read on market behaviour rather than a fresh timed print.",
    "watch": [
-    "Whether the market slips to a new low into the close",
-    "Brent's move after the Hormuz attacks",
+    "Whether the market closes off its lows",
+    "Provisional FII and DII flow data after the close",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "DSIJ: Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge",
-    "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-1025-points-nifty-50-declines-279-points-as-oil-prices-surge-60739"
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; Godfrey, Paytm top MidCap losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    },
    "movers": {
     "up": {
@@ -87,14 +81,63 @@
  },
  "insights": [
   {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Midcaps join the selling",
+   "line": "Godfrey Phillips and Paytm top the midcap losers in the afternoon",
+   "more": [
+    "Business Standard names Godfrey Phillips and Paytm as top MidCap losers",
+    "Earlier in the day smaller stocks had held up better than large caps"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 900 pts, Nifty below 25,650; Godfrey, Paytm top MidCap losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
+   },
+   "date": "2026-12-02",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-26",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "RBI decision looms over banks",
+   "line": "Lenders stay under pressure with the MPC decision due on Friday",
+   "more": [
+    "Most economists expect a 25 bp hike; HSBC's Pranjul Bhandari sees 50 bp",
+    "IndusInd Bank and Union Bank lead Nifty Bank's losses"
+   ],
+   "src": {
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty Signals Muted Start; RBI Policy, Rupee and Global Technology Rally in Focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-rbi-policy-rupee-and-global-technology-rally-in-focus-60726"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-02",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Oil surge keeps markets down",
-   "line": "DSIJ ties the afternoon losses to the jump in oil after the Hormuz attacks",
+   "title": "Oil stays the main drag",
+   "line": "Brent above $95 after the Hormuz attacks keeps oil-sensitive stocks down",
    "more": [
-    "Brent above $95 on Middle East disruptions",
-    "Oil-sensitive airlines and paint makers among the hardest hit"
+    "Oil cited as the key driver of the day's fall",
+    "Airlines and paint makers among the hardest hit"
    ],
    "src": {
     "title": "DSIJ: Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge",
@@ -102,8 +145,8 @@
    },
    "thread": "crude-iran-war",
    "date": "2026-12-02",
-   "slot": "1435",
-   "when": "14:35",
+   "slot": "1505",
+   "when": "15:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -130,7 +173,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0700"
@@ -155,34 +198,9 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "neg",
-   "title": "Banks lead losses before RBI",
-   "line": "IndusInd Bank and Union Bank top Nifty Bank's losers ahead of Friday's decision",
-   "more": [
-    "Business Standard names IndusInd Bank and Union Bank as the lead drags",
-    "MPC meeting runs from 2 to 4 December"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,000 pts; IndusInd Bank, Union Bank lead losses in Nifty Bank",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-02",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "slot": "1335"
    }
   },
@@ -283,31 +301,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Smallcaps and autos hold up better",
-   "line": "The selling is heaviest in IT, FMCG and financials",
-   "more": [
-    "At 10:17 am, IT fell 1.64%, FMCG 1.26%, financials 1.01%",
-    "Autos were nearly flat and smallcaps lost only 0.24%",
-    "Nifty Midcap 100 was down 0.86% at that time"
-   ],
-   "src": {
-    "title": "Univest: Sensex Nifty Today: Muted Start Turns Into a 1% Fall",
-    "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
-   },
-   "date": "2026-12-02",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
    }
   },
   {
