@@ -1,66 +1,69 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T10:36:38+05:30",
+ "generated_at": "2026-12-03T11:06:32+05:30",
  "date": "2026-12-03",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-03T10:38:00+05:30",
+ "asof": "2026-12-03T11:08:00+05:30",
  "nifty": {
-  "value": 25605,
-  "pct": -0.25,
-  "approx": true,
-  "asof_quote": "10:22"
+  "value": 25613.65,
+  "chg": -56.35,
+  "pct": -0.22,
+  "asof_quote": "11:00"
  },
  "mood": {
-  "label": "Slips into red",
+  "label": "Mild losses",
   "score": -0.2,
-  "summary": "Indian shares have slipped into the red after a strong open, with PSU banks and cement dragging and caution building ahead of Friday's RBI decision.",
+  "summary": "Indian shares are holding modest losses through mid-morning, with IT and autos firm while PSU banks drag, as caution builds ahead of Friday's RBI decision.",
   "detail": {
-   "leaders": "Shakti Pumps; IT and private banks earlier",
+   "leaders": "Nifty IT, Nifty Auto; Shakti Pumps",
    "laggards": "Nifty PSU Bank; UltraTech Cement",
-   "tone": "Weaker than the previous note: the market has slipped from flat into modest losses as the early bounce unwinds. A live read with a 10:22 am print.",
+   "tone": "Little changed from the previous note: the market is holding small losses in a narrow range rather than extending the slide. A live read with an 11 am print.",
    "watch": [
-    "Whether selling in PSU banks spreads",
+    "Whether PSU bank selling deepens",
     "Brent's move near $96",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 180 pts, Nifty near 25,600; Nifty PSU Bank down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Shakti Pumps holds its surge; IT and private banks led early gains",
-     "why": "Stock-specific news and an early rebound in IT supported a few names before the market turned lower.",
+     "summary": "IT and autos are the best sectors; Shakti Pumps holds its surge",
+     "why": "IT is recovering after a two-day slide, and stock-specific news supports a few names.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "up",
+       "line": "Among the top sectors as IT rebounds after a two-day slide"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "up",
+       "line": "Among the strongest sectors in a soft market"
+      },
       {
        "name": "Shakti Pumps",
        "dir": "up",
        "move": "up ~11.5% (early)",
        "line": "Won a ₹471.85 crore solar pump order from MSEDCL"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "up",
-       "move": "+0.76% (early)",
-       "line": "Rebounded at the open after a two-day slide"
       }
      ],
      "src": {
-      "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Open Higher; RBI policy caution caps gains",
-      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-3-2026-open-report-sensex-surges-300-pts-rbi-policy-caution-caps-gains"
+      "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
      }
     },
     "down": {
-     "summary": "PSU banks and cement weigh as the market turns lower",
-     "why": "State-run lenders and cement stocks are the main drags as caution builds before Friday's RBI decision.",
+     "summary": "PSU banks are the weakest sector; UltraTech among top laggards",
+     "why": "State-run lenders lead the decline as caution builds before the RBI's rate decision.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "move": "down ~1%",
-       "line": "State-run lenders are the weakest pocket this morning"
+       "line": "The day's biggest sectoral decliner"
       },
       {
        "name": "UltraTech Cement",
@@ -69,7 +72,7 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 180 pts, Nifty near 25,600; Nifty PSU Bank down 1%",
+      "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
      }
     }
@@ -78,54 +81,77 @@
  },
  "insights": [
   {
-   "key": "opening-1203",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Early bounce reverses into losses",
-   "line": "A strong open has given way to modest losses by mid-morning",
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "IT steadies after two-day sell-off",
+   "line": "Nifty IT is among the top sectors as the selling of the past two days eases",
    "more": [
-    "Upstox names UltraTech Cement, Trent and Tech Mahindra among top laggards",
-    "Business Standard: Nifty PSU Bank down 1%",
-    "HDFC Sky says RBI caution capped the early gains"
+    "Nifty IT and Nifty Auto rose the most at 11 am",
+    "Cyient hits a 52-week high"
    ],
    "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX decline; UltraTech Cement, Trent, Tech Mahindra, among top laggards",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
+   "thread": "it-sector",
    "date": "2026-12-03",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
+    "date": "2026-11-30",
+    "slot": "1335"
    }
   },
   {
    "key": "rbi-policy",
    "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI caution caps the rebound",
-   "line": "Traders hold back ahead of an expected rate hike on Friday",
+   "impact": "neg",
+   "title": "PSU banks fall most before RBI",
+   "line": "State-run lenders lead the decline a day ahead of the policy decision",
    "more": [
-    "One report says Dalal Street is rallying into a likely RBI hike",
-    "Another says RBI caution is capping gains",
+    "Nifty PSU Bank the biggest sectoral loser at 11 am",
     "Decision due Friday, 4 December"
    ],
    "src": {
-    "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Open Higher; RBI policy caution caps gains",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-3-2026-open-report-sensex-surges-300-pts-rbi-policy-caution-caps-gains"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "thread": "rbi-policy",
    "date": "2026-12-03",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
+   }
+  },
+  {
+   "key": "opening-1203",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Gap-up open fully reversed",
+   "line": "The market gave back a strong pre-open gain within the first hour",
+   "more": [
+    "Sensex had jumped 503 points in pre-open",
+    "Benchmarks have traded lower since mid-morning"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   },
+   "date": "2026-12-03",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0845"
    }
   },
   {
@@ -146,7 +172,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0845"
@@ -370,32 +396,6 @@
    "date": "2026-12-02",
    "slot": "1635",
    "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT leads the day's losses",
-   "line": "The IT index lost over 2% as TCS and HCL Tech topped the losers",
-   "more": [
-    "TCS down 3.46%, HCL Tech down 2.75%",
-    "IT the weakest sector; FMCG and realty also fell",
-    "Business Standard ties the fall to the AI trade rebounding"
-   ],
-   "src": {
-    "title": "Zee Business: Closing Bell: Sensex falls 852 points, Nifty slips below 25,700 for second straight session; IT stocks drag",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-02",
-   "slot": "1605",
-   "when": "Wed · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
