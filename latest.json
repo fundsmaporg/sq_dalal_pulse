@@ -1,39 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T13:06:17+05:30",
+ "generated_at": "2026-12-03T13:36:22+05:30",
  "date": "2026-12-03",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-03T13:08:00+05:30",
- "nifty": {
-  "value": 25510,
-  "chg": -160,
-  "pct": -0.62,
-  "approx": true,
-  "asof_quote": "13:00"
- },
+ "asof": "2026-12-03T13:38:00+05:30",
  "mood": {
-  "label": "At day's low",
-  "score": -0.45,
-  "summary": "Indian shares are at the day's lows in early afternoon, with PSU banks sliding hard and cement and banking heavyweights weighing ahead of the RBI's rate call.",
+  "label": "Off the lows",
+  "score": -0.35,
+  "summary": "Indian shares are trading lower in the afternoon, a little off the day's lows, with state-run banks still the heaviest drag ahead of Friday's RBI rate decision.",
   "detail": {
-   "leaders": "Cyient; Nifty Auto",
-   "laggards": "Nifty PSU Bank; UltraTech Cement, Grasim",
-   "tone": "Weaker than the previous note: the market has slipped to a fresh low, with PSU bank selling doubling. A live read with a 1 pm print, approximate from the source.",
+   "leaders": "Cyient, Bharat Electronics",
+   "laggards": "Central Bank of India, PNB, Bank of Maharashtra; UltraTech Cement",
+   "tone": "Slightly firmer than the previous note as the market lifts off its lows, though PSU banks keep it in the red. This is a read on market behaviour rather than a fresh timed print.",
    "watch": [
-    "Whether the market finds a floor before the close",
-    "Whether PSU bank selling spreads to private lenders",
+    "Whether the recovery from the lows extends into the close",
+    "Whether selling spreads to private lenders",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex down 400 pts, Nifty below 25,600; Nifty PSU Bank down 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Cyient holds its contract-led jump; autos among the firmer sectors",
-     "why": "Company-specific news and steady autos offer limited support on a weak day.",
+     "summary": "Cyient holds its deal-led jump; BEL gains among PSU stocks",
+     "why": "Company-specific news supports a handful of names while banks weigh on the market.",
      "names": [
       {
        "name": "Cyient",
@@ -42,40 +35,48 @@
        "line": "European arm won a contract worth over $145 mn from a telecom provider"
       },
       {
-       "name": "Nifty Auto",
+       "name": "Bharat Electronics",
        "dir": "up",
-       "line": "Among the stronger sectors this morning"
+       "move": "+2.16%",
+       "line": "Bucks the PSU sell-off as defence stocks hold up"
       }
      ],
      "src": {
-      "title": "ETV Bharat: Stock Market Today: Why Did Sensex & Nifty Fall After Rising In Early Trade?",
-      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
+      "title": "Business Upturn: PSU stocks today, December 3: Central Bank falls 2.50%, PNB down 1.89%; Bharat Electronics up 2.16%",
+      "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-3-central-bank-falls-2-50-pnb-down-1-89-bharat-electronics-up-2-16/"
      }
     },
     "down": {
-     "summary": "PSU banks slide hard; cement heavyweights also weigh",
-     "why": "Lenders are sold ahead of an expected RBI hike, and cement stocks give back part of November's rally.",
+     "summary": "State-run lenders lead the losses; UltraTech also weighs",
+     "why": "Investors weigh higher lending and borrowing costs ahead of an expected RBI hike, hitting PSU banks hardest.",
      "names": [
       {
-       "name": "Nifty PSU Bank",
+       "name": "Central Bank of India",
        "dir": "down",
-       "move": "down ~2%",
-       "line": "Seen as most sensitive to a rate hike; selling has deepened"
+       "move": "-2.50%",
+       "line": "Top Nifty PSU Bank loser ahead of the rate decision"
+      },
+      {
+       "name": "PNB",
+       "dir": "down",
+       "move": "-1.89%",
+       "line": "PSU bank losses extend ahead of Friday's RBI decision"
+      },
+      {
+       "name": "Bank of Maharashtra",
+       "dir": "down",
+       "move": "-1.52%",
+       "line": "Among the biggest PSU bank decliners"
       },
       {
        "name": "UltraTech Cement",
        "dir": "down",
        "line": "Profit-taking after a 13.7% November rally; MarketsMojo cut to Sell"
-      },
-      {
-       "name": "Grasim",
-       "dir": "down",
-       "line": "Tracks UltraTech, its cement arm, lower"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+      "title": "Business Upturn: PSU stocks today, December 3: Central Bank falls 2.50%, PNB down 1.89%; Bharat Electronics up 2.16%",
+      "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-3-central-bank-falls-2-50-pnb-down-1-89-bharat-electronics-up-2-16/"
      }
     }
    }
@@ -86,20 +87,21 @@
    "key": "rbi-policy",
    "tag": "Policy",
    "impact": "neg",
-   "title": "PSU banks slide 2% before RBI",
-   "line": "State-run lenders deepen their fall a day before the rate decision",
+   "title": "PSU bank losses extend before RBI",
+   "line": "Investors weigh lending rates and borrowing costs ahead of Friday's decision",
    "more": [
-    "Nifty PSU Bank down about 2% at 1 pm",
-    "A rate hike is widely expected on Friday, 4 December"
+    "Central Bank of India down 2.50%, PNB down 1.89%",
+    "Bank of Maharashtra down 1.52%, Bank of India down 1.49%",
+    "Kotak Neo flags SBI and PNB under pressure"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    "title": "Kotak Neo: PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision",
+    "url": "https://www.kotakneo.com/news/stocks/pnb-sbi-share-prices-fall-as-psu-bank-stocks-extend-losses-ahead-of-rbi-monetary-policy-decision/"
    },
    "thread": "rbi-policy",
    "date": "2026-12-03",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -111,19 +113,19 @@
    "key": "stocks-in-news-1203",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Fortis Healthcare rallies about 6%",
-   "line": "The hospital chain is among the day's notable gainers",
+   "title": "BEL rises 2% against PSU sell-off",
+   "line": "Bharat Electronics gains while state-run banks fall",
    "more": [
-    "Upstox reports Fortis up about 6%",
-    "No specific trigger reported so far"
+    "BEL up 2.16% in midday trade",
+    "Also among the top Nifty gainers earlier in the day"
    ],
    "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY50 declines 0.56%, SENSEX slips 503 points; Fortis Healthcare shares rally 6%",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+    "title": "Business Upturn: PSU stocks today, December 3: Central Bank falls 2.50%, PNB down 1.89%; Bharat Electronics up 2.16%",
+    "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-3-central-bank-falls-2-50-pnb-down-1-89-bharat-electronics-up-2-16/"
    },
    "date": "2026-12-03",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -135,19 +137,19 @@
    "key": "opening-1203",
    "tag": "Opening",
    "impact": "neg",
-   "title": "Market at day's low after early rally",
-   "line": "A strong open has turned into the day's weakest point by early afternoon",
+   "title": "Market lifts off the day's low",
+   "line": "Losses narrow slightly in early afternoon after the slide to the low",
    "more": [
-    "Business Standard: Sensex at day's low at 1 pm",
-    "Selling concentrated in PSU banks and cement"
+    "Business Standard headline shows a smaller Sensex loss than at 1 pm",
+    "Nifty PSU Bank still down about 2%"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex down 400 pts, Nifty below 25,600; Nifty PSU Bank down 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "date": "2026-12-03",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
