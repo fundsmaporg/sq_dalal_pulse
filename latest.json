@@ -1,80 +1,161 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-02T21:01:04+05:30",
- "date": "2026-12-02",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-02T21:05:00+05:30",
+ "generated_at": "2026-12-03T07:00:25+05:30",
+ "date": "2026-12-03",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-03T07:02:00+05:30",
  "nifty": {
   "value": 25670.0,
   "chg": -223.25,
   "pct": -0.86
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 95.33,
+   "asof": "2 Dec settle",
+   "approx": false,
+   "src": {
+    "title": "The Private Banker: Oil Extends Rally as Iran Reports Tanker Mine Strikes in Hormuz, With Brent at $95.33",
+    "url": "https://leprivatebanker.com/2026/12/02/oil-extends-rally-as-iran-reports-tanker-mine-strikes-in-hormuz-with-brent-at-95-33-after-a-4-jump/"
+   }
+  },
+  "fii_net_cr": {
+   "value": 1288.4,
+   "asof": "2 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "NSE: FII/FPI & DII trading activity",
+    "url": "https://www.nseindia.in/reports/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": 2268.03,
+   "asof": "2 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "NSE: FII/FPI & DII trading activity",
+    "url": "https://www.nseindia.in/reports/fii-dii"
+   }
+  }
+ },
  "mood": {
-  "label": "Cautious into Thursday",
-  "score": -0.4,
-  "summary": "Indian shares face a cautious Thursday after two losing days, with oil holding its jump, US tech stocks slipping in New York and the RBI's rate decision due on Friday.",
+  "label": "Cautious start likely",
+  "score": -0.35,
+  "summary": "Indian shares face a cautious start after two losing sessions, with oil still climbing on Hormuz tanker attacks, US tech stocks softer and the RBI's rate decision due on Friday.",
   "detail": {
    "leaders": "Oil producers such as ONGC while crude stays firm; defensives",
-   "laggards": "IT as US chip stocks slip; airlines and paint makers on oil; rate-sensitive banks",
-   "tone": "A forward-looking read for the next session, much as in the previous note: oil is still elevated and the US tech slide offers Indian IT no relief. Wall Street is mixed in live trade rather than sharply lower.",
+   "laggards": "IT as US chip stocks slide; airlines and paint makers on oil; rate-sensitive banks",
+   "tone": "A forward-looking read for today's session: Wall Street gave mixed cues and oil firmed again, but steady institutional buying on Wednesday offers some support.",
    "watch": [
-    "How US tech stocks finish the session",
-    "Brent's move after the Hormuz attacks",
-    "Provisional FII and DII flows for 2 December"
+    "Brent's move after fresh tanker strikes in Hormuz",
+    "Whether IT steadies after the US chip sell-off",
+    "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Around Prague: Stock Market Today: Dow Gains 410 Points, Nasdaq Slips 0.52% as Nvidia Testimony Weighs on Chip Stocks",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-gains-410-points-nasdaq-slips-0-52-as-nvidia-testimony"
+    "title": "The Intelligent: Wall Street closes mixed as Dow advances while Nasdaq slips on tech pressure",
+    "url": "https://theintelligent.us/economy/2026/wall-street-closes-mixed-dow-advances-while-nasdaq-slips-tech-pressure"
    }
   }
  },
  "insights": [
   {
-   "key": "us-markets",
+   "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Wall Street mixed; chip stocks slide",
-   "line": "The Dow rises while the Nasdaq slips after Nvidia's CEO testifies in Washington",
+   "title": "Brent settles at $95.33 on new mine strikes",
+   "line": "Iran's Guards say two more tankers caught fire after hitting mines in Hormuz",
    "more": [
-    "Midday: Dow up about 0.8%, S&P 500 flat, Nasdaq down 0.52%",
-    "Chip stocks fall after Jensen Huang's testimony to Congress",
-    "Weak US tech is a further headwind for Indian IT"
+    "Brent up 54 cents to $95.33; WTI up 58 cents to $86.99",
+    "US crude stocks rose 3.3 million barrels, per the EIA",
+    "US strategic reserve at its lowest since records began in 1982"
    ],
    "src": {
-    "title": "Around Prague: Stock Market Today: Dow Gains 410 Points, Nasdaq Slips 0.52% as Nvidia Testimony Weighs on Chip Stocks",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-gains-410-points-nasdaq-slips-0-52-as-nvidia-testimony"
+    "title": "The Private Banker: Oil Extends Rally as Iran Reports Tanker Mine Strikes in Hormuz, With Brent at $95.33",
+    "url": "https://leprivatebanker.com/2026/12/02/oil-extends-rally-as-iran-reports-tanker-mine-strikes-in-hormuz-with-brent-at-95-33-after-a-4-jump/"
    },
-   "thread": "global-markets",
-   "date": "2026-12-02",
-   "slot": "2100",
-   "when": "21:00",
+   "thread": "crude-iran-war",
+   "date": "2026-12-03",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs and DIIs both buy on a down day",
+   "line": "Institutions put a net ₹3,550 crore into cash shares on Wednesday",
+   "more": [
+    "FIIs net bought ₹1,288.40 crore, provisional",
+    "DIIs net bought ₹2,268.03 crore, provisional",
+    "NSE also shows a second 2 Dec row (FII −170.32, DII +1,708.82) of unclear scope"
+   ],
+   "src": {
+    "title": "CNBC TV18 via TradingView: FII and DII provisional data, 2 December",
+    "url": "https://www.tradingview.com/news/cnbctv:c54b5232c094b:0/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-03",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street mixed as chip stocks slide",
+   "line": "The Dow rose for a seventh day while the Nasdaq fell on a chip sell-off",
+   "more": [
+    "Dow up about 0.6%, S&P 500 about flat, Nasdaq down about 0.45%",
+    "Nvidia among the tech stocks dragging the Nasdaq",
+    "Healthcare and utilities led the gains"
+   ],
+   "src": {
+    "title": "N Globe: Wall Street Split as Dow Extends Winning Streak to Seven Days While Nasdaq Falls on Chip Sell-Off",
+    "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-03",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "0925"
    }
   },
   {
    "key": "us-rates",
    "tag": "Global",
    "impact": "neg",
-   "title": "US 10-year yield near 5.08%",
-   "line": "Treasury yields rise as investors weigh fresh US labour data",
+   "title": "US 10-year yield holds above 5%",
+   "line": "Investors position for Friday's US jobs report and next week's Fed decision",
    "more": [
-    "US 10-year yield cited at about 5.08%",
-    "Higher US yields weighed on Indian stocks on Wednesday"
+    "The 10-year Treasury yield stayed above 5%",
+    "The dollar held near a 21-month high on Fed bets"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally comes under pressure",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+    "title": "The Intelligent: Wall Street closes mixed as Dow advances while Nasdaq slips on tech pressure",
+    "url": "https://theintelligent.us/economy/2026/wall-street-closes-mixed-dow-advances-while-nasdaq-slips-tech-pressure"
    },
    "thread": "us-rates",
-   "date": "2026-12-02",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-03",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -98,63 +179,12 @@
    },
    "date": "2026-12-02",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Wed · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil holds gains after Hormuz mines",
-   "line": "Brent stays near the $95–96 range as supply worries linger",
-   "more": [
-    "Iran's Revolutionary Guards say three tankers struck mines",
-    "Rystad sees a 2027 supply surplus that could pull Brent towards $80"
-   ],
-   "src": {
-    "title": "FXEmpire: Natural Gas and Oil Forecast: Brent Eyes $96.51 as Hormuz Mines Lift Oil",
-    "url": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-brent-eyes-96-51-as-hormuz-mines-lift-oil-1649034"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-02",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Record FII buying meets domestic selling",
-   "line": "Foreign investors buy heavily as local funds sell at a record pace",
-   "more": [
-    "Bloomberg says domestic funds are booking profits into the rally",
-    "FIIs bought a net ₹604 crore on 1 December, after ₹6,305 crore the day before",
-    "Provisional data for 2 December not yet seen"
-   ],
-   "src": {
-    "title": "Bloomberg: Record Foreign Buying of India Stocks Meets Unprecedented Domestic Selling",
-    "url": "https://bloomberg.com/news/newsletters/2026-12-02/record-foreign-buying-of-india-stocks-meets-unprecedented-domestic-selling"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-02",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0700"
    }
   },
   {
@@ -174,7 +204,7 @@
    "thread": "rupee",
    "date": "2026-12-02",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Wed · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -199,12 +229,12 @@
    },
    "date": "2026-12-02",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Wed · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
+    "date": "2026-11-27",
+    "slot": "1005"
    }
   },
   {
@@ -224,7 +254,7 @@
    "thread": "volatility",
    "date": "2026-12-02",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Wed · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -250,7 +280,7 @@
    "thread": "it-sector",
    "date": "2026-12-02",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Wed · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -274,7 +304,7 @@
    },
    "date": "2026-12-02",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Wed · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -298,7 +328,7 @@
    },
    "date": "2026-12-02",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Wed · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -322,7 +352,7 @@
    },
    "date": "2026-12-02",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Wed · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -347,7 +377,7 @@
    "thread": "rbi-policy",
    "date": "2026-12-02",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Wed · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -371,7 +401,7 @@
    },
    "date": "2026-12-02",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Wed · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -395,7 +425,7 @@
    },
    "date": "2026-12-02",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Wed · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -420,7 +450,7 @@
    },
    "date": "2026-12-02",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Wed · 9:25",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -445,7 +475,7 @@
    },
    "date": "2026-12-02",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Wed · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -471,7 +501,7 @@
    },
    "date": "2026-12-02",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Wed · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -497,7 +527,7 @@
    "thread": "global-markets",
    "date": "2026-12-02",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Wed · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -995,11 +1025,11 @@
    "date": "2026-11-30",
    "slot": "1205",
    "when": "Mon · 12:05",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
+    "date": "2026-11-30",
+    "slot": "1205"
    }
   },
   {
@@ -1023,8 +1053,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0925"
+    "date": "2026-11-27",
+    "slot": "1005"
    }
   },
   {
@@ -1097,7 +1127,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "slot": "1800"
    }
   },
@@ -1171,8 +1201,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1005"
+    "date": "2026-11-27",
+    "slot": "0700"
    }
   },
   {
@@ -1639,539 +1669,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "realty-rally",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Realty ends near the top of the sector board",
-   "line": "Realty closed among the strongest sectors after hitting a 52-week high",
-   "more": [
-    "Godrej Properties, Lodha and Sobha rose about 4% each intraday",
-    "Reports link the rally to amended insolvency rules for real estate projects"
-   ],
-   "src": {
-    "title": "Closing Bell: Nifty 50, Sensex Extend Gains for Second Session; IT Index Surges 3.66%, Realty Gains 3.27%",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-sensex-extend-gains-for-second-session-it-index-surges-366-realty-gains-327-60652"
-   },
-   "date": "2026-11-26",
-   "slot": "1635",
-   "when": "Thu · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1505"
-   }
-  },
-  {
-   "key": "consumer-selling",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Auto, FMCG, durables see selling",
-   "line": "Auto, FMCG and consumer durables shares came under pressure; Asian Paints fell",
-   "more": [
-    "Bajaj Finance was also among the top losers",
-    "FMCG had led the market on Wednesday"
-   ],
-   "src": {
-    "title": "Closing Bell: Sensex, Nifty end higher after volatile session; IT stocks lead gains, metal shares rise",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-higher-after-volatile-session-it-stocks-lead-gains-metal-shares-rise-406045"
-   },
-   "date": "2026-11-26",
-   "slot": "1635",
-   "when": "Thu · 16:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1635"
-   }
-  },
-  {
-   "key": "bse-ltd",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "BSE among the top Nifty gainers",
-   "line": "BSE rose 5.28% by midday and ended among the top Nifty gainers",
-   "more": [
-    "No specific trigger was reported",
-    "NSE shares hit a new high on Wednesday on an ICICI Securities buy call"
-   ],
-   "src": {
-    "title": "Stock Market Today: Sensex gains 158 points, Nifty near 25,850; IT stocks, FII buying support market",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-gains-158-points-nifty-near-25850-it-stocks-fii-buying-support-market-406037"
-   },
-   "date": "2026-11-26",
-   "slot": "1605",
-   "when": "Thu · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "carysil",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Carysil signs a European supply deal",
-   "line": "Carysil expanded its European footprint with a new supply agreement, per Equitymaster",
-   "more": [
-    "It was among the day's buzzing stocks",
-    "Terms of the agreement were not detailed in the report"
-   ],
-   "src": {
-    "title": "Today's Market: Carysil Expands European Footprint with New Supply Agreement; Vishnu Chemicals Incorporates 50:50 JV with France's DCX Chrome",
-    "url": "https://www.equitymaster.com/indian-share-markets/11/26/2026/Carysil-Expands-European-Footprint-with-New-Supply-Agreement--Vishnu-Chemicals-Incorporates-5050-JV-with-Frances-DCX-Chrome--Top-Buzzing-Stocks-Today"
-   },
-   "date": "2026-11-26",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1535"
-   }
-  },
-  {
-   "key": "vishnu-chemicals",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Vishnu Chemicals forms JV with DCX Chrome",
-   "line": "Vishnu Chemicals incorporated a 50:50 joint venture with France's DCX Chrome",
-   "more": [
-    "It was among the day's buzzing stocks, per Equitymaster",
-    "The JV is equally owned by the two partners"
-   ],
-   "src": {
-    "title": "Today's Market: Carysil Expands European Footprint with New Supply Agreement; Vishnu Chemicals Incorporates 50:50 JV with France's DCX Chrome",
-    "url": "https://www.equitymaster.com/indian-share-markets/11/26/2026/Carysil-Expands-European-Footprint-with-New-Supply-Agreement--Vishnu-Chemicals-Incorporates-5050-JV-with-Frances-DCX-Chrome--Top-Buzzing-Stocks-Today"
-   },
-   "date": "2026-11-26",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1535"
-   }
-  },
-  {
-   "key": "india-tariff-edge",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "New US tariffs may give India an edge",
-   "line": "CNBC says the latest US tariff moves hand India an advantage over rival Asian exporters",
-   "more": [
-    "India's 17% deal rate would be one point below 18% for several Asian rivals, per one report",
-    "Another report puts the gap against Vietnam and Bangladesh"
-   ],
-   "src": {
-    "title": "How Trump's latest tariff moves hand India an edge over rival Asian exporters",
-    "url": "https://www.cnbc.com/2026/11/26/trump-us-tariff-india-trade.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-26",
-   "slot": "1435",
-   "when": "Thu · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "foodlink-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Foodlink IPO subscribed 0.37 times",
-   "line": "The Foodlink IPO drew 0.37 times subscription on day one so far, per Business Standard",
-   "more": [
-    "Subscription figures will update through the bidding window",
-    "The figure is as of Business Standard's afternoon update"
-   ],
-   "src": {
-    "title": "Stock Market LIVE: Sensex trades choppy; Nifty around 25,800; Nifty Realty gains 3%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-26-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112600049_1.html"
-   },
-   "date": "2026-11-26",
-   "slot": "1435",
-   "when": "Thu · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "sg-mart",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "SG Mart rebounds up to 7.4%",
-   "line": "SG Mart rose 7.41% to ₹890.95 after hitting a 20% lower circuit the previous session",
-   "more": [
-    "Its board was due to meet today on raising funds",
-    "The stock had jumped as much as 14% on Monday when the meeting was announced"
-   ],
-   "src": {
-    "title": "SG Mart Share Price Up 6% After Circuit: Levels and Valuation",
-    "url": "https://univest.in/blogs/sg-mart-share-price-rebounds-after-lower-circuit-fundraise-meeting-tata-steel-apl-apollo-valuation-levels-26-november-2026"
-   },
-   "date": "2026-11-26",
-   "slot": "1405",
-   "when": "Thu · 14:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "block-deals",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Schaeffler India rises after ₹3,543 cr block",
-   "line": "About 1.01 cr shares, roughly 6.5% of equity, traded at an average ₹3,493 a share",
-   "more": [
-    "The plan had been up to 6% for ₹3,188 cr at a ₹3,400 floor",
-    "Exchange data did not name the seller",
-    "LG Electronics India fell about 3% after its own block deal"
-   ],
-   "src": {
-    "title": "Schaeffler India Sees ₹3,543 Crore Block Trade as 6.5% Equity Swaps Hands",
-    "url": "https://www.airnews.in/articles/75ee1af83d-schaeffler-india-sees-3-543-crore-block-trade-as-6-5-equity-swaps-hands?feed=stocks"
-   },
-   "date": "2026-11-26",
-   "slot": "1335",
-   "when": "Thu · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "gold",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Gold and silver rebound from lows",
-   "line": "MCX gold rose about 1.1% and silver about 2.6% in the afternoon, per Upstox",
-   "more": [
-    "Gold had fallen to a more-than-14-month low before recovering on Wednesday",
-    "Silver has retraced from its morning highs"
-   ],
-   "src": {
-    "title": "Gold price tracker, Nov 26: MCX gold rally reclaims ₹1.23 lakh, silver rates surge by ₹5,281/kg; further recovery ahead?",
-    "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-26-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-us-pce-inflation-gold-prices-today-silver-price-today/liveblog-203983"
-   },
-   "date": "2026-11-26",
-   "slot": "1335",
-   "when": "Thu · 13:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "mcx",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "MCX rides the bullion bounce",
-   "line": "MCX shares rose as much as 5% as gold and silver prices recovered",
-   "more": [
-    "The stock is up about 70% so far in 2026",
-    "Sources differ on whether today's high is a record"
-   ],
-   "src": {
-    "title": "MCX Shares Surge 5% as Gold and Silver Prices Bounce Back",
-    "url": "https://www.equitypandit.com/mcx-shares-surge-5-as-gold-and-silver-prices-bounce-back/"
-   },
-   "date": "2026-11-26",
-   "slot": "1335",
-   "when": "Thu · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "sugar-output",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Dhampur, Renuka lead sugar rally of up to 14%",
-   "line": "Dhampur Sugar, Uttam Sugar and Shree Renuka rose 11–14% on reports of lower output",
-   "more": [
-    "ISMA projected a 15% drop in 2026-27 gross sugar output",
-    "Balrampur Chini is also among the gainers"
-   ],
-   "src": {
-    "title": "Dhampur, Balrampur, Renuka zoom up to 14%; here's why sugar stocks rallied",
-    "url": "https://business-standard.com/markets/news/dhampur-balrampur-renuka-zoom-up-to-14-here-s-why-sugar-stocks-rallied-today-126112600164_1.html"
-   },
-   "date": "2026-11-26",
-   "slot": "1305",
-   "when": "Thu · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "diamond-power",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Diamond Power gains on Adani orders",
-   "line": "Diamond Power rose about 2.6% after ₹488 cr of orders from Adani Energy Solutions",
-   "more": [
-    "The orders were announced on Wednesday",
-    "Jyoti Structures jumped about 9% on a ₹272 cr transmission order"
-   ],
-   "src": {
-    "title": "Multibagger stock Diamond Power gains 2% on order wins from Adani group",
-    "url": "https://www.business-standard.com/markets/news/multibagger-stock-diamond-power-gains-2-on-order-wins-from-adani-group-126112600174_1.html"
-   },
-   "date": "2026-11-26",
-   "slot": "1305",
-   "when": "Thu · 13:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "nbfc-slide",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "NBFCs remain the main drag",
-   "line": "Bajaj Finance, Shriram Finance and Bajaj Finserv stay among the top losers",
-   "more": [
-    "No specific trigger has been reported for today's fall",
-    "NBFCs fell last month when the RBI tightened bank cash reserve rules"
-   ],
-   "src": {
-    "title": "Sensex Today, November 26: Sensex Gains 200 Points, Nifty Higher",
-    "url": "https://theopenpress.in/article/sensex-today-november-26-2026-nifty"
-   },
-   "date": "2026-11-26",
-   "slot": "1235",
-   "when": "Thu · 12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "wipro-bp",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Wipro jumps on a bp finance partnership",
-   "line": "Wipro rose as much as 4.21% to ₹197 after partnering with bp on its finance operations",
-   "more": [
-    "Wipro is among the leaders of a four-day IT rally",
-    "Wedbush's Underperform rating was flagged before the open"
-   ],
-   "src": {
-    "title": "TCS, Infosys, Wipro: IT stocks extend rally; NIFTY IT up 7% in 4 sessions; 5 triggers investors are tracking",
-    "url": "https://upstox.com/news/market-news/stocks/tcs-infosys-wipro-nifty-it-gains-7-as-it-stocks-rally-for-fourth-straight-session-growth-challenges-ahead/article-203995/"
-   },
-   "date": "2026-11-26",
-   "slot": "1135",
-   "when": "Thu · 11:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "it-broker-views",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Brokers stay cautious on IT names",
-   "line": "Bernstein and Jefferies rate Wipro and Infosys Underperform or Hold, per Zee Business",
-   "more": [
-    "Their price targets sit below current prices",
-    "Zee Business says the same brokers see up to 32% upside in their top IT picks"
-   ],
-   "src": {
-    "title": "Up to 32% upside in IT stocks? Bernstein, Jefferies reveal top picks",
-    "url": "https://www.zeebiz.com/market-news/news-up-to-32-upside-in-it-stocks-bernstein-jefferies-reveal-top-picks-406018"
-   },
-   "thread": "it-sector",
-   "date": "2026-11-26",
-   "slot": "1135",
-   "when": "Thu · 11:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "glenmark-pharma",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Glenmark Pharma hits a record high",
-   "line": "Glenmark rose to an all-time high of ₹2,755.45, extending a four-day winning run",
-   "more": [
-    "It had hit a previous peak of ₹2,730 on Wednesday",
-    "No company-specific trigger was reported; reports cite technical momentum"
-   ],
-   "src": {
-    "title": "Broad-Based Technical Strength Lifts Glenmark Pharmaceuticals Ltd. to 52-Week High of Rs 2755.45",
-    "url": "https://www.marketsmojo.com/news/stocks-in-action/glenmark-pharmaceuticals-ltd-hits-new-52-week-high-at-rs275545-4275166"
-   },
-   "date": "2026-11-26",
-   "slot": "1105",
-   "when": "Thu · 11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "fmcg-gains",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "FMCG lags after leading Wednesday",
-   "line": "Consumer staples are the weakest sector as Wednesday's top performers cool",
-   "more": [
-    "FMCG was the day's top sector on Wednesday",
-    "Tata Consumer is among the early Nifty losers"
-   ],
-   "src": {
-    "title": "Stock Market LIVE: Sensex up 200 pts, Nifty above 25,800; sugar shares surge up to 14%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-26-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112600049_1.html"
-   },
-   "date": "2026-11-26",
-   "slot": "1035",
-   "when": "Thu · 10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "gift-nifty",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "A quieter open than pre-open cues hinted",
-   "line": "Indian shares opened only slightly higher despite GIFT Nifty signalling a gap-up",
-   "more": [
-    "The market firmed within the first few minutes, per Business Standard",
-    "Midcaps and smallcaps also opened higher"
-   ],
-   "src": {
-    "title": "Stock Market LIVE: Sensex rises 200 pts, Nifty tops 25,800; Nifty IT gains 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-26-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112600049_1.html"
-   },
-   "date": "2026-11-26",
-   "slot": "0925",
-   "when": "Thu · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "bajaj-finance",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Bajaj Finance is the top Sensex loser",
-   "line": "Bajaj Finance leads the early losers; no specific trigger was reported",
-   "more": [
-    "It traded at ₹1,142.8 on Wednesday, per Kotak Neo",
-    "Financials led Wednesday's rally"
-   ],
-   "src": {
-    "title": "Stock Market LIVE: Sensex rises 200 pts, Nifty tops 25,800; Nifty IT gains 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-november-26-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112600049_1.html"
-   },
-   "date": "2026-11-26",
-   "slot": "0925",
-   "when": "Thu · 9:25",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "tata-steel",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Tata Steel weighs reworking the APL Apollo deal",
-   "line": "Tata Steel is considering restructuring the deal after investor concerns grew",
-   "more": [
-    "APL Apollo shares fell over 21% in a day after the deal, per The Week",
-    "Concerns centre on the price, debt and dilution, per DSIJ"
-   ],
-   "src": {
-    "title": "Stocks to watch, November 26: LG Electronics, Tata Steel, SG Mart, APL Apollo Tubes, Fino Payments, PNB, Lupin",
-    "url": "https://urgent.news/2026/11/26/stocks-to-watch-november-26-lg-electronics-tata-steel-sg-mart-apl"
-   },
-   "date": "2026-11-26",
-   "slot": "0845",
-   "when": "Thu · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "asia-chip-rout",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Asia's chip stocks bounce back",
-   "line": "Kospi rose 1.94% and Nikkei about 1.65% early as chipmakers recovered",
-   "more": [
-    "Kioxia jumped over 6%; Samsung and SK Hynix also gained",
-    "Kospi fell about 6% on Wednesday",
-    "A Bank of Korea decision is due later today"
-   ],
-   "src": {
-    "title": "Japan and South Korea Stocks Open Higher; Kospi Gains Nearly 2%, Nikkei 225 Rises Over 1%, Kioxia Jumps Over 6%, SoftBank Advances Over 3%",
-    "url": "https://www.tradingkey.com/analysis/stocks/more/262322889-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-26",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-26",
-    "slot": "0700"
    }
   }
  ]
