@@ -1,59 +1,49 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T09:26:48+05:30",
+ "generated_at": "2026-12-03T10:06:57+05:30",
  "date": "2026-12-03",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-03T09:27:00+05:30",
+ "asof": "2026-12-03T10:08:00+05:30",
  "nifty": {
-  "value": 25779,
-  "chg": 109,
-  "pct": 0.43,
+  "value": 25654,
+  "pct": -0.05,
   "approx": true,
-  "asof_quote": "09:08"
+  "asof_quote": "09:50"
  },
  "mood": {
-  "label": "Relief bounce",
-  "score": 0.3,
-  "summary": "Indian shares open higher after two losing sessions, with banks and IT leading a broad early bounce and smaller stocks joining in.",
+  "label": "Bounce fades",
+  "score": -0.05,
+  "summary": "Indian shares have given up their opening gains and are hovering around flat, with PSU banks slipping and only stock-specific stories drawing buyers.",
   "detail": {
-   "leaders": "Banks and IT; midcaps and smallcaps",
-   "laggards": "No clear early laggards reported",
-   "tone": "Firmer than the previous note as the expected gap-up arrives, with the bounce broad in the first minutes. A live read with the pre-open print.",
+   "leaders": "Shakti Pumps",
+   "laggards": "PSU banks, with no specific trigger reported",
+   "tone": "Weaker than the previous note: the gap-up open faded within the first half hour and the benchmarks are now near flat. A live read with a 9:50 am print.",
    "watch": [
-    "Whether the bounce holds past the first hour",
+    "Whether the market slips back into the red",
     "Brent's move near $96",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 500 pts, Nifty tops 25,750; SMIDs advance",
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks and IT lead the bounce as smaller stocks join in",
-     "why": "Buyers return after two days of selling, with Wednesday's institutional buying and a firm GIFT Nifty setting the tone.",
+     "summary": "Shakti Pumps surges on a large solar pump order",
+     "why": "Buying is limited to stocks with fresh company news as the broader bounce fades.",
      "names": [
       {
-       "name": "Nifty Bank",
+       "name": "Shakti Pumps",
        "dir": "up",
-       "line": "Banking stocks lead early gains as investors track the RBI meeting"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "up",
-       "line": "IT shares rebound after Wednesday's steep sell-off"
-      },
-      {
-       "name": "Nifty Midcap 100",
-       "dir": "up",
-       "line": "Smaller stocks advance alongside the benchmarks"
+       "move": "up ~11.5% (early)",
+       "line": "Won a ₹471.85 crore solar pump order from MSEDCL"
       }
      ],
      "src": {
-      "title": "Upstox: Stock Market Live Updates: NIFTY50 climbs 0.4%, SENSEX jumps 503 points",
-      "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+      "title": "Investing.com: Indian Stocks Open Higher as Nifty and Sensex Advance",
+      "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-nifty-and-sensex-advance-5736753"
      }
     }
    }
@@ -63,21 +53,68 @@
   {
    "key": "opening-1203",
    "tag": "Opening",
-   "impact": "pos",
-   "title": "Market opens higher after two-day fall",
-   "line": "Pre-open trade shows a gap-up, with banks and IT leading",
+   "impact": "watch",
+   "title": "Opening gains fade quickly",
+   "line": "An early rally led by banks and IT gave way to flat trade within the hour",
    "more": [
-    "Sensex up 503 points in pre-open",
-    "Midcaps and smallcaps also advance",
-    "GIFT Nifty had pointed to a firm start"
+    "Business Standard: indices off highs, Nifty PSU Bank down 1%",
+    "Upstox: benchmarks flat with a negative bias at 9:50 am"
    ],
    "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY50 climbs 0.4%, SENSEX jumps 503 points",
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   },
+   "date": "2026-12-03",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "shakti-pumps-order",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Shakti Pumps jumps on MSEDCL order",
+   "line": "The stock rises about 11.5% after a ₹471.85 crore solar pump order",
+   "more": [
+    "Order from Maharashtra's state power distributor MSEDCL",
+    "Among the top gainers in early trade"
+   ],
+   "src": {
+    "title": "Investing.com: Indian Stocks Open Higher as Nifty and Sensex Advance",
+    "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-nifty-and-sensex-advance-5736753"
+   },
+   "date": "2026-12-03",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "stocks-in-news-1203",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Suraksha Diagnostic crashes over 12%",
+   "line": "The diagnostics chain is among the biggest early losers",
+   "more": [
+    "Upstox reports a fall of more than 12%",
+    "No trigger reported so far"
+   ],
+   "src": {
+    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX trade flat with negative bias; Suraksha Diagnostic shares crash over 12%",
     "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
    },
    "date": "2026-12-03",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -104,7 +141,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
@@ -129,36 +166,10 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "stocks-in-news-1203",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Stocks in news: BPCL, Jio, BSE",
-   "line": "Exchange fine, an Accenture JV, a buyback and SEBI nod in focus",
-   "more": [
-    "BPCL fined by exchanges for missing independent directors",
-    "Jio Platforms forms a $480 mn JV with Accenture",
-    "Supriya Lifescience board approves ₹850 cr buyback at ₹835",
-    "BSE gets SEBI nod for MSCI BSE India Index derivatives"
-   ],
-   "src": {
-    "title": "ScanX: Stocks to Watch Today, December 3, 2026: Bharat Petroleum, Jio Platforms, Supriya Lifescience, Manaksia Coated Metals and BSE",
-    "url": "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-3-2026-bharat-petroleum-jio-platforms/57807035"
-   },
-   "date": "2026-12-03",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
    }
   },
   {
