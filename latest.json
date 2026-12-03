@@ -1,37 +1,36 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T12:36:19+05:30",
+ "generated_at": "2026-12-03T13:06:08+05:30",
  "date": "2026-12-03",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-03T12:38:00+05:30",
+ "asof": "2026-12-03T13:08:00+05:30",
  "nifty": {
-  "value": 25526,
-  "pct": -0.56,
+  "value": 25510,
   "approx": true,
-  "asof_quote": "12:16"
+  "asof_quote": "13:00"
  },
  "mood": {
-  "label": "Near day's low",
-  "score": -0.4,
-  "summary": "Indian shares are near the day's lows into the afternoon, with banks, cement and Reliance weighing as investors trim risk before the RBI's rate decision.",
+  "label": "At day's low",
+  "score": -0.45,
+  "summary": "Indian shares are at the day's lows in early afternoon, with PSU banks sliding hard and cement and banking heavyweights weighing ahead of the RBI's rate call.",
   "detail": {
    "leaders": "Cyient; Nifty Auto",
    "laggards": "Nifty PSU Bank; UltraTech Cement, Grasim",
-   "tone": "Weaker than the previous note: the market has slipped to fresh lows for the day, with selling spreading to banking, metal and IT stocks. A live read with a 12:16 pm print.",
+   "tone": "Weaker than the previous note: the market has slipped to a fresh low, with PSU bank selling doubling. A live read with a 1 pm print, approximate from the source.",
    "watch": [
-    "Whether the market holds the day's low",
-    "Whether IT gives up its early gains",
+    "Whether the market finds a floor before the close",
+    "Whether PSU bank selling spreads to private lenders",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY50 declines 0.56%, SENSEX slips 503 points; RIL falls 1%",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Cyient holds its contract-led jump; autos stay among the firmer sectors",
+     "summary": "Cyient holds its contract-led jump; autos among the firmer sectors",
      "why": "Company-specific news and steady autos offer limited support on a weak day.",
      "names": [
       {
@@ -52,13 +51,14 @@
      }
     },
     "down": {
-     "summary": "PSU banks and cement heavyweights lead the losses",
+     "summary": "PSU banks slide hard; cement heavyweights also weigh",
      "why": "Lenders are sold ahead of an expected RBI hike, and cement stocks give back part of November's rally.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "line": "Seen as most sensitive to a rate hike; some profit-taking too"
+       "move": "down ~2%",
+       "line": "Seen as most sensitive to a rate hike; selling has deepened"
       },
       {
        "name": "UltraTech Cement",
@@ -72,7 +72,7 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,550; UltraTech Cement, Grasim shares weigh",
+      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
      }
     }
@@ -81,22 +81,71 @@
  },
  "insights": [
   {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "PSU banks slide 2% before RBI",
+   "line": "State-run lenders deepen their fall a day before the rate decision",
+   "more": [
+    "Nifty PSU Bank down about 2% at 1 pm",
+    "A rate hike is widely expected on Friday, 4 December"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-03",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
    "key": "stocks-in-news-1203",
    "tag": "Stocks",
-   "impact": "neg",
-   "title": "Reliance falls about 1%",
-   "line": "The index heavyweight adds to the midday pressure",
+   "impact": "watch",
+   "title": "Fortis Healthcare rallies about 6%",
+   "line": "The hospital chain is among the day's notable gainers",
    "more": [
-    "Upstox reports RIL down about 1%",
+    "Upstox reports Fortis up about 6%",
     "No specific trigger reported so far"
    ],
    "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY50 declines 0.56%, SENSEX slips 503 points; RIL falls 1%",
+    "title": "Upstox: Stock Market Live Updates: NIFTY50 declines 0.56%, SENSEX slips 503 points; Fortis Healthcare shares rally 6%",
     "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
    },
    "date": "2026-12-03",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "opening-1203",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Market at day's low after early rally",
+   "line": "A strong open has turned into the day's weakest point by early afternoon",
+   "more": [
+    "Business Standard: Sensex at day's low at 1 pm",
+    "Selling concentrated in PSU banks and cement"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 600 pts, Nifty below 25,500; Nifty PSU Bank down 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   },
+   "date": "2026-12-03",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -123,7 +172,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1235"
@@ -147,36 +196,10 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "neg",
-   "title": "PSU banks sold ahead of rate hike",
-   "line": "State-run lenders seen as most exposed to an expected RBI hike on Friday",
-   "more": [
-    "Central Bank of India, Bank of India and Bank of Maharashtra the top PSU bank losers",
-    "Some traders booking profits from late-November buying",
-    "Decision due Friday, 4 December"
-   ],
-   "src": {
-    "title": "ETV Bharat: Stock Market Today: Why Did Sensex & Nifty Fall After Rising In Early Trade?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-03",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
-    "slot": "1335"
+    "slot": "1005"
    }
   },
   {
@@ -201,30 +224,6 @@
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "opening-1203",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Value buying at open fades before RBI",
-   "line": "Early gains on value buying have given way to a deeper midday slide",
-   "more": [
-    "Univest: value buying lifted the open but gains faded",
-    "Business Standard: UltraTech Cement and Grasim weigh"
-   ],
-   "src": {
-    "title": "Univest: Nifty 50 Today: Value Buying Lifts Open, Gains Fade Before RBI",
-    "url": "https://univest.in/blogs/nifty-50-today-sensex-rises-500-points-value-buying-gains-fade-rbi-policy"
-   },
-   "date": "2026-12-03",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
    }
   },
   {
