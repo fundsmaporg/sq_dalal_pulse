@@ -1,49 +1,76 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T10:06:57+05:30",
+ "generated_at": "2026-12-03T10:36:38+05:30",
  "date": "2026-12-03",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-03T10:08:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-03T10:38:00+05:30",
  "nifty": {
-  "value": 25654,
-  "pct": -0.05,
+  "value": 25605,
+  "pct": -0.25,
   "approx": true,
-  "asof_quote": "09:50"
+  "asof_quote": "10:22"
  },
  "mood": {
-  "label": "Bounce fades",
-  "score": -0.05,
-  "summary": "Indian shares have given up their opening gains and are hovering around flat, with PSU banks slipping and only stock-specific stories drawing buyers.",
+  "label": "Slips into red",
+  "score": -0.2,
+  "summary": "Indian shares have slipped into the red after a strong open, with PSU banks and cement dragging and caution building ahead of Friday's RBI decision.",
   "detail": {
-   "leaders": "Shakti Pumps",
-   "laggards": "PSU banks, with no specific trigger reported",
-   "tone": "Weaker than the previous note: the gap-up open faded within the first half hour and the benchmarks are now near flat. A live read with a 9:50 am print.",
+   "leaders": "Shakti Pumps; IT and private banks earlier",
+   "laggards": "Nifty PSU Bank; UltraTech Cement",
+   "tone": "Weaker than the previous note: the market has slipped from flat into modest losses as the early bounce unwinds. A live read with a 10:22 am print.",
    "watch": [
-    "Whether the market slips back into the red",
+    "Whether selling in PSU banks spreads",
     "Brent's move near $96",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex down 180 pts, Nifty near 25,600; Nifty PSU Bank down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Shakti Pumps surges on a large solar pump order",
-     "why": "Buying is limited to stocks with fresh company news as the broader bounce fades.",
+     "summary": "Shakti Pumps holds its surge; IT and private banks led early gains",
+     "why": "Stock-specific news and an early rebound in IT supported a few names before the market turned lower.",
      "names": [
       {
        "name": "Shakti Pumps",
        "dir": "up",
        "move": "up ~11.5% (early)",
        "line": "Won a ₹471.85 crore solar pump order from MSEDCL"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "up",
+       "move": "+0.76% (early)",
+       "line": "Rebounded at the open after a two-day slide"
       }
      ],
      "src": {
-      "title": "Investing.com: Indian Stocks Open Higher as Nifty and Sensex Advance",
-      "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-nifty-and-sensex-advance-5736753"
+      "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Open Higher; RBI policy caution caps gains",
+      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-3-2026-open-report-sensex-surges-300-pts-rbi-policy-caution-caps-gains"
+     }
+    },
+    "down": {
+     "summary": "PSU banks and cement weigh as the market turns lower",
+     "why": "State-run lenders and cement stocks are the main drags as caution builds before Friday's RBI decision.",
+     "names": [
+      {
+       "name": "Nifty PSU Bank",
+       "dir": "down",
+       "move": "down ~1%",
+       "line": "State-run lenders are the weakest pocket this morning"
+      },
+      {
+       "name": "UltraTech Cement",
+       "dir": "down",
+       "line": "Top laggard; MarketsMojo cut its rating to Sell"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex down 180 pts, Nifty near 25,600; Nifty PSU Bank down 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
      }
     }
    }
@@ -53,20 +80,71 @@
   {
    "key": "opening-1203",
    "tag": "Opening",
-   "impact": "watch",
-   "title": "Opening gains fade quickly",
-   "line": "An early rally led by banks and IT gave way to flat trade within the hour",
+   "impact": "neg",
+   "title": "Early bounce reverses into losses",
+   "line": "A strong open has given way to modest losses by mid-morning",
    "more": [
-    "Business Standard: indices off highs, Nifty PSU Bank down 1%",
-    "Upstox: benchmarks flat with a negative bias at 9:50 am"
+    "Upstox names UltraTech Cement, Trent and Tech Mahindra among top laggards",
+    "Business Standard: Nifty PSU Bank down 1%",
+    "HDFC Sky says RBI caution capped the early gains"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX decline; UltraTech Cement, Trent, Tech Mahindra, among top laggards",
+    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
    },
    "date": "2026-12-03",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI caution caps the rebound",
+   "line": "Traders hold back ahead of an expected rate hike on Friday",
+   "more": [
+    "One report says Dalal Street is rallying into a likely RBI hike",
+    "Another says RBI caution is capping gains",
+    "Decision due Friday, 4 December"
+   ],
+   "src": {
+    "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Open Higher; RBI policy caution caps gains",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-3-2026-open-report-sensex-surges-300-pts-rbi-policy-caution-caps-gains"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-03",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "stocks-in-news-1203",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "UltraTech cut to Sell by MarketsMojo",
+   "line": "The cement leader is among the morning's top laggards",
+   "more": [
+    "MarketsMojo cites mixed financial and technical signals",
+    "Cement among the weaker sectors this morning"
+   ],
+   "src": {
+    "title": "MarketsMojo: UltraTech Cement Downgraded to Sell Amid Mixed Financial and Technical Signals",
+    "url": "https://www.marketsmojo.com/news/stock-recommendation/ultratech-cement-downgraded-to-sell-amid-mixed-financial-and-technical-signals-4282031"
+   },
+   "date": "2026-12-03",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -92,59 +170,10 @@
    "slot": "1005",
    "when": "10:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "stocks-in-news-1203",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Suraksha Diagnostic crashes over 12%",
-   "line": "The diagnostics chain is among the biggest early losers",
-   "more": [
-    "Upstox reports a fall of more than 12%",
-    "No trigger reported so far"
-   ],
-   "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX trade flat with negative bias; Suraksha Diagnostic shares crash over 12%",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
-   },
-   "date": "2026-12-03",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Banks lead as RBI decision nears",
-   "line": "Banking stocks support gains as investors track the MPC meeting",
-   "more": [
-    "Decision due Friday, 4 December",
-    "Banking stocks supported the early gains"
-   ],
-   "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY50 climbs 0.4%, SENSEX jumps 503 points",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-03",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
    }
   },
   {
