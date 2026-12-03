@@ -1,32 +1,52 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T16:06:26+05:30",
+ "generated_at": "2026-12-03T16:36:27+05:30",
  "date": "2026-12-03",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-03T16:08:00+05:30",
+ "asof": "2026-12-03T16:38:00+05:30",
  "nifty": {
   "value": 25648.5,
   "chg": -21.5,
   "pct": -0.08
  },
+ "metrics": {
+  "usd_inr": {
+   "value": 92.97,
+   "asof": "3 Dec close",
+   "approx": false,
+   "src": {
+    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
+    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
+   }
+  },
+  "india_vix": {
+   "value": 15.33,
+   "asof": "3 Dec close",
+   "approx": false,
+   "src": {
+    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
+    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
+   }
+  }
+ },
  "mood": {
-  "label": "Third day down",
-  "score": -0.25,
-  "summary": "Indian shares ended a third straight session lower but well off the day's lows, with banks and IT dragging while pharma and healthcare cushioned the fall ahead of the RBI decision.",
+  "label": "Steady slide",
+  "score": -0.2,
+  "summary": "Indian shares closed a third straight session slightly lower, with banks dragging and pharma cushioning, while the fear gauge eased and the rupee held steady ahead of the RBI decision.",
   "detail": {
    "leaders": "Nifty Pharma; Shakti Pumps",
    "laggards": "Nifty PSU Bank; Grasim",
-   "tone": "Firmer than the previous note: a late recovery left the Nifty only marginally lower after a much deeper midday fall. A read on the finished session.",
+   "tone": "Calmer than the session suggested: volatility eased and the rupee was steady, so the third losing day looks more like caution before the RBI than panic. Provisional FII and DII data were not yet out.",
    "watch": [
     "RBI policy decision on Friday, 4 December at 10 am",
     "Provisional FII and DII flows for today",
     "Brent's move near $96"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex falls for 3rd day, down 263 pts; Nifty ends at 25,649; banks top laggard",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
+    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
    },
    "movers": {
     "up": {
@@ -76,15 +96,64 @@
  },
  "insights": [
   {
+   "key": "volatility",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "India VIX eases 4.8% before RBI",
+   "line": "The fear gauge fell even as stocks slipped for a third day",
+   "more": [
+    "India VIX down 4.78% to 15.33",
+    "Suggests limited panic ahead of the rate decision"
+   ],
+   "src": {
+    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
+    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
+   },
+   "thread": "volatility",
+   "date": "2026-12-03",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Rupee steady near 92.97",
+   "line": "The rupee closed little changed against the dollar",
+   "more": [
+    "Closed at 92.97 vs 92.98 previous close (ChiniMandi)",
+    "Another report put Wednesday's close at 93.12"
+   ],
+   "src": {
+    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
+    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
+   },
+   "thread": "rupee",
+   "date": "2026-12-03",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "rbi-policy",
    "tag": "Policy",
-   "impact": "neg",
-   "title": "Banks drag on the eve of the RBI decision",
-   "line": "Lenders were the biggest laggards ahead of Friday's rate decision",
+   "impact": "watch",
+   "title": "All eyes on Friday's RBI decision",
+   "line": "Banks stayed under pressure as the MPC meeting ends",
    "more": [
-    "PSU banks the worst-performing sector",
-    "Nifty Bank also among the biggest decliners",
-    "One preview sees a 50 bp hike; most economists expect 25 bp"
+    "Decision due Friday, 4 December, at 10 am",
+    "Most economists expect a 25 bp hike; one preview sees 50 bp"
    ],
    "src": {
     "title": "Punjab Kesari: Sensex, Nifty fall for 3rd straight session ahead of RBI policy outcome",
@@ -92,8 +161,8 @@
    },
    "thread": "rbi-policy",
    "date": "2026-12-03",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -120,7 +189,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1605"
@@ -144,7 +213,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1235"
@@ -444,56 +513,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee weakens to 92.98",
-   "line": "The rupee ended at 92.98 per dollar, from 92.50, as oil jumped",
-   "more": [
-    "Previous close given as 92.50; an earlier note had 92.40 provisional",
-    "Higher oil raises India's import bill"
-   ],
-   "src": {
-    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
-    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
-   },
-   "thread": "rupee",
-   "date": "2026-12-02",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "volatility",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "India VIX readings conflict",
-   "line": "Reports differ on whether the fear gauge rose or eased by the close",
-   "more": [
-    "One report: VIX up 1.96% to 16.08",
-    "Another: VIX down 2.41% to 15.77"
-   ],
-   "src": {
-    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
-    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
-   },
-   "thread": "volatility",
-   "date": "2026-12-02",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
