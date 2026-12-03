@@ -1,55 +1,54 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T14:06:48+05:30",
+ "generated_at": "2026-12-03T14:36:13+05:30",
  "date": "2026-12-03",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-03T14:08:00+05:30",
- "nifty": {
-  "value": 25592.5,
-  "chg": -77.5,
-  "pct": -0.3,
-  "asof_quote": "14:00"
- },
+ "asof": "2026-12-03T14:38:00+05:30",
  "mood": {
-  "label": "Paring losses",
-  "score": -0.25,
-  "summary": "Indian shares have recovered part of their midday slide but remain in the red, with state-run banks still the main drag and smaller stocks trading mixed ahead of the RBI decision.",
+  "label": "Losses narrow",
+  "score": -0.2,
+  "summary": "Indian shares are trimming losses in the afternoon, with pharma stocks and smallcaps firming while state-run banks keep the benchmarks slightly lower ahead of the RBI decision.",
   "detail": {
-   "leaders": "Cyient, Bharat Electronics",
+   "leaders": "Pharma stocks; Shakti Pumps, Cyient",
    "laggards": "Central Bank of India, PNB, Bank of Maharashtra",
-   "tone": "Firmer than the previous note: the market has clawed back a good part of its midday losses, with HDFC Bank trading higher. A live read with a 2 pm print.",
+   "tone": "Firmer than the previous note as losses narrow further, with smallcaps edging higher. This is a read on market behaviour rather than a fresh timed print.",
    "watch": [
-    "Whether the recovery extends into the close",
+    "Whether the market turns positive before the close",
     "Whether PSU banks find a floor",
-    "RBI policy decision on Friday, 4 December"
+    "RBI policy decision on Friday, 4 December at 10 am"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty near 25,600; SMIDs trade mixed",
+    "title": "Business Standard: Stock Market LIVE: Sensex pares loss but down 200 pts, Nifty around 25,600; pharma shares advance",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Cyient holds its deal-led jump; BEL gains among PSU stocks",
-     "why": "Company-specific news supports a few names as the broader market claws back losses.",
+     "summary": "Pharma advances; Shakti Pumps and Cyient hold order-led gains",
+     "why": "Defensive buying in pharma and company-specific orders lift a handful of names as the selling eases.",
      "names": [
+      {
+       "name": "Nifty Pharma",
+       "dir": "up",
+       "line": "Pharma shares advance as the market pares losses"
+      },
+      {
+       "name": "Shakti Pumps",
+       "dir": "up",
+       "move": "up to 14.5%",
+       "line": "Won a ₹471.85 crore solar pump order from MSEDCL"
+      },
       {
        "name": "Cyient",
        "dir": "up",
        "move": "+10.4%",
        "line": "European arm won a contract worth over $145 mn from a telecom provider"
-      },
-      {
-       "name": "Bharat Electronics",
-       "dir": "up",
-       "move": "+2.16%",
-       "line": "Gains while most other PSU stocks fall; no trigger reported"
       }
      ],
      "src": {
-      "title": "Business Upturn: PSU stocks today, December 3: Central Bank falls 2.50%, PNB down 1.89%; Bharat Electronics up 2.16%",
-      "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-3-central-bank-falls-2-50-pnb-down-1-89-bharat-electronics-up-2-16/"
+      "title": "Business Standard: Stock Market LIVE: Sensex pares loss but down 200 pts, Nifty around 25,600; pharma shares advance",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
      }
     },
     "down": {
@@ -85,22 +84,48 @@
  },
  "insights": [
   {
+   "key": "shakti-pumps-order",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Shakti Pumps spikes up to 14.5%",
+   "line": "The ₹471.85 crore MSEDCL order lifts a stock still down 45% this year",
+   "more": [
+    "Hit a day's high of ₹403 on BSE vs ₹351.95 previous close",
+    "Another report puts the gain at about 12%, high ₹394",
+    "Stock down 45% year to date"
+   ],
+   "src": {
+    "title": "Business Standard: Shakti Pumps shares spike 14% on ₹472-crore order win; down 45% YTD",
+    "url": "https://business-standard.com/markets/news/shakti-pumps-shares-spike-14-on-472-crore-order-win-down-45-ytd-126120300274_1.html"
+   },
+   "date": "2026-12-03",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "1005"
+   }
+  },
+  {
    "key": "opening-1203",
    "tag": "Opening",
    "impact": "watch",
-   "title": "Market recovers part of midday slide",
-   "line": "Benchmarks claw back losses in the afternoon as smaller stocks trade mixed",
+   "title": "Market pares losses; pharma advances",
+   "line": "Benchmarks recover from midday lows, with smallcaps edging up",
    "more": [
-    "Upstox: HDFC Bank trades in the green",
-    "Business Standard: midcaps and smallcaps mixed"
+    "Business Standard: pharma shares advance",
+    "Nifty Smallcap 100 up 0.31%, Midcap 100 down 0.10% in the afternoon",
+    "Business Today: indices gave up early gains"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty near 25,600; SMIDs trade mixed",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    "title": "Business Today: Sensex, Nifty give up early gains; what's weighing on D Street?",
+    "url": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-give-up-early-gains-whats-weighing-on-d-street-570908-2026-12-03"
    },
    "date": "2026-12-03",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1435",
+   "when": "14:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -112,20 +137,20 @@
    "key": "rbi-policy",
    "tag": "Policy",
    "impact": "neg",
-   "title": "PSU banks still weigh before RBI",
-   "line": "DSIJ cites PSU bank stocks as the main drag on the benchmarks",
+   "title": "RBI decision Friday at 10 am",
+   "line": "PSU banks stay weak as markets await the expected rate hike",
    "more": [
-    "Nifty PSU Bank among the weakest sectors all day",
-    "Decision due Friday, 4 December"
+    "Decision due Friday, 4 December, at 10 am",
+    "Nifty PSU Bank the weakest sector of the day"
    ],
    "src": {
-    "title": "DSIJ: Sensex Falls 412 Points, Nifty 50 Declines 125 Points as PSU Bank Stocks Weigh",
-    "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-412-points-nifty-50-declines-125-points-as-psu-bank-stocks-weigh-60759"
+    "title": "Business Today: Sensex, Nifty give up early gains; what's weighing on D Street?",
+    "url": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-give-up-early-gains-whats-weighing-on-d-street-570908-2026-12-03"
    },
    "thread": "rbi-policy",
    "date": "2026-12-03",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1435",
+   "when": "14:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -151,7 +176,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1205"
@@ -253,30 +278,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "shakti-pumps-order",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Shakti Pumps jumps on MSEDCL order",
-   "line": "The stock rises about 11.5% after a ₹471.85 crore solar pump order",
-   "more": [
-    "Order from Maharashtra's state power distributor MSEDCL",
-    "Among the top gainers in early trade"
-   ],
-   "src": {
-    "title": "Investing.com: Indian Stocks Open Higher as Nifty and Sensex Advance",
-    "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-higher-as-nifty-and-sensex-advance-5736753"
-   },
-   "date": "2026-12-03",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1005"
    }
   },
   {
