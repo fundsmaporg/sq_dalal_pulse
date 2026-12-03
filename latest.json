@@ -1,38 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T12:06:17+05:30",
+ "generated_at": "2026-12-03T12:36:19+05:30",
  "date": "2026-12-03",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-03T12:08:00+05:30",
+ "asof": "2026-12-03T12:38:00+05:30",
  "nifty": {
-  "value": 25544.9,
-  "chg": -125.1,
-  "pct": -0.49,
-  "asof_quote": "12:00"
+  "value": 25526,
+  "pct": -0.56,
+  "approx": true,
+  "asof_quote": "12:16"
  },
  "mood": {
-  "label": "Losses deepen",
-  "score": -0.35,
-  "summary": "Indian shares are extending their slide into midday, with PSU banks and cement heavyweights dragging while IT and autos hold up, as caution grips the market before the RBI's rate call.",
+  "label": "Near day's low",
+  "score": -0.4,
+  "summary": "Indian shares are near the day's lows into the afternoon, with banks, cement and Reliance weighing as investors trim risk before the RBI's rate decision.",
   "detail": {
-   "leaders": "Cyient; Nifty IT, Nifty Auto",
+   "leaders": "Cyient; Nifty Auto",
    "laggards": "Nifty PSU Bank; UltraTech Cement, Grasim",
-   "tone": "Weaker than the previous note: the market has slipped further below the open as selling in PSU banks and cement builds. A live read with a 12 noon print.",
+   "tone": "Weaker than the previous note: the market has slipped to fresh lows for the day, with selling spreading to banking, metal and IT stocks. A live read with a 12:16 pm print.",
    "watch": [
-    "Whether the market finds support into the afternoon",
-    "Whether PSU bank selling eases",
+    "Whether the market holds the day's low",
+    "Whether IT gives up its early gains",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,550; UltraTech Cement, Grasim shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    "title": "Upstox: Stock Market Live Updates: NIFTY50 declines 0.56%, SENSEX slips 503 points; RIL falls 1%",
+    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
    },
    "movers": {
     "up": {
-     "summary": "Cyient jumps on a big contract; IT and autos are the firmest sectors",
-     "why": "Company-specific news and an IT recovery after a two-day slide offer some support.",
+     "summary": "Cyient holds its contract-led jump; autos stay among the firmer sectors",
+     "why": "Company-specific news and steady autos offer limited support on a weak day.",
      "names": [
       {
        "name": "Cyient",
@@ -41,14 +41,9 @@
        "line": "European arm won a contract worth over $145 mn from a telecom provider"
       },
       {
-       "name": "Nifty IT",
-       "dir": "up",
-       "line": "Among the top sectors as IT rebounds after a two-day slide"
-      },
-      {
        "name": "Nifty Auto",
        "dir": "up",
-       "line": "Among the strongest sectors in a soft market"
+       "line": "Among the stronger sectors this morning"
       }
      ],
      "src": {
@@ -58,7 +53,7 @@
     },
     "down": {
      "summary": "PSU banks and cement heavyweights lead the losses",
-     "why": "Rate-sensitive PSU banks are sold ahead of an expected RBI hike, while cement majors weigh on the indices.",
+     "why": "Lenders are sold ahead of an expected RBI hike, and cement stocks give back part of November's rally.",
      "names": [
       {
        "name": "Nifty PSU Bank",
@@ -68,12 +63,12 @@
       {
        "name": "UltraTech Cement",
        "dir": "down",
-       "line": "Among the main drags; MarketsMojo cut its rating to Sell"
+       "line": "Profit-taking after a 13.7% November rally; MarketsMojo cut to Sell"
       },
       {
        "name": "Grasim",
        "dir": "down",
-       "line": "Weighs on the indices alongside UltraTech, its cement arm"
+       "line": "Tracks UltraTech, its cement arm, lower"
       }
      ],
      "src": {
@@ -85,6 +80,79 @@
   }
  },
  "insights": [
+  {
+   "key": "stocks-in-news-1203",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Reliance falls about 1%",
+   "line": "The index heavyweight adds to the midday pressure",
+   "more": [
+    "Upstox reports RIL down about 1%",
+    "No specific trigger reported so far"
+   ],
+   "src": {
+    "title": "Upstox: Stock Market Live Updates: NIFTY50 declines 0.56%, SENSEX slips 503 points; RIL falls 1%",
+    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+   },
+   "date": "2026-12-03",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "ultratech-pullback",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "UltraTech extends pullback after rally",
+   "line": "The cement leader gives back gains after a 13.7% rise in November",
+   "more": [
+    "Multibagg links the fall to profit-taking after the November run",
+    "MarketsMojo downgraded the stock to Sell",
+    "Grasim, its parent, also lower"
+   ],
+   "src": {
+    "title": "Multibagg: UltraTech Cement Pullback Follows 13.7% November Rally",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ultratech-cement-reentry-price-outlook-cmx62rngc002f2tp8j3w6rugt"
+   },
+   "date": "2026-12-03",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Selling spreads to banks, metals, IT",
+   "line": "Late-morning losses widen beyond PSU banks",
+   "more": [
+    "IndiaIPO cites selling in banking, metal and IT stocks",
+    "PSU banks remain the weakest sector"
+   ],
+   "src": {
+    "title": "IndiaIPO: Sensex Today: Sensex extends losses, Nifty below 25,600; PSU banks drag",
+    "url": "https://www.indiaipo.in/news/detail/sensex-today-stock-market-live-sensex-extends-losses-to-300-pts-nifty-below-25600-psu-banks-m"
+   },
+   "date": "2026-12-03",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1005"
+   }
+  },
   {
    "key": "rbi-policy",
    "tag": "Policy",
@@ -105,7 +173,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-27",
     "slot": "1335"
@@ -129,7 +197,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1205"
@@ -152,30 +220,6 @@
    "date": "2026-12-03",
    "slot": "1205",
    "when": "12:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "stocks-in-news-1203",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Voltas rises about 3%",
-   "line": "The air-conditioner maker is among the notable gainers in late morning",
-   "more": [
-    "Upstox reports Voltas up about 3%",
-    "No specific trigger reported so far"
-   ],
-   "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX decline; Voltas shares rise 3%",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
-   },
-   "date": "2026-12-03",
-   "slot": "1135",
-   "when": "11:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -381,31 +425,6 @@
    "first_seen": {
     "date": "2026-11-27",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Every sector ends in the red",
-   "line": "Midcaps fell harder than the benchmarks; smallcaps fell less",
-   "more": [
-    "Midcaps fell more than the benchmarks, smallcaps less",
-    "Reports differ slightly on the size of the midcap and smallcap falls",
-    "IT the weakest sector; banking and IT the biggest drags"
-   ],
-   "src": {
-    "title": "Trendlyne: Market closes lower as banking and IT stocks drag",
-    "url": "https://trendlyne.com/posts/5971538/market-closes-lower-as-banking-and-it-stocks-drag"
-   },
-   "date": "2026-12-02",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1005"
    }
   },
   {
