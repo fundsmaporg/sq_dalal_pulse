@@ -1,33 +1,45 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-03T11:36:45+05:30",
+ "generated_at": "2026-12-03T12:06:17+05:30",
  "date": "2026-12-03",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-03T11:38:00+05:30",
+ "asof": "2026-12-03T12:08:00+05:30",
+ "nifty": {
+  "value": 25544.9,
+  "chg": -125.1,
+  "pct": -0.49,
+  "asof_quote": "12:00"
+ },
  "mood": {
-  "label": "Narrow range",
-  "score": -0.15,
-  "summary": "Indian shares are drifting in a narrow range with small losses, as IT and autos hold up while PSU banks weigh ahead of Friday's RBI decision.",
+  "label": "Losses deepen",
+  "score": -0.35,
+  "summary": "Indian shares are extending their slide into midday, with PSU banks and cement heavyweights dragging while IT and autos hold up, as caution grips the market before the RBI's rate call.",
   "detail": {
-   "leaders": "Nifty IT, Nifty Auto; Shakti Pumps",
-   "laggards": "Nifty PSU Bank; UltraTech Cement",
-   "tone": "Slightly steadier than the previous note, with losses narrowing a little in a tight range. This is a read on market behaviour rather than a fresh timed print.",
+   "leaders": "Cyient; Nifty IT, Nifty Auto",
+   "laggards": "Nifty PSU Bank; UltraTech Cement, Grasim",
+   "tone": "Weaker than the previous note: the market has slipped further below the open as selling in PSU banks and cement builds. A live read with a 12 noon print.",
    "watch": [
-    "Whether the market turns positive into the afternoon",
-    "Whether PSU bank selling deepens",
+    "Whether the market finds support into the afternoon",
+    "Whether PSU bank selling eases",
     "RBI policy decision on Friday, 4 December"
    ],
    "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX decline; Voltas shares rise 3%",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,550; UltraTech Cement, Grasim shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT and autos stay firm; Shakti Pumps holds its surge",
-     "why": "IT continues to recover after a two-day slide, and stock-specific news supports a few names.",
+     "summary": "Cyient jumps on a big contract; IT and autos are the firmest sectors",
+     "why": "Company-specific news and an IT recovery after a two-day slide offer some support.",
      "names": [
+      {
+       "name": "Cyient",
+       "dir": "up",
+       "move": "+10.4%",
+       "line": "European arm won a contract worth over $145 mn from a telecom provider"
+      },
       {
        "name": "Nifty IT",
        "dir": "up",
@@ -37,36 +49,35 @@
        "name": "Nifty Auto",
        "dir": "up",
        "line": "Among the strongest sectors in a soft market"
-      },
-      {
-       "name": "Shakti Pumps",
-       "dir": "up",
-       "move": "up ~11.5% (early)",
-       "line": "Won a ₹471.85 crore solar pump order from MSEDCL"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+      "title": "ETV Bharat: Stock Market Today: Why Did Sensex & Nifty Fall After Rising In Early Trade?",
+      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
      }
     },
     "down": {
-     "summary": "PSU banks remain the weakest sector; UltraTech among top laggards",
-     "why": "State-run lenders lead the decline as caution builds before the RBI's rate decision.",
+     "summary": "PSU banks and cement heavyweights lead the losses",
+     "why": "Rate-sensitive PSU banks are sold ahead of an expected RBI hike, while cement majors weigh on the indices.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "line": "The biggest sectoral decliner this morning"
+       "line": "Seen as most sensitive to a rate hike; some profit-taking too"
       },
       {
        "name": "UltraTech Cement",
        "dir": "down",
-       "line": "Top laggard; MarketsMojo cut its rating to Sell"
+       "line": "Among the main drags; MarketsMojo cut its rating to Sell"
+      },
+      {
+       "name": "Grasim",
+       "dir": "down",
+       "line": "Weighs on the indices alongside UltraTech, its cement arm"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,550; UltraTech Cement, Grasim shares weigh",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
      }
     }
@@ -74,6 +85,80 @@
   }
  },
  "insights": [
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "PSU banks sold ahead of rate hike",
+   "line": "State-run lenders seen as most exposed to an expected RBI hike on Friday",
+   "more": [
+    "Central Bank of India, Bank of India and Bank of Maharashtra the top PSU bank losers",
+    "Some traders booking profits from late-November buying",
+    "Decision due Friday, 4 December"
+   ],
+   "src": {
+    "title": "ETV Bharat: Stock Market Today: Why Did Sensex & Nifty Fall After Rising In Early Trade?",
+    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-03",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-27",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "cyient-contract",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Cyient hits 52-week high on big deal",
+   "line": "Its European arm wins a contract worth over $145 million (~₹1,349 cr)",
+   "more": [
+    "Client is a major European telecom services provider",
+    "Shares up 10.4% to a 52-week high of ₹1,353.20 on NSE"
+   ],
+   "src": {
+    "title": "ETV Bharat: Stock Market Today: Why Did Sensex & Nifty Fall After Rising In Early Trade?",
+    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
+   },
+   "date": "2026-12-03",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "opening-1203",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Value buying at open fades before RBI",
+   "line": "Early gains on value buying have given way to a deeper midday slide",
+   "more": [
+    "Univest: value buying lifted the open but gains faded",
+    "Business Standard: UltraTech Cement and Grasim weigh"
+   ],
+   "src": {
+    "title": "Univest: Nifty 50 Today: Value Buying Lifts Open, Gains Fade Before RBI",
+    "url": "https://univest.in/blogs/nifty-50-today-sensex-rises-500-points-value-buying-gains-fade-rbi-policy"
+   },
+   "date": "2026-12-03",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0845"
+   }
+  },
   {
    "key": "stocks-in-news-1203",
    "tag": "Stocks",
@@ -92,59 +177,10 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "opening-1203",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Losses narrow in late-morning trade",
-   "line": "Benchmarks stay slightly lower after reversing the gap-up open",
-   "more": [
-    "Upstox shows the decline easing in its latest update",
-    "PSU banks remain the main drag"
-   ],
-   "src": {
-    "title": "Upstox: Stock Market Live Updates: NIFTY, SENSEX decline; Voltas shares rise 3%",
-    "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
-   },
-   "date": "2026-12-03",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI decision a day away",
-   "line": "Rate-sensitive PSU banks stay under pressure before Friday's call",
-   "more": [
-    "Nifty PSU Bank the weakest sector this morning",
-    "Decision due Friday, 4 December"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-03",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-27",
-    "slot": "1335"
    }
   },
   {
