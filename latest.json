@@ -1,88 +1,83 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T10:36:31+05:30",
+ "generated_at": "2026-12-04T11:06:34+05:30",
  "date": "2026-12-04",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-04T10:35:00+05:30",
- "metrics": {
-  "usd_inr": {
-   "value": 92.83,
-   "asof": "4 Dec, after the policy decision (live blog)",
-   "approx": true,
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 300 pts; Rupee strengthens to 92.83/$; 10-year yield at 7.39%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   }
-  }
- },
+ "asof": "2026-12-04T11:05:00+05:30",
  "mood": {
-  "label": "Relief rebound",
-  "score": 0.15,
-  "summary": "Shares recover after a brief wobble on the RBI's bigger-than-expected rate hike, with banks leading the rebound while real estate stocks slide.",
+  "label": "Banks lead higher",
+  "score": 0.3,
+  "summary": "The market holds firmly in the green after the RBI's rate hike, with banks driving the gains while autos, realty and other rate-sensitive groups stay under pressure.",
   "detail": {
-   "leaders": "Banks led by Axis Bank; Nifty Bank",
-   "laggards": "Realty: Nifty Realty, Lodha Developers, DLF",
-   "tone": "A live read: the market swung briefly on the hike, then turned higher, with banks recovering and the rupee firming. No timed Nifty reading after 09:15 was found, so this note describes how the market is behaving.",
+   "leaders": "Banks: Nifty PSU Bank, SBI, Axis Bank",
+   "laggards": "Rate-sensitives: Nifty Realty, Godrej Properties, autos",
+   "tone": "A live read: the market is firmer than in the previous note, with banks taking over from the early wobble. Reports give different intraday levels, so this note describes direction rather than quoting a fresh Nifty print.",
    "watch": [
     "The governor's noon press conference on further hikes",
-    "Whether the bank-led rebound holds",
-    "Bond yields and the rupee after the decision"
+    "Whether the bank rally lasts into the afternoon",
+    "Whether autos and realty find a floor"
    ],
    "src": {
-    "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
-    "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+    "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks lead the recovery after the policy decision, with Axis Bank on top",
-     "why": "Lenders bounced once the RBI's 50 bp hike was out, after several sessions of selling before the decision.",
+     "summary": "Lenders lead the market higher after the policy decision",
+     "why": "Banks welcomed the 50 bp hike once it was out, after several days of selling before the decision.",
      "names": [
       {
-       "name": "Nifty Bank",
+       "name": "Nifty PSU Bank",
        "dir": "up",
-       "move": "+0.94%",
-       "line": "The rate-sensitive bank index leads the market's post-policy recovery"
+       "move": "+1.23%",
+       "line": "State-run lenders recover after leading the pre-policy sell-off"
+      },
+      {
+       "name": "SBI",
+       "dir": "up",
+       "move": "up to 2%",
+       "line": "Among the bank stocks gaining up to 2% after the hike"
       },
       {
        "name": "Axis Bank",
        "dir": "up",
        "move": "+2.71%",
-       "line": "Top gainer in the banking pack after the hike"
+       "line": "Top gainer in the banking pack after the decision"
       }
      ],
      "src": {
-      "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
-      "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+      "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+      "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
      }
     },
     "down": {
-     "summary": "Real estate stocks are the weakest group after the hike",
-     "why": "Developers fell after the RBI's larger-than-expected rate increase.",
+     "summary": "Real estate and autos slide after the larger-than-expected hike",
+     "why": "Rate-sensitive sectors fell after the RBI's larger-than-expected hike, per Business Standard and Business Today.",
      "names": [
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "move": "-1.51%",
-       "line": "The weakest sector index after the rate decision"
+       "move": "-1.6% (10:25)",
+       "line": "The weakest sector index after the hike"
       },
       {
-       "name": "Lodha Developers",
+       "name": "Godrej Properties",
        "dir": "down",
-       "move": "-3.61%",
-       "line": "Steepest fall among realty names after the hike"
+       "move": "down 2-3%",
+       "line": "Down with DLF, Lodha and Brigade in the 2-3% range"
       },
       {
-       "name": "DLF",
+       "name": "Nifty Auto",
        "dir": "down",
-       "move": "-2.58%",
-       "line": "Lower with the rest of the realty pack after the decision"
+       "move": "down up to 2%",
+       "line": "Autos extended losses after the rate hike"
       }
      ],
      "src": {
-      "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
-      "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+      "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+      "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
      }
     }
    }
@@ -93,26 +88,75 @@
    "key": "rbi-policy",
    "tag": "Policy",
    "impact": "neg",
-   "title": "RBI hikes repo 50 bp to 6%",
-   "line": "The MPC voted unanimously for a hike twice the size most economists expected",
+   "title": "RBI raises inflation forecast, GDP to 7.5%",
+   "line": "Alongside the 50 bp hike to 6%, the RBI expects inflation near 6% for three quarters",
    "more": [
-    "Repo goes to 6.0% from 5.5%",
-    "The 'calibrated tightening' stance stays",
-    "October retail inflation was 6.09%"
+    "FY27 CPI forecast raised to 5.3% from 5.2%",
+    "FY27 GDP growth projected at 7.5%",
+    "Q3 FY27 inflation seen at 6.3%",
+    "Total hikes since October now 75 bp"
    ],
    "src": {
-    "title": "Business Standard: RBI hikes repo rate by 50 bps to 6%; retains calibrated tightening stance",
-    "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
+    "title": "Business Standard: RBI MPC raises FY27 inflation forecast to 5.3%, projects GDP growth at 7.5%",
+    "url": "https://www.business-standard.com/amp/economy/news/rbi-mpc-raises-fy27-inflation-forecast-to-5-3-projects-gdp-growth-at-7-5-126120400215_1.html"
    },
    "thread": "rbi-policy",
    "date": "2026-12-04",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-29",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "realty-stocks",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty and autos skid after hike",
+   "line": "DLF, Lodha, Godrej Properties and Brigade are down 2-3%",
+   "more": [
+    "Business Standard: realty index down 1.6% at 10:25",
+    "Upstox: autos, cement and NBFCs also fell after the hike"
+   ],
+   "src": {
+    "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
+   },
+   "date": "2026-12-04",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "bank-rally-1204",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Banks welcome the rate hike",
+   "line": "Bank, PSU bank and private bank indices are all up about 1%",
+   "more": [
+    "Upstox: Nifty Bank up as much as 800 points intraday",
+    "Axis Bank the top bank gainer"
+   ],
+   "src": {
+    "title": "Business Today: Banking stocks welcome 50 bps rate hike; realty, auto extend losses",
+    "url": "https://www.businesstoday.in/markets/stocks/story/banking-stocks-welcome-50-bps-rate-hike-realty-auto-extend-losses-571194-2026-12-04"
+   },
+   "date": "2026-12-04",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1105"
    }
   },
   {
@@ -134,35 +178,10 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Realty stocks hit by the hike",
-   "line": "Developers are the weakest group after the rate decision",
-   "more": [
-    "Lodha Developers down 3.61%",
-    "DLF down 2.58%",
-    "Business Standard: consumer durables also among the weakest"
-   ],
-   "src": {
-    "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
-    "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
-   },
-   "date": "2026-12-04",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "1035"
    }
   },
   {
