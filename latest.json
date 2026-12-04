@@ -1,82 +1,156 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T14:36:28+05:30",
+ "generated_at": "2026-12-04T15:06:15+05:30",
  "date": "2026-12-04",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-04T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-04T15:05:00+05:30",
  "mood": {
-  "label": "Holding higher",
+  "label": "Steady into close",
   "score": 0.25,
-  "summary": "Indian shares hold a gain into the last hour after the RBI's rate hike, with IT and banks in front and real estate and consumer durables lagging.",
+  "summary": "Indian shares head into the final half-hour higher after the RBI's rate hike, with banks, IT and FMCG advancing while midcaps and real estate lag.",
   "detail": {
-   "leaders": "IT and banks: Nifty IT, HCL Tech, Nifty PSU Bank",
-   "laggards": "Rate-sensitives: Nifty Realty, Nifty Consumer Durables",
-   "tone": "A live read: a touch softer than the previous note, still higher but slightly off the afternoon high, judging by the live blog's headline. No Nifty print newer than 14:00 was found, so this describes direction rather than a level.",
+   "leaders": "Banks, IT, FMCG: Nifty Private Bank, Nifty PSU Bank, HCL Tech",
+   "laggards": "Midcaps and realty: Nifty Midcap 100, Nifty Realty",
+   "tone": "A live read: much the same as the previous note, holding a steady gain without fresh momentum. No Nifty print newer than 14:00 was found, so this describes direction rather than a level.",
    "watch": [
-    "Whether the gain survives the last hour",
+    "How the market finishes in the last half-hour",
     "Provisional FII/DII flows after the close",
-    "Whether realty steadies before the close"
+    "Whether midcaps recover by the close"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; bank, IT, FMCG shares advance",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT leads the sector table, with banks close behind",
-     "why": "IT is rebounding after recent losses, and lenders have rallied since the RBI's 50 bp hike.",
+     "summary": "Lenders and IT carry the benchmarks into the last half-hour",
+     "why": "Banks have rallied since the RBI's 50 bp hike, and IT is rebounding after recent losses.",
      "names": [
       {
-       "name": "Nifty IT",
+       "name": "Nifty Private Bank",
        "dir": "up",
-       "move": "+1.42% (midday)",
-       "line": "The top-performing sector, per the Business Standard live blog"
+       "move": "over +2% (11:41)",
+       "line": "Private lenders among the strongest gainers after the rate decision"
+      },
+      {
+       "name": "Nifty PSU Bank",
+       "dir": "up",
+       "move": "over +2% (11:41)",
+       "line": "State-run lenders recover after leading the pre-policy sell-off"
       },
       {
        "name": "HCL Tech",
        "dir": "up",
        "move": "+3.55% (midday)",
-       "line": "Leads the IT rebound and is among the top Nifty gainers"
-      },
-      {
-       "name": "Nifty PSU Bank",
-       "dir": "up",
-       "move": "+1.86%",
-       "line": "State-run lenders lead the post-policy bank rally"
+       "line": "Top Nifty gainer as the IT pack rebounds"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Outlook Money: RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+      "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement"
      }
     },
     "down": {
-     "summary": "Real estate and consumer durables remain the weakest sectors",
-     "why": "Rate-sensitive sectors have stayed lower since the RBI's larger-than-expected hike.",
+     "summary": "Midcaps and real estate lag the large-cap gains",
+     "why": "The rally has stayed concentrated in large-cap banks and IT, and rate-sensitive realty fell after the hike.",
      "names": [
+      {
+       "name": "Nifty Midcap 100",
+       "dir": "down",
+       "move": "-0.55% (11:41)",
+       "line": "Midcaps have not joined the bank-led rally"
+      },
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "move": "-1.43%",
-       "line": "The biggest sectoral faller since the rate decision"
-      },
-      {
-       "name": "Nifty Consumer Durables",
-       "dir": "down",
-       "line": "Second-weakest sector alongside realty"
+       "move": "-0.60% (11:00)",
+       "line": "Fell as much as 2.3% after the hike, then pared losses"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Outlook Money: RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+      "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "realty-stocks",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty swung sharply on the hike",
+   "line": "The realty index fell as much as 2.3% after the RBI's decision, then pared losses",
+   "more": [
+    "Outlook Money: down 0.60% at 11:00 after a 2.30% intraday fall",
+    "Business Standard reported a 1.43% fall at a later point",
+    "DLF, Lodha and Godrej Properties were down 2-3% earlier"
+   ],
+   "src": {
+    "title": "Outlook Money: RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+    "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement"
+   },
+   "date": "2026-12-04",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "bank-rally-1204",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Banks lead despite the hike",
+   "line": "Private and PSU bank indices rose over 2% by late morning",
+   "more": [
+    "Outlook Money: Nifty Bank up 1.60% at 11:41",
+    "Bank, IT and FMCG shares still advancing, per the live blog"
+   ],
+   "src": {
+    "title": "Outlook Money: RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+    "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement"
+   },
+   "date": "2026-12-04",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "breadth",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Midcaps stay in the red",
+   "line": "The rally is narrow, with midcap indices lower while large caps gain",
+   "more": [
+    "Nifty Midcap 50 down 0.73% at 11:41",
+    "Nifty Midcap 100 down 0.55%"
+   ],
+   "src": {
+    "title": "Outlook Money: RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+    "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement"
+   },
+   "date": "2026-12-04",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1005"
+   }
+  },
   {
    "key": "asia-1204",
    "tag": "Global",
@@ -96,7 +170,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1435"
@@ -121,7 +195,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -145,58 +219,10 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "bank-rally-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Banks hold the post-policy rally",
-   "line": "Lenders are still leading into the afternoon after the RBI's 50 bp hike",
-   "more": [
-    "Nifty PSU Bank up 1.86%, Nifty Private Bank up 1.77%",
-    "Axis Bank and Kotak Mahindra Bank were top Nifty gainers at 1 pm"
-   ],
-   "src": {
-    "title": "Business Standard: Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
-    "url": "https://www.business-standard.com/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html"
-   },
-   "date": "2026-12-04",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Realty still the weakest sector",
-   "line": "Real estate remains the biggest sectoral loser since the rate hike",
-   "more": [
-    "Nifty Realty down 1.43%",
-    "Consumer durables also lag"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 400 pts, Nifty above 25,600; bank, IT shares advance",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   },
-   "date": "2026-12-04",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "1035"
    }
   },
   {
@@ -273,30 +299,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Midcaps, smallcaps lag",
-   "line": "Gains are concentrated in large caps; the broader indices are in the red",
-   "more": [
-    "Nifty Midcap 100 down 0.47% at 11:00",
-    "Nifty Smallcap 100 down 0.29% at 11:00"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 700 pts, Nifty above 25,700; SMIDs underperform",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   },
-   "date": "2026-12-04",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1005"
    }
   },
   {
