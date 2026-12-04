@@ -1,87 +1,92 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T15:36:52+05:30",
+ "generated_at": "2026-12-04T16:06:21+05:30",
  "date": "2026-12-04",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-04T15:35:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-04T16:05:00+05:30",
  "nifty": {
-  "value": 25693,
-  "pct": 0.17,
-  "chg": 44.5,
-  "approx": true,
-  "asof_quote": "15:30"
+  "value": 25698.9,
+  "pct": 0.2,
+  "chg": 50.4
  },
  "mood": {
-  "label": "Losing run ends",
+  "label": "Relief close",
   "score": 0.25,
-  "summary": "Indian shares close higher, ending a three-day losing run, as banks and IT absorb the RBI's bigger-than-expected rate hike, though gains faded from the day's high and smaller stocks lagged.",
+  "summary": "Indian shares end the week's last session higher, breaking a three-day losing run as banks and IT absorb the RBI's bigger-than-expected rate hike, while autos, realty and NBFCs lag.",
   "detail": {
-   "leaders": "Banks and IT: Axis Bank, Kotak Mahindra Bank, HCL Tech",
-   "laggards": "Smallcaps and realty: Nifty Smallcap 100, Nifty Realty",
-   "tone": "A read on the finished session: much of the post-policy gain faded into the close, but the market still ended higher, breaking a three-day losing run.",
+   "leaders": "IT and banks: HCL Tech, Axis Bank, Kotak Mahindra Bank",
+   "laggards": "Rate-sensitives: Bajaj Finance, UltraTech Cement, Nifty Auto, Nifty Realty",
+   "tone": "A read on the finished session: the market closed higher after giving back much of its post-policy rally. The official Nifty close came in slightly above the provisional figure in the previous note.",
    "watch": [
-    "Provisional FII/DII flows for the day",
+    "Provisional FII/DII flows for Friday",
     "Global cues over the weekend",
-    "How banks and realty trade on Monday"
+    "Whether banks extend their rally on Monday"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex snaps 3-day losing run, rebounds 430pts, Nifty at 25,693 post MPC outcome",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
+    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
    },
    "movers": {
     "up": {
-     "summary": "Private lenders and IT stocks lead the close higher",
-     "why": "Banks rallied after the RBI's 50 bp hike, after being sold heavily before the decision, and IT rebounded from recent losses.",
+     "summary": "HCL Tech and the big private lenders lead the close",
+     "why": "Banks rallied after the RBI's 50 bp hike once the decision was out, and IT rebounded from three days of losses.",
      "names": [
+      {
+       "name": "HCL Tech",
+       "dir": "up",
+       "move": "+4.37%",
+       "line": "Top Nifty gainer as the IT pack rebounded"
+      },
       {
        "name": "Axis Bank",
        "dir": "up",
-       "move": "over +3%",
-       "line": "The biggest gainer in the banking pack after the policy"
+       "move": "+2.52%",
+       "line": "Led the bank rally after the policy decision"
       },
       {
        "name": "Kotak Mahindra Bank",
        "dir": "up",
+       "move": "+2.44%",
        "line": "Among the top Nifty50 gainers as private lenders rallied"
-      },
-      {
-       "name": "HCL Tech",
-       "dir": "up",
-       "line": "A top Nifty gainer as the IT pack rebounded"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Close: Sensex snaps 3-day losing run, rebounds 430pts, Nifty at 25,693 post MPC outcome",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Angel One: Top Gainers and Losers on December 4, 2026: HCLTech and Axis Bank Gain, While UltraTech Drops Over 2%",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-4-2026-hcltech-and-axis-bank-gain-while-ultratech-drops-over-2"
      }
     },
     "down": {
-     "summary": "Smaller stocks and real estate end the day lower",
-     "why": "The rally stayed concentrated in large-cap banks and IT, and rate-sensitive realty fell after the hike.",
+     "summary": "Rate-sensitive lenders, cement, autos and realty end lower",
+     "why": "NBFC, cement, auto and real estate stocks fell after the larger-than-expected rate increase.",
      "names": [
       {
-       "name": "Nifty Smallcap 100",
+       "name": "Bajaj Finance",
        "dir": "down",
-       "move": "-0.2%",
-       "line": "Smallcaps did not take part in the bank-led rebound"
+       "move": "-2.30%",
+       "line": "NBFCs were among the sectors that fell after the hike"
       },
       {
-       "name": "Nifty Midcap 100",
-       "dir": "flat",
-       "move": "-0.02%",
-       "line": "Midcaps ended roughly flat despite the large-cap gains"
+       "name": "UltraTech Cement",
+       "dir": "down",
+       "move": "-2.25%",
+       "line": "Cement was among the rate-sensitive groups that slipped"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "down",
+       "line": "Autos lagged after the hike, per Zee Business"
       },
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "line": "Fell as much as 2.3% after the hike, the day's weakest sector"
+       "line": "Real estate lagged after the rate decision"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Close: Sensex snaps 3-day losing run, rebounds 430pts, Nifty at 25,693 post MPC outcome",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
+      "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
      }
     }
    }
@@ -92,25 +97,76 @@
    "key": "market-close-1204",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Sensex ends 3-day losing run",
-   "line": "Banks and IT lift the benchmarks to a higher close after the RBI's 50 bp hike",
+   "title": "Three-day losing run snapped",
+   "line": "Banks and IT lead the close higher despite the RBI's 50 bp hike",
    "more": [
-    "First higher close in four sessions",
-    "Gains faded from the intraday high",
-    "Closing-auction and final Nifty figures differ between reports"
+    "Nifty Bank up 1.33%, Nifty IT up 1.94% at the close",
+    "DSIJ: PSU banks and IT led the rally",
+    "Autos and realty lagged"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex snaps 3-day losing run, rebounds 430pts, Nifty at 25,693 post MPC outcome",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
+    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
    },
    "date": "2026-12-04",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": false,
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1535"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "HCL Tech tops the Sensex",
+   "line": "HCL Tech rose over 4%, leading an IT rebound after three losing sessions",
+   "more": [
+    "HCL Tech up 4.31%, per Zee Business",
+    "Nifty IT up 1.94% at the close"
+   ],
+   "src": {
+    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
+    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-04",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "rate-sensitives-1204",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "NBFCs, cement fall after the hike",
+   "line": "Trent, Bajaj Finance and UltraTech end as the top Nifty losers",
+   "more": [
+    "Zee Business: Trent -2.38%, Bajaj Finance -2.30%, UltraTech -2.25%",
+    "Angel One lists larger falls of 2.6-2.9% for the same three",
+    "No company-specific news reported"
+   ],
+   "src": {
+    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
+    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-04",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1605"
    }
   },
   {
@@ -131,7 +187,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1105"
@@ -156,7 +212,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-29",
     "slot": "1800"
@@ -234,31 +290,6 @@
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "IT tops the sector table",
-   "line": "Nifty IT is the best sector of the day, with Route Mobile and HCL Tech up early",
-   "more": [
-    "Route Mobile up 3.84% in early trade",
-    "HCL Tech up 3.45% early, 3.55% by midday"
-   ],
-   "src": {
-    "title": "The Open Press: Sensex Today, December 4: Market Trades Higher, Nifty Below 25,650; HCL Tech, TCS Top Gainers",
-    "url": "https://theopenpress.in/article/sensex-today-december-4-2026-nifty-hcl-tech-tcs-top-gainers"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-04",
-   "slot": "1435",
-   "when": "14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
