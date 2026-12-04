@@ -1,72 +1,72 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T12:06:26+05:30",
+ "generated_at": "2026-12-04T12:36:23+05:30",
  "date": "2026-12-04",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-04T12:05:00+05:30",
+ "asof": "2026-12-04T12:35:00+05:30",
  "mood": {
-  "label": "Holding gains",
-  "score": 0.3,
-  "summary": "The market holds a solid midday gain after the RBI's rate hike, with banks in front and real estate and smaller stocks lagging.",
+  "label": "Rally extends",
+  "score": 0.4,
+  "summary": "The market extends its rally near the day's high, with banks and IT carrying the benchmarks while real estate and autos stay weak after the RBI's rate hike.",
   "detail": {
-   "leaders": "Banks: Nifty Bank, SBI",
-   "laggards": "Realty and midcaps: Nifty Realty, DLF, Nifty Midcap 100",
-   "tone": "A live read: much the same as the previous note, with a firm large-cap gain giving back a little, judging by the live blog's headline. No Nifty print newer than 11:00 was found, so this describes direction rather than a fresh level.",
+   "leaders": "Banks and defence: Nifty PSU Bank, Nifty Private Bank, Paras Defence",
+   "laggards": "Rate-sensitives: Nifty Realty, Nifty Auto",
+   "tone": "A live read: firmer than the previous note, with the rally pushing on rather than fading. No timed Nifty print newer than 11:00 was found, so this describes direction rather than a level.",
    "watch": [
-    "Whether the governor's 'data-dependent' line is read as hawkish",
-    "Whether midcaps and smallcaps turn positive",
-    "The rupee after the hike"
+    "Whether the market holds near the day's high into the afternoon",
+    "Whether midcaps and smallcaps join in",
+    "The rupee and bond yields after the hike"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 500 pts, Nifty above 25,700; SMIDs underperform",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    "title": "Business Standard: Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
+    "url": "https://www.business-standard.com/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks keep leading at midday after the policy decision",
-     "why": "Lenders are still rallying after the RBI's 50 bp hike, and the banking sector is leading the benchmarks.",
+     "summary": "State-run and private lenders lead, with a defence stock jumping on a deal",
+     "why": "Banks have rallied since the RBI's 50 bp hike, and stock-specific news is lifting some midcaps.",
      "names": [
       {
-       "name": "Nifty Bank",
+       "name": "Nifty PSU Bank",
        "dir": "up",
-       "move": "up ~1%",
-       "line": "Lead sector since the hike, per Business Standard and MarketsMojo"
+       "move": "+1.86%",
+       "line": "State-run lenders lead the post-policy bank rally"
       },
       {
-       "name": "SBI",
+       "name": "Nifty Private Bank",
        "dir": "up",
-       "move": "up to 2%",
-       "line": "Among the lenders gaining up to 2% after the decision"
+       "move": "+1.77%",
+       "line": "Private lenders gain almost as much as PSU banks"
+      },
+      {
+       "name": "Paras Defence",
+       "dir": "up",
+       "move": "+10.43%",
+       "line": "Surges on its exclusive Airbus drone partnership for Indian forces"
       }
      ],
      "src": {
-      "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
-      "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
+      "title": "Business Standard: Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
+      "url": "https://www.business-standard.com/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html"
      }
     },
     "down": {
-     "summary": "Realty and midcaps lag the large-cap rally",
-     "why": "Rate-sensitive realty is still the weakest sector after the larger-than-expected hike, and smaller stocks have not joined the rally.",
+     "summary": "Real estate and autos are the weak spots after the hike",
+     "why": "Rate-sensitive sectors are lower after the RBI's larger-than-expected 50 bp increase.",
      "names": [
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "move": "-1.6% (10:25)",
-       "line": "The sector dragging on the market after the rate decision"
+       "move": "down up to 2%",
+       "line": "Developers including DLF and Lodha are down after the hike"
       },
       {
-       "name": "DLF",
+       "name": "Nifty Auto",
        "dir": "down",
-       "move": "down 2-3%",
-       "line": "Among the realty heavyweights down 2-3% after the hike"
-      },
-      {
-       "name": "Nifty Midcap 100",
-       "dir": "down",
-       "move": "-0.47% (11:00)",
-       "line": "In the red while the headline indices are up"
+       "move": "down up to 2%",
+       "line": "Autos extend their losses after the rate decision"
       }
      ],
      "src": {
@@ -78,6 +78,82 @@
   }
  },
  "insights": [
+  {
+   "key": "bank-rally-1204",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Sensex rallies despite the 50 bp hike",
+   "line": "Banks are leading the gains, with PSU and private bank indices up nearly 2%",
+   "more": [
+    "Nifty PSU Bank up 1.86%",
+    "Nifty Private Bank up 1.77%",
+    "Business Standard asks what bolstered the bulls"
+   ],
+   "src": {
+    "title": "Business Standard: Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
+    "url": "https://www.business-standard.com/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html"
+   },
+   "date": "2026-12-04",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "stocks-in-news-1204",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Paras Defence jumps 10% on Airbus deal",
+   "line": "The stock surged after an exclusive Airbus drone partnership for Indian forces",
+   "more": [
+    "Paras Defence up 10.43%",
+    "ideaForge up 2%",
+    "Kaynes Technology down 4.67%"
+   ],
+   "src": {
+    "title": "Business Upturn: Defence sector stocks today, December 4: Paras Defence surges 10.43%, ideaForge up 2%; Kaynes Technology falls 4.67%",
+    "url": "https://businessupturn.com/finance/stock-market/defence-sector-stocks-today-december-4-paras-defence-surges-10-43-ideaforge-up-2-kaynes-technology-falls-4-67/"
+   },
+   "date": "2026-12-04",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "IT stocks among the leaders",
+   "line": "HCL Tech, Tata Elxsi and Tech Mahindra are up about 3% each",
+   "more": [
+    "HCL Technologies up 3.45%",
+    "Tata Elxsi up 3.13%",
+    "Tech Mahindra up 2.85%"
+   ],
+   "src": {
+    "title": "Business Upturn: IT sector stocks surge today, December 4: HCL Technologies jumps 3.45%, Tata Elxsi up 3.13%, Tech Mahindra gains 2.85%",
+    "url": "https://businessupturn.com/finance/stock-market/it-sector-stocks-surge-today-december-4-hcl-technologies-jumps-3-45-tata-elxsi-up-3-13-tech-mahindra-gains-2-85/"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-04",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
   {
    "key": "rbi-policy",
    "tag": "Policy",
@@ -98,7 +174,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-29",
     "slot": "1800"
@@ -123,34 +199,10 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "bank-rally-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Banks keep leading at midday",
-   "line": "MarketsMojo: banks lead the Sensex rally while realty drags",
-   "more": [
-    "The gains are concentrated in large caps",
-    "Midcaps and smallcaps are struggling to keep up"
-   ],
-   "src": {
-    "title": "MarketsMojo: Sensex Advances 0.86% as Banking Sector Leads; Realty Drags Market Lower",
-    "url": "https://www.marketsmojo.com/news/stock-market-news/sensex-advances-086-as-banking-sector-leads-realty-drags-market-lower-4283967"
-   },
-   "date": "2026-12-04",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1105"
    }
   },
   {
@@ -175,31 +227,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "IT stocks among the day's leaders",
-   "line": "HCL Tech topped the gainers at the open, and IT is still helping the benchmarks",
-   "more": [
-    "HDFC Sky: HCL Tech up 3.13% at the open",
-    "Tech Mahindra and Infosys were also up early"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex, Nifty Open Higher as Investors Await RBI Policy Decision; Oil Eases",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-4-2026-open-report-sensex-nifty-open-higher-as-investors-await-rbi-policy-decision-oil-eases"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-04",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
@@ -249,30 +276,6 @@
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "stocks-in-news-1204",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "KSH International, Paras Defence in focus",
-   "line": "New orders and partnerships put a few stocks in play at the open",
-   "more": [
-    "KSH International wins a ₹1,850 crore export contract",
-    "Paras Defence partners with Airbus on drone tenders"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch, December 4: KSH International, TVS Motor, Paras Defence, NBCC, Emcure Pharma",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-december-4-ksh-international-tvs-motor-paras-defence-nbcc-emcure-pharma-in-focus-today-406417"
-   },
-   "date": "2026-12-04",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0845"
    }
   },
   {
