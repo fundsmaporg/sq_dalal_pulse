@@ -1,27 +1,90 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T10:06:55+05:30",
+ "generated_at": "2026-12-04T10:36:31+05:30",
  "date": "2026-12-04",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-04T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-04T10:35:00+05:30",
+ "metrics": {
+  "usd_inr": {
+   "value": 92.83,
+   "asof": "4 Dec, after the policy decision (live blog)",
+   "approx": true,
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 300 pts; Rupee strengthens to 92.83/$; 10-year yield at 7.39%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+   }
+  }
+ },
  "mood": {
-  "label": "Waiting on RBI",
-  "score": -0.2,
-  "summary": "The RBI governor is announcing the policy decision. One live blog headlines a 50 bp hike; other outlets have not yet confirmed the size. Bond yields rose before the call.",
+  "label": "Relief rebound",
+  "score": 0.15,
+  "summary": "Shares recover after a brief wobble on the RBI's bigger-than-expected rate hike, with banks leading the rebound while real estate stocks slide.",
   "detail": {
-   "leaders": "No clear leaders reported before the decision",
-   "laggards": "Bank shares were mostly lower ahead of the outcome, per live blogs",
-   "tone": "Markets are holding still while the RBI speaks. India TV headlines a 50 bp hike, but this is not confirmed elsewhere yet. No Nifty reading newer than 09:15 was found.",
+   "leaders": "Banks led by Axis Bank; Nifty Bank",
+   "laggards": "Realty: Nifty Realty, Lodha Developers, DLF",
+   "tone": "A live read: the market swung briefly on the hike, then turned higher, with banks recovering and the rupee firming. No timed Nifty reading after 09:15 was found, so this note describes how the market is behaving.",
    "watch": [
-    "Confirmed hike size, 25 bp or 50 bp, and the new repo rate",
-    "Stance and inflation guidance in the governor's speech",
-    "How banks and bond yields react"
+    "The governor's noon press conference on further hikes",
+    "Whether the bank-led rebound holds",
+    "Bond yields and the rupee after the decision"
    ],
    "src": {
-    "title": "India TV: RBI Repo Rate Decision 2026 LIVE: Governor Sanjay Malhotra announces rate hike by 50 bps, loans to be costlier",
-    "url": "https://www.indiatvnews.com/business/news/rbi-repo-rate-decision-2026-live-monetary-policy-committee-mpc-outcome-announcement-by-governor-sanjay-malhotra-check-details-gdp-stock-market-2026-12-04-1061031"
+    "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
+    "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+   },
+   "movers": {
+    "up": {
+     "summary": "Banks lead the recovery after the policy decision, with Axis Bank on top",
+     "why": "Lenders bounced once the RBI's 50 bp hike was out, after several sessions of selling before the decision.",
+     "names": [
+      {
+       "name": "Nifty Bank",
+       "dir": "up",
+       "move": "+0.94%",
+       "line": "The rate-sensitive bank index leads the market's post-policy recovery"
+      },
+      {
+       "name": "Axis Bank",
+       "dir": "up",
+       "move": "+2.71%",
+       "line": "Top gainer in the banking pack after the hike"
+      }
+     ],
+     "src": {
+      "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
+      "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+     }
+    },
+    "down": {
+     "summary": "Real estate stocks are the weakest group after the hike",
+     "why": "Developers fell after the RBI's larger-than-expected rate increase.",
+     "names": [
+      {
+       "name": "Nifty Realty",
+       "dir": "down",
+       "move": "-1.51%",
+       "line": "The weakest sector index after the rate decision"
+      },
+      {
+       "name": "Lodha Developers",
+       "dir": "down",
+       "move": "-3.61%",
+       "line": "Steepest fall among realty names after the hike"
+      },
+      {
+       "name": "DLF",
+       "dir": "down",
+       "move": "-2.58%",
+       "line": "Lower with the rest of the realty pack after the decision"
+      }
+     ],
+     "src": {
+      "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
+      "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+     }
+    }
    }
   }
  },
@@ -30,21 +93,21 @@
    "key": "rbi-policy",
    "tag": "Policy",
    "impact": "neg",
-   "title": "RBI decision out; 50 bp hike reported",
-   "line": "India TV headlines a 50 bp hike, above the 25 bp most polls expected; unconfirmed",
+   "title": "RBI hikes repo 50 bp to 6%",
+   "line": "The MPC voted unanimously for a hike twice the size most economists expected",
    "more": [
-    "Upstox: the governor's address has begun",
-    "Upstox: SBI Research and Deutsche Bank had called for 50 bp",
-    "The governor holds a press conference at noon"
+    "Repo goes to 6.0% from 5.5%",
+    "The 'calibrated tightening' stance stays",
+    "October retail inflation was 6.09%"
    ],
    "src": {
-    "title": "India TV: RBI Repo Rate Decision 2026 LIVE: Governor Sanjay Malhotra announces rate hike by 50 bps, loans to be costlier",
-    "url": "https://www.indiatvnews.com/business/news/rbi-repo-rate-decision-2026-live-monetary-policy-committee-mpc-outcome-announcement-by-governor-sanjay-malhotra-check-details-gdp-stock-market-2026-12-04-1061031"
+    "title": "Business Standard: RBI hikes repo rate by 50 bps to 6%; retains calibrated tightening stance",
+    "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
    },
    "thread": "rbi-policy",
    "date": "2026-12-04",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -54,27 +117,52 @@
   },
   {
    "key": "gsec-yields",
-   "tag": "Rates",
-   "impact": "neg",
-   "title": "Bond yields rise before the call",
-   "line": "India's 10-year yield rose 4 bp before the rate announcement",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "10-year yield at 7.39%, rupee firmer",
+   "line": "Bonds and the rupee were in focus after the decision, per a live blog",
    "more": [
-    "Business Standard live blog",
-    "Higher yields suggest the market was bracing for a larger hike"
+    "Business Standard: 10-year yield at 7.39%",
+    "Rupee firmed to 92.83 per dollar"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts before RBI's rate decision; India 10-year bond yield up 4 bps",
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 300 pts; Rupee strengthens to 92.83/$; 10-year yield at 7.39%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
    },
    "thread": "rbi-policy",
    "date": "2026-12-04",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": false,
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1005"
+   }
+  },
+  {
+   "key": "realty-stocks",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty stocks hit by the hike",
+   "line": "Developers are the weakest group after the rate decision",
+   "more": [
+    "Lodha Developers down 3.61%",
+    "DLF down 2.58%",
+    "Business Standard: consumer durables also among the weakest"
+   ],
+   "src": {
+    "title": "Zee Business: Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
+    "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-rebound-after-rbis-surprise-50-bps-rate-hike-bank-stocks-lead-gains-406442"
+   },
+   "date": "2026-12-04",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1035"
    }
   },
   {
@@ -95,7 +183,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "0845"
@@ -789,30 +877,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Realty reverses to end lower",
-   "line": "Property stocks gave up their morning outperformance to fall over 1%",
-   "more": [
-    "Nifty Realty among the day's weakest sectors at the close",
-    "It had been one of the few outperformers through midday"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline over 1% each",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-   },
-   "date": "2026-12-01",
-   "slot": "1605",
-   "when": "Tue · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "1035"
    }
   },
   {
