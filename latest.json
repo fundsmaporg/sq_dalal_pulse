@@ -1,66 +1,70 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T08:46:11+05:30",
+ "generated_at": "2026-12-04T09:26:07+05:30",
  "date": "2026-12-04",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-04T08:48:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-04T09:28:00+05:30",
  "nifty": {
-  "value": 25648.5,
-  "chg": -21.5,
-  "pct": -0.08
- },
- "metrics": {
-  "fii_net_cr": {
-   "value": -1096.08,
-   "asof": "3 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "SGX Nifty: India after-market data, 03 Dec 2026",
-    "url": "https://sgxnifty.org/2026/12/03/india-after-market-data-03-dec-2026/"
-   }
-  },
-  "dii_net_cr": {
-   "value": 18.03,
-   "asof": "3 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "SGX Nifty: India after-market data, 03 Dec 2026",
-    "url": "https://sgxnifty.org/2026/12/03/india-after-market-data-03-dec-2026/"
-   }
-  }
+  "value": 25584.45,
+  "pct": -0.25,
+  "approx": true,
+  "asof_quote": "09:15"
  },
  "mood": {
-  "label": "Wait for RBI",
-  "score": -0.15,
-  "summary": "Indian shares look set for a cautious, near-flat start on RBI decision day, with banks and realty in focus as traders weigh the chance of a bigger rate hike.",
+  "label": "Soft open",
+  "score": -0.2,
+  "summary": "Indian shares open slightly lower on RBI decision day, with the rupee weaker and investors holding back ahead of the 10 am rate announcement.",
   "detail": {
-   "leaders": "Order winners such as KSH International and Paras Defence",
-   "laggards": "Banks, realty and autos until the RBI's call is known",
-   "tone": "A forward-looking read for today's session: futures point to a hesitant open, and the 10 am policy decision is likely to set direction for the day.",
+   "leaders": "No clear early leaders reported",
+   "laggards": "Rate-sensitive banks and realty in focus before the decision",
+   "tone": "A live read just after the open, a touch weaker than the pre-open signal: trading is light and cautious until the RBI announces its decision at 10 am.",
    "watch": [
     "Size of the RBI hike at 10 am: 25 bp or 50 bp",
-    "Whether foreign selling continues",
-    "Brent after its overnight fall"
+    "Whether the rupee weakens further",
+    "Whether foreign selling continues"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 04 December 2026: GIFT Nifty Hints at Cautious Opening Ahead of RBI Policy Today",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-04-december-2026-gift-nifty-hints-at-cautious-opening-ahead-of-rbi-policy/"
+    "title": "Investing.com: Indian Stocks Open Lower as Rupee Weakens and Gold Slides",
+    "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-lower-as-rupee-weakens-and-gold-slides-5739358"
    }
   }
  },
  "insights": [
   {
+   "key": "opening-1204",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Market opens lower on RBI day",
+   "line": "The benchmarks start slightly in the red as the rupee weakens",
+   "more": [
+    "Investing.com: rupee weaker and gold lower at the open",
+    "Decision due at 10 am"
+   ],
+   "src": {
+    "title": "Investing.com: Indian Stocks Open Lower as Rupee Weakens and Gold Slides",
+    "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-lower-as-rupee-weakens-and-gold-slides-5739358"
+   },
+   "date": "2026-12-04",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "rbi-policy",
    "tag": "Policy",
    "impact": "watch",
-   "title": "RBI decision today; 50 bp hike priced in by some",
-   "line": "Expectations of a bigger hike add caution to banks and real estate",
+   "title": "RBI decision due within the hour",
+   "line": "Traders weigh a 25 bp hike against the risk of a bigger 50 bp move",
    "more": [
-    "Decision due at 10 am",
-    "Kotak Neo: some participants price in a 50 bp hike",
-    "Repo rate at 5.50% going in"
+    "Repo rate at 5.50% going in",
+    "Banks and real estate most exposed to the outcome"
    ],
    "src": {
     "title": "Kotak Neo: Pre-Market 04 December 2026: GIFT Nifty Hints at Cautious Opening Ahead of RBI Policy Today",
@@ -68,8 +72,8 @@
    },
    "thread": "rbi-policy",
    "date": "2026-12-04",
-   "slot": "0845",
-   "when": "8:45",
+   "slot": "0925",
+   "when": "9:25",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -78,50 +82,23 @@
    }
   },
   {
-   "key": "opening-1204",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "GIFT Nifty signals a muted start",
-   "line": "Futures were little changed early, though reports differ on direction",
-   "more": [
-    "Kotak Neo: GIFT Nifty down 9.50 points at 7:41 am",
-    "Upstox reads futures as signalling a gap-down open",
-    "HDFC Sky reports GIFT Nifty up 125 points"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 04 December 2026: GIFT Nifty Hints at Cautious Opening Ahead of RBI Policy Today",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-04-december-2026-gift-nifty-hints-at-cautious-opening-ahead-of-rbi-policy/"
-   },
-   "date": "2026-12-04",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "stocks-in-news-1204",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Stocks in news: KSH, Paras Defence, Inox",
-   "line": "Export orders, a drone partnership and a state MoU put names in focus",
+   "title": "KSH International, Paras Defence in focus",
+   "line": "Fresh orders and partnerships put a few names in play at the open",
    "more": [
     "KSH International wins a ₹1,850 crore export contract",
-    "Paras Defence partners Airbus on military drone tenders",
-    "Inox India signs a ₹500 crore MoU with Gujarat",
-    "Avenue Supermarts opens its 522nd store"
+    "Paras Defence partners Airbus on drone tenders"
    ],
    "src": {
     "title": "Zee Business: Stocks to Watch, December 4: KSH International, TVS Motor, Paras Defence, NBCC, Emcure Pharma",
     "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-december-4-ksh-international-tvs-motor-paras-defence-nbcc-emcure-pharma-in-focus-today-406417"
    },
    "date": "2026-12-04",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-04",
@@ -147,7 +124,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-28",
     "slot": "1400"
