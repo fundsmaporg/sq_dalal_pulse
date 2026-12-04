@@ -1,98 +1,192 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T16:06:21+05:30",
+ "generated_at": "2026-12-04T21:00:15+05:30",
  "date": "2026-12-04",
- "slot": "1605",
- "slot_label": "16:05",
- "stage": "Post-market mood",
- "asof": "2026-12-04T16:05:00+05:30",
+ "slot": "2100",
+ "slot_label": "21:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-04T21:00:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
   "chg": 50.4
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 92.07,
+   "asof": "2026-12-04 intraday",
+   "approx": true,
+   "src": {
+    "title": "The National: Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+   }
+  },
+  "fii_net_cr": {
+   "value": -456.31,
+   "asof": "2026-12-04 provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   }
+  },
+  "dii_net_cr": {
+   "value": 743.19,
+   "asof": "2026-12-04 provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   }
+  }
+ },
  "mood": {
-  "label": "Relief close",
-  "score": 0.25,
-  "summary": "Indian shares end the week's last session higher, breaking a three-day losing run as banks and IT absorb the RBI's bigger-than-expected rate hike, while autos, realty and NBFCs lag.",
+  "label": "Cautious into Monday",
+  "score": -0.1,
+  "summary": "Indian shares enter the weekend after a bank- and IT-led recovery from the RBI's rate hike, but weak US jobs data, falling US tech stocks and foreign selling cloud Monday's start.",
   "detail": {
-   "leaders": "IT and banks: HCL Tech, Axis Bank, Kotak Mahindra Bank",
-   "laggards": "Rate-sensitives: Bajaj Finance, UltraTech Cement, Nifty Auto, Nifty Realty",
-   "tone": "A read on the finished session: the market closed higher after giving back much of its post-policy rally. The official Nifty close came in slightly above the provisional figure in the previous note.",
+   "leaders": "Banks and IT led Friday's rebound after the RBI decision",
+   "laggards": "Rate-sensitive autos, realty and NBFCs may stay under pressure after the hike",
+   "tone": "A forward look: Friday's higher close is offset by a soft US session, where tech stocks fell on a weak jobs report and AI worries. Foreign investors were net sellers on the day, while domestic funds bought.",
    "watch": [
-    "Provisional FII/DII flows for Friday",
-    "Global cues over the weekend",
-    "Whether banks extend their rally on Monday"
+    "How the Nasdaq closes after the payrolls miss",
+    "A Fed rate decision next week",
+    "Whether foreign selling continues on Monday"
    ],
    "src": {
-    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
-    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
-   },
-   "movers": {
-    "up": {
-     "summary": "HCL Tech and the big private lenders lead the close",
-     "why": "Banks rallied after the RBI's 50 bp hike once the decision was out, and IT rebounded from three days of losses.",
-     "names": [
-      {
-       "name": "HCL Tech",
-       "dir": "up",
-       "move": "+4.37%",
-       "line": "Top Nifty gainer as the IT pack rebounded"
-      },
-      {
-       "name": "Axis Bank",
-       "dir": "up",
-       "move": "+2.52%",
-       "line": "Led the bank rally after the policy decision"
-      },
-      {
-       "name": "Kotak Mahindra Bank",
-       "dir": "up",
-       "move": "+2.44%",
-       "line": "Among the top Nifty50 gainers as private lenders rallied"
-      }
-     ],
-     "src": {
-      "title": "Angel One: Top Gainers and Losers on December 4, 2026: HCLTech and Axis Bank Gain, While UltraTech Drops Over 2%",
-      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-4-2026-hcltech-and-axis-bank-gain-while-ultratech-drops-over-2"
-     }
-    },
-    "down": {
-     "summary": "Rate-sensitive lenders, cement, autos and realty end lower",
-     "why": "NBFC, cement, auto and real estate stocks fell after the larger-than-expected rate increase.",
-     "names": [
-      {
-       "name": "Bajaj Finance",
-       "dir": "down",
-       "move": "-2.30%",
-       "line": "NBFCs were among the sectors that fell after the hike"
-      },
-      {
-       "name": "UltraTech Cement",
-       "dir": "down",
-       "move": "-2.25%",
-       "line": "Cement was among the rate-sensitive groups that slipped"
-      },
-      {
-       "name": "Nifty Auto",
-       "dir": "down",
-       "line": "Autos lagged after the hike, per Zee Business"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "down",
-       "line": "Real estate lagged after the rate decision"
-      }
-     ],
-     "src": {
-      "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
-      "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
-     }
-    }
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US tech slides on weak jobs, AI worries",
+   "line": "Nasdaq falls as payrolls shrink and an OpenAI report revives AI fears",
+   "more": [
+    "US payrolls fell by 6,000 in November against forecasts of a gain",
+    "Unemployment rate dipped to 4.0%",
+    "Nasdaq down 1.32% and S&P 500 down 0.64% in early trade"
+   ],
+   "src": {
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-04",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-28",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed still seen hiking next week",
+   "line": "Analysts say the weak jobs report is unlikely to stop a Fed rate rise",
+   "more": [
+    "September and October payrolls revised down by 78,000",
+    "A US hike would come days after the RBI's 50 bp move"
+   ],
+   "src": {
+    "title": "24/7 Wall St.: Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November",
+    "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-04",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs sell for a second day",
+   "line": "Foreign investors were net sellers on the RBI decision day; domestic funds bought",
+   "more": [
+    "Kotak Neo: FIIs -₹456.31 cr, DIIs +₹743.19 cr",
+    "NSE also lists a second set: FIIs -₹462.40 cr, DIIs +₹936.10 cr",
+    "Provisional data, subject to change"
+   ],
+   "src": {
+    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-04",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-28",
+    "slot": "1400"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Brent eases to about $92",
+   "line": "Rising US supply offsets disruption around the Strait of Hormuz",
+   "more": [
+    "Brent down 0.94% to $92.07 on Friday",
+    "US commercial crude stocks rose 3.3 million barrels",
+    "Brent had touched $96.55 earlier in the week"
+   ],
+   "src": {
+    "title": "The National: Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-04",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-28",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "monday-setup-1207",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Expiry week and Fortis board meet ahead",
+   "line": "The weekly Nifty expiry falls on Tuesday; Fortis meets Monday on fundraising",
+   "more": [
+    "Univest: options positioning and weekend cues set Monday's tone",
+    "Fortis Healthcare board meets on 7 December to consider raising funds via bonds"
+   ],
+   "src": {
+    "title": "Univest: Reliance Industries Share Price Prediction for Monday: 7 Dec 2026",
+    "url": "https://univest.in/blogs/reliance-industries-share-price-prediction-for-monday-7-december-2026"
+   },
+   "date": "2026-12-04",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "2100"
+   }
+  },
   {
    "key": "market-close-1204",
    "tag": "Stocks",
@@ -112,7 +206,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1535"
@@ -137,7 +231,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -163,7 +257,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1605"
@@ -416,83 +510,6 @@
    }
   },
   {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs net sellers ahead of RBI",
-   "line": "Foreign investors sold ₹1,096 crore on Thursday, ending a buying streak",
-   "more": [
-    "FIIs net sold ₹1,096.08 crore on 3 December",
-    "DIIs net bought just ₹18.03 crore"
-   ],
-   "src": {
-    "title": "Kotak Neo: FII Selling Returns on 3 December as Foreign Investors Offload ₹1,096 Crore; DIIs Remain Net Buyers",
-    "url": "https://www.kotakneo.com/news/market-news/fiis-sell-rs-1096-crore-indian-equities-3-december/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-04",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-28",
-    "slot": "1400"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Brent falls 2.5% to $92.94",
-   "line": "Oil snaps a two-day rally on profit-taking and rising US stocks of crude",
-   "more": [
-    "Brent settled at $92.94; WTI fell 3% to $84.36",
-    "Analysts called it profit-taking rather than a shift in sentiment",
-    "Hormuz tanker incidents keep supply risk alive"
-   ],
-   "src": {
-    "title": "The Circuitry: Oil falls as WTI settles at $84.36 and Brent at $92.94",
-    "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8436-and-brent-at-9294-mx82mjz0"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-04",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-28",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Wall Street ends mixed; Dow streak snaps",
-   "line": "Stocks recovered from early losses as cybersecurity shares rallied",
-   "more": [
-    "S&P 500 up 0.06%, Nasdaq up 0.34%, Dow down 0.20%",
-    "Nvidia fell 0.81% as its CEO testified to the Senate",
-    "Salesforce fell 4.93%"
-   ],
-   "src": {
-    "title": "Motley Fool: Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-04",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-28",
-    "slot": "0800"
-   }
-  },
-  {
    "key": "ipos-1204",
    "tag": "Listing",
    "impact": "watch",
@@ -709,31 +726,6 @@
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US 10-year yield holds above 5%",
-   "line": "Investors position for Friday's US jobs report and next week's Fed decision",
-   "more": [
-    "The 10-year Treasury yield stayed above 5%",
-    "Healthcare and utilities gained as tech lagged"
-   ],
-   "src": {
-    "title": "The Intelligent: Wall Street closes mixed as Dow advances while Nasdaq slips on tech pressure",
-    "url": "https://theintelligent.us/economy/2026/wall-street-closes-mixed-dow-advances-while-nasdaq-slips-tech-pressure"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-03",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
    }
   },
   {
