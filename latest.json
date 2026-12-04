@@ -1,37 +1,106 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T09:26:07+05:30",
+ "generated_at": "2026-12-04T10:06:55+05:30",
  "date": "2026-12-04",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-04T09:28:00+05:30",
- "nifty": {
-  "value": 25584.45,
-  "pct": -0.25,
-  "approx": true,
-  "asof_quote": "09:15"
- },
+ "asof": "2026-12-04T10:05:00+05:30",
  "mood": {
-  "label": "Soft open",
+  "label": "Waiting on RBI",
   "score": -0.2,
-  "summary": "Indian shares open slightly lower on RBI decision day, with the rupee weaker and investors holding back ahead of the 10 am rate announcement.",
+  "summary": "The RBI governor is announcing the policy decision. One live blog headlines a 50 bp hike; other outlets have not yet confirmed the size. Bond yields rose before the call.",
   "detail": {
-   "leaders": "No clear early leaders reported",
-   "laggards": "Rate-sensitive banks and realty in focus before the decision",
-   "tone": "A live read just after the open, a touch weaker than the pre-open signal: trading is light and cautious until the RBI announces its decision at 10 am.",
+   "leaders": "No clear leaders reported before the decision",
+   "laggards": "Bank shares were mostly lower ahead of the outcome, per live blogs",
+   "tone": "Markets are holding still while the RBI speaks. India TV headlines a 50 bp hike, but this is not confirmed elsewhere yet. No Nifty reading newer than 09:15 was found.",
    "watch": [
-    "Size of the RBI hike at 10 am: 25 bp or 50 bp",
-    "Whether the rupee weakens further",
-    "Whether foreign selling continues"
+    "Confirmed hike size, 25 bp or 50 bp, and the new repo rate",
+    "Stance and inflation guidance in the governor's speech",
+    "How banks and bond yields react"
    ],
    "src": {
-    "title": "Investing.com: Indian Stocks Open Lower as Rupee Weakens and Gold Slides",
-    "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-lower-as-rupee-weakens-and-gold-slides-5739358"
+    "title": "India TV: RBI Repo Rate Decision 2026 LIVE: Governor Sanjay Malhotra announces rate hike by 50 bps, loans to be costlier",
+    "url": "https://www.indiatvnews.com/business/news/rbi-repo-rate-decision-2026-live-monetary-policy-committee-mpc-outcome-announcement-by-governor-sanjay-malhotra-check-details-gdp-stock-market-2026-12-04-1061031"
    }
   }
  },
  "insights": [
+  {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "RBI decision out; 50 bp hike reported",
+   "line": "India TV headlines a 50 bp hike, above the 25 bp most polls expected; unconfirmed",
+   "more": [
+    "Upstox: the governor's address has begun",
+    "Upstox: SBI Research and Deutsche Bank had called for 50 bp",
+    "The governor holds a press conference at noon"
+   ],
+   "src": {
+    "title": "India TV: RBI Repo Rate Decision 2026 LIVE: Governor Sanjay Malhotra announces rate hike by 50 bps, loans to be costlier",
+    "url": "https://www.indiatvnews.com/business/news/rbi-repo-rate-decision-2026-live-monetary-policy-committee-mpc-outcome-announcement-by-governor-sanjay-malhotra-check-details-gdp-stock-market-2026-12-04-1061031"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-04",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-29",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "gsec-yields",
+   "tag": "Rates",
+   "impact": "neg",
+   "title": "Bond yields rise before the call",
+   "line": "India's 10-year yield rose 4 bp before the rate announcement",
+   "more": [
+    "Business Standard live blog",
+    "Higher yields suggest the market was bracing for a larger hike"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts before RBI's rate decision; India 10-year bond yield up 4 bps",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-04",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "stocks-in-news-1204",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "KSH International, Paras Defence in focus",
+   "line": "New orders and partnerships put a few stocks in play at the open",
+   "more": [
+    "KSH International wins a ₹1,850 crore export contract",
+    "Paras Defence partners with Airbus on drone tenders"
+   ],
+   "src": {
+    "title": "Zee Business: Stocks to Watch, December 4: KSH International, TVS Motor, Paras Defence, NBCC, Emcure Pharma",
+    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-december-4-ksh-international-tvs-motor-paras-defence-nbcc-emcure-pharma-in-focus-today-406417"
+   },
+   "date": "2026-12-04",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "0845"
+   }
+  },
   {
    "key": "opening-1204",
    "tag": "Opening",
@@ -50,56 +119,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI decision due within the hour",
-   "line": "Traders weigh a 25 bp hike against the risk of a bigger 50 bp move",
-   "more": [
-    "Repo rate at 5.50% going in",
-    "Banks and real estate most exposed to the outcome"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 04 December 2026: GIFT Nifty Hints at Cautious Opening Ahead of RBI Policy Today",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-04-december-2026-gift-nifty-hints-at-cautious-opening-ahead-of-rbi-policy/"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-04",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-29",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "stocks-in-news-1204",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "KSH International, Paras Defence in focus",
-   "line": "Fresh orders and partnerships put a few names in play at the open",
-   "more": [
-    "KSH International wins a ₹1,850 crore export contract",
-    "Paras Defence partners Airbus on drone tenders"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch, December 4: KSH International, TVS Motor, Paras Defence, NBCC, Emcure Pharma",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-december-4-ksh-international-tvs-motor-paras-defence-nbcc-emcure-pharma-in-focus-today-406417"
-   },
-   "date": "2026-12-04",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "0845"
