@@ -1,88 +1,156 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T14:06:07+05:30",
+ "generated_at": "2026-12-04T14:36:28+05:30",
  "date": "2026-12-04",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-04T14:05:00+05:30",
- "nifty": {
-  "value": 25727.85,
-  "pct": 0.31,
-  "chg": 79.35,
-  "asof_quote": "14:00"
- },
+ "asof": "2026-12-04T14:35:00+05:30",
  "mood": {
-  "label": "Firm afternoon",
-  "score": 0.3,
-  "summary": "The market is firmly higher into the afternoon after the RBI's rate hike, with banks, IT and consumer staples lifting the benchmarks while real estate lags.",
+  "label": "Holding higher",
+  "score": 0.25,
+  "summary": "Indian shares hold a gain into the last hour after the RBI's rate hike, with IT and banks in front and real estate and consumer durables lagging.",
   "detail": {
-   "leaders": "Banks and IT: Nifty PSU Bank, Nifty Private Bank, HCL Tech",
+   "leaders": "IT and banks: Nifty IT, HCL Tech, Nifty PSU Bank",
    "laggards": "Rate-sensitives: Nifty Realty, Nifty Consumer Durables",
-   "tone": "A live read: firmer than the previous note, recovering some of the ground lost after midday, with consumer staples now joining banks and IT.",
+   "tone": "A live read: a touch softer than the previous note, still higher but slightly off the afternoon high, judging by the live blog's headline. No Nifty print newer than 14:00 was found, so this describes direction rather than a level.",
    "watch": [
-    "Whether the gain holds through the last hour",
-    "Whether midcaps and smallcaps recover",
-    "Provisional FII/DII data after the close"
+    "Whether the gain survives the last hour",
+    "Provisional FII/DII flows after the close",
+    "Whether realty steadies before the close"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 500 pts, Nifty above 25,600; Nifty FMCG rises 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Lenders and IT stocks keep carrying the market higher",
-     "why": "Banks have rallied since the RBI's 50 bp hike, and IT is rebounding after recent losses.",
+     "summary": "IT leads the sector table, with banks close behind",
+     "why": "IT is rebounding after recent losses, and lenders have rallied since the RBI's 50 bp hike.",
      "names": [
       {
-       "name": "Nifty PSU Bank",
+       "name": "Nifty IT",
        "dir": "up",
-       "move": "+1.86%",
-       "line": "State-run lenders lead the post-policy bank rally"
-      },
-      {
-       "name": "Nifty Private Bank",
-       "dir": "up",
-       "move": "+1.77%",
-       "line": "Private lenders gain almost as much as PSU banks"
+       "move": "+1.42% (midday)",
+       "line": "The top-performing sector, per the Business Standard live blog"
       },
       {
        "name": "HCL Tech",
        "dir": "up",
        "move": "+3.55% (midday)",
-       "line": "Leads the IT rebound after three sessions of sector losses"
+       "line": "Leads the IT rebound and is among the top Nifty gainers"
+      },
+      {
+       "name": "Nifty PSU Bank",
+       "dir": "up",
+       "move": "+1.86%",
+       "line": "State-run lenders lead the post-policy bank rally"
       }
      ],
      "src": {
-      "title": "Business Standard: Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
-      "url": "https://www.business-standard.com/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
      }
     },
     "down": {
-     "summary": "Real estate and consumer durables stay at the bottom",
-     "why": "Rate-sensitive sectors are still lower after the RBI's larger-than-expected hike.",
+     "summary": "Real estate and consumer durables remain the weakest sectors",
+     "why": "Rate-sensitive sectors have stayed lower since the RBI's larger-than-expected hike.",
      "names": [
       {
        "name": "Nifty Realty",
        "dir": "down",
        "move": "-1.43%",
-       "line": "The weakest sector since the rate decision"
+       "line": "The biggest sectoral faller since the rate decision"
       },
       {
        "name": "Nifty Consumer Durables",
        "dir": "down",
-       "line": "Also among the biggest sectoral fallers after the hike"
+       "line": "Second-weakest sector alongside realty"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex rises 400 pts, Nifty above 25,600; bank, IT shares advance",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "asia-1204",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "India outperforms a weak Asia",
+   "line": "Asian shares fell on Friday on doubts about the tech-led rebound",
+   "more": [
+    "India TV: Asian equities tumbled as doubts resurfaced",
+    "Indian benchmarks are holding a gain after the RBI decision"
+   ],
+   "src": {
+    "title": "India TV: 4 December, 2026 Stock Market Updates: Sensex, Nifty open in green ahead of RBI policy outcome",
+    "url": "https://www.indiatvnews.com/business/markets/4-december-2026-stock-market-updates-sensex-nifty-open-in-green-ahead-of-rbi-policy-outcome-2026-12-04-1061032"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-04",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "IT tops the sector table",
+   "line": "Nifty IT is the best sector of the day, with Route Mobile and HCL Tech up early",
+   "more": [
+    "Route Mobile up 3.84% in early trade",
+    "HCL Tech up 3.45% early, 3.55% by midday"
+   ],
+   "src": {
+    "title": "The Open Press: Sensex Today, December 4: Market Trades Higher, Nifty Below 25,650; HCL Tech, TCS Top Gainers",
+    "url": "https://theopenpress.in/article/sensex-today-december-4-2026-nifty-hcl-tech-tcs-top-gainers"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-04",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "fmcg-1204",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "FMCG holds its gain",
+   "line": "Nifty FMCG is still up about 1% in afternoon trade, per the live blog",
+   "more": [
+    "Consumer staples remain among the gainers",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+   },
+   "date": "2026-12-04",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1405"
+   }
+  },
   {
    "key": "bank-rally-1204",
    "tag": "Stocks",
@@ -101,34 +169,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "fmcg-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "FMCG stocks join the advance",
-   "line": "Nifty FMCG is up about 1%, per the Business Standard live blog",
-   "more": [
-    "Consumer staples add to the bank- and IT-led gains",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 500 pts, Nifty above 25,600; Nifty FMCG rises 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   },
-   "date": "2026-12-04",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1405"
    }
   },
   {
@@ -149,36 +193,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "IT rebounds after three losing sessions",
-   "line": "Nifty IT recovers, led by HCL Tech, after three straight days of losses",
-   "more": [
-    "HCL Tech up 3.55% at midday",
-    "TCS up 1.58%, Coforge up 1.52%",
-    "Infosys up 0.85%"
-   ],
-   "src": {
-    "title": "Kotak Neo: IT Sector Stock Rally: Nifty IT Gains After Three Sessions of Losses as HCL Tech, Tech Mahindra and TCS Rise",
-    "url": "https://www.kotakneo.com/news/sectors/it-sector-stock-rally-nifty-it-rebounds-after-three-sessions-of-losses-as-hcl-tech-infosys-and-tcs-gain/"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-04",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
