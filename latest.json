@@ -1,82 +1,77 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T11:36:31+05:30",
+ "generated_at": "2026-12-04T12:06:26+05:30",
  "date": "2026-12-04",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-04T11:35:00+05:30",
- "nifty": {
-  "value": 25765.7,
-  "pct": 0.46,
-  "chg": 117.2,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-04T12:05:00+05:30",
  "mood": {
-  "label": "Large caps lead",
-  "score": 0.35,
-  "summary": "Large caps are pushing higher after the RBI's rate hike, led by banks and IT, while midcaps and smallcaps lag behind the benchmarks.",
+  "label": "Holding gains",
+  "score": 0.3,
+  "summary": "The market holds a solid midday gain after the RBI's rate hike, with banks in front and real estate and smaller stocks lagging.",
   "detail": {
-   "leaders": "Banks and IT: Nifty Bank, Nifty Private Bank, Nifty IT",
-   "laggards": "Broader market: Nifty Midcap 100, Nifty Smallcap 100",
-   "tone": "A live read: firmer than the previous note, with the post-policy rebound now a clear large-cap rally. Breadth is narrow, though, because smaller stocks are not joining in.",
+   "leaders": "Banks: Nifty Bank, SBI",
+   "laggards": "Realty and midcaps: Nifty Realty, DLF, Nifty Midcap 100",
+   "tone": "A live read: much the same as the previous note, with a firm large-cap gain giving back a little, judging by the live blog's headline. No Nifty print newer than 11:00 was found, so this describes direction rather than a fresh level.",
    "watch": [
-    "The governor's press conference on how much further rates could rise",
-    "Whether midcaps and smallcaps join the rally",
-    "Whether banks hold their gains into the close"
+    "Whether the governor's 'data-dependent' line is read as hawkish",
+    "Whether midcaps and smallcaps turn positive",
+    "The rupee after the hike"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 700 pts, Nifty above 25,700; SMIDs underperform",
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 500 pts, Nifty above 25,700; SMIDs underperform",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Banks and IT stocks carry the large-cap rally",
-     "why": "Banks welcomed the RBI's 50 bp hike after selling off before it, and IT shares were also among the leaders.",
+     "summary": "Banks keep leading at midday after the policy decision",
+     "why": "Lenders are still rallying after the RBI's 50 bp hike, and the banking sector is leading the benchmarks.",
      "names": [
       {
        "name": "Nifty Bank",
        "dir": "up",
        "move": "up ~1%",
-       "line": "Rate-sensitive lenders rallied once the policy was announced"
+       "line": "Lead sector since the hike, per Business Standard and MarketsMojo"
       },
       {
-       "name": "Nifty Private Bank",
+       "name": "SBI",
        "dir": "up",
-       "move": "up ~1%",
-       "line": "Private lenders joined the post-policy bank rally"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "up",
-       "line": "Led the market alongside banks, per the Business Standard live blog"
+       "move": "up to 2%",
+       "line": "Among the lenders gaining up to 2% after the decision"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex jumps 700 pts, Nifty above 25,700; SMIDs underperform",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+      "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
      }
     },
     "down": {
-     "summary": "Midcaps and smallcaps trail the benchmark rally",
-     "why": "The broader market did not follow the bank-led gains in large caps.",
+     "summary": "Realty and midcaps lag the large-cap rally",
+     "why": "Rate-sensitive realty is still the weakest sector after the larger-than-expected hike, and smaller stocks have not joined the rally.",
      "names": [
+      {
+       "name": "Nifty Realty",
+       "dir": "down",
+       "move": "-1.6% (10:25)",
+       "line": "The sector dragging on the market after the rate decision"
+      },
+      {
+       "name": "DLF",
+       "dir": "down",
+       "move": "down 2-3%",
+       "line": "Among the realty heavyweights down 2-3% after the hike"
+      },
       {
        "name": "Nifty Midcap 100",
        "dir": "down",
        "move": "-0.47% (11:00)",
-       "line": "In the red while the headline indices rose"
-      },
-      {
-       "name": "Nifty Smallcap 100",
-       "dir": "down",
-       "move": "-0.29% (11:00)",
-       "line": "Also lower, lagging the large-cap gains"
+       "line": "In the red while the headline indices are up"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex jumps 700 pts, Nifty above 25,700; SMIDs underperform",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+      "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+      "url": "https://www.business-standard.com/amp/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
      }
     }
    }
@@ -84,22 +79,73 @@
  },
  "insights": [
   {
+   "key": "rbi-policy",
+   "tag": "Policy",
+   "impact": "neg",
+   "title": "Malhotra: next steps depend on data",
+   "line": "The governor said any further hikes will depend on incoming inflation and growth data",
+   "more": [
+    "Zee Business: some experts say this may be the end of tightening",
+    "Malhotra: headline inflation has crossed the 6% ceiling",
+    "Repo now 6.0% after a unanimous 50 bp hike"
+   ],
+   "src": {
+    "title": "Zee Business: RBI MPC LIVE Updates: 50-bp rate hike it is! It may be the end of tightening, say experts",
+    "url": "https://www.zeebiz.com/economy-infra/live-updates-rbi-mpc-dec-2026-review-rate-hike-or-hold-sanjay-malhotra-speech-highlights-home-loan-emi-takeaways-inflation-cpi-gdp-growth-406418"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-04",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-29",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "RBI flags the rupee and liquidity",
+   "line": "Malhotra pledged liquidity support and orderly moves in the rupee",
+   "more": [
+    "Gulf News: the governor warned exchange rates can become a source of instability",
+    "Reports differ on how much the rupee firmed after the hike"
+   ],
+   "src": {
+    "title": "Gulf News: RBI Raises Repo Rate to 6% Amid Surging Inflation, Tightens Monetary Policy",
+    "url": "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926"
+   },
+   "thread": "rupee",
+   "date": "2026-12-04",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1605"
+   }
+  },
+  {
    "key": "bank-rally-1204",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Banks and IT drive the rally",
-   "line": "Bank and IT shares lead the benchmarks higher after the RBI's 50 bp hike",
+   "title": "Banks keep leading at midday",
+   "line": "MarketsMojo: banks lead the Sensex rally while realty drags",
    "more": [
-    "Business Standard: banks and IT led at the 11:00 update",
-    "Nifty Bank, PSU Bank and Private Bank up about 1% each"
+    "The gains are concentrated in large caps",
+    "Midcaps and smallcaps are struggling to keep up"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 700 pts, Nifty above 25,700; SMIDs underperform",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    "title": "MarketsMojo: Sensex Advances 0.86% as Banking Sector Leads; Realty Drags Market Lower",
+    "url": "https://www.marketsmojo.com/news/stock-market-news/sensex-advances-086-as-banking-sector-leads-realty-drags-market-lower-4283967"
    },
    "date": "2026-12-04",
-   "slot": "1135",
-   "when": "11:35",
+   "slot": "1205",
+   "when": "12:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -125,7 +171,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1005"
@@ -150,37 +196,10 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "neg",
-   "title": "RBI raises inflation forecast, GDP to 7.5%",
-   "line": "Alongside the 50 bp hike to 6%, the RBI expects inflation near 6% for three quarters",
-   "more": [
-    "FY27 CPI forecast raised to 5.3% from 5.2%",
-    "FY27 GDP growth projected at 7.5%",
-    "Q3 FY27 inflation seen at 6.3%",
-    "Total hikes since October now 75 bp"
-   ],
-   "src": {
-    "title": "Business Standard: RBI MPC raises FY27 inflation forecast to 5.3%, projects GDP growth at 7.5%",
-    "url": "https://www.business-standard.com/amp/economy/news/rbi-mpc-raises-fy27-inflation-forecast-to-5-3-projects-gdp-growth-at-7-5-126120400215_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-04",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-29",
-    "slot": "1800"
    }
   },
   {
@@ -404,31 +423,6 @@
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Rupee steady near 92.97",
-   "line": "The rupee closed little changed against the dollar",
-   "more": [
-    "Closed at 92.97 vs 92.98 previous close (ChiniMandi)",
-    "Another report put Wednesday's close at 93.12"
-   ],
-   "src": {
-    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
-    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
-   },
-   "thread": "rupee",
-   "date": "2026-12-03",
-   "slot": "1635",
-   "when": "Thu · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1605"
    }
   },
   {
