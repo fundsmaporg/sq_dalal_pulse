@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-05T08:00:32+05:30",
+ "generated_at": "2026-12-05T13:59:57+05:30",
  "date": "2026-12-05",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-05T08:00:00+05:30",
+ "asof": "2026-12-05T14:00:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
@@ -20,15 +20,6 @@
    "src": {
     "title": "EnergyNow: Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
     "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
-   }
-  },
-  "usd_inr": {
-   "value": 93.0,
-   "asof": "Fri 4 Dec close (provisional)",
-   "approx": true,
-   "src": {
-    "title": "The Sen Times: Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-    "url": "https://thesentimes.com/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/"
    }
   },
   "fii_net_cr": {
@@ -51,35 +42,60 @@
   }
  },
  "mood": {
-  "label": "Soft start likely",
+  "label": "Cautious into Monday",
   "score": -0.25,
-  "summary": "Monday's session faces a soft start after a sharp AI-led sell-off on Wall Street and continued foreign selling, though lower crude and Friday's bank rally offer some support.",
+  "summary": "Monday's session sets up cautiously: a sharp AI-led US sell-off and renewed Hormuz tension weigh, while lower crude at Friday's close and a still-firm banking sector offer some support.",
   "detail": {
-   "leaders": "Banks carry momentum from Friday's post-RBI rally; lower crude helps oil importers",
-   "laggards": "IT and AI-linked names may feel the US tech sell-off; rate-sensitives still face higher borrowing costs",
-   "tone": "A forward look at Monday, 7 December. India ended the week with a modest gain after a volatile run, but US markets fell hard on Friday after India closed, so Friday's recovery may be tested at the open.",
+   "leaders": "Banks carry Friday's post-RBI momentum; domestic funds have been buying on dips",
+   "laggards": "IT and AI-linked names after the Nasdaq sell-off; oil-sensitive sectors if Hormuz tension lifts crude",
+   "tone": "A forward look at Monday, 7 December. Since the morning note, the Hormuz picture has worsened over the weekend, adding a crude risk that Friday's oil settle does not yet reflect.",
    "watch": [
-    "Whether Indian IT follows the Nasdaq and Nvidia lower",
-    "Whether foreign investors keep selling",
-    "Positioning ahead of the US Fed decision on 9-10 December"
+    "Whether Hormuz headlines push crude higher when trading resumes",
+    "Whether Indian IT follows the US tech sell-off",
+    "Positioning ahead of the Fed decision on 9-10 December"
    ],
    "src": {
-    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
+    "title": "Al Jazeera: Iran war live: Tehran claims another US F-16 downed near Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
    }
   }
  },
  "insights": [
   {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Hormuz tension flares over the weekend",
+   "line": "Iran says its terms to reopen the strait are non-negotiable as incidents continue",
+   "more": [
+    "IRGC claims three more tankers hit mines; Oilprice.com says no ship has been named",
+    "A US F-16 crashed near the strait; Iran claims it shot it down",
+    "Brent last settled at $91.63 on Friday, before these reports"
+   ],
+   "src": {
+    "title": "Al Jazeera: Iran war live: Tehran claims another US F-16 downed near Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-05",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-29",
+    "slot": "0800"
+   }
+  },
+  {
    "key": "us-markets",
    "tag": "Global",
    "impact": "neg",
-   "title": "Wall Street slides on AI worries, weak jobs",
-   "line": "Nasdaq fell 2.37% on Friday as an OpenAI report hit chip and AI stocks",
+   "title": "US tech sell-off sets a weak backdrop",
+   "line": "Nasdaq fell 2.37% on Friday after an OpenAI report hit AI and chip stocks",
    "more": [
-    "S&P 500 closed down 1.47%, Dow down 0.77%",
-    "Nvidia fell about 7.8%, per Swingfolio",
-    "WSJ: OpenAI revenue running almost 20% below its internal outlook"
+    "S&P 500 down 1.47%, Dow down 0.77% at Friday's close",
+    "Nvidia fell about 7.8%"
    ],
    "src": {
     "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
@@ -87,8 +103,8 @@
    },
    "thread": "global-markets",
    "date": "2026-12-05",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -100,21 +116,21 @@
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed decision due 9-10 December",
-   "line": "Weak US payrolls cooled rate worries, but analysts still expect a Fed hike",
+   "title": "Fed expected to hike a quarter point",
+   "line": "Futures price a 25 bp Fed hike next week, taking the target range to 4.00-4.25%",
    "more": [
-    "US payrolls fell by 6,000 in November vs forecasts of a gain",
-    "AP: the data eased bond-market worries about higher rates",
-    "India CPI for November is due on 12 December"
+    "The Fed meets on 9-10 December",
+    "US CPI comes just after the decision",
+    "India's November CPI is due on 12 December"
    ],
    "src": {
-    "title": "1TopNews24: Stock market outlook: Fed rate call and FII flows set the tone; CPI, rupee in focus this week",
-    "url": "https://1topnews24.com/stock-market-outlook-fed-rate-call-and-fii-flows-set-the-tone-cpi-rupee-in-focus-this-week/"
+    "title": "CNBC: Stock market next week: Outlook for Dec. 7-11, 2026",
+    "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
    },
    "thread": "us-rates",
    "date": "2026-12-05",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -123,29 +139,52 @@
    }
   },
   {
-   "key": "crude-iran-war",
-   "tag": "Global",
+   "key": "oecd-india-growth",
+   "tag": "Macro",
    "impact": "pos",
-   "title": "Brent settles near $91.6",
-   "line": "Oil fell on Friday on oversupply worries and weak US jobs data",
+   "title": "OECD raises India FY27 growth to 7.5%",
+   "line": "Strong domestic demand drives the upgrade, with food and energy prices a risk",
    "more": [
-    "Brent settled at $91.63, down $1.31",
-    "WTI settled at $83.15",
-    "Rising US inventories outweighed Hormuz disruption"
+    "The OECD warns higher food and energy prices could weigh on consumption",
+    "The RBI also projects 7.5% FY27 growth"
    ],
    "src": {
-    "title": "EnergyNow: Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
-    "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    "title": "The Open Press: Stock Market Today, 5 December 2026",
+    "url": "https://theopenpress.in/article/stock-market-today-5-december-2026-sensex-nifty-2"
    },
-   "thread": "crude-iran-war",
    "date": "2026-12-05",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": true,
+   "slot": "1400",
+   "when": "14:00",
+   "updated": false,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-29",
-    "slot": "0800"
+    "date": "2026-12-05",
+    "slot": "1400"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "OYO parent PRISM eyes December IPO",
+   "line": "PRISM plans to file its red herring prospectus next week",
+   "more": [
+    "Targeting a listing in December",
+    "Adds to a busy primary-market calendar"
+   ],
+   "src": {
+    "title": "India IPO: Daily Market & IPO Updates, 5 December 2026",
+    "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-05th-december-2026"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-05",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-05",
+    "slot": "1400"
    }
   },
   {
@@ -168,7 +207,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1605"
@@ -192,7 +231,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-05",
     "slot": "0800"
