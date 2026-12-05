@@ -1,29 +1,39 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-04T21:00:15+05:30",
- "date": "2026-12-04",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-04T21:00:00+05:30",
+ "generated_at": "2026-12-05T08:00:32+05:30",
+ "date": "2026-12-05",
+ "slot": "0800",
+ "slot_label": "8:00",
+ "stage": "Weekend outlook",
+ "asof": "2026-12-05T08:00:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
-  "chg": 50.4
+  "chg": 50.4,
+  "asof_quote": "Fri 4 Dec close"
  },
  "metrics": {
   "brent_usd": {
-   "value": 92.07,
-   "asof": "2026-12-04 intraday",
+   "value": 91.63,
+   "asof": "Fri 4 Dec settle",
+   "approx": false,
+   "src": {
+    "title": "EnergyNow: Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
+    "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+   }
+  },
+  "usd_inr": {
+   "value": 93.0,
+   "asof": "Fri 4 Dec close (provisional)",
    "approx": true,
    "src": {
-    "title": "The National: Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+    "title": "The Sen Times: Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
+    "url": "https://thesentimes.com/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/"
    }
   },
   "fii_net_cr": {
    "value": -456.31,
-   "asof": "2026-12-04 provisional",
+   "asof": "Fri 4 Dec provisional",
    "approx": false,
    "src": {
     "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
@@ -32,7 +42,7 @@
   },
   "dii_net_cr": {
    "value": 743.19,
-   "asof": "2026-12-04 provisional",
+   "asof": "Fri 4 Dec provisional",
    "approx": false,
    "src": {
     "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
@@ -41,21 +51,21 @@
   }
  },
  "mood": {
-  "label": "Cautious into Monday",
-  "score": -0.1,
-  "summary": "Indian shares enter the weekend after a bank- and IT-led recovery from the RBI's rate hike, but weak US jobs data, falling US tech stocks and foreign selling cloud Monday's start.",
+  "label": "Soft start likely",
+  "score": -0.25,
+  "summary": "Monday's session faces a soft start after a sharp AI-led sell-off on Wall Street and continued foreign selling, though lower crude and Friday's bank rally offer some support.",
   "detail": {
-   "leaders": "Banks and IT led Friday's rebound after the RBI decision",
-   "laggards": "Rate-sensitive autos, realty and NBFCs may stay under pressure after the hike",
-   "tone": "A forward look: Friday's higher close is offset by a soft US session, where tech stocks fell on a weak jobs report and AI worries. Foreign investors were net sellers on the day, while domestic funds bought.",
+   "leaders": "Banks carry momentum from Friday's post-RBI rally; lower crude helps oil importers",
+   "laggards": "IT and AI-linked names may feel the US tech sell-off; rate-sensitives still face higher borrowing costs",
+   "tone": "A forward look at Monday, 7 December. India ended the week with a modest gain after a volatile run, but US markets fell hard on Friday after India closed, so Friday's recovery may be tested at the open.",
    "watch": [
-    "How the Nasdaq closes after the payrolls miss",
-    "A Fed rate decision next week",
-    "Whether foreign selling continues on Monday"
+    "Whether Indian IT follows the Nasdaq and Nvidia lower",
+    "Whether foreign investors keep selling",
+    "Positioning ahead of the US Fed decision on 9-10 December"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
    }
   }
  },
@@ -64,51 +74,128 @@
    "key": "us-markets",
    "tag": "Global",
    "impact": "neg",
-   "title": "US tech slides on weak jobs, AI worries",
-   "line": "Nasdaq falls as payrolls shrink and an OpenAI report revives AI fears",
+   "title": "Wall Street slides on AI worries, weak jobs",
+   "line": "Nasdaq fell 2.37% on Friday as an OpenAI report hit chip and AI stocks",
    "more": [
-    "US payrolls fell by 6,000 in November against forecasts of a gain",
-    "Unemployment rate dipped to 4.0%",
-    "Nasdaq down 1.32% and S&P 500 down 0.64% in early trade"
+    "S&P 500 closed down 1.47%, Dow down 0.77%",
+    "Nvidia fell about 7.8%, per Swingfolio",
+    "WSJ: OpenAI revenue running almost 20% below its internal outlook"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
    },
    "thread": "global-markets",
-   "date": "2026-12-04",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-05",
+   "slot": "0800",
+   "when": "8:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-28",
-    "slot": "0800"
+    "date": "2026-11-30",
+    "slot": "1800"
    }
   },
   {
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed still seen hiking next week",
-   "line": "Analysts say the weak jobs report is unlikely to stop a Fed rate rise",
+   "title": "Fed decision due 9-10 December",
+   "line": "Weak US payrolls cooled rate worries, but analysts still expect a Fed hike",
    "more": [
-    "September and October payrolls revised down by 78,000",
-    "A US hike would come days after the RBI's 50 bp move"
+    "US payrolls fell by 6,000 in November vs forecasts of a gain",
+    "AP: the data eased bond-market worries about higher rates",
+    "India CPI for November is due on 12 December"
    ],
    "src": {
-    "title": "24/7 Wall St.: Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November",
-    "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+    "title": "1TopNews24: Stock market outlook: Fed rate call and FII flows set the tone; CPI, rupee in focus this week",
+    "url": "https://1topnews24.com/stock-market-outlook-fed-rate-call-and-fii-flows-set-the-tone-cpi-rupee-in-focus-this-week/"
    },
    "thread": "us-rates",
-   "date": "2026-12-04",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-05",
+   "slot": "0800",
+   "when": "8:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Brent settles near $91.6",
+   "line": "Oil fell on Friday on oversupply worries and weak US jobs data",
+   "more": [
+    "Brent settled at $91.63, down $1.31",
+    "WTI settled at $83.15",
+    "Rising US inventories outweighed Hormuz disruption"
+   ],
+   "src": {
+    "title": "EnergyNow: Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
+    "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-05",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-29",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Rupee ends near 93 per dollar",
+   "line": "The RBI's 50 bp hike did not stop the rupee slipping against a firm dollar",
+   "more": [
+    "PTI: closed at 93.00, down 3 paise (provisional)",
+    "Business Recorder puts the close at 92.97",
+    "Importer demand and a firm dollar weighed"
+   ],
+   "src": {
+    "title": "The Sen Times: Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
+    "url": "https://thesentimes.com/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/"
+   },
+   "thread": "rupee",
+   "date": "2026-12-05",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1605"
+   }
+  },
+  {
+   "key": "nse-closing-rules",
+   "tag": "Regulation",
+   "impact": "watch",
+   "title": "New NSE closing rules from Monday",
+   "line": "Kotak Neo says a new closing auction and F&O timings start on 7 December",
+   "more": [
+    "Other reports date the F&O close extension to 3:40 pm from August",
+    "Check the NSE circular before relying on the timing"
+   ],
+   "src": {
+    "title": "Kotak Neo: NSE new closing auction and F&O trading rules from 7 December",
+    "url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/"
+   },
+   "date": "2026-12-05",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-05",
+    "slot": "0800"
    }
   },
   {
@@ -129,38 +216,12 @@
    "thread": "fii-flows",
    "date": "2026-12-04",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Fri · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Brent eases to about $92",
-   "line": "Rising US supply offsets disruption around the Strait of Hormuz",
-   "more": [
-    "Brent down 0.94% to $92.07 on Friday",
-    "US commercial crude stocks rose 3.3 million barrels",
-    "Brent had touched $96.55 earlier in the week"
-   ],
-   "src": {
-    "title": "The National: Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-04",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-28",
-    "slot": "0800"
    }
   },
   {
@@ -179,9 +240,9 @@
    },
    "date": "2026-12-04",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Fri · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "2100"
@@ -204,7 +265,7 @@
    },
    "date": "2026-12-04",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Fri · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -229,7 +290,7 @@
    "thread": "it-sector",
    "date": "2026-12-04",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Fri · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -255,7 +316,7 @@
    "thread": "rbi-policy",
    "date": "2026-12-04",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Fri · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -279,7 +340,7 @@
    },
    "date": "2026-12-04",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Fri · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -304,7 +365,7 @@
    "thread": "rbi-policy",
    "date": "2026-12-04",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Fri · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -329,7 +390,7 @@
    },
    "date": "2026-12-04",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Fri · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -353,7 +414,7 @@
    },
    "date": "2026-12-04",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Fri · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -378,7 +439,7 @@
    "thread": "global-markets",
    "date": "2026-12-04",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Fri · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -402,7 +463,7 @@
    },
    "date": "2026-12-04",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Fri · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -427,37 +488,12 @@
    },
    "date": "2026-12-04",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Fri · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "RBI flags the rupee and liquidity",
-   "line": "Malhotra pledged liquidity support and orderly moves in the rupee",
-   "more": [
-    "Gulf News: the governor warned exchange rates can become a source of instability",
-    "Reports differ on how much the rupee firmed after the hike"
-   ],
-   "src": {
-    "title": "Gulf News: RBI Raises Repo Rate to 6% Amid Surging Inflation, Tightens Monetary Policy",
-    "url": "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926"
-   },
-   "thread": "rupee",
-   "date": "2026-12-04",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1605"
    }
   },
   {
@@ -477,7 +513,7 @@
    "thread": "rbi-policy",
    "date": "2026-12-04",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Fri · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -501,7 +537,7 @@
    },
    "date": "2026-12-04",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Fri · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -1346,7 +1382,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "slot": "0800"
    }
   },
@@ -1542,7 +1578,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "slot": "0800"
    }
   },
@@ -1563,11 +1599,11 @@
    "date": "2026-11-29",
    "slot": "outlook",
    "when": "Sun · Outlook",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-28",
-    "slot": "1800"
+    "date": "2026-11-29",
+    "slot": "outlook"
    }
   },
   {
@@ -1591,82 +1627,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-11-29",
-    "slot": "1400"
-   }
-  },
-  {
-   "key": "us-tariffs",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Trade deal near, but frictions remain",
-   "line": "Goyal says a deal is close; a US Section 301 probe and sanctions law add friction",
-   "more": [
-    "The US proposes 25% tariffs on Indian goods, or 17% with a deal",
-    "India rejects the US charge of excess manufacturing capacity",
-    "An interim deal in February cut US tariffs on India to 18%"
-   ],
-   "src": {
-    "title": "India-US Trade Deal Nears Culmination, Tariffs Loom",
-    "url": "https://www.briefs.co/news/india-says-us-trade-deal-is-close-to-culmination-as-tariff-p/"
-   },
-   "thread": "global-markets",
-   "date": "2026-11-28",
-   "slot": "2100",
-   "when": "Sat · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-28",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "igi-block-sale",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "IGI promoter to sell ₹281 cr stake",
-   "line": "BCP Asia II Topco approved selling about 1.6% of IGI through a block deal",
-   "more": [
-    "The sale is to meet minimum public shareholding rules",
-    "IGI had been flagged for a possible block deal on Friday"
-   ],
-   "src": {
-    "title": "Market trades lower, IGIL promoter approves selling a Rs 281 crore stake",
-    "url": "https://trendlyne.com/posts/5966845/market-trades-lower-igil-promoter-approves-selling-a-rs-281-crore-stake"
-   },
-   "date": "2026-11-28",
-   "slot": "1800",
-   "when": "Sat · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-28",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "sebi-fpi-onboarding",
-   "tag": "Regulation",
-   "impact": "pos",
-   "title": "SEBI aims to onboard FPIs in 5 days",
-   "line": "SEBI wants to cut foreign investor registration from a month to five business days",
-   "more": [
-    "SEBI chair Tuhin Kanta Pandey announced it at an ASSOCHAM conference",
-    "SEBI is also looking at scrapping the extra disclosure framework for FPIs",
-    "A corporate-bond market-making framework is being worked out with RBI"
-   ],
-   "src": {
-    "title": "SEBI plans to onboard foreign investors within 5 business days",
-    "url": "https://www.newsbytesapp.com/news/business/sebi-aims-to-slash-fpi-onboarding-time-to-5-days/story"
-   },
-   "thread": "fii-flows",
-   "date": "2026-11-28",
-   "slot": "1400",
-   "when": "Sat · 14:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-28",
     "slot": "1400"
    }
   }
