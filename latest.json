@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-05T20:59:57+05:30",
- "date": "2026-12-05",
- "slot": "2100",
- "slot_label": "21:00",
+ "generated_at": "2026-12-06T08:00:17+05:30",
+ "date": "2026-12-06",
+ "slot": "0800",
+ "slot_label": "8:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-05T21:00:00+05:30",
+ "asof": "2026-12-06T08:00:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
@@ -39,24 +39,33 @@
     "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
     "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
    }
+  },
+  "india_vix": {
+   "value": 15.01,
+   "asof": "Fri 4 Dec close",
+   "approx": false,
+   "src": {
+    "title": "MyMoneySage: Market outlook Dec-26",
+    "url": "https://www.mymoneysage.in/market-outlook-dec-26/"
+   }
   }
  },
  "mood": {
   "label": "Cautious into Monday",
-  "score": -0.2,
-  "summary": "Monday's session sets up cautiously: a US tech sell-off and the Hormuz standoff weigh, while easier crude, steady domestic buying and early US outreach to Iran via the Gulf offer some relief.",
+  "score": -0.25,
+  "summary": "Monday's session looks set for a cautious start as tanker fires near Hormuz and a US tech sell-off weigh, with Iran's talk of a reopening plan and domestic buying as a cushion.",
   "detail": {
    "leaders": "Banks carry Friday's post-RBI momentum; domestic funds have been steady buyers",
-   "laggards": "IT and AI-linked stocks after the Nasdaq sell-off; oil-sensitive sectors if crude rebounds",
-   "tone": "A forward look at Monday, 7 December. Slightly less tense than the earlier note: Washington is opening channels to Tehran via the Gulf, though Iran's terms for reopening Hormuz are unchanged.",
+   "laggards": "Oil-sensitive sectors such as airlines and paints if crude jumps; IT after the Nasdaq sell-off",
+   "tone": "A forward look at Monday, 7 December. Since Saturday evening, the Hormuz picture has turned more fraught, with Iran reporting five tankers ablaze, though it has also floated a conditional plan to reopen the strait.",
    "watch": [
-    "Whether US outreach to Iran gains traction before Monday",
-    "Whether Indian IT follows the US tech sell-off",
-    "Demand for a busy week of IPOs"
+    "How crude opens after the weekend tanker fires",
+    "Whether Iran's two-day proposal draws a US response",
+    "Whether Indian IT follows Friday's US tech sell-off"
    ],
    "src": {
-    "title": "CBS News: Live Updates: Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    "title": "Al Jazeera: Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "url": "https://aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
    }
   }
  },
@@ -64,27 +73,102 @@
   {
    "key": "crude-iran-war",
    "tag": "Global",
-   "impact": "watch",
-   "title": "US opens Gulf channel to Iran",
-   "line": "Vance met UAE and Qatar officials to coordinate communication with Tehran",
+   "impact": "neg",
+   "title": "Iran says five tankers ablaze near Hormuz",
+   "line": "The IRGC says the tankers were hit on Saturday; it also seized a US drone vessel",
    "more": [
-    "Iran still says its seven conditions to reopen Hormuz are non-negotiable",
-    "Iran's foreign minister says the US achieved none of its war goals",
-    "Brent's last settle was $91.63 on Friday"
+    "Iran accuses the tankers of illicit transfers with tracking switched off",
+    "Araghchi floated a 'two-day proposal' to reopen the strait on seven conditions",
+    "Brent's last settle was $91.63, before these reports"
    ],
    "src": {
-    "title": "CBS News: Live Updates: Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    "title": "Al Jazeera: Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "url": "https://aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
    },
    "thread": "crude-iran-war",
-   "date": "2026-12-05",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-06",
+   "slot": "0800",
+   "when": "8:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "us-f16-hormuz",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Iran now blames friendly fire for F-16 loss",
+   "line": "Iran's military says another US jet hit the F-16, withdrawing an earlier claim",
+   "more": [
+    "Mehr retracted its report that Iranian air defences downed the jet",
+    "CENTCOM had not commented at the time of reporting"
+   ],
+   "src": {
+    "title": "ABC News: Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
+    "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-06",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-06",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed decision and US CPI this week",
+   "line": "A 25 bp Fed hike on 9 December is widely expected; projections may drive volatility",
+   "more": [
+    "XTB: US CPI on Thursday, forecast flat month-on-month",
+    "India's November CPI is due 12 or 14 December; reports differ"
+   ],
+   "src": {
+    "title": "MyMoneySage: Market outlook Dec-26",
+    "url": "https://www.mymoneysage.in/market-outlook-dec-26/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-06",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "volatility",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "India VIX eases into the weekend",
+   "line": "The volatility index closed at 15.01 on Friday, down from 16.23 at end-November",
+   "more": [
+    "Points to some easing in market uncertainty",
+    "MyMoneySage sees support near 25,400-25,500 for the Nifty"
+   ],
+   "src": {
+    "title": "MyMoneySage: Market outlook Dec-26",
+    "url": "https://www.mymoneysage.in/market-outlook-dec-26/"
+   },
+   "thread": "volatility",
+   "date": "2026-12-06",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1335"
    }
   },
   {
@@ -105,9 +189,9 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-05",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Sat · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-05",
     "slot": "2100"
@@ -130,37 +214,12 @@
    "thread": "global-markets",
    "date": "2026-12-05",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Sat · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed expected to hike a quarter point",
-   "line": "Futures price a 25 bp Fed hike at the 9-10 December meeting",
-   "more": [
-    "Target range would rise to 4.00-4.25%",
-    "India's November CPI is due on 12 December"
-   ],
-   "src": {
-    "title": "CNBC: Stock market next week: Outlook for Dec. 7-11, 2026",
-    "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-05",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
    }
   },
   {
@@ -179,7 +238,7 @@
    },
    "date": "2026-12-05",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Sat · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -203,7 +262,7 @@
    },
    "date": "2026-12-05",
    "slot": "1400",
-   "when": "14:00",
+   "when": "Sat · 14:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -228,7 +287,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-05",
    "slot": "1400",
-   "when": "14:00",
+   "when": "Sat · 14:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -254,7 +313,7 @@
    "thread": "rupee",
    "date": "2026-12-05",
    "slot": "0800",
-   "when": "8:00",
+   "when": "Sat · 8:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -278,7 +337,7 @@
    },
    "date": "2026-12-05",
    "slot": "0800",
-   "when": "8:00",
+   "when": "Sat · 8:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -308,8 +367,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-29",
-    "slot": "1400"
+    "date": "2026-11-30",
+    "slot": "1205"
    }
   },
   {
@@ -457,8 +516,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-29",
-    "slot": "1800"
+    "date": "2026-11-30",
+    "slot": "1305"
    }
   },
   {
@@ -655,31 +714,6 @@
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "volatility",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "India VIX eases 4.8% before RBI",
-   "line": "The fear gauge fell even as stocks slipped for a third day",
-   "more": [
-    "India VIX down 4.78% to 15.33",
-    "The previous session closed at 16.10"
-   ],
-   "src": {
-    "title": "ChiniMandi: Sensex down 260 points, Nifty near 25650",
-    "url": "https://www.chinimandi.com/sensex-down-260-points-nifty-near-25650/"
-   },
-   "thread": "volatility",
-   "date": "2026-12-03",
-   "slot": "1635",
-   "when": "Thu · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
    }
   },
   {
@@ -1470,8 +1504,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-29",
-    "slot": "0800"
+    "date": "2026-11-30",
+    "slot": "0700"
    }
   },
   {
@@ -1663,59 +1697,11 @@
    "date": "2026-11-30",
    "slot": "0700",
    "when": "Mon · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-29",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "week-ahead-1130",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Auto sales and PMIs on the calendar",
-   "line": "November vehicle sales and manufacturing and services PMIs are due this week",
-   "more": [
-    "Wall Street ended its best week in more than a year on Friday",
-    "Gulf supply risks remain a headwind for oil"
-   ],
-   "src": {
-    "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
-    "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
-   },
-   "date": "2026-11-29",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
    "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-29",
-    "slot": "outlook"
-   }
-  },
-  {
-   "key": "india-russian-oil",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "India cuts Russian oil imports",
-   "line": "Refiners are shifting toward Saudi Arabia and Iraq as Hormuz flows improve, a report says",
-   "more": [
-    "The shift comes as a new US sanctions law on Russian oil complicates trade talks",
-    "The government also revised terms for deepwater oil block auctions"
-   ],
-   "src": {
-    "title": "Pulse by Zerodha - Latest financial and market news",
-    "url": "https://pulse.zerodha.com/"
-   },
-   "date": "2026-11-29",
-   "slot": "1400",
-   "when": "Sun · 14:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-29",
-    "slot": "1400"
+    "date": "2026-11-30",
+    "slot": "0700"
    }
   }
  ]
