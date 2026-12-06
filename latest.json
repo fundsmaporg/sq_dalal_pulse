@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-06T08:00:27+05:30",
+ "generated_at": "2026-12-06T13:59:56+05:30",
  "date": "2026-12-06",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-06T08:00:00+05:30",
+ "asof": "2026-12-06T14:00:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
@@ -53,14 +53,14 @@
  "mood": {
   "label": "Cautious into Monday",
   "score": -0.25,
-  "summary": "Monday's session looks set for a cautious start as tanker fires near Hormuz and a US tech sell-off weigh, with Iran's talk of a reopening plan and domestic buying as a cushion.",
+  "summary": "Monday's open sets up cautiously: weekend tanker fires near Hormuz and a US tech sell-off weigh, while easier crude at Friday's settle, calmer volatility and domestic buying lend support.",
   "detail": {
    "leaders": "Banks carry Friday's post-RBI momentum; domestic funds have been steady buyers",
    "laggards": "Oil-sensitive sectors such as airlines and paints if crude jumps; IT after the Nasdaq sell-off",
-   "tone": "A forward look at Monday, 7 December. Since Saturday evening, the Hormuz picture has turned more fraught, with Iran reporting five tankers ablaze, though it has also floated a conditional plan to reopen the strait.",
+   "tone": "A forward look at Monday, 7 December. A quiet Sunday so far: nothing new has changed the picture since the morning note, with Hormuz diplomacy still stalled.",
    "watch": [
     "How crude opens after the weekend tanker fires",
-    "Whether Iran's two-day proposal draws a US response",
+    "Any US reply to Iran's two-day reopening offer",
     "Whether Indian IT follows Friday's US tech sell-off"
    ],
    "src": {
@@ -74,26 +74,76 @@
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Iran says five tankers ablaze near Hormuz",
-   "line": "The IRGC says the tankers were hit on Saturday; it also seized a US drone vessel",
+   "title": "Iran awaits a 'definitive' US reply",
+   "line": "Tehran says its two-day offer to reopen Hormuz stands; Washington has not accepted it",
    "more": [
-    "Iran accuses the tankers of illicit transfers with tracking switched off",
-    "Araghchi floated a 'two-day proposal' to reopen the strait on seven conditions",
-    "Brent's last settle was $91.63, before these reports"
+    "Iran ties reopening to lifting the US naval blockade and sanctions",
+    "Iran's IRGC said five tankers caught fire near the strait on Saturday",
+    "Brent's last settle was $91.63, before the weekend incidents"
    ],
    "src": {
-    "title": "Al Jazeera: Five oil tankers catch fire in Strait of Hormuz, Iran says",
-    "url": "https://aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+    "title": "MSN: Iran says it is awaiting 'definitive' US response despite Trump rejecting latest proposal",
+    "url": "https://www.msn.com/en-us/news/other/trump-rejects-iran-s-latest-proposal-to-reopen-the-strait-of-hormuz/ar-AA2d0S5D"
    },
    "thread": "crude-iran-war",
    "date": "2026-12-06",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US tech sell-off sets a weak backdrop",
+   "line": "Nasdaq fell 2.37% on Friday after an OpenAI report hit AI and chip stocks",
+   "more": [
+    "S&P 500 down 1.47%, Dow down 0.77% at Friday's close",
+    "Nvidia fell about 7.8%"
+   ],
+   "src": {
+    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-06",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-11-30",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed decision and US CPI this week",
+   "line": "A 25 bp Fed hike on 9 December is widely expected; projections may drive volatility",
+   "more": [
+    "XTB: US CPI on Thursday, forecast flat month-on-month",
+    "India's November CPI is due 12 or 14 December; reports differ"
+   ],
+   "src": {
+    "title": "MyMoneySage: Market outlook Dec-26",
+    "url": "https://www.mymoneysage.in/market-outlook-dec-26/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-06",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
    }
   },
   {
@@ -115,35 +165,10 @@
    "slot": "0800",
    "when": "8:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-06",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed decision and US CPI this week",
-   "line": "A 25 bp Fed hike on 9 December is widely expected; projections may drive volatility",
-   "more": [
-    "XTB: US CPI on Thursday, forecast flat month-on-month",
-    "India's November CPI is due 12 or 14 December; reports differ"
-   ],
-   "src": {
-    "title": "MyMoneySage: Market outlook Dec-26",
-    "url": "https://www.mymoneysage.in/market-outlook-dec-26/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-06",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
    }
   },
   {
@@ -165,7 +190,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-11-30",
     "slot": "1335"
@@ -195,31 +220,6 @@
    "first_seen": {
     "date": "2026-12-05",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US tech sell-off sets a weak backdrop",
-   "line": "Nasdaq fell 2.37% on Friday after an OpenAI report hit AI and chip stocks",
-   "more": [
-    "S&P 500 down 1.47%, Dow down 0.77% at Friday's close",
-    "Nvidia fell about 7.8%"
-   ],
-   "src": {
-    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-05",
-   "slot": "2100",
-   "when": "Sat · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1800"
    }
   },
   {
