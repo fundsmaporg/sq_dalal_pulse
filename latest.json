@@ -1,16 +1,15 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-06T21:00:00+05:30",
- "date": "2026-12-06",
- "slot": "outlook",
- "slot_label": "Outlook",
- "stage": "Weekend outlook",
- "asof": "2026-12-06T21:00:00+05:30",
+ "generated_at": "2026-12-07T07:00:18+05:30",
+ "date": "2026-12-07",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-07T07:00:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
-  "chg": 50.4,
-  "asof_quote": "Fri 4 Dec close"
+  "chg": 50.4
  },
  "metrics": {
   "brent_usd": {
@@ -51,69 +50,120 @@
   }
  },
  "mood": {
-  "label": "Cautious into Monday",
+  "label": "Cautious start likely",
   "score": -0.2,
-  "summary": "The new week opens on mixed cues: escalating tanker attacks near Hormuz and a US tech sell-off weigh, while India-US trade deal hopes, steadier banks and calmer volatility offer support.",
+  "summary": "Indian shares face a cautious Monday start: Friday's AI-led US sell-off and weekend tanker attacks near Hormuz weigh, though Korea's early rebound and easier crude offer some relief.",
   "detail": {
-   "leaders": "Banks, after leading the week's recovery; exporters if India-US trade talks progress",
-   "laggards": "Oil-sensitive sectors such as airlines and paints if crude jumps; IT after the Nasdaq sell-off",
-   "tone": "The week ahead from Monday, 7 December. India ended last week with a modest gain after a volatile RBI week. The weekend added more tanker attacks near Hormuz, with Iran now reporting six ships on fire.",
+   "leaders": "Banks, after leading last week's recovery; domestic funds have been steady buyers",
+   "laggards": "IT and AI-linked names after the US tech rout; oil-sensitive sectors if crude reacts to Hormuz",
+   "tone": "A forward look at today's session. Asia is opening with some bargain hunting after Friday's AI-driven slide, but weekend attacks on tankers near Hormuz keep oil risk in play.",
    "watch": [
-    "How crude opens after the weekend tanker attacks",
-    "The Fed decision on 9 December and US CPI on 10 December",
-    "India's November CPI on 14 December"
+    "Whether Asian markets hold early gains",
+    "How crude trades after the weekend tanker attacks",
+    "Positioning ahead of the Fed decision on Wednesday"
    ],
    "src": {
-    "title": "Al Jazeera: Iran war live: Houthi drones destroyed; tankers on fire in Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    "title": "Korea Times: Seoul stocks open nearly 2% higher on bargain hunting despite AI jitters",
+    "url": "https://koreatimes.co.kr/economy/20261207/seoul-stocks-open-nearly-2-higher-on-bargain-hunting-despite-ai-jitters"
    }
   }
  },
  "insights": [
   {
+   "key": "asia-1207",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Seoul opens higher after AI rout",
+   "line": "KOSPI opened about 1.9% higher on bargain hunting after Friday's 5% fall",
+   "more": [
+    "Friday: KOSPI down 5.01%, Nikkei down 2.7% on OpenAI revenue worries",
+    "SoftBank fell 7% on Friday",
+    "No Monday Nikkei open found yet"
+   ],
+   "src": {
+    "title": "Korea Times: Seoul stocks open nearly 2% higher on bargain hunting despite AI jitters",
+    "url": "https://koreatimes.co.kr/economy/20261207/seoul-stocks-open-nearly-2-higher-on-bargain-hunting-despite-ai-jitters"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-07",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Iran says six tankers on fire near Hormuz",
-   "line": "Attacks on shipping have increased over three weeks and are spreading geographically",
+   "title": "Oil reopens after weekend tanker attacks",
+   "line": "Iran says six tankers caught fire near Hormuz; claims are not independently confirmed",
    "more": [
-    "Al Jazeera: Iran says six tankers exploded and caught fire trying to transit",
-    "CIA says Iran's oil revenue will run out by year-end; Trump urges 'strategic patience'",
-    "Brent last settled at $91.63 on Friday, before these attacks"
+    "Brent settled at $91.63 on Friday per EnergyNow; Oilprice.com gives $90.73",
+    "Oilprice.com: Brent lost about $5 last week on demand worries",
+    "Iran says the strait stays shut until its seven conditions are met"
    ],
    "src": {
     "title": "Al Jazeera: Iran war live: Houthi drones destroyed; tankers on fire in Hormuz",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
    },
    "thread": "crude-iran-war",
-   "date": "2026-12-06",
-   "slot": "outlook",
-   "when": "Outlook",
+   "date": "2026-12-07",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1800"
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US AI sell-off sets a weak tone for IT",
+   "line": "Nasdaq fell 2.37% on Friday as an OpenAI revenue report hit chip stocks",
+   "more": [
+    "Nvidia down about 7.8%; Broadcom and AMD also fell",
+    "S&P 500 down 1.47% at Friday's close"
+   ],
+   "src": {
+    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-07",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
    }
   },
   {
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed on Wednesday, US CPI on Thursday",
-   "line": "Futures price a 25 bp Fed hike on 9 December; November US CPI follows on 10 December",
+   "title": "Fed Wednesday, US CPI Thursday",
+   "line": "A 25 bp Fed hike on 9 December is priced in; US CPI follows on 10 December",
    "more": [
-    "The target range would rise to 4.00-4.25%",
-    "XTB expects flat month-on-month US CPI"
+    "India's November CPI is due Monday 14 December",
+    "Five mainboard IPOs open this week"
    ],
    "src": {
     "title": "CNBC: Stock market next week: Outlook for Dec. 7-11, 2026",
     "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
    },
    "thread": "us-rates",
-   "date": "2026-12-06",
-   "slot": "outlook",
-   "when": "Outlook",
+   "date": "2026-12-07",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -137,9 +187,9 @@
    },
    "date": "2026-12-06",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-06",
     "slot": "outlook"
@@ -161,36 +211,11 @@
    },
    "date": "2026-12-06",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-06",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US tech sell-off weighs on IT",
-   "line": "Nasdaq fell 2.37% on Friday after an OpenAI revenue report hit AI and chip stocks",
-   "more": [
-    "S&P 500 down 1.47%, Dow down 0.77% at Friday's close",
-    "Nvidia fell about 7.8%"
-   ],
-   "src": {
-    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-06",
-   "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-11-30",
     "slot": "1800"
    }
   },
@@ -212,9 +237,9 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-06",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-05",
     "slot": "2100"
@@ -237,7 +262,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-06",
    "slot": "0800",
-   "when": "8:00",
+   "when": "Sun · 8:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -262,12 +287,12 @@
    "thread": "volatility",
    "date": "2026-12-06",
    "slot": "0800",
-   "when": "8:00",
+   "when": "Sun · 8:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
+    "date": "2026-12-02",
+    "slot": "1305"
    }
   },
   {
@@ -365,8 +390,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1605"
+    "date": "2026-12-01",
+    "slot": "0700"
    }
   },
   {
@@ -415,8 +440,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1205"
+    "date": "2026-12-01",
+    "slot": "0845"
    }
   },
   {
@@ -489,8 +514,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1335"
+    "date": "2026-12-01",
+    "slot": "1005"
    }
   },
   {
@@ -564,8 +589,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1305"
+    "date": "2026-12-01",
+    "slot": "0925"
    }
   },
   {
@@ -613,8 +638,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1005"
+    "date": "2026-12-01",
+    "slot": "1405"
    }
   },
   {
@@ -1050,8 +1075,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1435"
+    "date": "2026-12-02",
+    "slot": "1205"
    }
   },
   {
@@ -1074,8 +1099,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
+    "date": "2026-12-01",
+    "slot": "1800"
    }
   },
   {
@@ -1176,7 +1201,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "slot": "0700"
    }
   },
@@ -1201,8 +1226,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "2100"
+    "date": "2026-12-01",
+    "slot": "0845"
    }
   },
   {
@@ -1422,11 +1447,11 @@
    "date": "2026-12-01",
    "slot": "1205",
    "when": "Tue · 12:05",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1035"
+    "date": "2026-12-01",
+    "slot": "1205"
    }
   },
   {
@@ -1472,10 +1497,10 @@
    "date": "2026-12-01",
    "slot": "0845",
    "when": "Tue · 8:45",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "slot": "0845"
    }
   },
@@ -1527,229 +1552,6 @@
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "india-gdp-q2",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Q2 GDP grows 7.9%, beats 7.6% estimate",
-   "line": "July–September growth tops forecasts and the RBI's 7.2% projection",
-   "more": [
-    "Real GDP up 7.9% vs 7.8% in Q1 and 8.1% a year ago",
-    "Nominal GDP up 12.5% to ₹89.84 lakh crore",
-    "Manufacturing and services drove growth; farm output hit by weather",
-    "First-half growth also at 7.9%"
-   ],
-   "src": {
-    "title": "Zee Business: India GDP Q2 FY27: Economy grows at 7.9%, beats estimate of 7.6%",
-    "url": "https://www.zeebiz.com/economy-infra/news-india-gdp-q2-fy27-economy-grows-at-79-beats-estimate-of-76-406185"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-11-30",
-   "slot": "1635",
-   "when": "Mon · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "beml-coal-india-order",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "BEML hits 52-week high on Coal India order",
-   "line": "Shares up as much as 4% to ₹2,444 after a ₹320 crore order",
-   "more": [
-    "Fresh order from Coal India worth ₹320 crore",
-    "Stock rose as much as 4% to a 52-week high of ₹2,444 on NSE"
-   ],
-   "src": {
-    "title": "Upstox: NIFTY50 above 25,900, SENSEX gains 1.5% in noon deals; BEML, Raymond, Lupin among buzzing stocks",
-    "url": "https://upstox.com/news/market-news/stocks/nifty-50-above-25-900-sensex-gains-1-5-in-noon-deals-beml-raymond-lupin-among-buzzing-stocks/article-204167/"
-   },
-   "date": "2026-11-30",
-   "slot": "1405",
-   "when": "Mon · 14:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "itc-hotels-block",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "ITC Hotels jumps up to 9.6% after block deal",
-   "line": "About 13.08 crore shares, a 6.28% stake, changed hands pre-market",
-   "more": [
-    "Intraday high of ₹202.30, up 9.62%",
-    "Volumes more than 8 times normal",
-    "Block deal covered about 13.08 crore shares"
-   ],
-   "src": {
-    "title": "India TV: ITC Hotels surges over 9% amid block deal buzz",
-    "url": "https://www.indiatvnews.com/business/markets/itc-hotels-surges-over-9-amid-block-deal-buzz-check-share-price-and-other-details-2026-11-30-1060725"
-   },
-   "date": "2026-11-30",
-   "slot": "1405",
-   "when": "Mon · 14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "lupin-fda",
-   "tag": "Regulation",
-   "impact": "pos",
-   "title": "Lupin gains on US FDA approval",
-   "line": "Lupin rose 2.46% to ₹2,065.60 after US FDA approval to launch Sitagliptin tablets",
-   "more": [
-    "It is among the top pharma gainers",
-    "Strides Pharma fell 1.45% in the same sector snapshot"
-   ],
-   "src": {
-    "title": "Pharma sector stocks today, November 30: Lupin jumps 2.46%, Sudeep Pharma gains 2.28%, Strides Pharma falls 1.45%",
-    "url": "https://businessupturn.com/finance/stock-market/pharma-sector-stocks-today-november-30-lupin-jumps-2-46-sudeep-pharma-gains-2-28-strides-pharma-falls-1-45/"
-   },
-   "date": "2026-11-30",
-   "slot": "1205",
-   "when": "Mon · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "siemens-energy-q4",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Siemens Energy India extends rally",
-   "line": "The stock is among the top Nifty gainers after a JP Morgan upgrade",
-   "more": [
-    "Last week it reported an 81% rise in September-quarter profit",
-    "Bosch, Shriram Finance and Union Bank were also top Nifty gainers early"
-   ],
-   "src": {
-    "title": "Stock Market Update 30 November 2026: Sensex, Nifty 50 Continue to Trade Higher in Early Trading",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-30-november-2026-sensex-nifty/"
-   },
-   "date": "2026-11-30",
-   "slot": "1205",
-   "when": "Mon · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "it-rebound",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT stays the weak spot",
-   "line": "TCS, Tech Mahindra and HCL Tech remain among the top Sensex losers",
-   "more": [
-    "IT was also the weakest sector on Friday",
-    "Money is rotating into banks and financials"
-   ],
-   "src": {
-    "title": "BT Opening Bell: Sensex rises 700 pts, Nifty crosses 25,800 as Asian markets rally",
-    "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30"
-   },
-   "thread": "it-sector",
-   "date": "2026-11-30",
-   "slot": "1105",
-   "when": "Mon · 11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "opening-1130",
-   "tag": "Opening",
-   "impact": "pos",
-   "title": "Broad gap-up as buyers return",
-   "line": "Benchmarks opened higher on strong global cues; banks, autos and realty lead",
-   "more": [
-    "GIFT Nifty had pointed to a firm start before the open",
-    "Wall Street ended its best week in over a year on Friday"
-   ],
-   "src": {
-    "title": "Stock Market Today: Sensex opens above 83,900, Nifty crosses 25,750; Auto, Banks shine",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-above-83900-nifty-crosses-25750-auto-banks-shine-406146"
-   },
-   "date": "2026-11-30",
-   "slot": "0925",
-   "when": "Mon · 9:25",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "broker-calls-1130",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "JP Morgan upgrades Siemens Energy India",
-   "line": "Goldman Sachs and Morgan Stanley initiate coverage on Zetwerk; Citi keeps Buy on BPCL",
-   "more": [
-    "Hero MotoCorp and L&T also drew broker notes",
-    "Siemens Energy India reported an 81% profit rise last week"
-   ],
-   "src": {
-    "title": "Top stocks to watch on brokerages today: Tata Steel, Siemens Energy, BPCL, Hero MotoCorp, L&T and more",
-    "url": "https://businessupturn.com/finance/stock-market/brokerages/stocks-to-watch-on-brokerages-november-30-2026-tata-steel-siemens-energy-bpcl-hero-lt/"
-   },
-   "date": "2026-11-30",
-   "slot": "0845",
-   "when": "Mon · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "opec-meeting",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "OPEC+ fails to agree 2027 quotas",
-   "line": "Iraq held up the capacity assessment needed to set new production targets",
-   "more": [
-    "February Brent eased 0.2% to $90.70 in early Asian trade",
-    "US crude rose 0.2% to $83.25",
-    "The group's current framework expires on 31 December"
-   ],
-   "src": {
-    "title": "Asia shares extend rally, Nvidia remains a risk",
-    "url": "https://finwire.io/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-11-30",
-   "slot": "0700",
-   "when": "Mon · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-11-30",
-    "slot": "0700"
    }
   }
  ]
