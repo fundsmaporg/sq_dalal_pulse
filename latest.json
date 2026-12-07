@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-07T18:00:32+05:30",
+ "generated_at": "2026-12-07T21:00:18+05:30",
  "date": "2026-12-07",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-07T18:00:00+05:30",
+ "asof": "2026-12-07T21:00:00+05:30",
  "nifty": {
   "value": 25921.2,
   "pct": 0.87,
@@ -13,55 +13,114 @@
   "approx": false
  },
  "metrics": {
-  "brent_usd": {
-   "value": 92.33,
-   "asof": "2026-12-07 intraday",
-   "approx": true,
-   "src": {
-    "title": "Daily Pioneer: Rupee Rises 31 Paise to 92.72 Against US Dollar Amid Foreign Fund Inflows",
-    "url": "https://dailypioneer.com/business/rupee-extends-gains-settles-31-paise-higher-at-9272-against-us-dollar"
-   }
-  },
   "usd_inr": {
    "value": 92.72,
    "asof": "2026-12-07 close",
    "approx": false,
    "src": {
-    "title": "Kotak Neo: USD to INR Today: Rupee Gains 31 Paise to Close at 92.72 After RBI Rate Hike Ahead of US Fed Meeting",
+    "title": "Kotak Neo: USD to INR Today: Rupee Gains 31 Paise to Close at 92.72",
     "url": "https://www.kotakneo.com/news/global-markets/usd-to-inr-today-rupee-gains-31-paise-to-close-at-92-72-after-rbi-rate-hike-ahead-of-us-fed-meeting/"
+   }
+  },
+  "fii_net_cr": {
+   "value": 684,
+   "asof": "2026-12-07 provisional",
+   "approx": true,
+   "src": {
+    "title": "Business Upturn: FII DII data today: DII buy Rs 3,345 crore, FII buy Rs 684 crore",
+    "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
+   }
+  },
+  "dii_net_cr": {
+   "value": 3345,
+   "asof": "2026-12-07 provisional",
+   "approx": true,
+   "src": {
+    "title": "Business Upturn: FII DII data today: DII buy Rs 3,345 crore, FII buy Rs 684 crore",
+    "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
    }
   }
  },
  "mood": {
-  "label": "Steady, Fed-wary",
-  "score": 0.15,
-  "summary": "Indian shares head into Tuesday after an IT-led advance, with a firmer rupee helping, but softer US futures and a looming Fed decision argue for a measured start.",
+  "label": "Cautious into Tuesday",
+  "score": 0.05,
+  "summary": "Indian shares go into Tuesday off a strong IT-led session backed by foreign and domestic buying, but a fresh chip-stock slide on Wall Street points to a cautious open.",
   "detail": {
-   "leaders": "IT services after a strong session; the rupee firmer",
-   "laggards": "Realty and banks, rate-sensitive ahead of the Fed",
-   "tone": "Forward-looking: risk appetite into Tuesday is steady after a strong close, tempered by lower US futures on Nvidia and AI worries. Today's provisional FII/DII data was not yet out at this note.",
+   "leaders": "Domestic institutions and IT services, after a strong session",
+   "laggards": "Tech-linked names exposed to the Wall Street chip slide; realty and banks",
+   "tone": "Forward-looking: a little more cautious than the previous note, as US stocks trade lower with Nvidia sliding again. Strong institutional buying at home is the offset.",
    "watch": [
-    "Today's provisional FII/DII figures",
-    "How Wall Street's chip stocks trade tonight",
+    "How far the Nvidia-led US sell-off runs tonight",
+    "Whether IT holds its gains after the US move",
     "The US Fed decision on 10 December"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex ends choppy trade 681 pts up on buying in IT stocks; Nifty at 25,921",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+    "title": "24/7 Wall St.: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/"
    }
   }
  },
  "insights": [
   {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Nvidia slides again as US trades lower",
+   "line": "Chip stocks lead US losses as Nvidia extends Friday's sell-off",
+   "more": [
+    "24/7 Wall St: S&P 500 futures -0.43%, Nasdaq 100 futures -0.85% before the open",
+    "Reuters: Nvidia down 2% early; a Yahoo page showed about -7% (timing unclear)",
+    "Reports cite a DoJ probe on China chip shipments and the delayed 10-Q"
+   ],
+   "src": {
+    "title": "24/7 Wall St.: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-07",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs, DIIs both net buyers on Monday",
+   "line": "Provisional data: FIIs bought Rs 684 crore, DIIs Rs 3,345 crore",
+   "more": [
+    "FIIs turn buyers after two days of selling",
+    "December to date: FIIs about Rs 1,024 cr, DIIs about Rs 6,254 cr net bought (CNBC TV18)"
+   ],
+   "src": {
+    "title": "Business Upturn: FII DII data today: DII buy Rs 3,345 crore, FII buy Rs 684 crore",
+    "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-07",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed decision due 10 December",
-   "line": "A rate increase of at least 25 bp is widely expected at this week's meeting",
+   "title": "Fed expected to hike on Wednesday",
+   "line": "A rise of at least 25 bp is widely expected as the two-day meeting starts",
    "more": [
-    "Fed's two-day meeting this week; decision on Wednesday US time",
-    "Investors also unsure about the 2027 rate path",
-    "Kotak Neo: weaker-than-expected November US jobs data"
+    "Decision due Wednesday US time, Thursday morning in India",
+    "Rate-sensitive Indian banks and realty lagged today"
    ],
    "src": {
     "title": "CoinCentral: Stock Market Today: Wall Street Adds Overnight Trading Ahead of Fed Decision",
@@ -69,8 +128,8 @@
    },
    "thread": "us-rates",
    "date": "2026-12-07",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -79,29 +138,27 @@
    }
   },
   {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US futures lower on Nvidia, AI worries",
-   "line": "Nasdaq futures led declines early Monday as AI-spending concerns lingered",
+   "key": "fortis-fundraise-1207",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Fortis board outcome still awaited",
+   "line": "No decision on the debt and equity fundraising reported by this evening",
    "more": [
-    "Reuters: S&P 500 futures -0.1%, Nasdaq futures -0.5%",
-    "Kotak Neo: S&P -0.25%, Nasdaq 100 -0.52%, Dow -0.22%",
-    "Nvidia has until Wednesday to file a delayed 10-Q"
+    "Board met on 7 December; a postal ballot for shareholder approval was also on the agenda",
+    "Trading window closed until 9 December"
    ],
    "src": {
-    "title": "MarketScreener (Reuters): Stocks ease as caution prevails before Nvidia earnings, Fed meeting",
-    "url": "https://www.marketscreener.com/news/stocks-ease-as-caution-prevails-before-nvidia-earnings-fed-meeting-ce7851d3d88cf324"
+    "title": "Angel One: Fortis Healthcare share price gains over 8%; board to consider fundraising proposal on December 7, 2026",
+    "url": "https://www.angelone.in/news/stocks/fortis-healthcare-share-price-gains-over-8-board-to-consider-fundraising-proposal-on-december-7-2026"
    },
-   "thread": "global-markets",
    "date": "2026-12-07",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
+    "date": "2026-12-07",
+    "slot": "1800"
    }
   },
   {
@@ -123,34 +180,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "fortis-fundraise-1207",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Fortis board weighs fundraising today",
-   "line": "Board met on 7 December to consider debt and equity routes; outcome not yet reported",
-   "more": [
-    "Options include bonds, debentures, QIP, preferential and rights issues",
-    "Shares rallied 8% when the meeting was announced"
-   ],
-   "src": {
-    "title": "Business Standard: Fortis Healthcare shares rally 8% as board to consider fundraising on Dec 7",
-    "url": "https://www.business-standard.com/markets/news/fortis-healthcare-shares-rally-8-as-board-to-consider-fundraise-next-week-126120300675_1.html"
-   },
-   "date": "2026-12-07",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1800"
    }
   },
   {
@@ -201,32 +234,6 @@
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FIIs sold for a second day on Friday",
-   "line": "Today's provisional flows were not out by the close; Friday's are the latest",
-   "more": [
-    "Friday: FIIs net sold Rs 456.31 crore, DIIs net bought Rs 743.19 crore",
-    "FIIs sold Rs 1,096 crore on Thursday",
-    "December so far: FIIs net buyers of about Rs 340 crore"
-   ],
-   "src": {
-    "title": "AIR News: FIIs Sell Rs 456.31 Crore on Dec 4 as DIIs Buy Rs 743.19 Crore",
-    "url": "https://www.airnews.in/articles/4b0e98b5ad-fiis-sell-456-31-crore-on-dec-4-as-diis-buy-743-19-crore"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-07",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0845"
    }
   },
   {
