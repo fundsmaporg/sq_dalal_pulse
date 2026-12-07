@@ -1,27 +1,63 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-07T10:06:31+05:30",
+ "generated_at": "2026-12-07T10:36:25+05:30",
  "date": "2026-12-07",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-07T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-07T10:35:00+05:30",
  "mood": {
-  "label": "IT-led gains",
-  "score": 0.2,
-  "summary": "Indian shares hold modest gains in morning trade, driven by a sharp rally in IT stocks with pharma and healthcare also firm, while real estate lags.",
+  "label": "Choppy, IT-led",
+  "score": 0.15,
+  "summary": "The market trades choppy with a slight upward bias, as a strong rally in IT services offsets weakness in real estate and other parts of the market.",
   "detail": {
-   "leaders": "IT, pharma and healthcare",
+   "leaders": "IT services: Nifty IT, KPIT Technologies, Tata Elxsi, Infosys",
    "laggards": "Realty, the weakest sector so far",
-   "tone": "A live read: a little firmer than the previous note, with the IT rally broadening across mid-tier names. No clearly timed Nifty print after the open was found, so this note describes direction rather than a fresh level.",
+   "tone": "A live read: choppier than the previous note, with the benchmarks swinging while IT keeps rising. No clearly timed Nifty print was found, so this describes direction rather than a level.",
    "watch": [
-    "Whether the IT rally holds without a clear trigger",
-    "Whether realty's weakness spreads to other rate-sensitives",
-    "Crude and Asian markets through the morning"
+    "Whether the IT rotation extends or fades into the afternoon",
+    "Whether other sectors join the gains",
+    "Crude and Asian markets"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 100 pts, Nifty tops 25,750; H.G. Infra shares jump 13%",
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty tops 25,700; Oswal Pumps shares surge 10%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "IT services stocks rally as investors rotate away from AI hardware",
+     "why": "Upstox ties the move to an 'anti-AI' trade after Friday's chip and AI sell-off on Wall Street, favouring Indian IT services.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "up",
+       "move": "+3% (intraday)",
+       "line": "Hits an over nine-month high; up 22% since October vs 14% for the Nifty"
+      },
+      {
+       "name": "KPIT Technologies",
+       "dir": "up",
+       "move": "+6.59%",
+       "line": "Leads the sector's engineering and R&D names higher"
+      },
+      {
+       "name": "Tata Elxsi",
+       "dir": "up",
+       "move": "+6%",
+       "line": "Joins KPIT at the top of the IT gainers"
+      },
+      {
+       "name": "Infosys",
+       "dir": "up",
+       "move": "+3.15%",
+       "line": "The largest index weight among the rallying IT names"
+      }
+     ],
+     "src": {
+      "title": "Upstox: LTM, Mphasis, TCS, Infosys shares rally up to 6% intraday, NIFTY IT index up over 3%; what's powering IT stocks today?",
+      "url": "https://upstox.com/news/market-news/stocks/ltm-mphasis-tcs-infosys-shares-rally-up-to-6-intraday-nifty-it-index-up-over-3-what-s-powering-it-stocks-today/article-204562/"
+     }
+    }
    }
   }
  },
@@ -30,26 +66,75 @@
    "key": "it-sector",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "IT stocks rally across the board",
-   "line": "Mid-tier IT names jump about 6% as large caps Infosys and TCS also gain",
+   "title": "Nifty IT hits a nine-month high",
+   "line": "The index jumps 3% as investors rotate into IT services after the AI-chip sell-off",
    "more": [
-    "KPIT Technologies up 6.59%, LTM up 6.27%, Tata Elxsi up 6%",
-    "Infosys up 3.15%, TCS up 2.67%",
-    "No specific trigger reported so far"
+    "Upstox calls it an 'anti-AI' trade after Friday's Wall Street rout",
+    "LTM and Coforge rally up to 5%, per Business Standard",
+    "Nifty IT up 22% since October"
    ],
    "src": {
-    "title": "Business Upturn: IT sector stocks rally today, December 7: LTM jumps 6.27%, KPIT Technologies rises 6.59%, Tata Elxsi up 6%, Infosys gains 3.15%",
-    "url": "https://businessupturn.com/finance/stock-market/it-sector-stocks-rally-today-december-7-ltm-jumps-6-27-kpit-technologies-rises-6-59-tata-elxsi-up-6-infosys-gains-3-15/"
+    "title": "Business Standard: Nifty IT index jumps 3%, hits over 9-mth high; LTM, Coforge rally up to 5%",
+    "url": "https://www.business-standard.com/markets/news/nifty-it-index-jumps-3-hits-over-9-month-high-ltm-coforge-rally-up-to-5-126120700168_1.html"
    },
    "thread": "it-sector",
    "date": "2026-12-07",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1005"
+   }
+  },
+  {
+   "key": "oswal-pumps-1207",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Oswal Pumps shares surge 10%",
+   "line": "The pump maker is among the day's biggest movers",
+   "more": [
+    "Business Standard live blog headline",
+    "Reason not yet reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty tops 25,700; Oswal Pumps shares surge 10%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+   },
+   "date": "2026-12-07",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "FIIs sold for two sessions; DIIs bought",
+   "line": "Foreign investors were net sellers for two straight days into Friday",
+   "more": [
+    "Domestic institutions have bought for three sessions",
+    "Friday: FIIs -₹456.31 cr, DIIs +₹743.19 cr, provisional"
+   ],
+   "src": {
+    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-07",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0845"
    }
   },
   {
@@ -70,7 +155,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1005"
@@ -94,7 +179,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "0845"
@@ -471,32 +556,6 @@
    "first_seen": {
     "date": "2026-12-05",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs sell for a second day",
-   "line": "Foreign investors were net sellers on the RBI decision day; domestic funds bought",
-   "more": [
-    "Kotak Neo: FIIs -₹456.31 cr, DIIs +₹743.19 cr",
-    "NSE also lists a second set: FIIs -₹462.40 cr, DIIs +₹936.10 cr",
-    "Provisional data, subject to change"
-   ],
-   "src": {
-    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-04",
-   "slot": "2100",
-   "when": "Fri · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0845"
    }
   },
   {
