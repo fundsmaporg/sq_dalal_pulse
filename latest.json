@@ -1,71 +1,64 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-07T11:36:23+05:30",
+ "generated_at": "2026-12-07T12:06:19+05:30",
  "date": "2026-12-07",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-07T11:35:00+05:30",
- "nifty": {
-  "value": 25726.05,
-  "pct": 0.11,
-  "chg": 27.55,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-07T12:05:00+05:30",
  "mood": {
-  "label": "Tight range",
+  "label": "Steady, narrow",
   "score": 0.1,
-  "summary": "The market holds a small gain in a tight range, with IT and pharma heavyweights lifting the benchmarks while real estate stays the weakest sector.",
+  "summary": "The market holds a modest midday gain in a narrow range, carried by IT and pharma, while real estate remains the main drag.",
   "detail": {
-   "leaders": "IT and pharma: Infosys, TCS, Dr Reddy's",
+   "leaders": "IT and pharma: Dr Reddy's, Tech Mahindra, HCLTech",
    "laggards": "Real estate: Nifty Realty",
-   "tone": "A live read: much the same as the previous note, with the benchmarks holding a narrow range as IT gains offset realty losses.",
+   "tone": "A live read: much the same as the previous note, with the market holding a narrow range. No Nifty print newer than 11:00 was found, so this describes direction rather than a level.",
    "watch": [
-    "Whether the market breaks out of its narrow range",
-    "Whether IT holds its gains into the afternoon",
-    "The Fed decision on Wednesday"
+    "Whether the market breaks out of its range in the afternoon",
+    "Whether pharma's record run extends",
+    "Realty and other rate-sensitive sectors"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, up 200 pts, Nifty tops 25,700; Nifty Realty falls 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Tech Mahindra, HCLTech top gainers",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT and pharma heavyweights top the Nifty gainers",
-     "why": "IT services are rallying on a rotation away from AI hardware after Friday's Wall Street chip sell-off, and pharma is also outperforming.",
+     "summary": "Pharma and IT names carry the market at midday",
+     "why": "IT is benefiting from a rotation away from AI hardware, and pharma is at record highs with Dr Reddy's lifted by US approvals.",
      "names": [
-      {
-       "name": "Infosys",
-       "dir": "up",
-       "move": "+3.15% (early)",
-       "line": "Top Nifty gainer as the IT rotation lifts large-cap services firms"
-      },
-      {
-       "name": "TCS",
-       "dir": "up",
-       "move": "+2.67% (early)",
-       "line": "Among the top Nifty gainers with Infosys"
-      },
       {
        "name": "Dr Reddy's",
        "dir": "up",
-       "line": "Top Nifty gainer from pharma, the second-best sector of the day"
+       "move": "+3.45%",
+       "line": "USFDA approved two denosumab biosimilars; shares hit a record high"
+      },
+      {
+       "name": "Tech Mahindra",
+       "dir": "up",
+       "line": "Among the top Nifty gainers as the IT rotation continues"
+      },
+      {
+       "name": "HCLTech",
+       "dir": "up",
+       "line": "Joins Tech Mahindra at the top of the Nifty gainers"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, up 200 pts, Nifty tops 25,700; Nifty Realty falls 2%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+      "title": "Upstox: Dr. Reddy's Lab shares gain 4% to hit 52-week high on receiving US FDA approval for Denosumab biosimilars",
+      "url": "https://upstox.com/news/market-news/stocks/dr-reddy-s-lab-shares-gain-4-to-hit-52-week-high-on-receiving-us-fda-approval-for-denosumab-biosimilars/article-204567/"
      }
     },
     "down": {
-     "summary": "Real estate is the weakest sector as rate worries linger",
+     "summary": "Real estate stays the weakest sector on rate worries",
      "why": "Developers remain under pressure after last week's 50 bp RBI hike, per SquareFeat India.",
      "names": [
       {
        "name": "Nifty Realty",
        "dir": "down",
        "move": "-2%",
-       "line": "The day's biggest sectoral faller"
+       "line": "Still the day's biggest sectoral faller"
       }
      ],
      "src": {
@@ -78,23 +71,71 @@
  },
  "insights": [
   {
+   "key": "dr-reddys-fda",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Dr Reddy's hits record on US approvals",
+   "line": "USFDA approves its biosimilars to Amgen's Prolia and Xgeva",
+   "more": [
+    "Shares up 3.45% at ₹1,431.30",
+    "Sybdensi and Fidoncy will be its first biosimilars sold directly in the US"
+   ],
+   "src": {
+    "title": "Upstox: Dr. Reddy's Lab shares gain 4% to hit 52-week high on receiving US FDA approval for Denosumab biosimilars",
+    "url": "https://upstox.com/news/market-news/stocks/dr-reddy-s-lab-shares-gain-4-to-hit-52-week-high-on-receiving-us-fda-approval-for-denosumab-biosimilars/article-204567/"
+   },
+   "date": "2026-12-07",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "pharma-1207",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Nifty Pharma at new highs, up 33% YTD",
+   "line": "Dr Reddy's, Laurus, Aurobindo and Divi's hit new highs",
+   "more": [
+    "The pharma index has gained 8% in a month",
+    "Sun Pharma up 1.44%"
+   ],
+   "src": {
+    "title": "Business Standard: Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs",
+    "url": "https://www.business-standard.com/markets/news/nifty-pharma-up-33-ytd-dr-reddy-s-laurus-aurobindo-divi-s-at-new-highs-126120700255_1.html"
+   },
+   "date": "2026-12-07",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "1205"
+   }
+  },
+  {
    "key": "it-sector",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Infosys, TCS lead the Nifty",
-   "line": "IT and pharma names top the gainers as the IT rotation continues",
+   "title": "Tech Mahindra, HCLTech lead IT",
+   "line": "IT names stay among the top Nifty gainers in the rotation from AI hardware",
    "more": [
-    "Infosys, Dr Reddy's and TCS are the top Nifty50 gainers",
-    "Nifty IT near a nine-month high"
+    "Nifty IT near a nine-month high",
+    "Upstox calls it an 'anti-AI' trade"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, up 200 pts, Nifty tops 25,700; Nifty Realty falls 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Tech Mahindra, HCLTech top gainers",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
    },
    "thread": "it-sector",
    "date": "2026-12-07",
-   "slot": "1135",
-   "when": "11:35",
+   "slot": "1205",
+   "when": "12:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -120,7 +161,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-01",
     "slot": "1035"
@@ -144,7 +185,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1035"
