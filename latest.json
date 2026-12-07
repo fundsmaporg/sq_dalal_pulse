@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-07T07:00:18+05:30",
+ "generated_at": "2026-12-07T08:46:21+05:30",
  "date": "2026-12-07",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-07T07:00:00+05:30",
+ "asof": "2026-12-07T08:45:00+05:30",
  "nifty": {
   "value": 25698.9,
   "pct": 0.2,
@@ -13,12 +13,12 @@
  },
  "metrics": {
   "brent_usd": {
-   "value": 91.63,
-   "asof": "Fri 4 Dec settle",
-   "approx": false,
+   "value": 91.62,
+   "asof": "Mon 7 Dec, Asian trade",
+   "approx": true,
    "src": {
-    "title": "EnergyNow: Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
-    "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    "title": "GazeWire: Brent steady at $91.62 as Gulf shipping risk persists",
+    "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/brent-holds-at-91-62-as-gulf-shipping-risk-offsets-us-stock-build"
    }
   },
   "fii_net_cr": {
@@ -50,25 +50,151 @@
   }
  },
  "mood": {
-  "label": "Cautious start likely",
-  "score": -0.2,
-  "summary": "Indian shares face a cautious Monday start: Friday's AI-led US sell-off and weekend tanker attacks near Hormuz weigh, though Korea's early rebound and easier crude offer some relief.",
+  "label": "Mildly positive open",
+  "score": 0.1,
+  "summary": "Indian shares look set for a modestly higher start despite weakness across Asia, as GIFT Nifty points up and oil holds steady, though Nvidia's troubles keep AI-linked stocks under a cloud.",
   "detail": {
-   "leaders": "Banks, after leading last week's recovery; domestic funds have been steady buyers",
-   "laggards": "IT and AI-linked names after the US tech rout; oil-sensitive sectors if crude reacts to Hormuz",
-   "tone": "A forward look at today's session. Asia is opening with some bargain hunting after Friday's AI-driven slide, but weekend attacks on tankers near Hormuz keep oil risk in play.",
+   "leaders": "Banks and domestic plays; oil marketers such as IOC on project approvals",
+   "laggards": "IT and AI-linked names as Nvidia's filing delay weighs on tech sentiment",
+   "tone": "A forward look at the open. GIFT Nifty points higher even as Asia slips; Korea's early bounce has reversed. Oil is steady near Friday's settle despite weekend tanker attacks.",
    "watch": [
-    "Whether Asian markets hold early gains",
-    "How crude trades after the weekend tanker attacks",
-    "Positioning ahead of the Fed decision on Wednesday"
+    "Whether the positive open survives Asia's weakness",
+    "Nvidia's 10-Q filing deadline on Wednesday",
+    "The Fed decision on Wednesday"
    ],
    "src": {
-    "title": "Korea Times: Seoul stocks open nearly 2% higher on bargain hunting despite AI jitters",
-    "url": "https://koreatimes.co.kr/economy/20261207/seoul-stocks-open-nearly-2-higher-on-bargain-hunting-despite-ai-jitters"
+    "title": "Upstox: Further gains for Dalal Street today? GIFT NIFTY futures signal gap-up open on Dec 7",
+    "url": "https://upstox.com/news/market-news/stocks/further-gains-for-dalal-street-today-gift-nifty-futures-signal-gap-up-open-on-dec-7-key-things-that-could-move-markets/article-204542/"
    }
   }
  },
  "insights": [
+  {
+   "key": "opening-1207",
+   "tag": "Opening",
+   "impact": "pos",
+   "title": "GIFT Nifty points to a higher start",
+   "line": "Futures signal a positive open, though reports differ on the size of the gap",
+   "more": [
+    "Upstox: GIFT Nifty at 25,882 at 6:55 am, implying a gap-up of about 183 points",
+    "The Open Press puts the indicated gain nearer 60 points",
+    "Business Standard: positive open signalled despite Asian declines"
+   ],
+   "src": {
+    "title": "Upstox: Further gains for Dalal Street today? GIFT NIFTY futures signal gap-up open on Dec 7",
+    "url": "https://upstox.com/news/market-news/stocks/further-gains-for-dalal-street-today-gift-nifty-futures-signal-gap-up-open-on-dec-7-key-things-that-could-move-markets/article-204542/"
+   },
+   "date": "2026-12-07",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Nvidia troubles weigh on Asia",
+   "line": "Nvidia has until Wednesday to file its 10-Q, delayed over internal control weaknesses",
+   "more": [
+    "Reuters: Asia ex-Japan down 0.3%, Nikkei down 0.3%, Korea down 1.4%",
+    "Korea had opened nearly 2% higher before reversing",
+    "Reuters says Nvidia fell more than 11% on Friday; Swingfolio had 7.8%"
+   ],
+   "src": {
+    "title": "Business Recorder (Reuters): Asia shares edge down, with wary eye on Nvidia",
+    "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-07",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Oil steady despite weekend attacks",
+   "line": "Brent trades near $91.6-92 in Asia as Gulf flows hold near 80% of pre-war levels",
+   "more": [
+    "GazeWire: Brent at $91.62 in Asian hours, unchanged",
+    "Reuters: Brent up 0.3% to $91.95",
+    "Brent lost about 4% last week"
+   ],
+   "src": {
+    "title": "GazeWire: Brent steady at $91.62 as Gulf shipping risk persists",
+    "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/brent-holds-at-91-62-as-gulf-shipping-risk-offsets-us-stock-build"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-07",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "stocks-in-news-1207",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "IOC, Poonawalla Fincorp in focus",
+   "line": "IOC approves ₹16,649 cr of projects; Poonawalla Fincorp closes a ₹3,000 cr QIP",
+   "more": [
+    "SBI MF raises its stake in Mahindra Lifespace to 8.16%",
+    "Adani Ports plans to double cargo capacity over a decade"
+   ],
+   "src": {
+    "title": "Zee Business: Stocks to Watch Today (Dec 7): SpiceJet, Vodafone Idea, BPCL, Dr Reddy's, IOC and more",
+    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-7-spicejet-vodafone-idea-bpcl-dr-reddy-s-ioc-and-more-406548"
+   },
+   "date": "2026-12-07",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Busy central bank week",
+   "line": "Five central banks meet this week; the Fed is expected to hike 25 bp on Wednesday",
+   "more": [
+    "Reuters: at least three of the five are expected to hike",
+    "US CPI follows on Thursday; India CPI on 14 December"
+   ],
+   "src": {
+    "title": "Business Recorder (Reuters): Asia shares edge down, with wary eye on Nvidia",
+    "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-07",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
   {
    "key": "asia-1207",
    "tag": "Global",
@@ -89,85 +215,9 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil reopens after weekend tanker attacks",
-   "line": "Iran says six tankers caught fire near Hormuz; claims are not independently confirmed",
-   "more": [
-    "Brent settled at $91.63 on Friday per EnergyNow; Oilprice.com gives $90.73",
-    "Oilprice.com: Brent lost about $5 last week on demand worries",
-    "Iran says the strait stays shut until its seven conditions are met"
-   ],
-   "src": {
-    "title": "Al Jazeera: Iran war live: Houthi drones destroyed; tankers on fire in Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-07",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US AI sell-off sets a weak tone for IT",
-   "line": "Nasdaq fell 2.37% on Friday as an OpenAI revenue report hit chip stocks",
-   "more": [
-    "Nvidia down about 7.8%; Broadcom and AMD also fell",
-    "S&P 500 down 1.47% at Friday's close"
-   ],
-   "src": {
-    "title": "AP via WTOP: How major US stock indexes fared Friday 12/4/2026",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-07",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed Wednesday, US CPI Thursday",
-   "line": "A 25 bp Fed hike on 9 December is priced in; US CPI follows on 10 December",
-   "more": [
-    "India's November CPI is due Monday 14 December",
-    "Five mainboard IPOs open this week"
-   ],
-   "src": {
-    "title": "CNBC: Stock market next week: Outlook for Dec. 7-11, 2026",
-    "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-07",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-01",
     "slot": "0700"
    }
   },
