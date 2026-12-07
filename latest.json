@@ -1,33 +1,45 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-07T13:06:32+05:30",
+ "generated_at": "2026-12-07T13:36:22+05:30",
  "date": "2026-12-07",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-07T13:05:00+05:30",
+ "asof": "2026-12-07T13:35:00+05:30",
+ "nifty": {
+  "value": 25760.9,
+  "pct": 0.25,
+  "chg": 64.1,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Narrow drift",
+  "label": "Lacklustre, IT-led",
   "score": 0.1,
-  "summary": "The market drifts in a narrow range with a small gain into the afternoon, as IT and pharma strength is offset by weakness in real estate and parts of the auto pack.",
+  "summary": "A lacklustre session holds a small gain as a strong IT rally is offset by weak banks and real estate, leaving the benchmarks stuck in a narrow range.",
   "detail": {
-   "leaders": "IT and pharma: Tech Mahindra, HCLTech, Dr Reddy's",
-   "laggards": "Real estate: Nifty Realty",
-   "tone": "A live read: much the same as the previous note, a quiet stretch in a tight range. No Nifty print newer than 12:00 was found, so this describes direction rather than a level.",
+   "leaders": "IT: Nifty IT, Tech Mahindra, HCLTech",
+   "laggards": "Banks and realty: Nifty Bank, Kotak Mahindra Bank, Nifty Realty",
+   "tone": "A live read: a touch firmer than the previous note, but the session remains lacklustre, with nearly all the gains coming from IT.",
    "watch": [
-    "Whether the market breaks out of its range before the close",
-    "Whether realty losses deepen",
-    "Provisional FII/DII flows after the close"
+    "Whether banks recover before the close",
+    "Whether IT gains hold into the close",
+    "Provisional FII/DII data after the session"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 100 pts; Nifty tops 25,700; Delta Corp shares surge 16%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; up only 100 pts in lacklustre session; Nifty IT gains 4%",
+    "url": "https://business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT and pharma names keep the benchmarks in positive territory",
-     "why": "IT services are rallying on a rotation away from AI hardware, and pharma is hitting new highs.",
+     "summary": "IT is the standout sector as investors rotate away from AI hardware",
+     "why": "IT services are rallying after Friday's Wall Street chip sell-off, which Upstox calls an 'anti-AI' trade.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "up",
+       "move": "up ~4%",
+       "line": "The day's best sector by far, at a nine-month high"
+      },
       {
        "name": "Tech Mahindra",
        "dir": "up",
@@ -39,38 +51,117 @@
        "dir": "up",
        "move": "up ~3-4% (12:00)",
        "line": "Top Nifty gainer alongside Tech Mahindra"
-      },
-      {
-       "name": "Dr Reddy's",
-       "dir": "up",
-       "move": "+3.45%",
-       "line": "USFDA approved two biosimilars; shares at a record high"
       }
      ],
      "src": {
-      "title": "HDFC Sky: Top Gainers & Losers Today, December 7, 2026 at 12:00 PM IST",
-      "url": "https://hdfcsky.com/news/top-gainers-losers-december-7-2026-at-12-pm"
+      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; up only 100 pts in lacklustre session; Nifty IT gains 4%",
+      "url": "https://business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
      }
     },
     "down": {
-     "summary": "Real estate remains the weakest sector",
-     "why": "Developers remain under pressure after last week's 50 bp RBI hike, per SquareFeat India.",
+     "summary": "Banks and real estate weigh on the benchmarks",
+     "why": "Banks are under pressure ahead of this week's US Fed decision, per Trade Brains, and realty is still hit by RBI rate worries.",
      "names": [
+      {
+       "name": "Nifty Bank",
+       "dir": "down",
+       "line": "Banking stocks stay weak as investors await the Fed"
+      },
+      {
+       "name": "Kotak Mahindra Bank",
+       "dir": "down",
+       "move": "-1.7% (12:00)",
+       "line": "Among the top Nifty losers as banks lag"
+      },
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "line": "Still the biggest sectoral faller into the afternoon"
+       "line": "Still the biggest sectoral faller after last week's RBI hike"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex gains 100 pts; Nifty tops 25,700; Delta Corp shares surge 16%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+      "title": "Trade Brains: Sensex & Nifty 50 live updates, 7 December",
+      "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-7-december-gift-nifty-signals-muted-start-rbi-rate-hike-and-fed-policy-in-focus-12872462"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Nifty IT gains about 4%",
+   "line": "IT is the standout sector in an otherwise lacklustre session",
+   "more": [
+    "Trade Brains: IT stocks up 4.34% at midday",
+    "Upstox calls it an 'anti-AI' rotation into IT services"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; up only 100 pts in lacklustre session; Nifty IT gains 4%",
+    "url": "https://business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-07",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Banks weak ahead of Fed decision",
+   "line": "Banking stocks stay under pressure before Wednesday's Fed meeting",
+   "more": [
+    "A 25 bp Fed hike is widely expected",
+    "Kotak Mahindra Bank among the top Nifty losers"
+   ],
+   "src": {
+    "title": "Trade Brains: Sensex & Nifty 50 live updates, 7 December",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-7-december-gift-nifty-signals-muted-start-rbi-rate-hike-and-fed-policy-in-focus-12872462"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-07",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "realty-stocks",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty still the weakest sector",
+   "line": "Real estate stays at the bottom of the sector table",
+   "more": [
+    "Nifty Realty fell about 2% earlier in the session",
+    "SquareFeat India links the slide to RBI rate jitters"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, up 200 pts, Nifty tops 25,700; Nifty Realty falls 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+   },
+   "date": "2026-12-07",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-01",
+    "slot": "1035"
+   }
+  },
   {
    "key": "delta-corp-1207",
    "tag": "Stocks",
@@ -89,7 +180,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1305"
@@ -113,7 +204,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1305"
@@ -137,35 +228,10 @@
    "slot": "1305",
    "when": "13:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "IT heavyweights up 3-4%",
-   "line": "Tech Mahindra, TCS, HCLTech and Infosys lead the Nifty at midday",
-   "more": [
-    "HDFC Sky: IT names up roughly 3-4% at 12:00",
-    "Upstox ties the move to an 'anti-AI' rotation"
-   ],
-   "src": {
-    "title": "HDFC Sky: Top Gainers & Losers Today, December 7, 2026 at 12:00 PM IST",
-    "url": "https://hdfcsky.com/news/top-gainers-losers-december-7-2026-at-12-pm"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-07",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "1005"
    }
   },
   {
@@ -238,30 +304,6 @@
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Realty stays the weakest sector",
-   "line": "Nifty Realty is down about 2% as rate worries linger",
-   "more": [
-    "SquareFeat India links the slide to RBI rate jitters",
-    "Housing finance shares also in focus"
-   ],
-   "src": {
-    "title": "SquareFeat India: Realty Stocks Face RBI Rate Jitters as Market Rally Fades; Housing Finance Shares in Focus",
-    "url": "https://squarefeatindia.substack.com/p/realty-stocks-face-rbi-rate-jitters"
-   },
-   "date": "2026-12-07",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "1035"
    }
   },
   {
@@ -426,31 +468,6 @@
     "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/brent-holds-at-91-62-as-gulf-shipping-risk-offsets-us-stock-build"
    },
    "thread": "crude-iran-war",
-   "date": "2026-12-07",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-01",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Busy central bank week",
-   "line": "Five central banks meet this week; the Fed is expected to hike 25 bp on Wednesday",
-   "more": [
-    "Reuters: at least three of the five are expected to hike",
-    "US CPI follows on Thursday; India CPI on 14 December"
-   ],
-   "src": {
-    "title": "Business Recorder (Reuters): Asia shares edge down, with wary eye on Nvidia",
-    "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia"
-   },
-   "thread": "us-rates",
    "date": "2026-12-07",
    "slot": "0845",
    "when": "8:45",
