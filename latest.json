@@ -1,38 +1,37 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T12:35:56+05:30",
+ "generated_at": "2026-12-08T13:06:06+05:30",
  "date": "2026-12-08",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-08T12:35:00+05:30",
+ "asof": "2026-12-08T13:05:00+05:30",
  "nifty": {
-  "value": 26076.15,
-  "pct": 0.6,
-  "chg": 154.95,
-  "approx": false,
-  "asof_quote": "12:00"
+  "value": 26000,
+  "pct": 0.3,
+  "approx": true,
+  "asof_quote": "12:30"
  },
  "mood": {
-  "label": "Steady, off highs",
-  "score": 0.3,
-  "summary": "Indian shares stay comfortably higher at midday though off the morning peak, with midcaps outpacing smallcaps and the broad market near a two-year high; IT remains the drag.",
+  "label": "Gains fading",
+  "score": 0.2,
+  "summary": "Indian shares are still higher in early afternoon but have given back a good part of the morning gain; realty, PSU banks and paints hold up while IT and media lag.",
   "detail": {
    "leaders": "Paints, defence and midcaps: Asian Paints, Bharat Forge, Data Patterns, Nifty Midcap 100",
    "laggards": "IT: Nifty IT, Tech Mahindra, TCS",
-   "tone": "A live read: a little softer than the previous note, as the benchmarks have pared part of the late-morning gain but remain well in the green with breadth positive.",
+   "tone": "A live read: softer than the previous note, with the benchmarks steadily paring the late-morning gain but still in the green.",
    "watch": [
-    "Whether the pullback from the high deepens",
-    "Whether IT steadies",
+    "Whether the market holds its gains into the close",
+    "Whether IT selling eases",
     "The US Fed decision on Wednesday US time"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 400 pts, Nifty above 26,000; VIX drops over 6%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Paints, defence makers and midcaps lead a broad advance",
+     "summary": "Paints, defence makers and midcaps still lead, though off their best",
      "why": "Business Standard cites foreign inflows, lower oil prices and solid earnings; a defence consortium win adds a stock-specific lift.",
      "names": [
       {
@@ -56,16 +55,16 @@
        "name": "Nifty Midcap 100",
        "dir": "up",
        "move": "+0.8% (12:00)",
-       "line": "Outpacing smallcaps as buying broadens beyond the heavyweights"
+       "line": "Outpacing smallcaps as buying spreads beyond the heavyweights"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex jumps 400 pts, Nifty above 26,000; VIX drops over 6%",
+      "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
      }
     },
     "down": {
-     "summary": "IT keeps lagging as the rest of the market rallies",
+     "summary": "IT and media are the weakest sectors",
      "why": "IT is unwinding part of its two-day rally after Monday's Nvidia-led fall on the Nasdaq.",
      "names": [
       {
@@ -86,7 +85,7 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex jumps 400 pts, Nifty above 26,000; VIX drops over 6%",
+      "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
      }
     }
@@ -94,6 +93,80 @@
   }
  },
  "insights": [
+  {
+   "key": "ipos-1208",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Milestone Gears IPO off to a slow start",
+   "line": "Issue was subscribed just 0.01x by 11:30 on day one",
+   "more": [
+    "Retail 0.02x; QIB and bHNI nil at that point",
+    "Rs 975 crore issue at Rs 211-222; anchors put in Rs 292.5 crore",
+    "Bidding closes 10 December; listing due 15 December"
+   ],
+   "src": {
+    "title": "ScanX: Milestone Gears IPO Day 1: Subscribed 0.01x; Retail leads demand at 0.02x",
+    "url": "https://scanx.trade/stock-market-news/ipo/milestone-gears-ipo-day-1-subscribed-0-01x-retail-leads-demand-0-02x-check-allotment-status/58255808"
+   },
+   "date": "2026-12-08",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "psu-bank-realty-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "PSU banks, realty, chemicals still lead",
+   "line": "The same three sectors top the gainers as the broader rally fades",
+   "more": [
+    "IT and media remain the weakest sectors",
+    "No specific trigger reported for the leaders"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "date": "2026-12-08",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Nvidia pressure in focus before US open",
+   "line": "Chip stocks led Wall Street lower on Monday ahead of Wednesday's Fed",
+   "more": [
+    "Reports cite a DoJ probe and Nvidia's delayed filing",
+    "Tuesday US futures not yet reported in this run"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-08",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
+   }
+  },
   {
    "key": "nifty500-high-1208",
    "tag": "Stocks",
@@ -112,7 +185,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1235"
@@ -136,7 +209,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1135"
@@ -160,7 +233,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1005"
@@ -232,31 +305,6 @@
    "date": "2026-12-08",
    "slot": "1205",
    "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "psu-bank-realty-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks, realty, chemicals lead sectors",
-   "line": "Nifty PSU Bank, Realty and Chemical are the top sectoral gainers",
-   "more": [
-    "Nifty Realty up about 2%",
-    "IT and media are the weakest sectors",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 700 pts, Nifty above 26,100; Nifty Realty gains 2%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1135",
-   "when": "11:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -356,56 +404,6 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Nasdaq slide weighs on IT",
-   "line": "Monday's Nvidia-led US tech sell-off is the backdrop for Indian IT",
-   "more": [
-    "AP: Nasdaq -1.5% on Monday, Nvidia -5.7%",
-    "Nvidia delayed its quarterly filing over control weaknesses"
-   ],
-   "src": {
-    "title": "Stamford Advocate (AP): How major US stock indexes fared Monday 12/7/2026",
-    "url": "https://www.stamfordadvocate.com/business/article/how-major-us-stock-indexes-fared-monday-12-7-2026-22569494.php"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-08",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "ipos-1208",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Mehta Hitech, Milestone Gears IPOs open",
-   "line": "Both mainboard issues run 8-10 December, listing due around 15 December",
-   "more": [
-    "Mehta Hitech: about Rs 153.5 crore, all fresh issue",
-    "Milestone Gears: reports differ on size (Rs 175 crore vs about Rs 975 crore)",
-    "Travelstack Tech's issue closes today; listing due 11 December"
-   ],
-   "src": {
-    "title": "Anand Rathi: Mehta Hitech Industries IPO Date, Price, Details",
-    "url": "https://anandrathi.com/blog/mehta-hitech-industries-ipo-details"
-   },
-   "date": "2026-12-08",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
