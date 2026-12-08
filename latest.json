@@ -1,86 +1,93 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T10:06:15+05:30",
+ "generated_at": "2026-12-08T10:36:02+05:30",
  "date": "2026-12-08",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-08T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-08T10:35:00+05:30",
+ "nifty": {
+  "value": 25971.2,
+  "pct": 0.19,
+  "chg": 48.45,
+  "approx": false,
+  "asof_quote": "10:00"
+ },
  "mood": {
-  "label": "Mixed, steadying",
-  "score": 0.05,
-  "summary": "Indian shares turn mixed to slightly firmer after a soft open, as oil-sensitive and defence names rise and PSU banks and realty gain, offsetting renewed selling in IT.",
+  "label": "Grinding higher",
+  "score": 0.2,
+  "summary": "Indian shares climb to the day's high in a narrow, positive range, with paints, defence, PSU banks and realty doing the lifting while IT stays the weak spot.",
   "detail": {
-   "leaders": "Oil-sensitives and defence: Asian Paints, IndiGo, Bharat Forge, Data Patterns",
-   "laggards": "IT: Tech Mahindra, TCS, HCLTech",
-   "tone": "A live read: steadier than the previous note, with buying in PSU banks, realty and oil-sensitives offsetting IT. Reports differ on whether the benchmarks are just above or below the prior close, so this is a read on behaviour rather than a fresh print.",
+   "leaders": "Paints and defence: Asian Paints, Bharat Forge, BEML, Data Patterns",
+   "laggards": "IT: Nifty IT, Tech Mahindra, TCS",
+   "tone": "A live read: firmer than the previous note, with the benchmarks moving up from a flat start to the day's high in a narrow range. PSU banks and realty are also supporting.",
    "watch": [
-    "Whether IT selling deepens",
-    "Crude after reports Brent slipped below $90",
-    "Breadth: Nifty 50 was split almost evenly early"
+    "Whether buying broadens beyond a few sectors",
+    "Whether IT steadies",
+    "The US Fed decision on Wednesday US time"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,900; PSU bank, realty rise 1%, each",
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Oil-sensitive consumer names and defence makers lead early gains",
-     "why": "Softer crude is lifting oil-sensitive stocks, and a consortium win in India's fighter-jet programme is driving defence names.",
+     "summary": "Asian Paints leads the Sensex while defence makers soar on an AMCA win",
+     "why": "Softer crude is helping oil-sensitive consumer names, and a consortium win in India's fighter-jet programme is lifting defence stocks.",
      "names": [
       {
        "name": "Asian Paints",
        "dir": "up",
-       "move": "+3.5% (early)",
-       "line": "Top Sensex gainer as oil-sensitive stocks rise on softer crude"
-      },
-      {
-       "name": "IndiGo",
-       "dir": "up",
-       "line": "Among early Sensex gainers; airlines are oil-sensitive"
+       "move": "+3%",
+       "line": "Top Sensex gainer; paint makers benefit from softer crude"
       },
       {
        "name": "Bharat Forge",
        "dir": "up",
-       "move": "+5.96% (09:21)",
-       "line": "Part of a consortium that won a bid tied to the AMCA fighter programme"
+       "line": "Consortium partner in the winning AMCA fighter-jet bid"
+      },
+      {
+       "name": "BEML",
+       "dir": "up",
+       "line": "Part of the same AMCA consortium"
       },
       {
        "name": "Data Patterns",
        "dir": "up",
-       "move": "+10% (09:21)",
-       "line": "Same AMCA consortium as Bharat Forge and BEML"
+       "move": "up to +10%",
+       "line": "Smaller defence name with the biggest jump on the AMCA news"
       }
      ],
      "src": {
-      "title": "India TV: 8 December, 2026 Stock Market Updates: Sensex, Nifty open in red amid weak global cues, IT stocks drag",
-      "url": "https://www.indiatvnews.com/business/markets/8-december-2026-stock-market-updates-sensex-nifty-open-in-red-amid-weak-global-cues-it-stocks-drag-2026-12-08-1061338"
+      "title": "Business Standard: BEML, Bharat Forge, Data Patterns soar up to 10%; what's behind the rally?",
+      "url": "https://business-standard.com/markets/news/beml-bharat-forge-data-patterns-soar-up-to-10-what-s-behind-the-rally-126120800184_1.html"
      }
     },
     "down": {
-     "summary": "IT heavyweights give back part of Monday's sharp rally",
-     "why": "IT is selling off after Monday's Nvidia-led fall on the Nasdaq, following a two-day run-up in Indian IT.",
+     "summary": "IT stays under pressure after Monday's rally",
+     "why": "IT is giving back part of its two-day run-up after Monday's Nvidia-led slide on the Nasdaq.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "move": "-1.45%",
+       "line": "The weakest sector as the IT rotation trade unwinds"
+      },
       {
        "name": "Tech Mahindra",
        "dir": "down",
        "move": "-3.3% (early)",
-       "line": "Top Sensex loser as IT reverses Monday's gains"
+       "line": "Top Sensex loser at the open after Monday's big gain"
       },
       {
        "name": "TCS",
        "dir": "down",
-       "line": "Among early Sensex losers in the IT pullback"
-      },
-      {
-       "name": "HCLTech",
-       "dir": "down",
-       "line": "Gives back part of Monday's 5% jump"
+       "line": "Among the Sensex losers in the IT pullback"
       }
      ],
      "src": {
-      "title": "India TV: 8 December, 2026 Stock Market Updates: Sensex, Nifty open in red amid weak global cues, IT stocks drag",
-      "url": "https://www.indiatvnews.com/business/markets/8-december-2026-stock-market-updates-sensex-nifty-open-in-red-amid-weak-global-cues-it-stocks-drag-2026-12-08-1061338"
+      "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
      }
     }
    }
@@ -91,24 +98,73 @@
    "key": "amca-consortium-1208",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Defence stocks jump on AMCA consortium win",
-   "line": "Bharat Forge, BEML and Data Patterns consortium wins AMCA fighter-jet bid",
+   "title": "BEML, Bharat Forge, Data Patterns up to 10%",
+   "line": "Defence trio rallies after its consortium wins the AMCA fighter-jet bid",
    "more": [
-    "AMCA is India's biggest indigenous aerospace programme",
-    "Early: Data Patterns +10%, Bharat Forge +5.96% (09:21)"
+    "Business Standard: gains of up to 10% in the three stocks",
+    "AMCA is India's biggest indigenous aerospace programme"
    ],
    "src": {
-    "title": "HDFC Sky: Stocks to Watch Today, 8 December 2026",
-    "url": "https://hdfcsky.com/news/stocks-to-watch-today-tuesday-december-8-2026-bgr-energy-systems-va-tech-wabag-lg-electronics-india-bharat-forge-dilip-buildcon"
+    "title": "Business Standard: BEML, Bharat Forge, Data Patterns soar up to 10%; what's behind the rally?",
+    "url": "https://business-standard.com/markets/news/beml-bharat-forge-data-patterns-soar-up-to-10-what-s-behind-the-rally-126120800184_1.html"
    },
    "date": "2026-12-08",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": false,
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1005"
+   }
+  },
+  {
+   "key": "paints-crude-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Asian Paints leads Sensex, up 3%",
+   "line": "Oil-sensitive names gain as Brent is reported below $90",
+   "more": [
+    "Upstox flagged oil-sensitives with Brent slipping below $90",
+    "IndiGo also among early Sensex gainers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-08",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "psu-bank-realty-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "PSU banks and realty rise about 1% each",
+   "line": "Nifty PSU Bank and Nifty Realty support the benchmarks; no trigger reported",
+   "more": [
+    "Business Standard live blog: both indices up about 1%",
+    "Realty was the weakest sector on Monday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "date": "2026-12-08",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1035"
    }
   },
   {
@@ -130,7 +186,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0700"
@@ -155,7 +211,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1005"
@@ -179,7 +235,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1800"
