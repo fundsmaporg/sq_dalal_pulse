@@ -1,26 +1,26 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T14:36:03+05:30",
+ "generated_at": "2026-12-08T15:06:25+05:30",
  "date": "2026-12-08",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-08T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-08T15:05:00+05:30",
  "mood": {
-  "label": "Quietly firm",
-  "score": 0.25,
-  "summary": "Indian shares stay moderately higher through the afternoon, with defence, paints and realty firm and stock-specific buying on order wins; IT has recovered from its morning slide.",
+  "label": "Fading into close",
+  "score": 0.1,
+  "summary": "Indian shares hang on to a small gain into the final half-hour, well off the day's high as banks drag, while midcaps and smallcaps keep rising and defence, paints and realty stay firm.",
   "detail": {
    "leaders": "Defence, paints and realty: Data Patterns, Bharat Forge, Asian Paints, Godrej Properties",
    "laggards": "BEL and early IT losers: BEL, Tech Mahindra",
-   "tone": "A live read on behaviour rather than a fresh print: no timed index update newer than the earlier notes was found. The afternoon has been quiet at index level, with the action in individual stocks.",
+   "tone": "A live read: softer than the previous note, with the Sensex now well below its morning peak as bank shares weigh. Broader indices are holding up better than the benchmarks.",
    "watch": [
-    "Any late push back towards the morning high",
-    "Whether IT's rebound holds into the close",
+    "Whether banks keep dragging into the close",
+    "Provisional FII/DII data after the session",
     "The US Fed decision on Wednesday US time"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; IT, realty, auto shares outperform",
+    "title": "Business Standard: Stock Market LIVE: Sensex off 500 pts from day's high, Nifty below 26,000; bank shares drag",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
    },
    "movers": {
@@ -69,8 +69,8 @@
       {
        "name": "Tech Mahindra",
        "dir": "down",
-       "move": "-3.3% (open)",
-       "line": "Top Sensex loser at the open; IT has since turned higher"
+       "move": "-3.5% (early)",
+       "line": "Top Sensex loser in early trade; IT has since turned higher"
       }
      ],
      "src": {
@@ -82,6 +82,79 @@
   }
  },
  "insights": [
+  {
+   "key": "banks-drag-1208",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Bank shares drag the benchmarks lower",
+   "line": "Sensex slips about 500 points from its day's high on bank weakness",
+   "more": [
+    "Business Standard: Sensex up 180.37 points at 84,658.50 at 3 PM",
+    "No specific trigger reported for the bank selling"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex off 500 pts from day's high, Nifty below 26,000; bank shares drag",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "date": "2026-12-08",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "psu-bank-realty-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Durables, realty, autos lead sectors",
+   "line": "Consumer durables topped sectors at 1:08 PM; realty and autos also strong",
+   "more": [
+    "Zee Business: Nifty Consumer Durables +2.41%, Realty +1.70%, Auto +1.22%",
+    "Midcap and smallcap indices still rising at 3 PM"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex rises over 300 points, Nifty reclaims 26,000; Auto, IT & Realty stocks lead gains",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-rises-over-300-points-nifty-reclaims-26000-auto-it-realty-stocks-lead-gains-406650"
+   },
+   "date": "2026-12-08",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "IT reverses its early losses",
+   "line": "Nifty IT fell 1.47% early but was among afternoon gainers",
+   "more": [
+    "Early: Tech Mahindra -3.5%, TCS -1.68%, HCLTech -1.40%",
+    "Zee Business: IT among the leaders by early afternoon"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex rises over 300 points, Nifty reclaims 26,000; Auto, IT & Realty stocks lead gains",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-rises-over-300-points-nifty-reclaims-26000-auto-it-realty-stocks-lead-gains-406650"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-08",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1005"
+   }
+  },
   {
    "key": "godrej-bandra-1208",
    "tag": "Stocks",
@@ -100,7 +173,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1435"
@@ -124,7 +197,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1435"
@@ -148,7 +221,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1435"
@@ -256,31 +329,6 @@
    }
   },
   {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "IT turns from drag to outperformer",
-   "line": "Business Standard: IT, realty and auto shares outperform in the afternoon",
-   "more": [
-    "IT was the weakest sector through the morning",
-    "No specific trigger reported for the turnaround"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; IT, realty, auto shares outperform",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-08",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1005"
-   }
-  },
-  {
    "key": "bel-1208",
    "tag": "Stocks",
    "impact": "neg",
@@ -327,30 +375,6 @@
    "first_seen": {
     "date": "2026-12-08",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "psu-bank-realty-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks, realty, chemicals still lead",
-   "line": "The same three sectors top the gainers as the broader rally fades",
-   "more": [
-    "IT and media remain the weakest sectors",
-    "No specific trigger reported for the leaders"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1035"
    }
   },
   {
