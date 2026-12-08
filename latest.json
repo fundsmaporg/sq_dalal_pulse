@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T16:06:28+05:30",
+ "generated_at": "2026-12-08T16:36:10+05:30",
  "date": "2026-12-08",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-08T16:05:00+05:30",
+ "asof": "2026-12-08T16:35:00+05:30",
  "nifty": {
   "value": 25935.35,
   "pct": 0.05,
@@ -13,15 +13,15 @@
   "approx": false
  },
  "mood": {
-  "label": "Gains erased",
+  "label": "Flat, Fed-wary",
   "score": -0.05,
-  "summary": "Indian shares end flat after giving up a strong morning rally, as bank and power names weighed late; realty, defence and the broader market held on to gains.",
+  "summary": "Indian shares close flat after a strong morning faded, with banks dragging late while realty, defence and the broader market held gains; investors stayed cautious before the Fed.",
   "detail": {
    "leaders": "Realty and defence: Godrej Properties, Data Patterns, Bharat Forge",
    "laggards": "BEL and banks: BEL, Axis Bank",
-   "tone": "A read of the finished session: weaker than the previous note, as the Sensex slipped into a small loss at the close while the Nifty eked out a fractional gain. Traders turned cautious ahead of Wednesday's Fed decision.",
+   "tone": "A read of the finished session, unchanged from the previous note: the Sensex ended slightly lower and the Nifty slightly higher. Today's provisional FII/DII figures were not yet out at this note.",
    "watch": [
-    "Provisional FII/DII data this evening",
+    "Provisional FII/DII data, due after 5:30 PM",
     "The US Fed decision on Wednesday US time",
     "Whether realty and defence leadership carries into Wednesday"
    ],
@@ -59,7 +59,7 @@
     },
     "down": {
      "summary": "BEL and Axis Bank were among the top Nifty losers",
-     "why": "Bank shares dragged the benchmarks off their highs in the afternoon, and BEL slid while rival defence names rallied.",
+     "why": "Banking weakness offset gains elsewhere as investors stepped back before the Fed, and BEL slid while rival defence names rallied.",
      "names": [
       {
        "name": "BEL",
@@ -69,12 +69,12 @@
       {
        "name": "Axis Bank",
        "dir": "down",
-       "line": "Among the top Nifty losers as bank shares weighed late"
+       "line": "Among the top Nifty losers as banking stocks weighed"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+      "title": "NationPress: Sensex dips 71 points to 84,406 as banks drag ahead of Fed",
+      "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
      }
     }
    }
@@ -85,24 +85,74 @@
    "key": "banks-drag-1208",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Late bank and power selling erases gains",
-   "line": "BEL, NTPC and Axis Bank were the top Nifty losers at the close",
+   "title": "Banks drag as investors await the Fed",
+   "line": "NationPress: banking weakness offset gains in select sectors",
    "more": [
-    "Business Standard: Sensex ended in the red after a strong morning",
-    "Zee Business reports slightly different closing figures"
+    "Nifty could not hold above 26,000 into the close",
+    "Investors largely on the sidelines before Wednesday's Fed outcome"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+    "title": "NationPress: Sensex dips 71 points to 84,406 as banks drag ahead of Fed",
+    "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
    },
    "date": "2026-12-08",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1505"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed outcome is the next trigger",
+   "line": "A hike of at least 25 bp is widely expected; guidance beyond it is the focus",
+   "more": [
+    "Decision due Wednesday US time, early Thursday in India",
+    "Rate-sensitive banks lagged into today's close"
+   ],
+   "src": {
+    "title": "NationPress: Sensex dips 71 points to 84,406 as banks drag ahead of Fed",
+    "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-08",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Today's flow data still pending",
+   "line": "Provisional FII/DII figures are published after 5:30 PM",
+   "more": [
+    "Monday: FIIs net bought Rs 684 crore, DIIs Rs 3,345 crore",
+    "December so far: FIIs and DIIs both net buyers"
+   ],
+   "src": {
+    "title": "Business Upturn: FII DII data today: DII buy Rs 3,345 crore, FII buy Rs 684 crore",
+    "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-08",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
    }
   },
   {
@@ -123,7 +173,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1035"
@@ -147,7 +197,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1605"
@@ -175,31 +225,6 @@
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1235"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed decision is the next big event",
-   "line": "A hike of at least 25 bp is widely expected on Wednesday US time",
-   "more": [
-    "Banks and rate-sensitive stocks lagged into the close",
-    "The decision lands early Thursday in India"
-   ],
-   "src": {
-    "title": "CoinCentral: Stock Market Today: Wall Street Adds Overnight Trading Ahead of Fed Decision",
-    "url": "https://coincentral.com/stock-market-today-wall-street-adds-overnight-trading-ahead-of-fed-decision/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-08",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   },
   {
@@ -616,31 +641,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs, DIIs both net buyers on Monday",
-   "line": "Provisional data: FIIs bought Rs 684 crore, DIIs Rs 3,345 crore",
-   "more": [
-    "FIIs turn buyers after two days of selling",
-    "December to date: FIIs about Rs 1,024 cr, DIIs about Rs 6,254 cr net bought (CNBC TV18)"
-   ],
-   "src": {
-    "title": "Business Upturn: FII DII data today: DII buy Rs 3,345 crore, FII buy Rs 684 crore",
-    "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-07",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
     "slot": "0700"
    }
   },
