@@ -1,45 +1,45 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T10:36:02+05:30",
+ "generated_at": "2026-12-08T11:06:11+05:30",
  "date": "2026-12-08",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-08T10:35:00+05:30",
+ "asof": "2026-12-08T11:05:00+05:30",
  "nifty": {
-  "value": 25971.2,
-  "pct": 0.19,
-  "chg": 48.45,
+  "value": 26094.45,
+  "pct": 0.67,
+  "chg": 173.25,
   "approx": false,
-  "asof_quote": "10:00"
+  "asof_quote": "11:00"
  },
  "mood": {
-  "label": "Grinding higher",
-  "score": 0.2,
-  "summary": "Indian shares climb to the day's high in a narrow, positive range, with paints, defence, PSU banks and realty doing the lifting while IT stays the weak spot.",
+  "label": "Rally builds",
+  "score": 0.4,
+  "summary": "Indian shares extend their climb through the morning, with realty, PSU banks, paints and defence names leading a broad advance while IT keeps lagging.",
   "detail": {
    "leaders": "Paints and defence: Asian Paints, Bharat Forge, BEML, Data Patterns",
    "laggards": "IT: Nifty IT, Tech Mahindra, TCS",
-   "tone": "A live read: firmer than the previous note, with the benchmarks moving up from a flat start to the day's high in a narrow range. PSU banks and realty are also supporting.",
+   "tone": "A live read: firmer again than the previous note, with the gains widening through the morning. Realty has turned from Monday's worst sector into today's leader.",
    "watch": [
-    "Whether buying broadens beyond a few sectors",
-    "Whether IT steadies",
+    "Whether the rally holds into the afternoon",
+    "Whether IT selling eases",
     "The US Fed decision on Wednesday US time"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 600 pts, Nifty around 26,100; Nifty Realty gains 2%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Asian Paints leads the Sensex while defence makers soar on an AMCA win",
-     "why": "Softer crude is helping oil-sensitive consumer names, and a consortium win in India's fighter-jet programme is lifting defence stocks.",
+     "summary": "Paints and defence makers lead, with realty and PSU banks adding support",
+     "why": "Softer crude is lifting oil-sensitive consumer names, and a consortium win in India's AMCA fighter-jet programme is driving defence stocks.",
      "names": [
       {
        "name": "Asian Paints",
        "dir": "up",
-       "move": "+3%",
-       "line": "Top Sensex gainer; paint makers benefit from softer crude"
+       "move": "+3% (10:30)",
+       "line": "Led the Sensex earlier; paint makers benefit from softer crude"
       },
       {
        "name": "Bharat Forge",
@@ -55,7 +55,7 @@
        "name": "Data Patterns",
        "dir": "up",
        "move": "up to +10%",
-       "line": "Smaller defence name with the biggest jump on the AMCA news"
+       "line": "Biggest jump among the AMCA consortium stocks"
       }
      ],
      "src": {
@@ -64,14 +64,14 @@
      }
     },
     "down": {
-     "summary": "IT stays under pressure after Monday's rally",
-     "why": "IT is giving back part of its two-day run-up after Monday's Nvidia-led slide on the Nasdaq.",
+     "summary": "IT keeps giving back Monday's gains as the rest of the market rallies",
+     "why": "IT is unwinding part of its two-day rally after Monday's Nvidia-led fall on the Nasdaq.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "move": "-1.45%",
-       "line": "The weakest sector as the IT rotation trade unwinds"
+       "move": "-1.45% (10:00)",
+       "line": "The only major sector clearly in the red"
       },
       {
        "name": "Tech Mahindra",
@@ -86,7 +86,7 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
+      "title": "Business Standard: Stock Market LIVE: Sensex rises 600 pts, Nifty around 26,100; Nifty Realty gains 2%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
      }
     }
@@ -95,13 +95,37 @@
  },
  "insights": [
   {
+   "key": "realty-stocks",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Realty leads, up about 2%",
+   "line": "Nifty Realty rebounds from Monday's slide; no specific trigger reported",
+   "more": [
+    "Business Standard: Godrej Properties, Brigade, Phoenix Mills among gainers",
+    "Nifty Realty was the weakest sector on Monday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 600 pts, Nifty around 26,100; Nifty Realty gains 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "date": "2026-12-08",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1035"
+   }
+  },
+  {
    "key": "amca-consortium-1208",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "BEML, Bharat Forge, Data Patterns up to 10%",
-   "line": "Defence trio rallies after its consortium wins the AMCA fighter-jet bid",
+   "title": "Defence trio holds big gains",
+   "line": "BEML, Bharat Forge and Data Patterns up as much as 10% on the AMCA win",
    "more": [
-    "Business Standard: gains of up to 10% in the three stocks",
+    "Consortium won a bid tied to India's AMCA fighter-jet programme",
     "AMCA is India's biggest indigenous aerospace programme"
    ],
    "src": {
@@ -109,13 +133,37 @@
     "url": "https://business-standard.com/markets/news/beml-bharat-forge-data-patterns-soar-up-to-10-what-s-behind-the-rally-126120800184_1.html"
    },
    "date": "2026-12-08",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1005"
+   }
+  },
+  {
+   "key": "psu-bank-realty-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "PSU banks back the rally",
+   "line": "Nifty PSU Bank up about 1% as financials help lift the benchmarks",
+   "more": [
+    "Business Standard live blog: PSU banks among the morning's supports",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 600 pts, Nifty around 26,100; Nifty Realty gains 2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "date": "2026-12-08",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1035"
    }
   },
   {
@@ -137,31 +185,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "psu-bank-realty-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks and realty rise about 1% each",
-   "line": "Nifty PSU Bank and Nifty Realty support the benchmarks; no trigger reported",
-   "more": [
-    "Business Standard live blog: both indices up about 1%",
-    "Realty was the weakest sector on Monday"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 400pts, Nifty tops 25,950; Asian Paints gains 3% to lead",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1035"
@@ -413,30 +437,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Nifty Realty falls 2.45%, worst sector",
-   "line": "Rate-sensitive realty stocks stay under pressure after the RBI hike",
-   "more": [
-    "Zee Business: Nifty Realty the worst-performing sectoral index",
-    "SquareFeat India links the slide to RBI rate jitters"
-   ],
-   "src": {
-    "title": "Zee Business: Closing Bell: Sensex jumps 468 points, Nifty ends above 25,850; IT stocks lead rally, Realty shares tumble",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-468-points-nifty-ends-above-25850-it-stocks-lead-rally-realty-shares-tumble-406584"
-   },
-   "date": "2026-12-07",
-   "slot": "1635",
-   "when": "Mon · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1035"
    }
   },
   {
