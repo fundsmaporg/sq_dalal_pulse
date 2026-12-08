@@ -1,21 +1,21 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T15:06:35+05:30",
+ "generated_at": "2026-12-08T15:36:12+05:30",
  "date": "2026-12-08",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-08T15:05:00+05:30",
+ "asof": "2026-12-08T15:35:00+05:30",
  "mood": {
-  "label": "Fading into close",
+  "label": "Modest gains hold",
   "score": 0.1,
-  "summary": "Indian shares hang on to a small gain into the final half-hour, well off the day's high as banks drag, while midcaps and smallcaps keep rising and defence, paints and realty stay firm.",
+  "summary": "Indian shares wind up the session with a modest gain, well below the morning peak as banks weigh, while midcaps, smallcaps, defence, paints and realty stay firm.",
   "detail": {
    "leaders": "Defence, paints and realty: Data Patterns, Bharat Forge, Asian Paints, Godrej Properties",
    "laggards": "BEL and early IT losers: BEL, Tech Mahindra",
-   "tone": "A live read: softer than the previous note, with the Sensex now well below its morning peak as bank shares weigh. Broader indices are holding up better than the benchmarks.",
+   "tone": "A read on behaviour rather than a fresh print: no update after the 3 PM reading was found. The session has faded from its morning high on bank weakness, but broader indices have held up better than the benchmarks.",
    "watch": [
-    "Whether banks keep dragging into the close",
+    "The closing figures and sector wrap",
     "Provisional FII/DII data after the session",
     "The US Fed decision on Wednesday US time"
    ],
@@ -86,24 +86,73 @@
    "key": "banks-drag-1208",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Bank shares drag the benchmarks lower",
-   "line": "Benchmarks pull back well below the day's high as banks weaken",
+   "title": "Banks weigh into the close",
+   "line": "Bank shares remain the main drag as the benchmarks give back morning gains",
    "more": [
-    "Business Standard live blog: bank shares the main drag at 3 PM",
-    "No specific trigger reported for the bank selling"
+    "Business Standard live blog: bank shares drag at 3 PM",
+    "No specific trigger reported"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex off 500 pts from day's high, Nifty below 26,000; bank shares drag",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
    },
    "date": "2026-12-08",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": false,
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1505"
+   }
+  },
+  {
+   "key": "nifty500-high-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Broader market outperforms benchmarks",
+   "line": "Midcap and smallcap indices keep rising even as the Sensex fades",
+   "more": [
+    "Business Standard: midcaps and smallcaps higher at 3 PM",
+    "Nifty 500 touched a two-year-plus high earlier in the day"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex off 500 pts from day's high, Nifty below 26,000; bank shares drag",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "date": "2026-12-08",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed decision is the next big event",
+   "line": "A hike of at least 25 bp is widely expected on Wednesday US time",
+   "more": [
+    "Banks and rate-sensitive stocks lagged into the close",
+    "The decision lands early Thursday in India"
+   ],
+   "src": {
+    "title": "CoinCentral: Stock Market Today: Wall Street Adds Overnight Trading Ahead of Fed Decision",
+    "url": "https://coincentral.com/stock-market-today-wall-street-adds-overnight-trading-ahead-of-fed-decision/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-08",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
    }
   },
   {
@@ -124,7 +173,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1035"
@@ -149,7 +198,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1005"
@@ -251,31 +300,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed hike expected on Wednesday",
-   "line": "Currency and equity traders are positioning ahead of the decision",
-   "more": [
-    "FXStreet: a Fed hike is widely expected",
-    "Decision lands early Thursday morning in India"
-   ],
-   "src": {
-    "title": "FXStreet: Indian Rupee gains on lower oil prices, Fed policy awaited",
-    "url": "https://fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-08",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   },
   {
@@ -400,30 +424,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "nifty500-high-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Nifty 500 hits over two-year high",
-   "line": "Broad index touched 24,403.25 intraday as buying spreads",
-   "more": [
-    "Business Standard credits FPI inflows, lower oil and solid earnings",
-    "Midcaps up 0.8%, smallcaps up 0.24% at noon"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 400 pts, Nifty above 26,000; VIX drops over 6%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1235"
    }
   },
   {
