@@ -1,98 +1,160 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T13:06:06+05:30",
+ "generated_at": "2026-12-08T13:36:16+05:30",
  "date": "2026-12-08",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-08T13:05:00+05:30",
- "nifty": {
-  "value": 26000,
-  "pct": 0.3,
-  "approx": true,
-  "asof_quote": "12:30"
- },
+ "asof": "2026-12-08T13:35:00+05:30",
  "mood": {
-  "label": "Gains fading",
-  "score": 0.2,
-  "summary": "Indian shares are still higher in early afternoon but have given back a good part of the morning gain; realty, PSU banks and paints hold up while IT and media lag.",
+  "label": "Steady afternoon",
+  "score": 0.25,
+  "summary": "Indian shares hold a moderate gain in the afternoon, with IT, realty and autos now outperforming and defence names still sharply higher; the market is steady below its morning peak.",
   "detail": {
-   "leaders": "Paints, defence and midcaps: Asian Paints, Bharat Forge, Data Patterns, Nifty Midcap 100",
-   "laggards": "IT: Nifty IT, Tech Mahindra, TCS",
-   "tone": "A live read: softer than the previous note, with the benchmarks steadily paring the late-morning gain but still in the green.",
+   "leaders": "Defence and paints: Data Patterns, Bharat Forge, BEML, Asian Paints",
+   "laggards": "BEL and early IT losers: BEL, Tech Mahindra",
+   "tone": "A live read on behaviour rather than a fresh print: no timed update newer than the previous note was found. The mix has shifted, with IT turning from the main drag to an outperformer.",
    "watch": [
-    "Whether the market holds its gains into the close",
-    "Whether IT selling eases",
+    "Whether IT's afternoon rebound holds",
+    "Whether the market can retake the morning high",
     "The US Fed decision on Wednesday US time"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; IT, realty, auto shares outperform",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Paints, defence makers and midcaps still lead, though off their best",
-     "why": "Business Standard cites foreign inflows, lower oil prices and solid earnings; a defence consortium win adds a stock-specific lift.",
+     "summary": "AMCA consortium defence stocks lead, with Asian Paints still strong",
+     "why": "A Bharat Forge-led consortium won India's Rs 15,000 crore AMCA fighter prototype project, and softer crude helps paints.",
      "names": [
+      {
+       "name": "Data Patterns",
+       "dir": "up",
+       "move": "+12.38% (10:07)",
+       "line": "Consortium member in the AMCA prototype project"
+      },
+      {
+       "name": "Bharat Forge",
+       "dir": "up",
+       "line": "Leads the AMCA consortium; shares hit a session high"
+      },
+      {
+       "name": "BEML",
+       "dir": "up",
+       "line": "Third partner in the AMCA consortium"
+      },
       {
        "name": "Asian Paints",
        "dir": "up",
        "move": "+3.27%",
        "line": "Top Sensex gainer; paint makers benefit from softer crude"
-      },
-      {
-       "name": "Bharat Forge",
-       "dir": "up",
-       "line": "Consortium partner in the winning AMCA fighter-jet bid"
-      },
-      {
-       "name": "Data Patterns",
-       "dir": "up",
-       "move": "up to +10%",
-       "line": "Biggest jump among the AMCA consortium stocks"
-      },
-      {
-       "name": "Nifty Midcap 100",
-       "dir": "up",
-       "move": "+0.8% (12:00)",
-       "line": "Outpacing smallcaps as buying spreads beyond the heavyweights"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+      "title": "Kotak Neo: Data Patterns Share Price Surges Nearly 14% on Rs 15,000 Crore AMCA Project Buzz as BEL Shares Slide",
+      "url": "https://kotakneo.com/news/stocks/data-patterns-share-price-surges-nearly-14-percent-on-rupees-15000-crore-amca-project-buzz-as-bel-shares-slide"
      }
     },
     "down": {
-     "summary": "IT and media are the weakest sectors",
-     "why": "IT is unwinding part of its two-day rally after Monday's Nvidia-led fall on the Nasdaq.",
+     "summary": "BEL slides while rival defence names rally; early IT losers lag",
+     "why": "Kotak Neo reports BEL sliding as AMCA consortium stocks surge; IT fell early on the Nasdaq slide but has since recovered.",
      "names": [
       {
-       "name": "Nifty IT",
+       "name": "BEL",
        "dir": "down",
-       "line": "Among the biggest sectoral losers alongside media"
+       "line": "Slid while the AMCA consortium stocks rallied, per Kotak Neo"
       },
       {
        "name": "Tech Mahindra",
        "dir": "down",
-       "move": "-3.3% (early)",
-       "line": "Top Sensex loser at the open after Monday's big gain"
-      },
-      {
-       "name": "TCS",
-       "dir": "down",
-       "line": "Among the Sensex losers in the IT pullback"
+       "move": "-3.3% (open)",
+       "line": "Top Sensex loser at the open; IT has since turned higher"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+      "title": "Kotak Neo: Data Patterns Share Price Surges Nearly 14% on Rs 15,000 Crore AMCA Project Buzz as BEL Shares Slide",
+      "url": "https://kotakneo.com/news/stocks/data-patterns-share-price-surges-nearly-14-percent-on-rupees-15000-crore-amca-project-buzz-as-bel-shares-slide"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "amca-consortium-1208",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "AMCA project worth Rs 15,000 crore",
+   "line": "Bharat Forge-led consortium to build five AMCA prototypes with ADA",
+   "more": [
+    "Data Patterns +12.38% at 10:07; Bharat Forge hit a session high",
+    "Stake split reported as 50/30/20 or 40/30/30 (sources differ)",
+    "Brokerages kept neutral ratings on Bharat Forge, per Investing.com"
+   ],
+   "src": {
+    "title": "Kotak Neo: Data Patterns Share Price Surges Nearly 14% on Rs 15,000 Crore AMCA Project Buzz as BEL Shares Slide",
+    "url": "https://kotakneo.com/news/stocks/data-patterns-share-price-surges-nearly-14-percent-on-rupees-15000-crore-amca-project-buzz-as-bel-shares-slide"
+   },
+   "date": "2026-12-08",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "it-sector",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "IT turns from drag to outperformer",
+   "line": "Business Standard: IT, realty and auto shares outperform in the afternoon",
+   "more": [
+    "IT was the weakest sector through the morning",
+    "No specific trigger reported for the turnaround"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; IT, realty, auto shares outperform",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-08",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "bel-1208",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "BEL slides as AMCA rivals rally",
+   "line": "Defence PSU lags while consortium winners jump",
+   "more": [
+    "Kotak Neo headline pairs BEL's fall with Data Patterns' surge",
+    "No BEL-specific news reported"
+   ],
+   "src": {
+    "title": "Kotak Neo: Data Patterns Share Price Surges Nearly 14% on Rs 15,000 Crore AMCA Project Buzz as BEL Shares Slide",
+    "url": "https://kotakneo.com/news/stocks/data-patterns-share-price-surges-nearly-14-percent-on-rupees-15000-crore-amca-project-buzz-as-bel-shares-slide"
+   },
+   "date": "2026-12-08",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1335"
+   }
+  },
   {
    "key": "ipos-1208",
    "tag": "Listing",
@@ -112,7 +174,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "0845"
@@ -136,7 +198,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1035"
@@ -161,7 +223,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0700"
@@ -213,30 +275,6 @@
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "amca-consortium-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Defence trio holds gains on AMCA win",
-   "line": "BEML, Bharat Forge and Data Patterns remain higher on the consortium win",
-   "more": [
-    "Gains of up to 10% reported",
-    "AMCA is India's biggest indigenous aerospace programme"
-   ],
-   "src": {
-    "title": "Business Standard: BEML, Bharat Forge, Data Patterns soar up to 10%; what's behind the rally?",
-    "url": "https://business-standard.com/markets/news/beml-bharat-forge-data-patterns-soar-up-to-10-what-s-behind-the-rally-126120800184_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1005"
    }
   },
   {
@@ -359,31 +397,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT pulls back after two-day rally",
-   "line": "Tech Mahindra, TCS and HCLTech lead early Sensex losses",
-   "more": [
-    "Tech Mahindra down about 3.3% early",
-    "Follows Monday's Nvidia-led Nasdaq slide"
-   ],
-   "src": {
-    "title": "India TV: 8 December, 2026 Stock Market Updates: Sensex, Nifty open in red amid weak global cues, IT stocks drag",
-    "url": "https://www.indiatvnews.com/business/markets/8-december-2026-stock-market-updates-sensex-nifty-open-in-red-amid-weak-global-cues-it-stocks-drag-2026-12-08-1061338"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-08",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1005"
    }
   },
   {
