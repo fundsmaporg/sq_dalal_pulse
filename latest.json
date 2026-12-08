@@ -1,22 +1,22 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T13:36:16+05:30",
+ "generated_at": "2026-12-08T14:06:13+05:30",
  "date": "2026-12-08",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-08T13:35:00+05:30",
+ "asof": "2026-12-08T14:05:00+05:30",
  "mood": {
-  "label": "Steady afternoon",
+  "label": "Quietly firm",
   "score": 0.25,
-  "summary": "Indian shares hold a moderate gain in the afternoon, with IT, realty and autos now outperforming and defence names still sharply higher; the market is steady below its morning peak.",
+  "summary": "Indian shares hold a moderate gain into the afternoon, with defence, paints, realty and autos firm and IT recovering; a stronger rupee and softer oil underpin the tone.",
   "detail": {
    "leaders": "Defence and paints: Data Patterns, Bharat Forge, BEML, Asian Paints",
    "laggards": "BEL and early IT losers: BEL, Tech Mahindra",
-   "tone": "A live read on behaviour rather than a fresh print: no timed update newer than the previous note was found. The mix has shifted, with IT turning from the main drag to an outperformer.",
+   "tone": "A live read on behaviour rather than a fresh print: no timed update newer than the previous notes was found, and the market looks rangebound in a quiet afternoon.",
    "watch": [
-    "Whether IT's afternoon rebound holds",
-    "Whether the market can retake the morning high",
+    "Any late push back towards the morning high",
+    "Whether IT's rebound holds into the close",
     "The US Fed decision on Wednesday US time"
    ],
    "src": {
@@ -82,6 +82,82 @@
  },
  "insights": [
   {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee firms towards 92.50 per dollar",
+   "line": "USD/INR slipped near 92.50 in early trade as oil prices eased",
+   "more": [
+    "FXStreet: lower oil prices help the rupee; Fed awaited",
+    "Monday close 92.73 (Business Standard) or 92.72 (other reports)",
+    "Analyst sees support at 92.00-92.50"
+   ],
+   "src": {
+    "title": "FXStreet: Indian Rupee gains on lower oil prices, Fed policy awaited",
+    "url": "https://fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551"
+   },
+   "thread": "rupee",
+   "date": "2026-12-08",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed hike expected on Wednesday",
+   "line": "Currency and equity traders are positioning ahead of the decision",
+   "more": [
+    "FXStreet: a Fed hike is widely expected",
+    "Decision lands early Thursday morning in India"
+   ],
+   "src": {
+    "title": "FXStreet: Indian Rupee gains on lower oil prices, Fed policy awaited",
+    "url": "https://fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-08",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Softer oil supports rupee and paints",
+   "line": "Lower crude helps the currency and oil-sensitive stocks such as Asian Paints",
+   "more": [
+    "FXStreet cites lower oil prices for the rupee's gain",
+    "Reports differ on Brent: near $93 Monday vs below $90 today"
+   ],
+   "src": {
+    "title": "FXStreet: Indian Rupee gains on lower oil prices, Fed policy awaited",
+    "url": "https://fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-08",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "amca-consortium-1208",
    "tag": "Stocks",
    "impact": "pos",
@@ -100,7 +176,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1005"
@@ -125,7 +201,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "1005"
@@ -149,7 +225,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1335"
@@ -375,31 +451,6 @@
    }
   },
   {
-   "key": "crude-iran-war",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Oil-sensitives rise as Brent eases",
-   "line": "Upstox flags oil-sensitive stocks as Brent slips below $90 a barrel",
-   "more": [
-    "Asian Paints and IndiGo among early Sensex gainers",
-    "Conflicts with Monday reports of Brent near $93 after tanker attacks"
-   ],
-   "src": {
-    "title": "Upstox: Stocks to watch, Dec 8: Bharat Forge, oil-sensitives, LG Electronics India, Wockhardt, Ceigall India, NBCC",
-    "url": "https://upstox.com/news/market-news/stocks/stocks-to-watch-dec-8-bharat-forge-oil-sensitives-lg-electronics-india-wockhardt-ceigall-india-nbcc/article-204621/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-08",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
-   }
-  },
-  {
    "key": "opening-1208",
    "tag": "Opening",
    "impact": "watch",
@@ -449,31 +500,6 @@
    }
   },
   {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US 10-year holds near 5% before the Fed",
-   "line": "A Fed hike on Wednesday is fully priced; focus is on guidance beyond it",
-   "more": [
-    "Babypips: 10-year yield about 5%, dollar index 104.66 (-0.29%)",
-    "Traders trimmed bets on later hikes after weak payrolls"
-   ],
-   "src": {
-    "title": "Babypips: Financial & Forex Market Recap: Dec. 7, 2026",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-07"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-08",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
-   }
-  },
-  {
    "key": "fii-flows",
    "tag": "Flows",
    "impact": "pos",
@@ -496,31 +522,6 @@
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee gains 31 paise to 92.72",
-   "line": "The rupee firms on foreign fund inflows, after last week's RBI hike",
-   "more": [
-    "Opened at 92.96, touched 92.64 intraday; Friday close 93.03",
-    "Analysts: US rates and crude will steer it near term"
-   ],
-   "src": {
-    "title": "Kotak Neo: USD to INR Today: Rupee Gains 31 Paise to Close at 92.72 After RBI Rate Hike Ahead of US Fed Meeting",
-    "url": "https://www.kotakneo.com/news/global-markets/usd-to-inr-today-rupee-gains-31-paise-to-close-at-92-72-after-rbi-rate-hike-ahead-of-us-fed-meeting/"
-   },
-   "thread": "rupee",
-   "date": "2026-12-07",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1405"
    }
   },
   {
