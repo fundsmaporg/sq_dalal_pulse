@@ -1,86 +1,124 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T16:36:10+05:30",
+ "generated_at": "2026-12-08T18:00:04+05:30",
  "date": "2026-12-08",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-08T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-08T18:00:00+05:30",
  "nifty": {
   "value": 25935.35,
   "pct": 0.05,
   "chg": 14.15,
   "approx": false
  },
+ "metrics": {
+  "usd_inr": {
+   "value": 92.535,
+   "asof": "2026-12-08 close",
+   "approx": false,
+   "src": {
+    "title": "Business Recorder: Indian rupee closes at one-week high on foreign inflows, exporter hedging",
+    "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging"
+   }
+  }
+ },
  "mood": {
-  "label": "Flat, Fed-wary",
-  "score": -0.05,
-  "summary": "Indian shares close flat after a strong morning faded, with banks dragging late while realty, defence and the broader market held gains; investors stayed cautious before the Fed.",
+  "label": "Steady, Fed-wary",
+  "score": 0.1,
+  "summary": "Indian shares head into Wednesday after a flat finish, with a firmer rupee and a rebound in US tech futures offering support while the Fed decision keeps investors cautious.",
   "detail": {
-   "leaders": "Realty and defence: Godrej Properties, Data Patterns, Bharat Forge",
-   "laggards": "BEL and banks: BEL, Axis Bank",
-   "tone": "A read of the finished session, unchanged from the previous note: the Sensex ended slightly lower and the Nifty slightly higher. Today's provisional FII/DII figures were not yet out at this note.",
+   "leaders": "Realty and defence held gains today; IT could benefit from a US tech rebound",
+   "laggards": "Banks, which weighed late today, remain sensitive to the Fed outcome",
+   "tone": "Forward-looking: a touch steadier than the previous note, as US futures recovered on an AI-stock rebound and the rupee firmed. Today's provisional FII/DII figures were not yet found.",
    "watch": [
-    "Provisional FII/DII data, due after 5:30 PM",
-    "The US Fed decision on Wednesday US time",
-    "Whether realty and defence leadership carries into Wednesday"
+    "Today's provisional FII/DII figures",
+    "Whether the US tech rebound holds through tonight's session",
+    "The Fed decision, due early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "movers": {
-    "up": {
-     "summary": "Realty shone at the close and defence names kept large gains",
-     "why": "Strong launch-day sales lifted Godrej Properties and realty, and a Bharat Forge-led consortium's AMCA project win drove defence stocks.",
-     "names": [
-      {
-       "name": "Godrej Properties",
-       "dir": "up",
-       "move": "+1.5%",
-       "line": "Bandra Bay project sold Rs 2,300 crore of homes on launch day"
-      },
-      {
-       "name": "Data Patterns",
-       "dir": "up",
-       "move": "+12.38% (10:07)",
-       "line": "Consortium member in the Rs 15,000 crore AMCA prototype project"
-      },
-      {
-       "name": "Bharat Forge",
-       "dir": "up",
-       "line": "Leads the AMCA consortium; shares hit a session high"
-      }
-     ],
-     "src": {
-      "title": "Business Standard: Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-     }
-    },
-    "down": {
-     "summary": "BEL and Axis Bank were among the top Nifty losers",
-     "why": "Banking weakness offset gains elsewhere as investors stepped back before the Fed, and BEL slid while rival defence names rallied.",
-     "names": [
-      {
-       "name": "BEL",
-       "dir": "down",
-       "line": "Top Nifty loser; slid as the AMCA consortium stocks rallied"
-      },
-      {
-       "name": "Axis Bank",
-       "dir": "down",
-       "line": "Among the top Nifty losers as banking stocks weighed"
-      }
-     ],
-     "src": {
-      "title": "NationPress: Sensex dips 71 points to 84,406 as banks drag ahead of Fed",
-      "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
-     }
-    }
+    "title": "FXStreet: Dow Jones futures rise as AI stocks rebound ahead of Fed meeting",
+    "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-as-ai-stocks-rebound-ahead-of-fed-meeting-202612080830"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US futures rise as AI stocks rebound",
+   "line": "Nasdaq-100 futures up 0.6% early Tuesday after Monday's tech sell-off",
+   "more": [
+    "S&P 500 futures +0.4%, Dow futures +0.2% (5:30 a.m. ET)",
+    "Nvidia +1.4% premarket after a 16% fall over four sessions",
+    "Huang to testify before a House committee on 10 December"
+   ],
+   "src": {
+    "title": "FXStreet: Dow Jones futures rise as AI stocks rebound ahead of Fed meeting",
+    "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-as-ai-stocks-rebound-ahead-of-fed-meeting-202612080830"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-08",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee closes at one-week high",
+   "line": "Rupee settled near 92.54 per dollar, up about 0.2%",
+   "more": [
+    "Business Recorder cites foreign inflows and exporter hedging",
+    "Monday close was 92.72"
+   ],
+   "src": {
+    "title": "Business Recorder: Indian rupee closes at one-week high on foreign inflows, exporter hedging",
+    "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging"
+   },
+   "thread": "rupee",
+   "date": "2026-12-08",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed's two-day meeting under way",
+   "line": "Markets price a 25 bp hike for Wednesday; guidance is the key risk",
+   "more": [
+    "Decision lands early Thursday morning in India",
+    "Indian banks weighed late today ahead of the outcome"
+   ],
+   "src": {
+    "title": "FXStreet: Dow Jones futures rise as AI stocks rebound ahead of Fed meeting",
+    "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-as-ai-stocks-rebound-ahead-of-fed-meeting-202612080830"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-08",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-02",
+    "slot": "0700"
+   }
+  },
   {
    "key": "banks-drag-1208",
    "tag": "Stocks",
@@ -99,35 +137,10 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1505"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed outcome is the next trigger",
-   "line": "A hike of at least 25 bp is widely expected; guidance beyond it is the focus",
-   "more": [
-    "Decision due Wednesday US time, early Thursday in India",
-    "Rate-sensitive banks lagged into today's close"
-   ],
-   "src": {
-    "title": "NationPress: Sensex dips 71 points to 84,406 as banks drag ahead of Fed",
-    "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-08",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   },
   {
@@ -149,7 +162,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-02",
     "slot": "0700"
@@ -349,32 +362,6 @@
    }
   },
   {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee firms towards 92.50 per dollar",
-   "line": "USD/INR slipped near 92.50 in early trade as oil prices eased",
-   "more": [
-    "FXStreet: lower oil prices help the rupee; Fed awaited",
-    "Monday close 92.73 (Business Standard) or 92.72 (other reports)",
-    "Analyst sees support at 92.00-92.50"
-   ],
-   "src": {
-    "title": "FXStreet: Indian Rupee gains on lower oil prices, Fed policy awaited",
-    "url": "https://fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551"
-   },
-   "thread": "rupee",
-   "date": "2026-12-08",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1405"
-   }
-  },
-  {
    "key": "crude-iran-war",
    "tag": "Macro",
    "impact": "pos",
@@ -471,31 +458,6 @@
    "first_seen": {
     "date": "2026-12-08",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Nvidia pressure in focus before US open",
-   "line": "Chip stocks led Wall Street lower on Monday ahead of Wednesday's Fed",
-   "more": [
-    "Reports cite a DoJ probe and Nvidia's delayed filing",
-    "Tuesday US futures not yet reported in this run"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 300 pts, Nifty around 26,000; VIX drops over 6%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-08",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   },
   {
