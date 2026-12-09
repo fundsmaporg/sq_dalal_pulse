@@ -1,54 +1,129 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T10:36:00+05:30",
+ "generated_at": "2026-12-09T11:06:10+05:30",
  "date": "2026-12-09",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T10:35:00+05:30",
+ "asof": "2026-12-09T11:05:00+05:30",
  "mood": {
-  "label": "Selective buying",
-  "score": 0.15,
-  "summary": "Indian shares hold modest gains in mid-morning, led by PSU banks and IT, with smallcaps outpacing midcaps; buying is selective rather than broad ahead of the Fed decision.",
+  "label": "Gains fading",
+  "score": 0.05,
+  "summary": "Indian shares have given back most of their early gains and hover near the flatline, with Eternal and PSU banks still higher while the broader push fades ahead of the Fed.",
   "detail": {
-   "leaders": "PSU banks and IT: Nifty PSU Bank, Nifty IT",
+   "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A read on behaviour rather than a fresh print: no timed update after 10:00 was found. Gains look a little narrower than in the first hour, and one report calls the buying selective rather than broad.",
+   "tone": "A live read: softer than the previous note, as the benchmarks slipped from their morning high to near the flatline by late morning. Reports of the 11 AM Nifty figure are inconsistent, so no fresh print is shown.",
    "watch": [
-    "Whether the market pushes through the morning high",
-    "FMCG weakness, led by HUL",
+    "Whether the market slips into the red before the Fed",
+    "Eternal's run to fresh highs",
     "The Fed decision, early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 25,950; Nifty PSU Bank gains 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty near 25,900; Eternal shares gain 6%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "movers": {
     "up": {
-     "summary": "PSU banks lead sectors, with IT also lifting the benchmarks",
-     "why": "Domestic institutions remain steady buyers after heavy purchases on Tuesday, and traders are positioning ahead of the Fed's guidance.",
+     "summary": "Eternal hits a 52-week high while PSU banks hold gains",
+     "why": "Eternal is rallying on a broker target raise and easing quick-commerce competition; PSU banks are supported by steady domestic buying.",
      "names": [
+      {
+       "name": "Eternal",
+       "dir": "up",
+       "move": "+5-6%",
+       "line": "52-week high; Kotak raised its target and Instamart is reported to be pulling back"
+      },
       {
        "name": "Nifty PSU Bank",
        "dir": "up",
        "move": "+1.2% (open)",
-       "line": "Top sectoral gainer as domestic buying supports state-run lenders"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "up",
-       "line": "Among the sectors lifting the benchmarks, per Business Standard"
+       "line": "Top sector at the open as domestic buying supports state-run lenders"
       }
      ],
      "src": {
-      "title": "NationPress: Sensex climbs nearly 400 points to 84,791 as PSU banks lead gains",
-      "url": "https://www.nationpress.com/business/sensex-up-400-as-psu-banks-lead-early-rally"
+      "title": "Equitypandit: Eternal Hits 52-Week High as Quick Commerce Rivals Retreat",
+      "url": "https://www.equitypandit.com/eternal-hits-52-week-high-as-quick-commerce-rivals-retreat/"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "eternal-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal hits 52-week high, up 5-6%",
+   "line": "Kotak raised its target as quick-commerce rivals ease discounting",
+   "more": [
+    "Swiggy's Instamart reportedly exiting about 10 smaller cities",
+    "Blinkit targets 3,500 stores by March 2027",
+    "Business Standard headline says 6%; Upstox says about 5%"
+   ],
+   "src": {
+    "title": "Upstox: Eternal shares surge 5%, hit 52-week high: What is fuelling the rally?",
+    "url": "https://upstox.com/news/market-news/stocks/eternal-shares-surge-5-hit-52-week-high-what-is-fuelling-the-rally/article-204714/"
+   },
+   "date": "2026-12-09",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "gains-fade-1209",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Benchmarks slip off the morning high",
+   "line": "Business Standard: Sensex off highs by late morning",
+   "more": [
+    "PSU banks led the early rally",
+    "FMCG has been the weakest sector"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty near 25,900; Eternal shares gain 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Caution builds before the Fed",
+   "line": "Traders trim positions ahead of tonight's decision and guidance",
+   "more": [
+    "A 25 bp hike is priced in",
+    "Decision lands early Thursday in India"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stock Market Update 9 December 2026",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-9-december-2026-sensex-gains-over-300-points-nifty-50-below-25950-in-early-trading/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-09",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
   {
    "key": "psu-banks-1209",
    "tag": "Stocks",
@@ -67,7 +142,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1005"
@@ -91,35 +166,10 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Market waits on Fed guidance",
-   "line": "A 25 bp hike is priced in; weak US jobs data has trimmed 2027 hike bets",
-   "more": [
-    "Decision due early Thursday in India",
-    "Free Press Journal: guidance on further hikes will drive the next move"
-   ],
-   "src": {
-    "title": "Free Press Journal: Sensex Jumps Nearly 400 Points In Early Trade, Can Nifty Break The 26,000 Barrier Before Fed Decision?",
-    "url": "https://www.freepressjournal.in/business/sensex-jumps-nearly-400-points-in-early-trade-can-nifty-break-the-26000-barrier-before-fed-decision"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-09",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0700"
    }
   },
   {
