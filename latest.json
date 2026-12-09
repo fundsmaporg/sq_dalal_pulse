@@ -1,43 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T13:06:01+05:30",
+ "generated_at": "2026-12-09T13:36:25+05:30",
  "date": "2026-12-09",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T13:05:00+05:30",
- "metrics": {
-  "brent_usd": {
-   "value": 90.5,
-   "asof": "2026-12-09 intraday",
-   "approx": true,
-   "src": {
-    "title": "HDFC Sky: Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82",
-    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
-   }
-  },
-  "usd_inr": {
-   "value": 92.43,
-   "asof": "2026-12-09 intraday",
-   "approx": true,
-   "src": {
-    "title": "FinScans: Indian Rupee Extends Gains to 92.43 as Markets Await Fed Policy Decision",
-    "url": "https://finscans.com/news/2026/12/09/indian-rupee-extends-gains-to-9243-as-markets-await-fed"
-   }
-  }
- },
+ "asof": "2026-12-09T13:35:00+05:30",
  "mood": {
-  "label": "Steady, modest gains",
-  "score": 0.15,
-  "summary": "Indian shares hold a modest gain into the afternoon, with Eternal and IT names leading and banks steady, as softer crude and a firmer rupee help ahead of the Fed decision.",
+  "label": "Quiet, holding up",
+  "score": 0.1,
+  "summary": "Indian shares hold a small gain in a quiet afternoon, with Eternal, IT names and banks supporting the benchmarks as traders wait for the Fed decision overnight.",
   "detail": {
    "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A read on behaviour rather than a fresh print: no timed update after noon was found. The market looks a shade firmer than the previous note, holding its gains in a narrow range.",
+   "tone": "A read on behaviour rather than a fresh print: no timed update after noon was found, and the afternoon has been quiet with the market holding a narrow gain.",
    "watch": [
-    "Whether gains hold into the close",
-    "Crude and the rupee ahead of the Fed",
-    "The Fed decision, early Thursday in India"
+    "Any late selling as the Fed approaches",
+    "Realty and FMCG weakness",
+    "The Fed decision, around 12:30 a.m. Thursday in India"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
@@ -71,6 +51,79 @@
  },
  "insights": [
   {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed decision due around 12:30 a.m. IST",
+   "line": "A 25 bp hike is widely expected; rising US yields keep dollar demand firm",
+   "more": [
+    "Guidance on further hikes is the key risk for flows",
+    "Indian markets react on Thursday"
+   ],
+   "src": {
+    "title": "The Reader: Rupee Today: Indian currency opens weaker at 92.67 against US dollar ahead of US Fed decision",
+    "url": "https://thereader.ai/news/market/rupee-today-indian-currency-opens-weaker-at-9267-against-us-dollar-ahead-of-us-fed-decision-6b18d3f69b9280974b63a161"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-09",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "top-gainers-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal and IT names stay on top",
+   "line": "Eternal, HCLTech and TCS remain the leading Nifty gainers",
+   "more": [
+    "Business Standard live blog",
+    "No specific trigger reported for the IT gains"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "ipos-1209",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "InCred, Veritas IPOs in day one of bidding",
+   "line": "InCred drew only about 1-2% subscription by late morning",
+   "more": [
+    "Both issues close on 11 December",
+    "InCred listing due 16 December"
+   ],
+   "src": {
+    "title": "Upstox: InCred Holdings IPO subscribed 2% so far on Day 1",
+    "url": "https://upstox.com/news/market-news/ipo/in-cred-holdings-ipo-subscribed-2-so-far-on-day-1-check-price-band-and-lot-size/article-204721/"
+   },
+   "date": "2026-12-09",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "rupee",
    "tag": "Macro",
    "impact": "pos",
@@ -89,7 +142,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1635"
@@ -114,58 +167,10 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "top-gainers-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal, HCLTech, TCS still lead",
-   "line": "The same names top the Nifty gainers into the afternoon",
-   "more": [
-    "Business Standard live blog headline",
-    "No specific trigger reported for the IT gains"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "ipos-1209",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "InCred IPO sees slow day-one demand",
-   "line": "Issue about 1-2% subscribed by late morning on day one",
-   "more": [
-    "Rs 1,494 crore issue: Rs 750 crore fresh, Rs 744 crore OFS",
-    "Listing due 16 December; bids close 11 December"
-   ],
-   "src": {
-    "title": "Upstox: InCred Holdings IPO subscribed 2% so far on Day 1",
-    "url": "https://upstox.com/news/market-news/ipo/in-cred-holdings-ipo-subscribed-2-so-far-on-day-1-check-price-band-and-lot-size/article-204721/"
-   },
-   "date": "2026-12-09",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0845"
    }
   },
   {
@@ -286,31 +291,6 @@
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Caution builds before the Fed",
-   "line": "Traders trim positions ahead of tonight's decision and guidance",
-   "more": [
-    "A 25 bp hike is priced in",
-    "Decision lands early Thursday in India"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Update 9 December 2026",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-9-december-2026-sensex-gains-over-300-points-nifty-50-below-25950-in-early-trading/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-09",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0700"
    }
   },
   {
