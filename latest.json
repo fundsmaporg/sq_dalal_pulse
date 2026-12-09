@@ -1,55 +1,104 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T18:00:03+05:30",
+ "generated_at": "2026-12-09T20:59:58+05:30",
  "date": "2026-12-09",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-09T18:00:00+05:30",
+ "asof": "2026-12-09T21:00:00+05:30",
  "nifty": {
   "value": 25963.35,
   "pct": 0.11,
   "chg": 28.0
  },
  "mood": {
-  "label": "Wary into Fed",
+  "label": "Cautious into Thursday",
   "score": -0.1,
-  "summary": "Indian shares head into Thursday on a cautious footing, with a widely expected US rate hike and the Fed's guidance landing overnight and US futures leaning lower.",
+  "summary": "Indian shares look set for a cautious Thursday start, with Wall Street treading water in live trade and a near-certain US rate hike due overnight.",
   "detail": {
-   "leaders": "IT and quick commerce carried Wednesday's small gain",
-   "laggards": "Realty and consumer durables slipped; US tech futures soft",
-   "tone": "Forward-looking: risk appetite into Thursday hinges on the Fed's guidance, with US futures softer before the decision. The session itself ended with a marginal gain built on IT and PSU banks.",
+   "leaders": "IT and quick commerce led Wednesday's small gain",
+   "laggards": "Realty and consumer durables; heavy recent FII selling",
+   "tone": "Forward-looking: the read for Thursday is cautious but not fearful, much as in the previous note. Wall Street opened softer and has steadied, so the Fed's guidance is the swing factor.",
    "watch": [
-    "The Fed's statement and 2027 projections, early Thursday India time",
+    "The Fed statement, projections and Warsh press conference, early Thursday India time",
     "US November CPI on Thursday",
-    "Provisional FII/DII data for Wednesday, after recent heavy FII selling"
+    "Wednesday's provisional FII/DII figures"
    ],
    "src": {
-    "title": "AOL: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-    "url": "https://www.aol.com/articles/stock-market-today-dow-p-091741000.html"
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
    }
   }
  },
  "insights": [
   {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Wall Street steady in live trade before Fed",
+   "line": "Indexes dipped at the open, then held little changed; Nasdaq slightly lower",
+   "more": [
+    "On Tuesday the S&P 500 rose 0.48% and the Nasdaq 0.84%",
+    "This is the Fed's final meeting of 2026"
+   ],
+   "src": {
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-09",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed decision due; hike odds near 95%",
-   "line": "CME FedWatch puts a 25 bp hike to 4.00-4.25% at about 95%",
+   "title": "Hike odds near 95% as Trump presses for cuts",
+   "line": "CME FedWatch shows a 94.7% chance of a 25 bp hike",
    "more": [
-    "Chair Kevin Warsh holds a press conference after the statement",
-    "US futures slipped before the decision; Nasdaq-100 futures fell 0.8% early",
-    "Decision lands early Thursday India time"
+    "Trump publicly demanded the 'lowest interest rate of any country'",
+    "Chair Kevin Warsh speaks after the decision"
    ],
    "src": {
-    "title": "AOL: Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-    "url": "https://www.aol.com/articles/stock-market-today-dow-p-091741000.html"
+    "title": "Stocktwits: Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision; Trump Demands 'Lowest Interest Rate Of Any Country'",
+    "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va"
    },
    "thread": "us-rates",
    "date": "2026-12-09",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs net sellers over the past five sessions",
+   "line": "FIIs sold about Rs 9,811 crore net over five sessions; DIIs bought Rs 21,253 crore",
+   "more": [
+    "Tuesday: FIIs -Rs 10,230 crore, DIIs +Rs 14,879 crore (provisional)",
+    "Wednesday's provisional figures not yet found"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (8 Dec): FII -10,230 Cr, DII +14,879 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-09",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -76,7 +125,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1505"
@@ -100,7 +149,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1800"
@@ -124,7 +173,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1800"
@@ -642,31 +691,6 @@
    }
   },
   {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Overnight US rebound sets the tone",
-   "line": "Nasdaq rose 0.84% and the S&P 500 0.48% on Tuesday",
-   "more": [
-    "Tech and software stocks recovered",
-    "Asia opened lower this morning"
-   ],
-   "src": {
-    "title": "CEO Economy: S&P 500 climbs 0.48% to 7,257.08 as Nasdaq gains 0.84%, Dow adds 318 points",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-09",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0700"
-   }
-  },
-  {
    "key": "hudco-dharavi-1209",
    "tag": "Stocks",
    "impact": "pos",
@@ -711,31 +735,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FIIs sell Rs 10,230 cr; DIIs buy Rs 14,879 cr",
-   "line": "Foreign outflow on Tuesday was mostly one block trade in Adani Power",
-   "more": [
-    "NSE-only figures differ: FIIs -Rs 9,449 cr, DIIs +Rs 11,660 cr",
-    "December to date: FIIs about -Rs 9,207 cr, DIIs +Rs 21,134 cr (Quantsapp)"
-   ],
-   "src": {
-    "title": "AIR News: GQG's Adani Power Sale Drives Rs 10,230 Crore FII Exodus",
-    "url": "https://www.airnews.in/articles/4039577393-gqg-s-adani-power-sale-drives-10-230-crore-fii-exodus"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-09",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
     "slot": "0700"
    }
   },
