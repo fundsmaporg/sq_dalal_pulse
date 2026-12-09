@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-08T20:59:58+05:30",
- "date": "2026-12-08",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-08T21:00:00+05:30",
+ "generated_at": "2026-12-09T07:00:27+05:30",
+ "date": "2026-12-09",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-09T07:00:00+05:30",
  "nifty": {
   "value": 25935.35,
   "pct": 0.05,
@@ -13,58 +13,126 @@
   "approx": false
  },
  "metrics": {
-  "usd_inr": {
-   "value": 92.535,
-   "asof": "2026-12-08 close",
+  "brent_usd": {
+   "value": 90.75,
+   "asof": "2026-12-08",
+   "approx": true,
+   "src": {
+    "title": "Nation Thailand: Brent rises 1% on Dec 8 after drone hits Saudi gas facility",
+    "url": "https://www.nationthailand.com/news/world/40074425"
+   }
+  },
+  "fii_net_cr": {
+   "value": -10230.39,
+   "asof": "2026-12-08 provisional (NSE+BSE)",
    "approx": false,
    "src": {
-    "title": "Business Recorder: Indian rupee closes at one-week high on foreign inflows, exporter hedging",
-    "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging"
+    "title": "Quantsapp: FII DII Data Today (8 Dec): FII -10,230 Cr, DII +14,879 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": 14879.4,
+   "asof": "2026-12-08 provisional (NSE+BSE)",
+   "approx": false,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (8 Dec): FII -10,230 Cr, DII +14,879 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
    }
   }
  },
  "mood": {
-  "label": "Steady into Wednesday",
-  "score": 0.15,
-  "summary": "Indian shares look set for a steady start on Wednesday, with Wall Street edging higher as chip stocks recover, though the Fed decision keeps risk appetite in check.",
+  "label": "Cautious before Fed",
+  "score": 0,
+  "summary": "Indian shares face a cautious start on Fed day: Wall Street rebounded overnight but Asia opened lower, and a large foreign block sale skewed flows while domestic funds absorbed it.",
   "detail": {
-   "leaders": "IT may take heart from the US chip rebound; realty and defence had momentum today",
-   "laggards": "Banks, which weighed late today, remain sensitive to the Fed outcome",
-   "tone": "Forward-looking: a little firmer than the previous note, as US stocks trade higher in the live session after Monday's sell-off. Today's provisional FII/DII figures were still not found.",
+   "leaders": "Domestic institutions, which bought heavily on Tuesday; IT may track the US tech rebound",
+   "laggards": "Adani Power after a large block sale; rate-sensitive banks ahead of the Fed",
+   "tone": "Forward-looking: about as cautious as the previous note. The US rebound helps, but Asia's lower open and the Fed decision, due early Thursday in India, keep risk appetite in check.",
    "watch": [
-    "Whether the US gains hold into the close",
-    "Today's provisional FII/DII figures",
-    "The Fed decision, due early Thursday in India"
+    "The Fed decision and its guidance, early Thursday in India",
+    "Whether Asia's early losses deepen",
+    "Adani Power after Tuesday's block sale"
    ],
    "src": {
-    "title": "Around Prague: Stock Market Today: Dow Up 67 Points, S&P 500 Gains 0.20% as Tech Rebounds Ahead of Fed Decision",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-up-67-points-s-p-500-gains-0-20-as-tech-rebounds-ahead"
+    "title": "CNBC: Stock futures slip as traders await Fed interest rate decision",
+    "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
    }
   }
  },
  "insights": [
   {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street edges higher as chips recover",
-   "line": "US indices trade modestly up in the live session after Monday's tech sell-off",
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "FIIs sell Rs 10,230 cr; DIIs buy Rs 14,879 cr",
+   "line": "Foreign outflow on Tuesday was mostly one block trade in Adani Power",
    "more": [
-    "Around Prague: Dow +0.13%, S&P 500 +0.20%, Nasdaq +0.41% intraday",
-    "Nvidia slightly higher; AMD down 2.11%"
+    "NSE-only figures differ: FIIs -Rs 9,449 cr, DIIs +Rs 11,660 cr",
+    "December to date: FIIs about -Rs 9,207 cr, DIIs +Rs 21,134 cr (Quantsapp)"
    ],
    "src": {
-    "title": "Around Prague: Stock Market Today: Dow Up 67 Points, S&P 500 Gains 0.20% as Tech Rebounds Ahead of Fed Decision",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-up-67-points-s-p-500-gains-0-20-as-tech-rebounds-ahead"
+    "title": "AIR News: GQG's Adani Power Sale Drives Rs 10,230 Crore FII Exodus",
+    "url": "https://www.airnews.in/articles/4039577393-gqg-s-adani-power-sale-drives-10-230-crore-fii-exodus"
    },
-   "thread": "global-markets",
-   "date": "2026-12-08",
-   "slot": "2100",
-   "when": "21:00",
+   "thread": "fii-flows",
+   "date": "2026-12-09",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "adani-power-gqg-1209",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "GQG sells most of its Adani Power stake",
+   "line": "About $1.35 billion block trade; shares closed 5.5% lower on Tuesday",
+   "more": [
+    "Reported size varies: 2.91% to 3.6% stake, Rs 10,153-13,650 cr",
+    "Domestic mutual funds were the main buyers",
+    "Stock fell as much as 8.9% intraday"
+   ],
+   "src": {
+    "title": "Matrix News: GQG sells most of its Adani Power holdings in $1.35 billion deal",
+    "url": "https://web.matrixnews.in/news/rwvbm7eevhrxk/gqg-sells-most-of-its-adani-power-holdings-in-1-35-billion-deal"
+   },
+   "date": "2026-12-09",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street rebounds; Nasdaq up 0.84%",
+   "line": "S&P 500 +0.48%, Dow +318 points as tech and software recovered",
+   "more": [
+    "Ends Monday's slide led by Nvidia and Tesla",
+    "Russell 2000 fell 0.32%"
+   ],
+   "src": {
+    "title": "CEO Economy: S&P 500 climbs 0.48% to 7,257.08 as Nasdaq gains 0.84%, Dow adds 318 points",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-09",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
     "slot": "0700"
    }
   },
@@ -72,24 +140,75 @@
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed's final 2026 meeting under way",
-   "line": "Traders see about a 95% chance of a quarter-point hike on Wednesday",
+   "title": "Fed decision due today; hike priced in",
+   "line": "Markets price about a 95% chance of a 25 bp hike; 10-year yield near 5%",
    "more": [
-    "Decision lands early Thursday morning in India",
-    "Guidance on further hikes is the main risk"
+    "Announcement at 2 p.m. US time, early Thursday in India",
+    "CNBC: 10-year at about 5.03% on Tuesday",
+    "US CPI due Thursday"
    ],
    "src": {
-    "title": "Around Prague: Stock Market Today: Dow Up 67 Points, S&P 500 Gains 0.20% as Tech Rebounds Ahead of Fed Decision",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-up-67-points-s-p-500-gains-0-20-as-tech-rebounds-ahead"
+    "title": "CNBC: Treasury yields edge higher ahead of Fed's December meeting",
+    "url": "https://www.cnbc.com/amp/2026/12/08/treasury-yields-fed-rate-decision-december.html"
    },
    "thread": "us-rates",
-   "date": "2026-12-08",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-09",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "asia-1209",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Asia opens lower ahead of the Fed",
+   "line": "Nikkei down about 1.2%, Kospi down about 1% at the open",
+   "more": [
+    "CNBC live blog figures; other reports show Kospi down up to 1.65%",
+    "Australia's ASX 200 down 0.12%"
+   ],
+   "src": {
+    "title": "CNBC: Stock futures slip as traders await Fed interest rate decision",
+    "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-09",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Brent back near $91 after Saudi drone strike",
+   "line": "Brent rose about 1% on Tuesday after a drone hit a Saudi gas facility",
+   "more": [
+    "Reports range from $89.34 to $90.75 depending on timing",
+    "WTI about $82.29 (Nation Thailand)"
+   ],
+   "src": {
+    "title": "Nation Thailand: Brent rises 1% on Dec 8 after drone hits Saudi gas facility",
+    "url": "https://www.nationthailand.com/news/world/40074425"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-09",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
     "slot": "0700"
    }
   },
@@ -109,9 +228,9 @@
    },
    "date": "2026-12-08",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "2100"
@@ -134,12 +253,12 @@
    "thread": "rupee",
    "date": "2026-12-08",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Tue · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1405"
+    "date": "2026-12-03",
+    "slot": "1635"
    }
   },
   {
@@ -158,37 +277,12 @@
    },
    "date": "2026-12-08",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Tue · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1505"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Today's flow data still pending",
-   "line": "Provisional FII/DII figures are published after 5:30 PM",
-   "more": [
-    "Monday: FIIs net bought Rs 684 crore, DIIs Rs 3,345 crore",
-    "December so far: FIIs and DIIs both net buyers"
-   ],
-   "src": {
-    "title": "Business Upturn: FII DII data today: DII buy Rs 3,345 crore, FII buy Rs 684 crore",
-    "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-08",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   },
   {
@@ -207,7 +301,7 @@
    },
    "date": "2026-12-08",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Tue · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -231,7 +325,7 @@
    },
    "date": "2026-12-08",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Tue · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -255,7 +349,7 @@
    },
    "date": "2026-12-08",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Tue · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -279,7 +373,7 @@
    },
    "date": "2026-12-08",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Tue · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -304,12 +398,12 @@
    "thread": "it-sector",
    "date": "2026-12-08",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Tue · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1005"
+    "date": "2026-12-03",
+    "slot": "1105"
    }
   },
   {
@@ -328,7 +422,7 @@
    },
    "date": "2026-12-08",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Tue · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -352,7 +446,7 @@
    },
    "date": "2026-12-08",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Tue · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -376,37 +470,12 @@
    },
    "date": "2026-12-08",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Tue · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Softer oil supports rupee and paints",
-   "line": "Lower crude helps the currency and oil-sensitive stocks such as Asian Paints",
-   "more": [
-    "FXStreet cites lower oil prices for the rupee's gain",
-    "Reports differ on Brent: near $93 Monday vs below $90 today"
-   ],
-   "src": {
-    "title": "FXStreet: Indian Rupee gains on lower oil prices, Fed policy awaited",
-    "url": "https://fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-08",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   },
   {
@@ -426,7 +495,7 @@
    },
    "date": "2026-12-08",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Tue · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -450,7 +519,7 @@
    },
    "date": "2026-12-08",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Tue · 13:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -475,7 +544,7 @@
    },
    "date": "2026-12-08",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Tue · 13:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -499,7 +568,7 @@
    },
    "date": "2026-12-08",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Tue · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -523,7 +592,7 @@
    },
    "date": "2026-12-08",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Tue · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -547,7 +616,7 @@
    },
    "date": "2026-12-08",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Tue · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -572,7 +641,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-08",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Tue · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -596,7 +665,7 @@
    },
    "date": "2026-12-08",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Tue · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -621,7 +690,7 @@
    "thread": "global-markets",
    "date": "2026-12-08",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Tue · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -1039,8 +1108,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1305"
+    "date": "2026-12-03",
+    "slot": "1635"
    }
   },
   {
@@ -1260,8 +1329,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1135"
+    "date": "2026-12-03",
+    "slot": "0845"
    }
   },
   {
@@ -1284,8 +1353,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1105"
+    "date": "2026-12-03",
+    "slot": "1235"
    }
   },
   {
@@ -1603,252 +1672,6 @@
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "buffett",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Warren Buffett dies at 96, Yahoo reports",
-   "line": "Investors mourn the Berkshire Hathaway founder as US markets trade mixed",
-   "more": [
-    "Reported by Yahoo Finance's live markets coverage",
-    "Buffett stepped down as Berkshire chairman in September 2026"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Stock market today: Legendary investor Warren Buffett dies at age 96",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
-   },
-   "date": "2026-12-02",
-   "slot": "2100",
-   "when": "Wed · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "trent-high",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Trent tops the Sensex at a new high",
-   "line": "The retailer was the session's biggest Sensex gainer",
-   "more": [
-    "Trent up 3.13% at the close (MarketsMojo: 3.59%)",
-    "Stock up 32% in two months"
-   ],
-   "src": {
-    "title": "Zee Business: Closing Bell: Sensex falls 852 points, Nifty slips below 25,700 for second straight session; IT stocks drag",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
-   },
-   "date": "2026-12-02",
-   "slot": "1605",
-   "when": "Wed · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "market-close-1202",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Late recovery trims the day's fall",
-   "line": "The final close was well above the closing-auction reading",
-   "more": [
-    "Business Standard's closing-auction update showed a deeper fall",
-    "Final close shows a smaller loss; some outlets report other levels"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "date": "2026-12-02",
-   "slot": "1605",
-   "when": "Wed · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "metals-realty-1202",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Realty and metals outperform at close",
-   "line": "The two sectors held up better than the rest of the market",
-   "more": [
-    "Nifty Realty and Nifty Metal among the better performers",
-    "Earlier reports had Vedanta, NALCO and Tata Steel lower"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex slumps 1,060 points, Nifty at 25,598 in closing auction session",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
-   },
-   "date": "2026-12-02",
-   "slot": "1535",
-   "when": "Wed · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "november-rally",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Second straight day of losses",
-   "line": "Asian Paints and Tech Mahindra among the sharpest fallers as the slide extends",
-   "more": [
-    "Indian shares slip for a second straight session",
-    "Asian Paints and Tech Mahindra tumble sharply"
-   ],
-   "src": {
-    "title": "Business League: Indian shares slip for second straight day, Asian Paints and Tech Mahindra tumble sharply",
-    "url": "https://www.businessleague.in/indian-shares-slip-for-second-straight-day-asian-paints-and-tech-mahindra-tumble-sharply/"
-   },
-   "date": "2026-12-02",
-   "slot": "1335",
-   "when": "Wed · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "tata-steel-apl",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "APL Apollo up 5% on Tata Steel deal rework",
-   "line": "Shares rise as Tata Steel drops the asset sales and buys fewer shares",
-   "more": [
-    "Tata Steel terminated ₹28,000 crore of asset agreements",
-    "Share purchase cut to 4.61 crore shares from 7.39 crore"
-   ],
-   "src": {
-    "title": "Trendlyne: Market opens lower, Tata Steel terminates Rs 28,000 crore APL Apollo deal",
-    "url": "https://trendlyne.com/posts/5971538/market-opens-lower-tata-steel-terminates-rs-28000-crore-apl-apollo-deal"
-   },
-   "date": "2026-12-02",
-   "slot": "1005",
-   "when": "Wed · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "meesho-block",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "SoftBank may sell 5.2% of Meesho",
-   "line": "Vision Fund reportedly looking to sell a ₹1,406 crore stake via block deal",
-   "more": [
-    "Stake of about 5.2% in Meesho",
-    "Deal size about ₹1,406 crore",
-    "Reported ahead of the open"
-   ],
-   "src": {
-    "title": "Stocks in news: Tata Steel, Lenskart, Meesho, Info Edge, Welspun, Emcure Pharma",
-    "url": "https://fvbb.com/ns/stocks-in-news-tata-steel-lenskart-meesho/333779"
-   },
-   "date": "2026-12-02",
-   "slot": "0925",
-   "when": "Wed · 9:25",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "opening-1202",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "GIFT Nifty points to a soft start",
-   "line": "Futures trade below Tuesday's close as crude and US yields rise",
-   "more": [
-    "Pre-market reports flag a muted to flat opening",
-    "Brent near $95 after the Hormuz tanker attacks",
-    "US 10-year yield back above 5%"
-   ],
-   "src": {
-    "title": "IUX24: Indian shares face muted start as crude and yields rise",
-    "url": "https://www.iux24.com/news/indian-shares-face-muted-start-as-higher-crude-and-us-yields-weigh-on-markets-20261202/"
-   },
-   "date": "2026-12-02",
-   "slot": "0845",
-   "when": "Wed · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "stocks-in-news-1202",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Eicher, Hero, Strides, Gujarat Energy in focus",
-   "line": "Auto sales misses and deal news put several names on watch",
-   "more": [
-    "Royal Enfield November sales came in short of expectations",
-    "Hero MotoCorp's November dispatches missed estimates",
-    "Strides Pharma gets final antitrust approval for its Sandoz deal",
-    "Gujarat Energy signs a 10-year LNG deal with QatarEnergy"
-   ],
-   "src": {
-    "title": "ScanX: Stocks to Watch Today, December 2, 2026: Eicher Motors, Gujarat Energy, Strides Pharma",
-    "url": "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-2-2026-eicher-motors-gujarat-energy/57720631"
-   },
-   "date": "2026-12-02",
-   "slot": "0845",
-   "when": "Wed · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "asia-markets",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Kospi, Nikkei surge in early trade",
-   "line": "Kospi tops 5,400 for the first time in 13 sessions; Nikkei up nearly 2%",
-   "more": [
-    "SK Hynix up about 5%, Samsung Electronics up about 3%",
-    "Yen weaker past 160 per dollar, helping Japanese exporters",
-    "Gains follow Wall Street's chip rally"
-   ],
-   "src": {
-    "title": "Seoul Economic Daily: KOSPI tops 5,400 in early trade for first time in 13 sessions",
-    "url": "https://en.sedaily.com/market/2026/12/02/kospi-tops-5400-in-early-trade-for-first-time-in-13-sessions"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-02",
-   "slot": "0700",
-   "when": "Wed · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-02",
-    "slot": "0700"
    }
   }
  ]
