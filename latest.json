@@ -1,55 +1,133 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T13:36:25+05:30",
+ "generated_at": "2026-12-09T14:06:15+05:30",
  "date": "2026-12-09",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T13:35:00+05:30",
+ "asof": "2026-12-09T14:05:00+05:30",
  "mood": {
-  "label": "Quiet, holding up",
-  "score": 0.1,
-  "summary": "Indian shares hold a small gain in a quiet afternoon, with Eternal, IT names and banks supporting the benchmarks as traders wait for the Fed decision overnight.",
+  "label": "Flat, stock-specific",
+  "score": 0.05,
+  "summary": "Indian shares trade around the flatline in the afternoon, with stock-specific action in quick commerce and select banks while the broader market waits on the Fed.",
   "detail": {
-   "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
+   "leaders": "Quick commerce and YES Bank: Eternal, Swiggy, YES Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A read on behaviour rather than a fresh print: no timed update after noon was found, and the afternoon has been quiet with the market holding a narrow gain.",
+   "tone": "A live read: softer than the previous note, with the benchmarks drifting to around the flatline. Reports of the midday Nifty level conflict, so no fresh print is shown.",
    "watch": [
-    "Any late selling as the Fed approaches",
-    "Realty and FMCG weakness",
+    "Whether the market slips into the red before the Fed",
+    "Quick-commerce stocks after the Instamart report",
     "The Fed decision, around 12:30 a.m. Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+    "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
+    "url": "https://upstox.com/news/market-news/stocks/sensex-trades-flat-nifty-below-25-900-in-noon-deals-swiggy-hudco-zen-tech-among-buzzing-stocks/article-204733/"
    },
    "movers": {
     "up": {
-     "summary": "Eternal hits a 52-week high while PSU banks lead sectors",
-     "why": "Eternal is rallying on a broker target raise and easing quick-commerce competition; PSU banks are supported by steady domestic buying.",
+     "summary": "Quick-commerce names surge as Instamart reportedly retrenches",
+     "why": "Reports that Swiggy's Instamart may shut operations in about 10 cities are lifting both Swiggy and Eternal; YES Bank gains on a court deferral.",
      "names": [
       {
        "name": "Eternal",
        "dir": "up",
        "move": "+5-6%",
-       "line": "52-week high; Kotak raised its target and Instamart is reported to be pulling back"
+       "line": "52-week high; Kotak raised its target as rivals ease discounting"
       },
       {
-       "name": "Nifty PSU Bank",
+       "name": "Swiggy",
        "dir": "up",
-       "move": "+1.2% (open)",
-       "line": "Led sectoral gains as domestic buying supports state-run lenders"
+       "move": "up to +10%",
+       "line": "Instamart may exit about 10 cities, a sign of tighter cost control"
+      },
+      {
+       "name": "YES Bank",
+       "dir": "up",
+       "move": "about +4%",
+       "line": "Supreme Court deferred a contempt hearing tied to AT-1 bonds"
       }
      ],
      "src": {
-      "title": "Equitypandit: Eternal Hits 52-Week High as Quick Commerce Rivals Retreat",
-      "url": "https://www.equitypandit.com/eternal-hits-52-week-high-as-quick-commerce-rivals-retreat/"
+      "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
+      "url": "https://upstox.com/news/market-news/stocks/sensex-trades-flat-nifty-below-25-900-in-noon-deals-swiggy-hudco-zen-tech-among-buzzing-stocks/article-204733/"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "quick-commerce-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Swiggy jumps up to 10% on Instamart report",
+   "line": "Instamart may shut operations in about 10 cities, reports say",
+   "more": [
+    "Swiggy touched an intraday high of Rs 192.17",
+    "Eternal also at a 52-week high on easing competition"
+   ],
+   "src": {
+    "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
+    "url": "https://upstox.com/news/market-news/stocks/sensex-trades-flat-nifty-below-25-900-in-noon-deals-swiggy-hudco-zen-tech-among-buzzing-stocks/article-204733/"
+   },
+   "date": "2026-12-09",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "yes-bank-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "YES Bank rises about 4%",
+   "line": "Supreme Court deferred a contempt hearing on AT-1 bond restoration",
+   "more": [
+    "HDFC Sky trending-stocks report",
+    "Ola Electric also up about 4% after Mukul Agrawal took a 1.09% stake"
+   ],
+   "src": {
+    "title": "HDFC Sky: Ola Electric, YES Bank Shares Rally Nearly 4%",
+    "url": "https://hdfcsky.com/news/trending-stocks-today-december-9-2026-ola-electric-yes-bank-pc-jeweller-vodafone-idea-in-focus"
+   },
+   "date": "2026-12-09",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "metals-1209",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "APL Apollo up 3.46%; NALCO lags metals",
+   "line": "Metal stocks are mixed in afternoon trade",
+   "more": [
+    "Vedanta up 1.48%; NALCO down 1.44%",
+    "No specific triggers reported"
+   ],
+   "src": {
+    "title": "Business Upturn: Metal sector stocks today, December 9: APL Apollo Tubes jumps 3.46%, Vedanta up 1.48%; NALCO down 1.44%",
+    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-9-apl-apollo-tubes-jumps-3-46-vedanta-up-1-48-nalco-down-1-44/"
+   },
+   "date": "2026-12-09",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1405"
+   }
+  },
   {
    "key": "us-rates",
    "tag": "Global",
@@ -69,7 +147,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0700"
@@ -93,7 +171,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1005"
@@ -117,7 +195,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "0845"
