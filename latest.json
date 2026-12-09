@@ -1,33 +1,46 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T12:35:50+05:30",
+ "generated_at": "2026-12-09T13:06:01+05:30",
  "date": "2026-12-09",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T12:35:00+05:30",
- "nifty": {
-  "value": 25956.95,
-  "pct": 0.08,
-  "chg": 21.6,
-  "approx": false,
-  "asof_quote": "12:00"
+ "asof": "2026-12-09T13:05:00+05:30",
+ "metrics": {
+  "brent_usd": {
+   "value": 90.5,
+   "asof": "2026-12-09 intraday",
+   "approx": true,
+   "src": {
+    "title": "HDFC Sky: Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+   }
+  },
+  "usd_inr": {
+   "value": 92.43,
+   "asof": "2026-12-09 intraday",
+   "approx": true,
+   "src": {
+    "title": "FinScans: Indian Rupee Extends Gains to 92.43 as Markets Await Fed Policy Decision",
+    "url": "https://finscans.com/news/2026/12/09/indian-rupee-extends-gains-to-9243-as-markets-await-fed"
+   }
+  }
  },
  "mood": {
-  "label": "Narrow, steady",
-  "score": 0.1,
-  "summary": "Indian shares inch higher around midday in a narrow range, with Eternal and IT names among the top gainers and banks steady, while realty and FMCG lag ahead of the Fed.",
+  "label": "Steady, modest gains",
+  "score": 0.15,
+  "summary": "Indian shares hold a modest gain into the afternoon, with Eternal and IT names leading and banks steady, as softer crude and a firmer rupee help ahead of the Fed decision.",
   "detail": {
    "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A live read: much like the previous note, with the benchmarks holding a small gain in a tight range. HCLTech and TCS have joined the top gainers, a sign IT is recovering.",
+   "tone": "A read on behaviour rather than a fresh print: no timed update after noon was found. The market looks a shade firmer than the previous note, holding its gains in a narrow range.",
    "watch": [
-    "Whether IT's late-morning recovery broadens",
-    "Realty and FMCG weakness",
+    "Whether gains hold into the close",
+    "Crude and the rupee ahead of the Fed",
     "The Fed decision, early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty above 25,900; Eternal, HCLTech & TCS top gainers",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "movers": {
@@ -58,22 +71,72 @@
  },
  "insights": [
   {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee firms toward 92.43, third day of gains",
+   "line": "FinScans: rupee extends gains as markets await the Fed",
+   "more": [
+    "Opened weaker at 92.67, per NewsBytes",
+    "A hawkish Fed could cap the rupee's gains"
+   ],
+   "src": {
+    "title": "FinScans: Indian Rupee Extends Gains to 92.43 as Markets Await Fed Policy Decision",
+    "url": "https://finscans.com/news/2026/12/09/indian-rupee-extends-gains-to-9243-as-markets-await-fed"
+   },
+   "thread": "rupee",
+   "date": "2026-12-09",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "1635"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Brent eases 0.3% to about $90.5",
+   "line": "Higher US crude and fuel stockpiles weigh on oil",
+   "more": [
+    "WTI also down 0.3% at about $82",
+    "Supply optimism outweighs Hormuz tanker attacks"
+   ],
+   "src": {
+    "title": "HDFC Sky: Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-09",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "top-gainers-1209",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Eternal, HCLTech, TCS top Nifty gainers",
-   "line": "IT heavyweights join Eternal among the leaders by midday",
+   "title": "Eternal, HCLTech, TCS still lead",
+   "line": "The same names top the Nifty gainers into the afternoon",
    "more": [
     "Business Standard live blog headline",
-    "No specific trigger reported for HCLTech or TCS"
+    "No specific trigger reported for the IT gains"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty above 25,900; Eternal, HCLTech & TCS top gainers",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "date": "2026-12-09",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -99,7 +162,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "0845"
@@ -123,7 +186,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1105"
@@ -223,31 +286,6 @@
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Rupee weaker in early trade",
-   "line": "The Open Press reports the rupee weakened as FIIs kept selling",
-   "more": [
-    "Domestic institutional buying offset foreign outflows",
-    "Fed outcome is the next driver for the currency"
-   ],
-   "src": {
-    "title": "The Open Press: Stock Market Today: Sensex Gains 285 Points, Nifty Holds Above...",
-    "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-9-2026"
-   },
-   "thread": "rupee",
-   "date": "2026-12-09",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1635"
    }
   },
   {
@@ -491,31 +529,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Brent back near $91 after Saudi drone strike",
-   "line": "Brent rose about 1% on Tuesday after a drone hit a Saudi gas facility",
-   "more": [
-    "Reports range from $89.34 to $90.75 depending on timing",
-    "WTI about $82.29 (Nation Thailand)"
-   ],
-   "src": {
-    "title": "Nation Thailand: Brent rises 1% on Dec 8 after drone hits Saudi gas facility",
-    "url": "https://www.nationthailand.com/news/world/40074425"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-09",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
     "slot": "0700"
    }
   },
