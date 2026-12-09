@@ -1,48 +1,48 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T09:25:57+05:30",
+ "generated_at": "2026-12-09T10:06:09+05:30",
  "date": "2026-12-09",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-09T09:25:00+05:30",
+ "asof": "2026-12-09T10:05:00+05:30",
  "nifty": {
-  "value": 25969,
-  "pct": 0.13,
-  "chg": 33,
-  "approx": true,
-  "asof_quote": "09:15"
+  "value": 25990.75,
+  "pct": 0.21,
+  "chg": 54.4,
+  "approx": false,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Modest early gains",
-  "score": 0.15,
-  "summary": "Indian shares open modestly higher on Fed day, with banks and IT leading early gains in line with the positive cue from offshore futures, though trade remains cautious.",
+  "label": "Steady gains",
+  "score": 0.25,
+  "summary": "Indian shares trade firmer in the first hour, led by PSU banks and IT, while FMCG lags; the advance is steady but measured ahead of the Fed decision.",
   "detail": {
    "leaders": "IT: Nifty IT",
-   "laggards": "No clear early laggards reported",
-   "tone": "A read of the first minutes: in line with the mildly positive offshore cue, with the market edging higher from the open but staying cautious ahead of the Fed.",
+   "laggards": "No explained laggards yet",
+   "tone": "A live read: a little firmer than the previous note, with the gains holding through the first hour. FMCG is the weakest sector so far.",
    "watch": [
-    "Whether early gains in banks and IT hold",
-    "Adani Power after Tuesday's block sale",
+    "Whether the market holds above the morning levels",
+    "FMCG weakness, led by HUL",
     "The Fed decision, early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 25,900; bank & IT shares advance",
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT shares advance early, tracking the overnight US tech rebound",
-     "why": "Wall Street's Nasdaq rebounded overnight as tech and software recovered, lifting Indian IT at the open.",
+     "summary": "IT shares help lead the morning advance",
+     "why": "Business Standard says the benchmarks are tracking gains in IT and PSU bank shares; Wall Street's tech stocks rebounded overnight.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "up",
-       "line": "Among the early advancers alongside banks, per Business Standard"
+       "line": "Among the sectors lifting the benchmarks, per Business Standard"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 25,900; bank & IT shares advance",
+      "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
      }
     }
@@ -50,6 +50,78 @@
   }
  },
  "insights": [
+  {
+   "key": "psu-banks-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "PSU banks lead sectors",
+   "line": "Nifty PSU Bank is the top sectoral gainer in morning trade",
+   "more": [
+    "Business Standard: up 1.2% at the open",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "fmcg-weak-1209",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "FMCG lags; HUL the top Nifty loser",
+   "line": "Nifty FMCG is the weakest sector so far",
+   "more": [
+    "Tech Mahindra, UltraTech and Asian Paints also among early losers",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "top-gainers-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal, Titan, BSE top Nifty gainers",
+   "line": "Business Standard names them as the early leaders",
+   "more": [
+    "No stock-specific triggers reported for the moves",
+    "Titan was also a top gainer on Tuesday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1005"
+   }
+  },
   {
    "key": "opening-1209",
    "tag": "Opening",
@@ -68,7 +140,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "0845"
@@ -93,7 +165,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0700"
@@ -117,7 +189,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "0845"
