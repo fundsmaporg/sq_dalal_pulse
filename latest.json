@@ -1,23 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T15:06:23+05:30",
+ "generated_at": "2026-12-09T15:36:24+05:30",
  "date": "2026-12-09",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-09T15:05:00+05:30",
+ "asof": "2026-12-09T15:35:00+05:30",
  "mood": {
-  "label": "Cautious, sideways",
+  "label": "Narrow, Fed-wary",
   "score": 0.0,
-  "summary": "Indian shares drift sideways into the final half hour, with buying confined to a handful of stocks as traders stay cautious ahead of an expected US rate hike tonight.",
+  "summary": "Indian shares finish a narrow, stock-picking session with little overall direction, as investors keep big bets on hold until the US Fed decision overnight.",
   "detail": {
    "leaders": "Quick commerce and YES Bank: Eternal, Swiggy, YES Bank",
-   "laggards": "No explained laggards found",
-   "tone": "A live read of market behaviour rather than a fresh print: little changed from the previous note, still sideways with gains narrow. No reason-backed laggards could be sourced this run.",
+   "laggards": "Paytm, after a large discounted block deal",
+   "tone": "A read on how the session played out rather than a fresh close print: much as in the previous note, a flat, narrow market with action limited to a few stocks. Closing figures were not yet available.",
    "watch": [
-    "The Fed decision and its 2027 projections, early Thursday India time",
-    "US November CPI, due the same day",
-    "Whether quick-commerce stocks hold their gains into the close"
+    "The Fed decision and the tone of its commentary, early Thursday India time",
+    "Whether quick-commerce gains carry into Thursday",
+    "Provisional FII/DII flow data after the close"
    ],
    "src": {
     "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
@@ -25,14 +25,14 @@
    },
    "movers": {
     "up": {
-     "summary": "Quick-commerce names and YES Bank carry the day's stock-specific gains",
+     "summary": "Quick-commerce names and YES Bank carried the session's stock-specific gains",
      "why": "Reports that Swiggy's Instamart may shut operations in about 10 cities lifted Swiggy and Eternal; YES Bank gained on a court deferral.",
      "names": [
       {
        "name": "Eternal",
        "dir": "up",
        "move": "+5-6%",
-       "line": "52-week high as quick-commerce rivals ease off"
+       "line": "Among the Nifty's top gainers as quick-commerce rivals ease off"
       },
       {
        "name": "Swiggy",
@@ -51,35 +51,98 @@
       "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
       "url": "https://upstox.com/news/market-news/stocks/sensex-trades-flat-nifty-below-25-900-in-noon-deals-swiggy-hudco-zen-tech-among-buzzing-stocks/article-204733/"
      }
+    },
+    "down": {
+     "summary": "Paytm slipped as a large block of shares changed hands at a discount",
+     "why": "A block deal of about Rs 2,000 crore priced at a discount to the previous close weighed on Paytm.",
+     "names": [
+      {
+       "name": "Paytm (One 97)",
+       "dir": "down",
+       "move": "-3.24% (9:26 am)",
+       "line": "1.17 crore shares traded in a block at Rs 1,709.15 each"
+      }
+     ],
+     "src": {
+      "title": "Upstox: Paytm block deal: Shares worth Rs 1,999.71 crore change hands in Session 1",
+      "url": "https://upstox.com/news/market-news/stocks/paytm-block-deal-shares-worth-1-999-71-crore-change-hands-in-session-1-here-is-what-we-know/article-204706/"
+     }
     }
    }
   }
  },
  "insights": [
   {
+   "key": "paytm-block-1209",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Paytm block deal of about Rs 2,000 crore",
+   "line": "1.17 crore shares changed hands at Rs 1,709.15 in the morning block window",
+   "more": [
+    "Floor price was set at Rs 1,707.40 a share",
+    "Stock was down 3.24% at 9:26 am on the NSE"
+   ],
+   "src": {
+    "title": "Upstox: Paytm block deal: Shares worth Rs 1,999.71 crore change hands in Session 1",
+    "url": "https://upstox.com/news/market-news/stocks/paytm-block-deal-shares-worth-1-999-71-crore-change-hands-in-session-1-here-is-what-we-know/article-204706/"
+   },
+   "date": "2026-12-09",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1535"
+   }
+  },
+  {
    "key": "us-rates",
    "tag": "Global",
    "impact": "watch",
-   "title": "Fed seen hiking 25 bp tonight",
-   "line": "All 93 economists in a Reuters poll expect a move to 4.00-4.25%",
+   "title": "Fed commentary, not the hike, in focus",
+   "line": "A 25 bp US hike is largely expected; Geojit says the commentary will drive markets",
    "more": [
     "Decision due early Thursday India time",
-    "Traders price two more hikes by mid-2027",
-    "Analysts say the 2027 dot plot matters more than the hike"
+    "The Tribune report on the open noted the hike is largely priced in"
    ],
    "src": {
-    "title": "Fox Business: Fed expected to hike rates 25 basis points as FOMC decision looms",
-    "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key"
+    "title": "The Tribune: Nifty, Sensex open flat as investors await Fed commentary; 25 bps hike expected",
+    "url": "https://www.tribuneindia.com/news/business/nifty-sensex-open-flat-as-investors-await-fed-commentary-25-bps-hike-expected"
    },
    "thread": "us-rates",
    "date": "2026-12-09",
-   "slot": "1505",
-   "when": "15:05",
+   "slot": "1535",
+   "when": "15:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0700"
+   }
+  },
+  {
+   "key": "quick-commerce-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal leads Nifty gainers into the close",
+   "line": "Eternal, Titan and BSE were cited among afternoon top gainers",
+   "more": [
+    "Swiggy touched Rs 192.17 on the Instamart report",
+    "Instamart may shut operations in about 10 cities"
+   ],
+   "src": {
+    "title": "Trendlyne: Market trades higher, Swiggy to shut Instamart operations in 10 cities",
+    "url": "https://trendlyne.com/posts/5978404/market-trades-higher-swiggy-to-shut-instamart-operations-in-10-cities"
+   },
+   "date": "2026-12-09",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1405"
    }
   },
   {
@@ -101,7 +164,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1505"
@@ -126,34 +189,10 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "quick-commerce-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Swiggy jumps up to 10% on Instamart report",
-   "line": "Instamart may shut operations in about 10 cities, reports say",
-   "more": [
-    "Swiggy touched an intraday high of Rs 192.17",
-    "Eternal also at a 52-week high on easing competition"
-   ],
-   "src": {
-    "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
-    "url": "https://upstox.com/news/market-news/stocks/sensex-trades-flat-nifty-below-25-900-in-noon-deals-swiggy-hudco-zen-tech-among-buzzing-stocks/article-204733/"
-   },
-   "date": "2026-12-09",
-   "slot": "1435",
-   "when": "14:35",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
-    "slot": "1405"
+    "slot": "1435"
    }
   },
   {
