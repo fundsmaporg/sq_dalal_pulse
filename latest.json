@@ -1,23 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T14:36:55+05:30",
+ "generated_at": "2026-12-09T15:06:23+05:30",
  "date": "2026-12-09",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-09T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-09T15:05:00+05:30",
  "mood": {
-  "label": "Range-bound, Fed-wary",
+  "label": "Cautious, sideways",
   "score": 0.0,
-  "summary": "Late afternoon stays range-bound and stock-specific: quick commerce keeps its gains, while traders hold back ahead of the Fed decision due overnight.",
+  "summary": "Indian shares drift sideways into the final half hour, with buying confined to a handful of stocks as traders stay cautious ahead of an expected US rate hike tonight.",
   "detail": {
    "leaders": "Quick commerce and YES Bank: Eternal, Swiggy, YES Bank",
-   "laggards": "No explained laggards yet",
-   "tone": "A live read: little changed from the previous note, with gains confined to a few stocks. No freshly timed index print was found for this slot, so no level is shown.",
+   "laggards": "No explained laggards found",
+   "tone": "A live read of market behaviour rather than a fresh print: little changed from the previous note, still sideways with gains narrow. No reason-backed laggards could be sourced this run.",
    "watch": [
-    "Whether the market holds the flatline into the close",
-    "Quick-commerce stocks after the Instamart report",
-    "The Fed decision, around 12:30 a.m. Thursday in India"
+    "The Fed decision and its 2027 projections, early Thursday India time",
+    "US November CPI, due the same day",
+    "Whether quick-commerce stocks hold their gains into the close"
    ],
    "src": {
     "title": "Upstox: SENSEX trades flat, NIFTY below 25,900 in noon deals; Swiggy, HUDCO, Zen Tech among buzzing stocks",
@@ -25,14 +25,14 @@
    },
    "movers": {
     "up": {
-     "summary": "Quick-commerce names surge as Instamart reportedly retrenches",
-     "why": "Reports that Swiggy's Instamart may shut operations in about 10 cities are lifting both Swiggy and Eternal; YES Bank gains on a court deferral.",
+     "summary": "Quick-commerce names and YES Bank carry the day's stock-specific gains",
+     "why": "Reports that Swiggy's Instamart may shut operations in about 10 cities lifted Swiggy and Eternal; YES Bank gained on a court deferral.",
      "names": [
       {
        "name": "Eternal",
        "dir": "up",
        "move": "+5-6%",
-       "line": "52-week high; Kotak raised its target as rivals ease discounting"
+       "line": "52-week high as quick-commerce rivals ease off"
       },
       {
        "name": "Swiggy",
@@ -57,6 +57,82 @@
  },
  "insights": [
   {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed seen hiking 25 bp tonight",
+   "line": "All 93 economists in a Reuters poll expect a move to 4.00-4.25%",
+   "more": [
+    "Decision due early Thursday India time",
+    "Traders price two more hikes by mid-2027",
+    "Analysts say the 2027 dot plot matters more than the hike"
+   ],
+   "src": {
+    "title": "Fox Business: Fed expected to hike rates 25 basis points as FOMC decision looms",
+    "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-09",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI seen setting the January Fed path",
+   "line": "November CPI lands the same day as the decision, analysts say",
+   "more": [
+    "A hot print could raise odds of a January hike",
+    "One preview expects an 11-1 vote, Waller dissenting for 50 bp"
+   ],
+   "src": {
+    "title": "FX Broker Trust: Fed Rate Hike Thursday a Near Certainty; CPI to Decide January Path",
+    "url": "https://www.fxbrokertrust.com/insights/fed-rate-hike-thursday-a-near-certainty-cpi-to-decide-january-path"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-09",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "apl-apollo-offer-1209",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Tata Steel trims APL Apollo deal structure",
+   "line": "Buys about 16.47% from a promoter entity, down from 26.38% planned",
+   "more": [
+    "Separate Rs 16,756 crore open offer for 26% at Rs 2,301.40",
+    "Planned tubes and colour-coated business transfers terminated",
+    "Holding could reach 42.47% if the offer is fully taken up"
+   ],
+   "src": {
+    "title": "Kotak Neo: Tata Steel APL Apollo Open Offer: 26% Stake Acquisition at Rs 2,301.40 per Share",
+    "url": "https://www.kotakneo.com/news/stocks/tata-steel-apl-apollo-open-offer-26-percent-stake-acquisition-at-2301-40-per-share-to-begin-on-15-january-2027/"
+   },
+   "date": "2026-12-09",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1435"
+   }
+  },
+  {
    "key": "quick-commerce-1209",
    "tag": "Stocks",
    "impact": "pos",
@@ -74,7 +150,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1405"
@@ -98,34 +174,10 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "apl-apollo-offer-1209",
-   "tag": "Deals",
-   "impact": "watch",
-   "title": "Tata Steel sets APL Apollo open offer",
-   "line": "Rs 16,756 crore offer for 26% at Rs 2,301.40 a share",
-   "more": [
-    "Offer opens 15 January and closes 29 January",
-    "Tata Steel to buy about 16.47% from a promoter entity"
-   ],
-   "src": {
-    "title": "BusinessToday: Tata Steel's open offer for APL Apollo Tubes to begin on January 15",
-    "url": "https://www.businesstoday.in/markets/stocks/story/tata-steels-open-offer-for-apl-apollo-tubes-to-begin-on-january-15-571926-2026-12-08"
-   },
-   "date": "2026-12-09",
-   "slot": "1435",
-   "when": "14:35",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1435"
    }
   },
   {
@@ -146,35 +198,10 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Fed decision due around 12:30 a.m. IST",
-   "line": "A 25 bp hike is widely expected; rising US yields keep dollar demand firm",
-   "more": [
-    "Guidance on further hikes is the key risk for flows",
-    "Indian markets react on Thursday"
-   ],
-   "src": {
-    "title": "The Reader: Rupee Today: Indian currency opens weaker at 92.67 against US dollar ahead of US Fed decision",
-    "url": "https://thereader.ai/news/market/rupee-today-indian-currency-opens-weaker-at-9267-against-us-dollar-ahead-of-us-fed-decision-6b18d3f69b9280974b63a161"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-09",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0700"
    }
   },
   {
