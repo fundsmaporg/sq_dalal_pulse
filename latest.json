@@ -1,26 +1,33 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T12:06:08+05:30",
+ "generated_at": "2026-12-09T12:35:50+05:30",
  "date": "2026-12-09",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T12:05:00+05:30",
+ "asof": "2026-12-09T12:35:00+05:30",
+ "nifty": {
+  "value": 25956.95,
+  "pct": 0.08,
+  "chg": 21.6,
+  "approx": false,
+  "asof_quote": "12:00"
+ },
  "mood": {
-  "label": "Modest recovery",
-  "score": 0.15,
-  "summary": "Indian shares regain some ground at midday after slipping toward the flatline, with banks and Eternal supporting the benchmarks while realty and FMCG lag before the Fed.",
+  "label": "Narrow, steady",
+  "score": 0.1,
+  "summary": "Indian shares inch higher around midday in a narrow range, with Eternal and IT names among the top gainers and banks steady, while realty and FMCG lag ahead of the Fed.",
   "detail": {
    "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A live read: firmer than the previous note, with the Sensex recovering part of its late-morning dip by noon. No timed Nifty figure was published with the noon update.",
+   "tone": "A live read: much like the previous note, with the benchmarks holding a small gain in a tight range. HCLTech and TCS have joined the top gainers, a sign IT is recovering.",
    "watch": [
-    "Whether the recovery extends into the afternoon",
+    "Whether IT's late-morning recovery broadens",
     "Realty and FMCG weakness",
     "The Fed decision, early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,900; Nifty Realty down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty above 25,900; Eternal, HCLTech & TCS top gainers",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "movers": {
@@ -51,6 +58,78 @@
  },
  "insights": [
   {
+   "key": "top-gainers-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal, HCLTech, TCS top Nifty gainers",
+   "line": "IT heavyweights join Eternal among the leaders by midday",
+   "more": [
+    "Business Standard live blog headline",
+    "No specific trigger reported for HCLTech or TCS"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty above 25,900; Eternal, HCLTech & TCS top gainers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "ipos-1209",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "InCred IPO sees slow day-one demand",
+   "line": "Issue about 1-2% subscribed by late morning on day one",
+   "more": [
+    "Rs 1,494 crore issue: Rs 750 crore fresh, Rs 744 crore OFS",
+    "Listing due 16 December; bids close 11 December"
+   ],
+   "src": {
+    "title": "Upstox: InCred Holdings IPO subscribed 2% so far on Day 1",
+    "url": "https://upstox.com/news/market-news/ipo/in-cred-holdings-ipo-subscribed-2-so-far-on-day-1-check-price-band-and-lot-size/article-204721/"
+   },
+   "date": "2026-12-09",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "eternal-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal holds gains near 52-week high",
+   "line": "Stock remains among the day's top Nifty gainers",
+   "more": [
+    "Kotak raised its target, per Equitypandit",
+    "Blinkit targets 3,500 stores by March 2027"
+   ],
+   "src": {
+    "title": "Equitypandit: Eternal Hits 52-Week High as Quick Commerce Rivals Retreat",
+    "url": "https://www.equitypandit.com/eternal-hits-52-week-high-as-quick-commerce-rivals-retreat/"
+   },
+   "date": "2026-12-09",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1105"
+   }
+  },
+  {
    "key": "gains-fade-1209",
    "tag": "Stocks",
    "impact": "pos",
@@ -68,7 +147,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1105"
@@ -92,7 +171,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1135"
@@ -116,7 +195,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1205"
@@ -169,31 +248,6 @@
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1635"
-   }
-  },
-  {
-   "key": "eternal-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal hits 52-week high, up 5-6%",
-   "line": "Kotak raised its target as quick-commerce rivals ease discounting",
-   "more": [
-    "Swiggy's Instamart reportedly exiting about 10 smaller cities",
-    "Blinkit targets 3,500 stores by March 2027",
-    "Business Standard headline says 6%; Upstox says about 5%"
-   ],
-   "src": {
-    "title": "Upstox: Eternal shares surge 5%, hit 52-week high: What is fuelling the rally?",
-    "url": "https://upstox.com/news/market-news/stocks/eternal-shares-surge-5-hit-52-week-high-what-is-fuelling-the-rally/article-204714/"
-   },
-   "date": "2026-12-09",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1105"
    }
   },
   {
@@ -294,30 +348,6 @@
    }
   },
   {
-   "key": "top-gainers-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal, Titan, BSE top Nifty gainers",
-   "line": "Business Standard names them as the early leaders",
-   "more": [
-    "No stock-specific triggers reported for the moves",
-    "Titan was also a top gainer on Tuesday"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1005"
-   }
-  },
-  {
    "key": "opening-1209",
    "tag": "Opening",
    "impact": "pos",
@@ -364,30 +394,6 @@
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "ipos-1209",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "InCred, Veritas IPOs open for bids",
-   "line": "Both issues are open from today until 11 December",
-   "more": [
-    "InCred Holdings: Rs 123-130 band",
-    "Veritas Finance: Rs 333-351 band"
-   ],
-   "src": {
-    "title": "IndiaInfoline: IPO Dashboard",
-    "url": "https://www.indiainfoline.com/ipo"
-   },
-   "date": "2026-12-09",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0845"
    }
   },
   {
