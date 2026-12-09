@@ -1,31 +1,31 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T11:06:10+05:30",
+ "generated_at": "2026-12-09T11:35:57+05:30",
  "date": "2026-12-09",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T11:05:00+05:30",
+ "asof": "2026-12-09T11:35:00+05:30",
  "mood": {
-  "label": "Gains fading",
+  "label": "Banks prop market",
   "score": 0.05,
-  "summary": "Indian shares have given back most of their early gains and hover near the flatline, with Eternal and PSU banks still higher while the broader push fades ahead of the Fed.",
+  "summary": "Indian shares cling to a small gain through late morning, with banks propping up the benchmarks while IT, FMCG and realty weigh; trade is subdued before the Fed decision.",
   "detail": {
    "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A live read: softer than the previous note, as the benchmarks slipped from their morning high to near the flatline by late morning. Reports of the 11 AM Nifty figure are inconsistent, so no fresh print is shown.",
+   "tone": "A read on behaviour rather than a fresh print: no timed update after the 11 AM reading was found. The market is holding a narrow gain, with banks the main support.",
    "watch": [
-    "Whether the market slips into the red before the Fed",
-    "Eternal's run to fresh highs",
+    "Whether banks keep the benchmarks in the green",
+    "Realty and FMCG weakness",
     "The Fed decision, early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty near 25,900; Eternal shares gain 6%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty near 25,900; Nifty Realty down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Eternal hits a 52-week high while PSU banks hold gains",
+     "summary": "Eternal hits a 52-week high while PSU banks lead sectors",
      "why": "Eternal is rallying on a broker target raise and easing quick-commerce competition; PSU banks are supported by steady domestic buying.",
      "names": [
       {
@@ -38,7 +38,7 @@
        "name": "Nifty PSU Bank",
        "dir": "up",
        "move": "+1.2% (open)",
-       "line": "Top sector at the open as domestic buying supports state-run lenders"
+       "line": "Led sectoral gains as domestic buying supports state-run lenders"
       }
      ],
      "src": {
@@ -50,6 +50,79 @@
   }
  },
  "insights": [
+  {
+   "key": "banks-lead-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Banking indices carry the gains",
+   "line": "PSU Bank, Private Bank and Bank Nifty lead sectors at 11 AM",
+   "more": [
+    "Business Standard: IT and FMCG underperform",
+    "No specific trigger reported for bank strength"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty near 25,900; Nifty Realty down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "realty-1209",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty slips about 1%",
+   "line": "Nifty Realty is among the weakest sectors in late-morning trade",
+   "more": [
+    "Business Standard live blog headline",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty near 25,900; Nifty Realty down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Rupee weaker in early trade",
+   "line": "The Open Press reports the rupee weakened as FIIs kept selling",
+   "more": [
+    "Domestic institutional buying offset foreign outflows",
+    "Fed outcome is the next driver for the currency"
+   ],
+   "src": {
+    "title": "The Open Press: Stock Market Today: Sensex Gains 285 Points, Nifty Holds Above...",
+    "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-9-2026"
+   },
+   "thread": "rupee",
+   "date": "2026-12-09",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-03",
+    "slot": "1635"
+   }
+  },
   {
    "key": "eternal-1209",
    "tag": "Stocks",
@@ -69,7 +142,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1105"
@@ -93,7 +166,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1105"
@@ -118,7 +191,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "0700"
@@ -438,31 +511,6 @@
    "first_seen": {
     "date": "2026-12-08",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee closes at one-week high",
-   "line": "Rupee settled near 92.54 per dollar, up about 0.2%",
-   "more": [
-    "Business Recorder cites foreign inflows and exporter hedging",
-    "Monday close was 92.72"
-   ],
-   "src": {
-    "title": "Business Recorder: Indian rupee closes at one-week high on foreign inflows, exporter hedging",
-    "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging"
-   },
-   "thread": "rupee",
-   "date": "2026-12-08",
-   "slot": "1800",
-   "when": "Tue · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1635"
    }
   },
   {
