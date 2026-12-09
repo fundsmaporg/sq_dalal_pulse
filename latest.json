@@ -1,26 +1,26 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T11:35:57+05:30",
+ "generated_at": "2026-12-09T12:06:08+05:30",
  "date": "2026-12-09",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-09T11:35:00+05:30",
+ "asof": "2026-12-09T12:05:00+05:30",
  "mood": {
-  "label": "Banks prop market",
-  "score": 0.05,
-  "summary": "Indian shares cling to a small gain through late morning, with banks propping up the benchmarks while IT, FMCG and realty weigh; trade is subdued before the Fed decision.",
+  "label": "Modest recovery",
+  "score": 0.15,
+  "summary": "Indian shares regain some ground at midday after slipping toward the flatline, with banks and Eternal supporting the benchmarks while realty and FMCG lag before the Fed.",
   "detail": {
    "leaders": "Eternal and PSU banks: Eternal, Nifty PSU Bank",
    "laggards": "No explained laggards yet",
-   "tone": "A read on behaviour rather than a fresh print: no timed update after the 11 AM reading was found. The market is holding a narrow gain, with banks the main support.",
+   "tone": "A live read: firmer than the previous note, with the Sensex recovering part of its late-morning dip by noon. No timed Nifty figure was published with the noon update.",
    "watch": [
-    "Whether banks keep the benchmarks in the green",
+    "Whether the recovery extends into the afternoon",
     "Realty and FMCG weakness",
     "The Fed decision, early Thursday in India"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty near 25,900; Nifty Realty down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,900; Nifty Realty down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "movers": {
@@ -51,6 +51,78 @@
  },
  "insights": [
   {
+   "key": "gains-fade-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Sensex recovers part of its dip by noon",
+   "line": "Business Standard: benchmarks back up after slipping near flat late morning",
+   "more": [
+    "Gains remain below the early-morning peak",
+    "Banks continue to provide the main support"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,900; Nifty Realty down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "realty-1209",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Realty stays down about 1%",
+   "line": "Nifty Realty remains among the weakest sectors at midday",
+   "more": [
+    "Realty was Monday's top sector before slipping",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,900; Nifty Realty down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+   },
+   "date": "2026-12-09",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "early-leaders-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal, Titan, Power Grid led early",
+   "line": "HDFC Sky names them as early leaders despite weak Asian markets",
+   "more": [
+    "Reports describe rotation into India ahead of the Fed",
+    "Titan's intraday move differs across sources"
+   ],
+   "src": {
+    "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Trade Higher",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-9-2026-open-report-sensex-nifty-gain-as-weak-asia-prompts-rotation-to-india-ahead-of-fed"
+   },
+   "date": "2026-12-09",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1205"
+   }
+  },
+  {
    "key": "banks-lead-1209",
    "tag": "Stocks",
    "impact": "pos",
@@ -68,31 +140,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "realty-1209",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Realty slips about 1%",
-   "line": "Nifty Realty is among the weakest sectors in late-morning trade",
-   "more": [
-    "Business Standard live blog headline",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty near 25,900; Nifty Realty down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1135"
@@ -117,7 +165,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-03",
     "slot": "1635"
@@ -137,30 +185,6 @@
    "src": {
     "title": "Upstox: Eternal shares surge 5%, hit 52-week high: What is fuelling the rally?",
     "url": "https://upstox.com/news/market-news/stocks/eternal-shares-surge-5-hit-52-week-high-what-is-fuelling-the-rally/article-204714/"
-   },
-   "date": "2026-12-09",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "gains-fade-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Benchmarks slip off the morning high",
-   "line": "Business Standard: Sensex off highs by late morning",
-   "more": [
-    "PSU banks led the early rally",
-    "FMCG has been the weakest sector"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty near 25,900; Eternal shares gain 6%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
    },
    "date": "2026-12-09",
    "slot": "1105",
