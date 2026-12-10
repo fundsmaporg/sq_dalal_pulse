@@ -1,32 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T18:00:06+05:30",
+ "generated_at": "2026-12-10T20:59:53+05:30",
  "date": "2026-12-10",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-10T18:00:00+05:30",
+ "asof": "2026-12-10T21:00:00+05:30",
  "nifty": {
   "value": 25719.45,
   "pct": -0.94,
   "chg": -243.9
  },
  "mood": {
-  "label": "Cautious into Friday",
-  "score": -0.3,
-  "summary": "Indian shares look set for a cautious Friday after a broad, Fed-driven sell-off, with tonight's US inflation data the main swing factor for the open.",
+  "label": "Soft start likely",
+  "score": -0.35,
+  "summary": "Indian shares face a soft Friday start as Wall Street sells off after US inflation stayed sticky, adding to Thursday's broad, Fed-driven decline at home.",
   "detail": {
-   "leaders": "Defence names held up best on Thursday",
-   "laggards": "Reliance, IT and metals; all sectors ended lower",
-   "tone": "Forward-looking: the read for Friday is cautious after a session that closed at its lows with every sector in the red. A soft US inflation print could steady sentiment; a hot one would extend the pressure.",
+   "leaders": "AI-linked tech found support overseas after Broadcom's results",
+   "laggards": "Rate-sensitive stocks; Reliance, IT and metals after Thursday's fall",
+   "tone": "Forward-looking: a little more cautious than the previous note, as the US inflation data kept the door open to further Fed hikes and Wall Street turned lower in live trade.",
    "watch": [
-    "US November CPI at 7 pm India time",
+    "How Wall Street finishes tonight",
     "Provisional FII/DII data for Thursday",
-    "Retail demand in the SAIL OFS on Friday"
+    "GIFT Nifty before Friday's open"
    ],
    "src": {
-    "title": "FXStreet: US Consumer Price Index expected to ease in November following Fed rate hike",
-    "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930"
+    "title": "Yahoo Finance: Stock market today: CPI report sparks Dow sell-off, Nasdaq slips with Jensen Huang's congressional hearing in focus",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
    }
   }
  },
@@ -34,27 +34,76 @@
   {
    "key": "us-cpi-1209",
    "tag": "Global",
-   "impact": "watch",
-   "title": "US CPI due at 7 pm IST",
-   "line": "Headline seen falling about 0.1% m/m; 3.6% y/y; core steady at 2.9%",
+   "impact": "neg",
+   "title": "US CPI 3.7%; core sticky at 2.9%",
+   "line": "Headline fell 0.1% m/m on cheaper energy, in line with forecasts",
    "more": [
-    "Lower gasoline prices are the main drag on headline inflation",
-    "Cleveland Fed nowcast puts y/y at 3.73%",
-    "Shapes bets on further Fed hikes in 2027"
+    "Core rose 0.2% m/m; up from 2.6% annual in September",
+    "Energy fell 4.6% and gasoline 8.6%",
+    "Traders' odds of a January hike reported near 80%"
    ],
    "src": {
-    "title": "FXStreet: US Consumer Price Index expected to ease in November following Fed rate hike",
-    "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930"
+    "title": "CNBC: CPI inflation report November 2026",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
    },
    "thread": "us-rates",
    "date": "2026-12-10",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1505"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Dow slides about 1% in live trade after CPI",
+   "line": "S&P 500 down 0.35-0.6%; Nasdaq near flat as Broadcom jumps 7%",
+   "more": [
+    "Figures vary by update; session still live",
+    "Investors also weigh scrutiny of Nvidia"
+   ],
+   "src": {
+    "title": "Benzinga: Dow Tumbles 500 Points; US Inflation Rate Holds At 3.7%",
+    "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-10",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "broadcom-1210",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Broadcom rallies 7% after results",
+   "line": "AI chip sales up 245%; Q1 revenue guided to about $38.7 billion",
+   "more": [
+    "Helps cushion the Nasdaq",
+    "Positive read-across for AI-linked tech sentiment"
+   ],
+   "src": {
+    "title": "Yahoo Finance: Stock market today: CPI report sparks Dow sell-off, Nasdaq slips with Jensen Huang's congressional hearing in focus",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+   },
+   "date": "2026-12-10",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1800"
    }
   },
   {
@@ -75,34 +124,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "broadcom-1210",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Broadcom beats, lifts AI outlook",
-   "line": "Q4 revenue $35.44 billion, up 97%; AI chip sales up 245%",
-   "more": [
-    "Guides Q1 revenue to about $38.7 billion",
-    "Shares rose after hours; reported gains range 1-4%"
-   ],
-   "src": {
-    "title": "Benzinga: Broadcom Posts Q4 Double Beat, Strong Outlook as AI Revenue Soars",
-    "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
-   },
-   "date": "2026-12-10",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "1800"
    }
   },
   {
@@ -617,31 +642,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Wall Street ends flat after sharp swings",
-   "line": "S&P 500 +0.01% at 7,258.07; Nasdaq +0.16%; Dow -0.01%",
-   "more": [
-    "S&P 500 and Nasdaq were down 1.4% and 1.5% at the day's lows",
-    "S&P 500 is down 0.5% for the week so far"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-10",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0700"
    }
   },
   {
