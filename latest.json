@@ -1,27 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T14:06:10+05:30",
+ "generated_at": "2026-12-10T14:36:00+05:30",
  "date": "2026-12-10",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-10T14:05:00+05:30",
+ "asof": "2026-12-10T14:35:00+05:30",
  "mood": {
-  "label": "Pinned at lows",
-  "score": -0.35,
-  "summary": "Indian shares are pinned near the day's lows in the afternoon as IT and metal stocks are sold after the Fed's hawkish outlook, with state-run banks offering the only real support.",
+  "label": "Lifting off lows",
+  "score": -0.3,
+  "summary": "Indian shares are trying to climb off the day's lows in the afternoon but remain in the red, with IT and metal stocks still weighing and state-run banks the main support.",
   "detail": {
    "leaders": "PSU banks: Nifty PSU Bank, Central Bank of India, IOB; defence: HAL",
-   "laggards": "IT: Nifty IT, HCLTech; SAIL and Mphasis on stake sales",
-   "tone": "A read on market behaviour rather than a fresh timed print: a little weaker than the previous note, with reports putting the benchmarks at the day's low as metals join IT on the sell side.",
+   "laggards": "IT and metals: Nifty IT, Nifty Metal, JSW Steel; SAIL on stake sale",
+   "tone": "A read on market behaviour rather than a fresh timed print: slightly firmer than the previous note as the benchmarks lift off the day's lows, though still in the red.",
    "watch": [
-    "Whether the benchmarks hold the day's low into the close",
-    "Whether PSU bank buying broadens to private lenders",
+    "Whether the recovery from the lows holds into the close",
+    "Retail demand in the SAIL OFS on Friday",
     "US November CPI in the Indian evening"
    ],
    "src": {
-    "title": "Upstox: NIFTY50 below 25,850, SENSEX drops over 300 pts in noon deals; HAL, SAIL, Coal India among buzzing stocks",
-    "url": "https://upstox.com/news/market-news/stocks/nifty-50-below-25-850-sensex-drops-over-300-pts-in-noon-deals-hal-sail-coal-india-among-buzzing-stocks/article-204806/"
+    "title": "Zee Business: Stock Market Today: Sensex, Nifty recover from day's highs but remain in red; IT, metal stocks drag",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"
    },
    "movers": {
     "up": {
@@ -59,8 +59,8 @@
      }
     },
     "down": {
-     "summary": "IT selling deepens; SAIL and Mphasis weighed by stake sales",
-     "why": "IT and metal shares are being sold after the Fed's hike; SAIL and Mphasis are pulled toward discounted sale prices.",
+     "summary": "IT and metals are sold after the Fed's hike; SAIL weighed by its OFS",
+     "why": "IT and metal shares came under selling pressure after the Fed raised rates and signalled more; SAIL is being pulled toward the government's discounted sale price.",
      "names": [
       {
        "name": "Nifty IT",
@@ -69,33 +69,105 @@
        "line": "Gives back part of an 8.8% rally between 3 and 9 December"
       },
       {
-       "name": "HCLTech",
+       "name": "Nifty Metal",
        "dir": "down",
-       "move": "-1.93% (noon)",
-       "line": "Among the biggest Nifty losers as IT is sold"
+       "move": "-1.20%",
+       "line": "Sold alongside IT after the hawkish Fed"
+      },
+      {
+       "name": "JSW Steel",
+       "dir": "down",
+       "move": "-1.84%",
+       "line": "Among the top Nifty losers as metals slide"
       },
       {
        "name": "SAIL",
        "dir": "down",
-       "move": "-5.08% (day's low)",
-       "line": "Top midcap loser as the government's OFS opens at Rs 148"
-      },
-      {
-       "name": "Mphasis",
-       "dir": "down",
-       "move": "-3% to -4%",
-       "line": "Blackstone sells about 9% at a Rs 2,390 floor"
+       "move": "-4.47%",
+       "line": "Steepest metal decliner as the government's OFS runs at Rs 148"
       }
      ],
      "src": {
-      "title": "Upstox: NIFTY50 below 25,850, SENSEX drops over 300 pts in noon deals; HAL, SAIL, Coal India among buzzing stocks",
-      "url": "https://upstox.com/news/market-news/stocks/nifty-50-below-25-850-sensex-drops-over-300-pts-in-noon-deals-hal-sail-coal-india-among-buzzing-stocks/article-204806/"
+      "title": "Zee Business: Stock Market Today: Sensex, Nifty recover from day's highs but remain in red; IT, metal stocks drag",
+      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "metals-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty Metal down 1.2% as steel names slide",
+   "line": "JSW Steel down 1.84%, Tata Steel 0.87%, Hindalco 0.62%",
+   "more": [
+    "Welspun Corp and Hindustan Zinc also among losers",
+    "MOIL bucks the trend, up nearly 2%"
+   ],
+   "src": {
+    "title": "Business Upturn: Metal sector stocks today, December 10: SAIL falls over 4%, Welspun Corp, JSW Steel decline; MOIL gains nearly 2%",
+    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-10-sail-falls-over-4-welspun-corp-jsw-steel-decline-moil-gains-nearly-2/"
+   },
+   "date": "2026-12-10",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "sail-ofs-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "SAIL pares fall to 4.47% during OFS",
+   "line": "Still the steepest metal decliner; earlier touched Rs 154",
+   "more": [
+    "Non-retail bids today; retail on 11 December",
+    "Floor price Rs 148"
+   ],
+   "src": {
+    "title": "Business Upturn: Metal sector stocks today, December 10: SAIL falls over 4%, Welspun Corp, JSW Steel decline; MOIL gains nearly 2%",
+    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-10-sail-falls-over-4-welspun-corp-jsw-steel-decline-moil-gains-nearly-2/"
+   },
+   "date": "2026-12-10",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "media-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Media index also among the laggards",
+   "line": "Nifty Media down 1.23% in midday trade",
+   "more": [
+    "Reported alongside the metal and IT declines",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex, Nifty recover from day's highs but remain in red; IT, metal stocks drag",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"
+   },
+   "date": "2026-12-10",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1435"
+   }
+  },
   {
    "key": "it-rebound",
    "tag": "Stocks",
@@ -115,34 +187,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1635"
-   }
-  },
-  {
-   "key": "metals-1210",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Metal stocks join IT on the sell side",
-   "line": "Metal shares came under selling pressure after the Fed's rate hike",
-   "more": [
-    "JSW Steel among the top Nifty losers",
-    "SAIL also weighed by the government's stake sale"
-   ],
-   "src": {
-    "title": "Daily Pioneer: Sensex and Nifty Slip Amid IT and Metal Stock Sell-Off; US Fed Rate Hike Weighs on Markets",
-    "url": "https://dailypioneer.com/business/sensex-nifty-reverse-early-gains-it-metal-stocks-drag"
-   },
-   "date": "2026-12-10",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "1405"
    }
   },
   {
@@ -164,7 +212,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1505"
@@ -192,30 +240,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "sail-ofs-1210",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "SAIL, Meesho top midcap losers",
-   "line": "Both stocks face large stake sales today",
-   "more": [
-    "SAIL: government OFS at a Rs 148 floor; retail bids Friday",
-    "Meesho: about Rs 1,866 crore block deal earlier in the day"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty tests 25,900; SAIL, Meesho top MidCap losers",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
-   },
-   "date": "2026-12-10",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "0845"
    }
   },
   {
