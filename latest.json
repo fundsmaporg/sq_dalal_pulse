@@ -1,44 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T10:06:09+05:30",
+ "generated_at": "2026-12-10T10:36:15+05:30",
  "date": "2026-12-10",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-10T10:05:00+05:30",
- "nifty": {
-  "value": 25935.85,
-  "pct": -0.11,
-  "chg": -27.5,
-  "asof_quote": "09:19"
- },
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-10T10:35:00+05:30",
  "mood": {
-  "label": "Choppy, deal-driven",
-  "score": -0.05,
-  "summary": "Indian shares are trading choppy and close to flat after the Fed's hawkish hike, with heavy stock-specific action from stake sales and a strong IPO debut.",
+  "label": "Mildly lower, IT-led",
+  "score": -0.15,
+  "summary": "Indian shares are slightly lower in mid-morning trade after the Fed's hawkish hike, with IT handing back its recent gains while realty and a few stock-specific names hold up.",
   "detail": {
-   "leaders": "Encube Ethicals, on a strong debut",
-   "laggards": "SAIL and Mphasis, both hit by large stake sales",
-   "tone": "A live read: much as in the previous note, the benchmarks are choppy around the flatline rather than following through on the softer open. Reports of the Sensex direction differ by update.",
+   "leaders": "Encube Ethicals on debut",
+   "laggards": "SAIL and Mphasis on stake sales",
+   "tone": "A read on market behaviour rather than a fresh timed print: slightly softer than the previous note, with IT the weakest sector and realty the strongest. No source gives a specific reason for the IT selling.",
    "watch": [
-    "Whether the benchmarks hold the flatline after the hawkish Fed",
-    "How SAIL and Mphasis trade once the stake sales settle",
-    "US November CPI, due in the Indian evening"
+    "Whether IT selling deepens or steadies",
+    "Whether the benchmarks recover toward the flatline",
+    "US November CPI in the Indian evening"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, up 100 pts, Nifty around 25,950; SAIL shares drop 5%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,900; Nifty IT falls 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Encube Ethicals jumped on debut after heavy IPO demand",
-     "why": "The issue drew bids of over 80 times, and the stock opened well above its issue price.",
+     "summary": "Encube Ethicals held the spotlight after a strong market debut",
+     "why": "Heavy IPO demand carried into trading after the listing.",
      "names": [
       {
        "name": "Encube Ethicals",
        "dir": "up",
        "move": "+43.84% on listing",
-       "line": "Opened at Rs 945 vs issue price of Rs 657, beating grey-market signals"
+       "line": "Opened at Rs 945 vs Rs 657 issue price after 80-plus times subscription"
       }
      ],
      "src": {
@@ -47,8 +41,8 @@
      }
     },
     "down": {
-     "summary": "SAIL and Mphasis slid as big holders sold stakes at discounts",
-     "why": "The government's SAIL OFS and Blackstone's Mphasis block were both priced below the previous close, dragging the stocks toward those prices.",
+     "summary": "SAIL and Mphasis stay under pressure from discounted stake sales",
+     "why": "Both stocks are being pulled toward the discounted prices at which large holders are selling.",
      "names": [
       {
        "name": "SAIL",
@@ -60,7 +54,7 @@
        "name": "Mphasis",
        "dir": "down",
        "move": "-3% to -4%",
-       "line": "Blackstone sells about 9% at a Rs 2,390 floor, 5.3% below Wednesday's close"
+       "line": "Blackstone sells about 9% at a Rs 2,390 floor"
       }
      ],
      "src": {
@@ -72,6 +66,79 @@
   }
  },
  "insights": [
+  {
+   "key": "it-rebound",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT stocks slide after Wednesday's rally",
+   "line": "Nifty IT down about 2%, the weakest sector this morning",
+   "more": [
+    "Infosys, Tech Mahindra, HCLTech and TCS are the top Sensex losers",
+    "No specific trigger reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,900; Nifty IT falls 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-10",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1635"
+   }
+  },
+  {
+   "key": "quick-commerce-1209",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eternal tops the Sensex for a second day",
+   "line": "Eternal up over 1% this morning, extending Wednesday's rally",
+   "more": [
+    "Business Standard live-blog report",
+    "Realty is the strongest sector this morning"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,900; Nifty IT falls 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "date": "2026-12-10",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "sectors-1210",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Realty leads, IT lags in morning trade",
+   "line": "JSW Steel joins HCLTech and Infosys among top Nifty losers",
+   "more": [
+    "Nifty Realty is the best-performing sector",
+    "Nifty IT is the worst-performing sector"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,900; Nifty IT falls 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "date": "2026-12-10",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1035"
+   }
+  },
   {
    "key": "mphasis-block-1210",
    "tag": "Stocks",
@@ -91,7 +158,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0925"
@@ -116,7 +183,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
@@ -140,7 +207,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
@@ -164,7 +231,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1005"
@@ -467,32 +534,6 @@
    }
   },
   {
-   "key": "it-rebound",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "IT stocks climb on reverse-AI trade",
-   "line": "TCS, Infosys, HCLTech and Mphasis rose about 2% each; Nifty IT gained 1.4%",
-   "more": [
-    "Strategists tie it to a reverse-AI trade after a long consolidation",
-    "Another analyst points to attractive valuations",
-    "Tech Mahindra and Wipro rose about 1% each"
-   ],
-   "src": {
-    "title": "BusinessToday: TCS, Infosys, HCLTech shares climb; what's driving buying interest in IT stocks?",
-    "url": "https://www.businesstoday.in/markets/stocks/story/tcs-infosys-hcltech-shares-climb-whats-driving-buying-interest-in-it-stocks-572151-2026-12-09"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-09",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1635"
-   }
-  },
-  {
    "key": "asia-1209",
    "tag": "Global",
    "impact": "pos",
@@ -540,30 +581,6 @@
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "quick-commerce-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal ends as the Nifty's top gainer",
-   "line": "Eternal closed up 6.05% at Rs 402.35 on the Instamart retrenchment report",
-   "more": [
-    "Swiggy touched Rs 192.17 intraday",
-    "Instamart may shut operations in about 10 cities"
-   ],
-   "src": {
-    "title": "Angel One: Top Gainers and Losers on December 9, 2026: Eternal and HCLTech Gain, While Adani Enterprises Drops Over 2%",
-    "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-9-2026-eternal-and-hcltech-gain-while-adani-enterprises-drops-over-2"
-   },
-   "date": "2026-12-09",
-   "slot": "1605",
-   "when": "Wed · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1405"
    }
   },
   {
