@@ -1,49 +1,71 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T09:26:06+05:30",
+ "generated_at": "2026-12-10T10:06:09+05:30",
  "date": "2026-12-10",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-10T09:25:00+05:30",
+ "asof": "2026-12-10T10:05:00+05:30",
  "nifty": {
-  "value": 25873.75,
-  "pct": -0.35,
-  "chg": -90.0,
-  "asof_quote": "09:15"
+  "value": 25935.85,
+  "pct": -0.11,
+  "chg": -27.5,
+  "asof_quote": "09:19"
  },
  "mood": {
-  "label": "Choppy, mixed open",
+  "label": "Choppy, deal-driven",
   "score": -0.05,
-  "summary": "Indian shares opened mixed and choppy as traders weighed the Fed's hawkish hike, with action centred on SAIL's discounted stake sale and large block deals.",
+  "summary": "Indian shares are trading choppy and close to flat after the Fed's hawkish hike, with heavy stock-specific action from stake sales and a strong IPO debut.",
   "detail": {
-   "leaders": "No sourced early leaders yet",
-   "laggards": "SAIL, as the government's OFS opens at a discount",
-   "tone": "A read on the first minutes of trade: the open was softer for the Nifty, in line with the slipping pre-open cue, and the market has since turned choppy in a narrow range rather than extending losses.",
+   "leaders": "Encube Ethicals, on a strong debut",
+   "laggards": "SAIL and Mphasis, both hit by large stake sales",
+   "tone": "A live read: much as in the previous note, the benchmarks are choppy around the flatline rather than following through on the softer open. Reports of the Sensex direction differ by update.",
    "watch": [
-    "Whether Asia's post-Fed rally pulls Indian shares higher",
-    "Retail demand in the SAIL OFS",
-    "Encube Ethicals' debut when trading starts at 10 am"
+    "Whether the benchmarks hold the flatline after the hawkish Fed",
+    "How SAIL and Mphasis trade once the stake sales settle",
+    "US November CPI, due in the Indian evening"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty around 25,950; SAIL shares drop 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, up 100 pts, Nifty around 25,950; SAIL shares drop 5%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
    },
    "movers": {
+    "up": {
+     "summary": "Encube Ethicals jumped on debut after heavy IPO demand",
+     "why": "The issue drew bids of over 80 times, and the stock opened well above its issue price.",
+     "names": [
+      {
+       "name": "Encube Ethicals",
+       "dir": "up",
+       "move": "+43.84% on listing",
+       "line": "Opened at Rs 945 vs issue price of Rs 657, beating grey-market signals"
+      }
+     ],
+     "src": {
+      "title": "Upstox: Encube Ethicals shares list at 44% premium on NSE",
+      "url": "https://upstox.com/news/market-news/ipo/encube-ethicals-shares-list-at-44-premium-on-nse-here-s-how-much-investors-made-per-lot/article-204786/"
+     }
+    },
     "down": {
-     "summary": "SAIL slid as the government began selling up to 7% at a discount",
-     "why": "The offer-for-sale floor of Rs 148 sits well below SAIL's previous close, pulling the stock toward it.",
+     "summary": "SAIL and Mphasis slid as big holders sold stakes at discounts",
+     "why": "The government's SAIL OFS and Blackstone's Mphasis block were both priced below the previous close, dragging the stocks toward those prices.",
      "names": [
       {
        "name": "SAIL",
        "dir": "down",
-       "move": "about -5%",
-       "line": "OFS floor of Rs 148 is an 8.8% discount to Wednesday's close"
+       "move": "-5.08% (day's low)",
+       "line": "Government OFS of up to 7% at a Rs 148 floor"
+      },
+      {
+       "name": "Mphasis",
+       "dir": "down",
+       "move": "-3% to -4%",
+       "line": "Blackstone sells about 9% at a Rs 2,390 floor, 5.3% below Wednesday's close"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty around 25,950; SAIL shares drop 5%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+      "title": "Business Standard: Mphasis shares fall 4% after Rs 5,545 crore worth of shares change hands",
+      "url": "https://www.business-standard.com/amp/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html"
      }
     }
    }
@@ -51,22 +73,48 @@
  },
  "insights": [
   {
-   "key": "sail-ofs-1210",
+   "key": "mphasis-block-1210",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "SAIL falls about 5% as OFS opens",
-   "line": "Government offers up to 7% at a Rs 148 floor",
+   "title": "Mphasis falls as Blackstone sells about 9%",
+   "line": "Floor price Rs 2,390, a 5.3% discount; deal worth about Rs 4,159 crore",
    "more": [
-    "Base 3.5% plus 3.5% greenshoe; could raise about Rs 4,279 crore",
-    "Government stake would drop to 58% from 65%"
+    "NSE showed 2.26 crore shares worth Rs 5,545 crore changing hands",
+    "Blackstone keeps over 20% and agreed to a 180-day lock-up",
+    "Mphasis gets no proceeds; Citi is the placement agent"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty around 25,950; SAIL shares drop 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    "title": "BusinessToday: Block deal alert: Blackstone to offload stake in Mphasis, 1.74 crore shares on sale",
+    "url": "https://www.businesstoday.in/markets/stocks/story/block-deal-alert-blackstone-to-offload-stake-in-mphasis-1-74-crore-shares-on-sale-572253-2026-12-10"
    },
    "date": "2026-12-10",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "encube-listing-1210",
+   "tag": "Listing",
+   "impact": "pos",
+   "title": "Encube Ethicals lists at a 44% premium",
+   "line": "Opened at Rs 945 on NSE vs Rs 657 issue price",
+   "more": [
+    "A lot of 22 shares was worth Rs 20,790 at the open",
+    "Last grey-market premium implied about Rs 870"
+   ],
+   "src": {
+    "title": "Upstox: Encube Ethicals shares list at 44% premium on NSE",
+    "url": "https://upstox.com/news/market-news/ipo/encube-ethicals-shares-list-at-44-premium-on-nse-here-s-how-much-investors-made-per-lot/article-204786/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-10",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -75,27 +123,51 @@
    }
   },
   {
-   "key": "mphasis-block-1210",
+   "key": "sail-ofs-1210",
    "tag": "Stocks",
-   "impact": "watch",
-   "title": "Mphasis sees Rs 5,545 crore block deal",
-   "line": "226.30 lakh shares changed hands; Blackstone is the likely seller",
+   "impact": "neg",
+   "title": "SAIL hits Rs 154 low as OFS opens",
+   "line": "Stock fell 5.08% toward the government's Rs 148 floor",
    "more": [
-    "Initial NSE data",
-    "Share price reaction not yet reported"
+    "Government selling up to 7%; stake to fall to 58%",
+    "Could raise about Rs 4,279 crore with the greenshoe"
    ],
    "src": {
-    "title": "Upstox: Mphasis sees Rs 5,545 crore block deal; Blackstone likely seller; Meesho also witnesses large trade",
-    "url": "https://upstox.com/news/market-news/stocks/mphasis-sees-5-545-crore-block-deal-blackstone-likely-seller-meesho-also-witnesses-large-trade/article-204783/"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, up 100 pts, Nifty around 25,950; SAIL shares drop 5%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
    },
    "date": "2026-12-10",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "spicejet-bse-1210",
+   "tag": "Regulation",
+   "impact": "neg",
+   "title": "SpiceJet reported suspended on BSE",
+   "line": "BSE had warned of suspension from 10 Dec over unfiled March and June results",
+   "more": [
+    "Business Standard's live blog reports the suspension",
+    "Shares already suspended on NSE; no BSE notice seen yet"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, down 100 pts; SpiceJet suspended from trading on BSE",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "date": "2026-12-10",
+   "slot": "1005",
+   "when": "10:05",
    "updated": false,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-10",
-    "slot": "0925"
+    "slot": "1005"
    }
   },
   {
@@ -116,35 +188,10 @@
    "slot": "0925",
    "when": "9:25",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0925"
-   }
-  },
-  {
-   "key": "encube-listing-1210",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Encube Ethicals debuts at 10 am",
-   "line": "Rs 657 issue; latest grey-market quote implied about a 34% premium",
-   "more": [
-    "Subscription reported at about 82-86 times",
-    "Grey-market premium is unofficial"
-   ],
-   "src": {
-    "title": "Multibagg: Encube Ethicals Ltd. IPO Signals 33.64% Premium Before Listing",
-    "url": "https://www.multibagg.ai/market-pulse/articles/encube-ethicals-ipo-listing-premium-cmxgm4c7t000i2jmwctbavcgo"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-10",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "0845"
    }
   },
   {
