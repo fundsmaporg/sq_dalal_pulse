@@ -1,84 +1,115 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T07:00:23+05:30",
+ "generated_at": "2026-12-10T08:46:33+05:30",
  "date": "2026-12-10",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-10T07:00:00+05:30",
+ "asof": "2026-12-10T08:45:00+05:30",
  "nifty": {
   "value": 25963.35,
   "pct": 0.11,
   "chg": 28.0
  },
  "metrics": {
-  "brent_usd": {
-   "value": 89.7,
-   "asof": "2026-12-09 settle",
-   "approx": true,
-   "src": {
-    "title": "Nation Thailand: Brent falls 1.16% on December 9 as US crude stocks rise",
-    "url": "https://www.nationthailand.com/news/world/40074465"
-   }
-  },
-  "usd_inr": {
-   "value": 92.54,
-   "asof": "2026-12-09 close (provisional)",
+  "fii_net_cr": {
+   "value": 3412.23,
+   "asof": "2026-12-09 provisional",
    "approx": false,
    "src": {
-    "title": "Deccan Herald: Rupee rises 10 paise to close at 92.54 against US dollar",
-    "url": "https://www.deccanherald.com/business/markets/rupee-rises-10-paise-to-close-at-9254-against-us-dollar-4247858"
-   }
-  },
-  "fii_net_cr": {
-   "value": 3412.2,
-   "asof": "2026-12-09 provisional",
-   "approx": true,
-   "src": {
-    "title": "5paisa: FII DII Data Today",
-    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
+    "title": "NSE India: FII/FPI & DII trading activity",
+    "url": "https://www.nseindia.in/reports/fii-dii"
    }
   },
   "dii_net_cr": {
-   "value": -654.4,
+   "value": -654.44,
    "asof": "2026-12-09 provisional",
-   "approx": true,
+   "approx": false,
    "src": {
-    "title": "5paisa: FII DII Data Today",
-    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
+    "title": "NSE India: FII/FPI & DII trading activity",
+    "url": "https://www.nseindia.in/reports/fii-dii"
    }
   }
  },
  "mood": {
-  "label": "Steady, rate-wary",
+  "label": "Soft start likely",
   "score": -0.05,
-  "summary": "Indian shares face a cautious Thursday after the US Fed raised rates and signalled more to come, though Wall Street recovered to end flat and foreign investors turned buyers.",
+  "summary": "Indian shares look set for a flat-to-soft start despite a relief rally across Asia, as overseas pre-open cues slipped through the morning after the Fed's hawkish hike.",
   "detail": {
-   "leaders": "Rate-insensitive pockets like IT, plus cheaper crude",
-   "laggards": "Rate-sensitive sectors after a hawkish Fed outlook",
-   "tone": "Forward-looking: the read for Thursday's session is steady but watchful. The Fed hike was expected; the signal of two more hikes next year is the new weight, offset by a flat Wall Street close and softer crude.",
+   "leaders": "Asia's relief rally; FII buying turned positive on Wednesday",
+   "laggards": "Rate-sensitive stocks; SAIL faces an OFS at a discount",
+   "tone": "Forward-looking: pre-open cues point to a flat-to-soft start. GIFT Nifty was steady at dawn but drifted lower by the time of writing, even as Asian markets rallied after the Fed.",
    "watch": [
-    "US November CPI on Thursday; a hot print would firm the case for more hikes",
-    "Whether FII buying continues after Wednesday's turn",
-    "GIFT Nifty before the open"
+    "Whether Asia's rally pulls GIFT Nifty back up before the open",
+    "Retail demand in the SAIL OFS",
+    "US November CPI, due in the Indian evening"
    ],
    "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+    "title": "BazaarWatch: GIFT Nifty Live",
+    "url": "https://bazaarwatch.in/"
    }
   }
  },
  "insights": [
   {
+   "key": "asia-1210",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Asia rallies after the Fed hike",
+   "line": "Nikkei up 1.8% early; Kospi up as much as 3.5%; Taiwan up 2.4%",
+   "more": [
+    "Tiger Brokers says investors were already positioned for a hawkish Fed",
+    "Broadcom's bullish forecast also lifted sentiment",
+    "S&P 500 e-mini futures edged down 0.1%"
+   ],
+   "src": {
+    "title": "Yahoo Finance (Reuters): Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-10",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "gift-nifty-1210",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "GIFT Nifty drifts lower before the open",
+   "line": "Flat at 6:49 am near 26,004; about 25,935 at 8:43 am, down 0.3%",
+   "more": [
+    "A BusinessToday headline put GIFT Nifty down about 150 points",
+    "Readings differ by time and source"
+   ],
+   "src": {
+    "title": "BazaarWatch: GIFT Nifty Live",
+    "url": "https://bazaarwatch.in/"
+   },
+   "date": "2026-12-10",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "us-rates",
    "tag": "Global",
    "impact": "neg",
-   "title": "Fed hikes to 4.00-4.25%, signals more",
-   "line": "Unanimous 12-0 vote; median projection sees 4.6% at end of next year",
+   "title": "Fed hikes and signals two more next year",
+   "line": "Range now 4.00-4.25%; median projection is 4.6% at end-2027",
    "more": [
-    "Warsh said inflation 'has remained too high'",
-    "Projections imply two more hikes next year",
-    "Warsh said he did not receive Trump's email urging cuts"
+    "Unanimous 12-0 vote",
+    "Wall Street recovered from intraday lows to end flat"
    ],
    "src": {
     "title": "CBS News: Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
@@ -86,13 +117,112 @@
    },
    "thread": "us-rates",
    "date": "2026-12-10",
-   "slot": "0700",
-   "when": "7:00",
+   "slot": "0845",
+   "when": "8:45",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "2100"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs bought Rs 3,412 crore on Wednesday",
+   "line": "DIIs were net sellers of Rs 654 crore, per NSE provisional data",
+   "more": [
+    "FPIs bought Rs 21,052 crore and sold Rs 17,640 crore",
+    "Follows Tuesday's Rs 10,230 crore FII sale"
+   ],
+   "src": {
+    "title": "NSE India: FII/FPI & DII trading activity",
+    "url": "https://www.nseindia.in/reports/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-10",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "sail-ofs-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Government sells up to 7% of SAIL via OFS",
+   "line": "Floor price Rs 148, an 8.8% discount to Wednesday's close",
+   "more": [
+    "Base offer 3.5% plus a 3.5% greenshoe",
+    "Could raise about Rs 4,279 crore",
+    "Government stake would fall to 58% from 65%"
+   ],
+   "src": {
+    "title": "BusinessToday: Centre to sell up to 7% stake in SAIL, sets OFS floor price at Rs 148 per share",
+    "url": "https://www.businesstoday.in/markets/story/centre-to-sell-up-to-7-stake-in-sail-sets-ofs-floor-price-at-rs-148-per-share-572236-2026-12-09"
+   },
+   "date": "2026-12-10",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "encube-listing-1210",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Encube Ethicals lists today",
+   "line": "Rs 2,830.79 crore IPO priced at Rs 657 a share",
+   "more": [
+    "Grey-market premium quotes ranged about Rs 220-239",
+    "Subscription figures differ widely across trackers"
+   ],
+   "src": {
+    "title": "IPO Watch: Encube Ethicals IPO Date, Price Band, Issue Size",
+    "url": "https://ipowatch.in/encube-ethicals-ipo-details/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-10",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "coal-india-solar-1210",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Coal India wins 975 MW solar project",
+   "line": "Award from Rajasthan Solar Park for a Bikaner project with 2,540 MWh storage",
+   "more": [
+    "Listed among stocks to watch today",
+    "Meesho may see a block deal worth about Rs 1,870 crore"
+   ],
+   "src": {
+    "title": "Zee Business: Stocks to Watch Today (Dec 10): SAIL, Coal India, HAL, Mphasis, Groww, Meesho and more",
+    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-10-sail-coal-india-hal-mphasis-groww-meesho-and-more-406769"
+   },
+   "date": "2026-12-10",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
    }
   },
   {
@@ -114,32 +244,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs turn net buyers on Wednesday",
-   "line": "FIIs bought about Rs 3,412 crore net; DIIs sold about Rs 654 crore (provisional)",
-   "more": [
-    "A second NSE table shows FIIs +Rs 3,058 crore and DIIs -Rs 305 crore",
-    "Follows Tuesday's Rs 10,230 crore FII sell-off"
-   ],
-   "src": {
-    "title": "5paisa: FII DII Data Today",
-    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-10",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "0700"
@@ -164,7 +269,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "0700"
@@ -189,7 +294,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1205"
@@ -214,7 +319,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1505"
