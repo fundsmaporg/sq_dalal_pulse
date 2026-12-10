@@ -1,19 +1,25 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T11:06:19+05:30",
+ "generated_at": "2026-12-10T11:36:14+05:30",
  "date": "2026-12-10",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-10T11:05:00+05:30",
+ "asof": "2026-12-10T11:35:00+05:30",
+ "nifty": {
+  "value": 25868.8,
+  "pct": -0.36,
+  "chg": -94.55,
+  "asof_quote": "10:53"
+ },
  "mood": {
-  "label": "Narrow, IT drags",
-  "score": -0.15,
-  "summary": "Indian shares are drifting slightly lower in a narrow range after the Fed's hawkish hike, as IT gives back recent gains while defence stocks and a few deal-driven names buck the trend.",
+  "label": "Modestly lower",
+  "score": -0.2,
+  "summary": "Indian shares are trading modestly lower through late morning, with IT the main weight after the Fed's hawkish hike while defence stocks and a few deal-driven names hold up.",
   "detail": {
    "leaders": "Defence: Nifty India Defence, HAL; Encube Ethicals",
    "laggards": "IT: Nifty IT, Infosys; SAIL and Mphasis on stake sales",
-   "tone": "A read on market behaviour rather than a fresh timed print: much the same as the previous note, slightly lower in a narrow range, with defence now emerging as a pocket of strength.",
+   "tone": "A live read: a touch weaker than the previous note, with the benchmarks having slipped from an early gain to trade below the previous close. IT remains the weakest sector and defence the firmest.",
    "watch": [
     "Whether IT selling deepens",
     "Whether defence strength broadens",
@@ -91,23 +97,49 @@
  },
  "insights": [
   {
+   "key": "it-rebound",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT stays the main drag into midday",
+   "line": "IT stocks remain the weakest group as the benchmarks slip below the prior close",
+   "more": [
+    "Nifty IT had gained about 8.8% between 3 and 9 December",
+    "Infosys and TCS among the heaviest losers"
+   ],
+   "src": {
+    "title": "NewsDrum: Sensex falls 122 points, Nifty slips below 25,900 as IT stocks come under pressure",
+    "url": "https://www.newsdrum.in/business/stock-market-today-december-10-2026-sensex-nifty-fall-it-stocks-us-fed-rate-hike-12882483"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-10",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1635"
+   }
+  },
+  {
    "key": "defence-1210",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Defence stocks rally; HAL at 52-week high",
-   "line": "Defence index up about 2% as HAL, BDL and others rise up to 5%",
+   "title": "AMCA win frames the defence rally",
+   "line": "Bharat Forge-led group is L1 for the Rs 15,000 crore AMCA prototype programme",
    "more": [
-    "A Bharat Forge-led consortium reportedly won a Rs 15,000 crore AMCA prototype contract",
-    "HAL touched Rs 5,665 intraday"
+    "Bharat Forge 50%, BEML 30%, Data Patterns 20% of the consortium",
+    "Five prototypes over about four years; first due in 30 months",
+    "Award reported this week; series production not included"
    ],
    "src": {
-    "title": "Business Standard: Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5%",
-    "url": "https://www.business-standard.com/markets/news/defence-index-surges-2-hal-bdl-paras-data-patterns-zen-rally-up-to-5-126121000212_1.html"
+    "title": "Business Standard: Bharat Forge consortium bags Rs 15,000-cr AMCA prototype bid: What we know",
+    "url": "https://www.business-standard.com/companies/news/bharat-forge-consortium-bags-15-000-cr-amca-prototype-bid-126120800439_1.html"
    },
    "date": "2026-12-10",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": false,
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-10",
@@ -115,28 +147,28 @@
    }
   },
   {
-   "key": "it-rebound",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT surrenders part of last week's rally",
-   "line": "Nifty IT down 1.92% after an 8.8% gain between 3 and 9 December",
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI due this evening, after the Fed hike",
+   "line": "Economists polled by Dow Jones expect a 3.7% annual rise in November CPI",
    "more": [
-    "Infosys down 2.25%; TCS down 1.82%",
-    "Selling comes after the Fed signalled more hikes"
+    "A hot print would firm the case for the two further hikes the Fed projects",
+    "Released after the NSE close, India time"
    ],
    "src": {
-    "title": "HDFC Sky: Share Market Today, Dec 10: Sensex Up, Nifty Down at Open",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-10-2026-open-report-sensex-nifty-open-flat-as-it-sell-off-meets-hawkish-fed"
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
    },
-   "thread": "it-sector",
+   "thread": "us-rates",
    "date": "2026-12-10",
-   "slot": "1105",
-   "when": "11:05",
+   "slot": "1135",
+   "when": "11:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-09",
-    "slot": "1635"
+    "slot": "1505"
    }
   },
   {
@@ -157,7 +189,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1105"
@@ -530,31 +562,6 @@
    "first_seen": {
     "date": "2026-12-04",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US November CPI due today",
-   "line": "Economists polled by Dow Jones expect a 3.7% annual rise",
-   "more": [
-    "First inflation read since the Fed hike",
-    "Released in the Indian evening, after the NSE close"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1505"
    }
   },
   {
