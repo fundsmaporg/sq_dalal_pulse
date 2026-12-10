@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T16:06:05+05:30",
+ "generated_at": "2026-12-10T16:36:05+05:30",
  "date": "2026-12-10",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-10T16:05:00+05:30",
+ "asof": "2026-12-10T16:35:00+05:30",
  "nifty": {
   "value": 25719.45,
   "pct": -0.94,
@@ -25,11 +25,11 @@
  "mood": {
   "label": "Broad sell-off",
   "score": -0.5,
-  "summary": "Indian shares closed at the day's lows with every sector in the red, as Reliance, financials, IT and metals were sold after the US Fed's hawkish hike and signal of more to come.",
+  "summary": "Indian shares ended broadly lower, with midcaps and smallcaps falling in step with the benchmarks and every sector in the red after the US Fed signalled more rate hikes.",
   "detail": {
    "leaders": "Few gainers: Bharat Electronics held up",
    "laggards": "Reliance, JSW Steel, HCLTech; IT and metals",
-   "tone": "A read on the finished session: weaker than the previous note suggested, with the benchmarks closing at the lows and no sector in the green. Volatility stayed contained, with India VIX slightly lower.",
+   "tone": "A read on the finished session: confirms the previous note's picture of a broad, orderly decline. Selling reached the broader market, though volatility stayed contained.",
    "watch": [
     "US November CPI tonight, after the NSE close",
     "Provisional FII/DII data for Thursday",
@@ -94,6 +94,80 @@
  },
  "insights": [
   {
+   "key": "close-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Selling spreads to midcaps and banks",
+   "line": "Nifty Midcap 100 and Smallcap 100 each fell 0.88%; Nifty Bank down 0.66%",
+   "more": [
+    "Nifty Financial Services down 0.88%",
+    "Business Standard: RIL and financials were the main Sensex drags"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Close: RIL, financials drag Sensex 673 pts lower; Nifty at 25,719; all sectors in red",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "date": "2026-12-10",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1605"
+   }
+  },
+  {
+   "key": "us-rates",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Hawkish Fed outlook sets the day's tone",
+   "line": "Reports tie the near-1% fall to the Fed signalling more hikes",
+   "more": [
+    "Fed raised rates to 4.00-4.25% and projected two more hikes next year",
+    "IT and metals were the hardest-hit groups"
+   ],
+   "src": {
+    "title": "Punjab Kesari: Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment",
+    "url": "https://english.punjabkesari.com/business/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI tonight sets up Friday's open",
+   "line": "November CPI expected at 3.7% year on year",
+   "more": [
+    "A hot print would firm the case for more hikes",
+    "Provisional FII/DII data for Thursday also due"
+   ],
+   "src": {
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1505"
+   }
+  },
+  {
    "key": "reliance-1210",
    "tag": "Stocks",
    "impact": "neg",
@@ -111,58 +185,9 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
-    "slot": "1505"
-   }
-  },
-  {
-   "key": "close-1210",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "All sectors end in the red",
-   "line": "IT and metal stocks weighed alongside Reliance and financials",
-   "more": [
-    "Upstox says the market snapped its gaining streak",
-    "JSW Steel down 3.28%, HCLTech down 2.43%"
-   ],
-   "src": {
-    "title": "Upstox: Market wrap, Dec 10: SENSEX declines 673 pts, NIFTY50 ends at 25,719 as IT, metal stocks drag; RIL dips 3%",
-    "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/"
-   },
-   "date": "2026-12-10",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US CPI tonight sets up Friday's open",
-   "line": "November CPI expected at 3.7% year on year",
-   "more": [
-    "The Fed projects two more hikes next year",
-    "A hot print could extend the pressure on IT"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
     "slot": "1505"
    }
   },
@@ -580,31 +605,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-rates",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Fed hikes and signals two more next year",
-   "line": "Range now 4.00-4.25%; median projection is 4.6% at end-2027",
-   "more": [
-    "Unanimous 12-0 vote",
-    "Wall Street recovered from intraday lows to end flat"
-   ],
-   "src": {
-    "title": "CBS News: Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-    "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "2100"
    }
   },
   {
