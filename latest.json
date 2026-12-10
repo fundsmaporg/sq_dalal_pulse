@@ -1,131 +1,220 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-09T20:59:58+05:30",
- "date": "2026-12-09",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-09T21:00:00+05:30",
+ "generated_at": "2026-12-10T07:00:23+05:30",
+ "date": "2026-12-10",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-10T07:00:00+05:30",
  "nifty": {
   "value": 25963.35,
   "pct": 0.11,
   "chg": 28.0
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 89.7,
+   "asof": "2026-12-09 settle",
+   "approx": true,
+   "src": {
+    "title": "Nation Thailand: Brent falls 1.16% on December 9 as US crude stocks rise",
+    "url": "https://www.nationthailand.com/news/world/40074465"
+   }
+  },
+  "usd_inr": {
+   "value": 92.54,
+   "asof": "2026-12-09 close (provisional)",
+   "approx": false,
+   "src": {
+    "title": "Deccan Herald: Rupee rises 10 paise to close at 92.54 against US dollar",
+    "url": "https://www.deccanherald.com/business/markets/rupee-rises-10-paise-to-close-at-9254-against-us-dollar-4247858"
+   }
+  },
+  "fii_net_cr": {
+   "value": 3412.2,
+   "asof": "2026-12-09 provisional",
+   "approx": true,
+   "src": {
+    "title": "5paisa: FII DII Data Today",
+    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
+   }
+  },
+  "dii_net_cr": {
+   "value": -654.4,
+   "asof": "2026-12-09 provisional",
+   "approx": true,
+   "src": {
+    "title": "5paisa: FII DII Data Today",
+    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
+   }
+  }
+ },
  "mood": {
-  "label": "Cautious into Thursday",
-  "score": -0.1,
-  "summary": "Indian shares look set for a cautious Thursday start, with Wall Street treading water in live trade and a near-certain US rate hike due overnight.",
+  "label": "Steady, rate-wary",
+  "score": -0.05,
+  "summary": "Indian shares face a cautious Thursday after the US Fed raised rates and signalled more to come, though Wall Street recovered to end flat and foreign investors turned buyers.",
   "detail": {
-   "leaders": "IT and quick commerce led Wednesday's small gain",
-   "laggards": "Realty and consumer durables; heavy recent FII selling",
-   "tone": "Forward-looking: the read for Thursday is cautious but not fearful, much as in the previous note. Wall Street opened softer and has steadied, so the Fed's guidance is the swing factor.",
+   "leaders": "Rate-insensitive pockets like IT, plus cheaper crude",
+   "laggards": "Rate-sensitive sectors after a hawkish Fed outlook",
+   "tone": "Forward-looking: the read for Thursday's session is steady but watchful. The Fed hike was expected; the signal of two more hikes next year is the new weight, offset by a flat Wall Street close and softer crude.",
    "watch": [
-    "The Fed statement, projections and Warsh press conference, early Thursday India time",
-    "US November CPI on Thursday",
-    "Wednesday's provisional FII/DII figures"
+    "US November CPI on Thursday; a hot print would firm the case for more hikes",
+    "Whether FII buying continues after Wednesday's turn",
+    "GIFT Nifty before the open"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
    }
   }
  },
  "insights": [
   {
-   "key": "us-markets",
+   "key": "us-rates",
    "tag": "Global",
-   "impact": "watch",
-   "title": "Wall Street steady in live trade before Fed",
-   "line": "Indexes dipped at the open, then held little changed; Nasdaq slightly lower",
+   "impact": "neg",
+   "title": "Fed hikes to 4.00-4.25%, signals more",
+   "line": "Unanimous 12-0 vote; median projection sees 4.6% at end of next year",
    "more": [
-    "On Tuesday the S&P 500 rose 0.48% and the Nasdaq 0.84%",
-    "This is the Fed's final meeting of 2026"
+    "Warsh said inflation 'has remained too high'",
+    "Projections imply two more hikes next year",
+    "Warsh said he did not receive Trump's email urging cuts"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    "title": "CBS News: Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+    "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
    },
-   "thread": "global-markets",
-   "date": "2026-12-09",
-   "slot": "2100",
-   "when": "21:00",
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0700"
+    "date": "2026-12-04",
+    "slot": "2100"
    }
   },
   {
-   "key": "us-rates",
+   "key": "us-markets",
    "tag": "Global",
    "impact": "watch",
-   "title": "Hike odds near 95% as Trump presses for cuts",
-   "line": "CME FedWatch shows a 94.7% chance of a 25 bp hike",
+   "title": "Wall Street ends flat after sharp swings",
+   "line": "S&P 500 +0.01% at 7,258.07; Nasdaq +0.16%; Dow -0.01%",
    "more": [
-    "Trump publicly demanded the 'lowest interest rate of any country'",
-    "Chair Kevin Warsh speaks after the decision"
+    "S&P 500 and Nasdaq were down 1.4% and 1.5% at the day's lows",
+    "S&P 500 is down 0.5% for the week so far"
    ],
    "src": {
-    "title": "Stocktwits: Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision; Trump Demands 'Lowest Interest Rate Of Any Country'",
-    "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va"
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
    },
-   "thread": "us-rates",
-   "date": "2026-12-09",
-   "slot": "2100",
-   "when": "21:00",
+   "thread": "global-markets",
+   "date": "2026-12-10",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "slot": "0700"
    }
   },
   {
    "key": "fii-flows",
    "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs net sellers over the past five sessions",
-   "line": "FIIs sold about Rs 9,811 crore net over five sessions; DIIs bought Rs 21,253 crore",
+   "impact": "pos",
+   "title": "FIIs turn net buyers on Wednesday",
+   "line": "FIIs bought about Rs 3,412 crore net; DIIs sold about Rs 654 crore (provisional)",
    "more": [
-    "Tuesday: FIIs -Rs 10,230 crore, DIIs +Rs 14,879 crore (provisional)",
-    "Wednesday's provisional figures not yet found"
+    "A second NSE table shows FIIs +Rs 3,058 crore and DIIs -Rs 305 crore",
+    "Follows Tuesday's Rs 10,230 crore FII sell-off"
    ],
    "src": {
-    "title": "Quantsapp: FII DII Data Today (8 Dec): FII -10,230 Cr, DII +14,879 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
+    "title": "5paisa: FII DII Data Today",
+    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
    },
    "thread": "fii-flows",
-   "date": "2026-12-09",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-10",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Brent slips below $90 on US stock build",
+   "line": "Brent fell 1.16% to settle at $89.70, lowest close in over two weeks",
+   "more": [
+    "US crude stocks rose 2.4 million barrels to 424.6 million",
+    "Another report puts the February contract settle at $90.10"
+   ],
+   "src": {
+    "title": "Nation Thailand: Brent falls 1.16% on December 9 as US crude stocks rise",
+    "url": "https://www.nationthailand.com/news/world/40074465"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-10",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee firms 10 paise to 92.54",
+   "line": "Cheaper crude and a firmer domestic market helped the rupee",
+   "more": [
+    "Previous close was 92.64",
+    "Close is provisional"
+   ],
+   "src": {
+    "title": "Deccan Herald: Rupee rises 10 paise to close at 92.54 against US dollar",
+    "url": "https://www.deccanherald.com/business/markets/rupee-rises-10-paise-to-close-at-9254-against-us-dollar-4247858"
+   },
+   "thread": "rupee",
+   "date": "2026-12-10",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-04",
+    "slot": "1205"
    }
   },
   {
    "key": "us-cpi-1209",
    "tag": "Global",
    "impact": "watch",
-   "title": "US CPI is due Thursday, after the Fed",
-   "line": "Preview sees headline at 3.7% and core at 2.9% year on year",
+   "title": "US November CPI due today",
+   "line": "Economists polled by Dow Jones expect a 3.7% annual rise",
    "more": [
-    "Corrects an earlier note that placed CPI on the same day as the decision",
-    "A monthly dip of 0.1% in headline prices is expected"
+    "First inflation read since the Fed hike",
+    "Released in the Indian evening, after the NSE close"
    ],
    "src": {
-    "title": "ScanX: US stock futures fall as Fed decision and CPI data loom",
-    "url": "https://scanx.trade/stock-market-news/global/us-stock-futures-fall-fed-decision-cpi-data-loom/58170682"
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
    },
    "thread": "us-rates",
-   "date": "2026-12-09",
-   "slot": "1800",
-   "when": "18:00",
+   "date": "2026-12-10",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
-   "is_new": false,
+   "is_new": true,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1505"
@@ -147,7 +236,7 @@
    },
    "date": "2026-12-09",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Wed · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -171,7 +260,7 @@
    },
    "date": "2026-12-09",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Wed · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -197,7 +286,7 @@
    "thread": "it-sector",
    "date": "2026-12-09",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Wed · 16:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -222,7 +311,7 @@
    "thread": "global-markets",
    "date": "2026-12-09",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Wed · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -247,7 +336,7 @@
    },
    "date": "2026-12-09",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Wed · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -271,7 +360,7 @@
    },
    "date": "2026-12-09",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Wed · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -295,7 +384,7 @@
    },
    "date": "2026-12-09",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Wed · 15:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -320,7 +409,7 @@
    },
    "date": "2026-12-09",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Wed · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -344,7 +433,7 @@
    },
    "date": "2026-12-09",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Wed · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -368,7 +457,7 @@
    },
    "date": "2026-12-09",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Wed · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -392,7 +481,7 @@
    },
    "date": "2026-12-09",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Wed · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -416,62 +505,12 @@
    },
    "date": "2026-12-09",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Wed · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee firms toward 92.43, third day of gains",
-   "line": "FinScans: rupee extends gains as markets await the Fed",
-   "more": [
-    "Opened weaker at 92.67, per NewsBytes",
-    "A hawkish Fed could cap the rupee's gains"
-   ],
-   "src": {
-    "title": "FinScans: Indian Rupee Extends Gains to 92.43 as Markets Await Fed Policy Decision",
-    "url": "https://finscans.com/news/2026/12/09/indian-rupee-extends-gains-to-9243-as-markets-await-fed"
-   },
-   "thread": "rupee",
-   "date": "2026-12-09",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1635"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Brent eases 0.3% to about $90.5",
-   "line": "Higher US crude and fuel stockpiles weigh on oil",
-   "more": [
-    "WTI also down 0.3% at about $82",
-    "Supply optimism outweighs Hormuz tanker attacks"
-   ],
-   "src": {
-    "title": "HDFC Sky: Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82",
-    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-09",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0700"
    }
   },
   {
@@ -490,7 +529,7 @@
    },
    "date": "2026-12-09",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Wed · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -514,7 +553,7 @@
    },
    "date": "2026-12-09",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Wed · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -538,7 +577,7 @@
    },
    "date": "2026-12-09",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Wed · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -562,7 +601,7 @@
    },
    "date": "2026-12-09",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Wed · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -586,7 +625,7 @@
    },
    "date": "2026-12-09",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Wed · 11:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -610,7 +649,7 @@
    },
    "date": "2026-12-09",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Wed · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -634,7 +673,7 @@
    },
    "date": "2026-12-09",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Wed · 10:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -658,7 +697,7 @@
    },
    "date": "2026-12-09",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Wed · 10:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -682,7 +721,7 @@
    },
    "date": "2026-12-09",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Wed · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -706,7 +745,7 @@
    },
    "date": "2026-12-09",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Wed · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -730,7 +769,7 @@
    },
    "date": "2026-12-09",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Wed · 8:45",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -903,8 +942,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1105"
+    "date": "2026-12-04",
+    "slot": "1135"
    }
   },
   {
@@ -1606,11 +1645,11 @@
    "date": "2026-12-06",
    "slot": "0800",
    "when": "Sun · 8:00",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1635"
+    "date": "2026-12-06",
+    "slot": "0800"
    }
   },
   {
@@ -1830,8 +1869,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
+    "date": "2026-12-04",
+    "slot": "0700"
    }
   },
   {
@@ -1854,8 +1893,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1235"
+    "date": "2026-12-04",
+    "slot": "1135"
    }
   },
   {
@@ -1978,200 +2017,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-04",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "ipos-1204",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Integris Medtech IPO opens Friday",
-   "line": "The issue includes a ₹600 crore fresh issue of shares",
-   "more": [
-    "IPO launches on 4 December",
-    "Fresh issue of ₹600 crore"
-   ],
-   "src": {
-    "title": "NationPress: Sensex falls 263 points, third straight loss ahead of RBI policy",
-    "url": "https://www.nationpress.com/business/sensex-slips-263-points-ahead-of-rbi-verdict"
-   },
-   "date": "2026-12-03",
-   "slot": "1800",
-   "when": "Thu · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "market-close-1203",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Third straight losing session",
-   "line": "A strong open faded, but late buying trimmed the day's losses",
-   "more": [
-    "Late buying trimmed a much deeper midday fall",
-    "IT and banking stocks dragged; pharma and healthcare cushioned",
-    "Industrywired reports a larger fall; most outlets agree on the smaller one"
-   ],
-   "src": {
-    "title": "Zee Business: Closing Bell: D-Street extends losing streak to 3rd session! Sensex falls 263 points, Nifty below 25,650",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-extends-losing-streak-to-3rd-session-sensex-falls-263-points-nifty-below-25650-406389"
-   },
-   "date": "2026-12-03",
-   "slot": "1605",
-   "when": "Thu · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "ultratech-pullback",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Grasim ends as top Nifty loser",
-   "line": "Cement stocks extend their pullback after a strong November",
-   "more": [
-    "Grasim the top Nifty loser, per Upstox",
-    "UltraTech Cement among the morning's top laggards"
-   ],
-   "src": {
-    "title": "Upstox: Market wrap, Dec 3: SENSEX drops 263 pts, NIFTY50 ends at 25,648 as IT, banking stocks drag; Grasim Industries top loser",
-    "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-3-sensex-drops-263-pts-nifty-50-ends-at-25-648-as-it-banking-stocks-drag-ahead-of-rbi-policy-grasim-industries-top-loser/article-204424/"
-   },
-   "date": "2026-12-03",
-   "slot": "1605",
-   "when": "Thu · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "opening-1203",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Strong open gives way to losses",
-   "line": "A gap-up start faded into a modest decline over the session",
-   "more": [
-    "Kotak Neo: indices traded lower after opening higher",
-    "Pharma among the few sectors holding gains"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Update 3 December 2026: Sensex, Nifty 50 Trade Lower After Opening Higher",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-3-december-2026-sensex-nifty/"
-   },
-   "date": "2026-12-03",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "pharma-1203",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Pharma holds gains into the close",
-   "line": "Pharma stays among the firmer sectors on a weak day",
-   "more": [
-    "Business Standard: pharma shares advance",
-    "Biocon, Cipla and Dr Reddy's among early gainers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; pharma shares advance",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
-   },
-   "date": "2026-12-03",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1505"
-   }
-  },
-  {
-   "key": "shakti-pumps-order",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Shakti Pumps spikes up to 14.5%",
-   "line": "The ₹471.85 crore MSEDCL order lifts a stock still down 45% this year",
-   "more": [
-    "Hit a day's high of ₹403 on BSE vs ₹351.95 previous close",
-    "Another report puts the gain at about 12%, high ₹394",
-    "Stock down 45% year to date"
-   ],
-   "src": {
-    "title": "Business Standard: Shakti Pumps shares spike 14% on ₹472-crore order win; down 45% YTD",
-    "url": "https://business-standard.com/markets/news/shakti-pumps-shares-spike-14-on-472-crore-order-win-down-45-ytd-126120300274_1.html"
-   },
-   "date": "2026-12-03",
-   "slot": "1435",
-   "when": "Thu · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "cyient-contract",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Cyient holds gains after big deal",
-   "line": "The engineering services firm stays near a 52-week high",
-   "more": [
-    "European arm's contract worth over $145 million",
-    "Shares up about 10% on the day"
-   ],
-   "src": {
-    "title": "ETV Bharat: Stock Market Today: Why Did Sensex & Nifty Fall After Rising In Early Trade?",
-    "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
-   },
-   "date": "2026-12-03",
-   "slot": "1405",
-   "when": "Thu · 14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "stocks-in-news-1203",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "BEL rises 2% against PSU sell-off",
-   "line": "Bharat Electronics gains while state-run banks fall",
-   "more": [
-    "BEL up 2.16% in midday trade",
-    "Also among the top Nifty gainers earlier in the day"
-   ],
-   "src": {
-    "title": "Business Upturn: PSU stocks today, December 3: Central Bank falls 2.50%, PNB down 1.89%; Bharat Electronics up 2.16%",
-    "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-3-central-bank-falls-2-50-pnb-down-1-89-bharat-electronics-up-2-16/"
-   },
-   "date": "2026-12-03",
-   "slot": "1335",
-   "when": "Thu · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-03",
     "slot": "0845"
    }
   }
