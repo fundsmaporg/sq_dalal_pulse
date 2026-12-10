@@ -1,25 +1,19 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T13:35:57+05:30",
+ "generated_at": "2026-12-10T14:06:10+05:30",
  "date": "2026-12-10",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-10T13:35:00+05:30",
- "nifty": {
-  "value": 25805.05,
-  "pct": -0.61,
-  "chg": -158.3,
-  "asof_quote": "13:17"
- },
+ "asof": "2026-12-10T14:05:00+05:30",
  "mood": {
-  "label": "Selling deepens",
-  "score": -0.3,
-  "summary": "Indian shares have slipped to the day's lows in early afternoon as IT selling deepens after the Fed's hawkish hike, with state-run banks the main pocket of buying.",
+  "label": "Pinned at lows",
+  "score": -0.35,
+  "summary": "Indian shares are pinned near the day's lows in the afternoon as IT and metal stocks are sold after the Fed's hawkish outlook, with state-run banks offering the only real support.",
   "detail": {
    "leaders": "PSU banks: Nifty PSU Bank, Central Bank of India, IOB; defence: HAL",
    "laggards": "IT: Nifty IT, HCLTech; SAIL and Mphasis on stake sales",
-   "tone": "A live read: weaker than the previous note, with the benchmarks sliding to fresh intraday lows as IT selling deepens. PSU banks are the main counterweight.",
+   "tone": "A read on market behaviour rather than a fresh timed print: a little weaker than the previous note, with reports putting the benchmarks at the day's low as metals join IT on the sell side.",
    "watch": [
     "Whether the benchmarks hold the day's low into the close",
     "Whether PSU bank buying broadens to private lenders",
@@ -103,6 +97,80 @@
  },
  "insights": [
   {
+   "key": "it-rebound",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "IT and metals drag market to day's low",
+   "line": "HCLTech, Infosys and JSW Steel are the top Nifty losers",
+   "more": [
+    "Infosys, Tech Mahindra, HCLTech and TCS top the Sensex losers",
+    "Selling linked to the Fed's hike and hawkish 2027 outlook"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 400 pts, Nifty below 25,800; IT, metal shares drag",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-10",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1635"
+   }
+  },
+  {
+   "key": "metals-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Metal stocks join IT on the sell side",
+   "line": "Metal shares came under selling pressure after the Fed's rate hike",
+   "more": [
+    "JSW Steel among the top Nifty losers",
+    "SAIL also weighed by the government's stake sale"
+   ],
+   "src": {
+    "title": "Daily Pioneer: Sensex and Nifty Slip Amid IT and Metal Stock Sell-Off; US Fed Rate Hike Weighs on Markets",
+    "url": "https://dailypioneer.com/business/sensex-nifty-reverse-early-gains-it-metal-stocks-drag"
+   },
+   "date": "2026-12-10",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI tonight is the next big test",
+   "line": "November CPI is expected at 3.7% year on year; release comes after the NSE close",
+   "more": [
+    "The Fed projects two more hikes next year",
+    "A hot print could weigh on Friday's open"
+   ],
+   "src": {
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1505"
+   }
+  },
+  {
    "key": "psu-banks-1210",
    "tag": "Stocks",
    "impact": "pos",
@@ -120,35 +188,10 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "it-rebound",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT sell-off drags market to day's low",
-   "line": "Upstox ties the afternoon slide to selling in IT stocks",
-   "more": [
-    "Nifty touched a session low of 25,798.40",
-    "HCLTech among the biggest Nifty losers"
-   ],
-   "src": {
-    "title": "Upstox: NIFTY50 below 25,850, SENSEX drops over 300 pts in noon deals; HAL, SAIL, Coal India among buzzing stocks",
-    "url": "https://upstox.com/news/market-news/stocks/nifty-50-below-25-850-sensex-drops-over-300-pts-in-noon-deals-hal-sail-coal-india-among-buzzing-stocks/article-204806/"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-10",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1635"
    }
   },
   {
@@ -169,7 +212,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
@@ -223,31 +266,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1235"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US CPI tonight is the next big test",
-   "line": "November CPI is expected at 3.7% year on year; release comes after the NSE close",
-   "more": [
-    "The Fed projects two more hikes next year",
-    "A hot print could weigh on Friday's open"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1505"
    }
   },
   {
