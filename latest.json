@@ -1,21 +1,21 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T15:06:03+05:30",
+ "generated_at": "2026-12-10T15:36:10+05:30",
  "date": "2026-12-10",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-10T15:05:00+05:30",
+ "asof": "2026-12-10T15:35:00+05:30",
  "mood": {
-  "label": "Back at lows",
+  "label": "Weak finish",
   "score": -0.4,
-  "summary": "Indian shares are back at the day's lows heading into the final half hour, as heavyweight Reliance joins IT and metals on the sell side and only state-run banks resist.",
+  "summary": "Indian shares end the session near the day's lows after the Fed's hawkish hike, with Reliance, IT and metals doing the damage and state-run banks the only real support.",
   "detail": {
    "leaders": "PSU banks: Nifty PSU Bank, Central Bank of India, IOB; defence: HAL",
    "laggards": "Reliance; IT and metals: Nifty IT, Nifty Metal; SAIL on stake sale",
-   "tone": "A read on market behaviour rather than a fresh timed print: weaker than the previous note, with reports putting the benchmarks back at the day's low as Reliance adds to the drag.",
+   "tone": "A read on how the session ended rather than a fresh print: much as in the previous note, the benchmarks stayed near the day's low into the bell. Closing figures were not yet published.",
    "watch": [
-    "Whether the market closes at or near the day's low",
+    "Provisional FII/DII data after the close",
     "Retail demand in the SAIL OFS on Friday",
     "US November CPI in the Indian evening"
    ],
@@ -100,24 +100,72 @@
    "key": "reliance-1210",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Reliance slides 3%, down 8% in December",
-   "line": "Top Sensex and Nifty loser; lower for a third straight session",
+   "title": "Reliance is the day's biggest index drag",
+   "line": "Top Sensex and Nifty loser, down about 3% for a third straight decline",
    "more": [
-    "Citi cut the stock to Neutral earlier this week after a two-month rally",
-    "BNP Paribas flags retail slowdown, delayed tariff hike and refining margins as risks",
-    "Nifty Energy only down 0.27%, so the drag is stock-specific"
+    "Down 8% so far in December",
+    "Citi cut it to Neutral earlier this week after a two-month rally"
    ],
    "src": {
     "title": "Business Standard: Reliance slips 3%, trades lower for third day; down 8% thus far in December",
     "url": "https://www.business-standard.com/amp/markets/news/reliance-slips-3-trades-lower-for-third-day-down-8-thus-far-in-december-126121000642_1.html"
    },
    "date": "2026-12-10",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": false,
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-10",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "psu-banks-1210",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "PSU banks held up through the sell-off",
+   "line": "Central Bank of India and IOB up about 6%; Nifty PSU Bank about 1% higher",
+   "more": [
+    "Business Standard cites credit growth, asset quality and higher-rate margins",
+    "Index up 5.4% over the past week"
+   ],
+   "src": {
+    "title": "Business Standard: Nifty PSU Bank index gains 1%; Central Bank, IOB, Union Bank zoom up to 6%",
+    "url": "https://www.business-standard.com/amp/markets/news/nifty-psu-bank-index-gains-1-central-bank-iob-union-bank-zoom-up-to-6-126121000391_1.html"
+   },
+   "date": "2026-12-10",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI tonight sets up Friday's open",
+   "line": "November CPI expected at 3.7% year on year; release after the NSE close",
+   "more": [
+    "The Fed projects two more hikes next year",
+    "A hot print could add to the pressure on IT"
+   ],
+   "src": {
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
     "slot": "1505"
    }
   },
@@ -139,35 +187,10 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US CPI tonight sets up Friday's open",
-   "line": "November CPI expected at 3.7% year on year; release after the NSE close",
-   "more": [
-    "The Fed projects two more hikes next year",
-    "A hot print could add to the pressure on IT"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1505"
    }
   },
   {
@@ -241,30 +264,6 @@
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1635"
-   }
-  },
-  {
-   "key": "psu-banks-1210",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks rally; Central Bank, IOB up 6%",
-   "line": "Business Standard cites credit growth, asset quality and higher-rate margins",
-   "more": [
-    "Punjab & Sind Bank up 5%, UCO Bank up 4%",
-    "Nifty PSU Bank up 5.4% over the past week"
-   ],
-   "src": {
-    "title": "Business Standard: Nifty PSU Bank index gains 1%; Central Bank, IOB, Union Bank zoom up to 6%",
-    "url": "https://www.business-standard.com/amp/markets/news/nifty-psu-bank-index-gains-1-central-bank-iob-union-bank-zoom-up-to-6-126121000391_1.html"
-   },
-   "date": "2026-12-10",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "1305"
    }
   },
   {
