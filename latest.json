@@ -1,95 +1,92 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T15:36:10+05:30",
+ "generated_at": "2026-12-10T16:06:05+05:30",
  "date": "2026-12-10",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-10T15:35:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-10T16:05:00+05:30",
+ "nifty": {
+  "value": 25719.45,
+  "pct": -0.94,
+  "chg": -243.9
+ },
+ "metrics": {
+  "india_vix": {
+   "value": 14.31,
+   "asof": "2026-12-10 close",
+   "approx": false,
+   "src": {
+    "title": "HDFC Sky: India VIX Falls 0.9% to 14.31 Amid Mixed Market",
+    "url": "https://hdfcsky.com/news/india-vix-falls-0-9percent-today-as-broad-sectoral-gains-offset-it-sell-off-and-fed-concernsdec-10-2026"
+   }
+  }
+ },
  "mood": {
-  "label": "Weak finish",
-  "score": -0.4,
-  "summary": "Indian shares end the session near the day's lows after the Fed's hawkish hike, with Reliance, IT and metals doing the damage and state-run banks the only real support.",
+  "label": "Broad sell-off",
+  "score": -0.5,
+  "summary": "Indian shares closed at the day's lows with every sector in the red, as Reliance, financials, IT and metals were sold after the US Fed's hawkish hike and signal of more to come.",
   "detail": {
-   "leaders": "PSU banks: Nifty PSU Bank, Central Bank of India, IOB; defence: HAL",
-   "laggards": "Reliance; IT and metals: Nifty IT, Nifty Metal; SAIL on stake sale",
-   "tone": "A read on how the session ended rather than a fresh print: much as in the previous note, the benchmarks stayed near the day's low into the bell. Closing figures were not yet published.",
+   "leaders": "Few gainers: Bharat Electronics held up",
+   "laggards": "Reliance, JSW Steel, HCLTech; IT and metals",
+   "tone": "A read on the finished session: weaker than the previous note suggested, with the benchmarks closing at the lows and no sector in the green. Volatility stayed contained, with India VIX slightly lower.",
    "watch": [
-    "Provisional FII/DII data after the close",
-    "Retail demand in the SAIL OFS on Friday",
-    "US November CPI in the Indian evening"
+    "US November CPI tonight, after the NSE close",
+    "Provisional FII/DII data for Thursday",
+    "Retail bidding in the SAIL OFS on Friday"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex, Nifty recover from day's highs but remain in red; IT, metal stocks drag",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nifty-recover-from-days-highs-but-remain-in-red-it-metal-stocks-drag-406811"
+    "title": "Business Standard: Stock Market Close: RIL, financials drag Sensex 673 pts lower; Nifty at 25,719; all sectors in red",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
    },
    "movers": {
     "up": {
-     "summary": "State-run banks rally as higher rates are seen lifting their margins",
-     "why": "Strong credit growth, healthy asset quality and the margin benefit of higher rates are drawing buyers to PSU banks; defence names also hold firm.",
+     "summary": "Defence name Bharat Electronics was among the few gainers",
+     "why": "Defence stocks were bid through the day in a week when a Bharat Forge-led group won the AMCA prototype bid.",
      "names": [
       {
-       "name": "Nifty PSU Bank",
+       "name": "Bharat Electronics",
        "dir": "up",
-       "move": "about +1%",
-       "line": "Up 5.4% over the past week vs 1.3% for the Nifty 50"
-      },
-      {
-       "name": "Central Bank of India",
-       "dir": "up",
-       "move": "about +6%",
-       "line": "Leads PSU lenders; no company-specific announcement reported"
-      },
-      {
-       "name": "Indian Overseas Bank",
-       "dir": "up",
-       "move": "about +6%",
-       "line": "Joins Central Bank at the top of the PSU bank pack"
-      },
-      {
-       "name": "HAL",
-       "dir": "up",
-       "move": "+4%",
-       "line": "Hit a 52-week high of Rs 5,665 as defence stocks rallied"
+       "move": "+1.72%",
+       "line": "Top Nifty gainer at 3:30 pm as defence buying held"
       }
      ],
      "src": {
-      "title": "Business Standard: Nifty PSU Bank index gains 1%; Central Bank, IOB, Union Bank zoom up to 6%",
-      "url": "https://www.business-standard.com/amp/markets/news/nifty-psu-bank-index-gains-1-central-bank-iob-union-bank-zoom-up-to-6-126121000391_1.html"
+      "title": "HDFC Sky: Top Gainers & Losers Today, December 10, 2026 at 3:30 PM IST",
+      "url": "https://hdfcsky.com/news/top-gainers-losers-december-10-2026-at-3-30-pm"
      }
     },
     "down": {
-     "summary": "Reliance, IT and metals drag the benchmarks; SAIL weighed by its OFS",
-     "why": "IT and metals are sold after the Fed's hawkish hike, while Reliance extends a December slide; SAIL is pulled toward the government's discounted sale price.",
+     "summary": "Reliance, metals and IT led a broad decline",
+     "why": "IT and metals were sold after the Fed's hawkish hike, and Reliance extended a December slide after a broker downgrade earlier in the week.",
      "names": [
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "move": "-1.92%",
-       "line": "Gives back part of an 8.8% rally between 3 and 9 December"
-      },
-      {
-       "name": "Nifty Metal",
-       "dir": "down",
-       "move": "-1.20%",
-       "line": "Sold alongside IT after the hawkish Fed"
-      },
       {
        "name": "Reliance Industries",
        "dir": "down",
-       "move": "-2.9% (2:32 pm)",
-       "line": "Lower for a third day after Citi cut it to Neutral earlier this week"
+       "move": "-3.62%",
+       "line": "Third straight fall; Citi cut it to Neutral earlier this week"
       },
       {
-       "name": "SAIL",
+       "name": "JSW Steel",
        "dir": "down",
-       "move": "-4.47%",
-       "line": "Steepest metal decliner as the government's OFS runs at Rs 148"
+       "move": "-3.28%",
+       "line": "Metals were sold after the Fed's hike"
+      },
+      {
+       "name": "HCLTech",
+       "dir": "down",
+       "move": "-2.43%",
+       "line": "IT gave back part of its rally between 3 and 9 December"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "Weakest group through the day after the hawkish Fed"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,800; RIL shares decline over 3%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+      "title": "HDFC Sky: Top Gainers & Losers Today, December 10, 2026 at 3:30 PM IST",
+      "url": "https://hdfcsky.com/news/top-gainers-losers-december-10-2026-at-3-30-pm"
      }
     }
    }
@@ -100,23 +97,72 @@
    "key": "reliance-1210",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Reliance is the day's biggest index drag",
-   "line": "Top Sensex and Nifty loser, down about 3% for a third straight decline",
+   "title": "Reliance leads the slide, down 3.6%",
+   "line": "Business Standard says RIL and financials dragged the Sensex",
    "more": [
-    "Down 8% so far in December",
-    "Citi cut it to Neutral earlier this week after a two-month rally"
+    "Third straight fall; down about 8% in December",
+    "Citi cut it to Neutral earlier this week"
    ],
    "src": {
-    "title": "Business Standard: Reliance slips 3%, trades lower for third day; down 8% thus far in December",
-    "url": "https://www.business-standard.com/amp/markets/news/reliance-slips-3-trades-lower-for-third-day-down-8-thus-far-in-december-126121000642_1.html"
+    "title": "Business Standard: Stock Market Close: RIL, financials drag Sensex 673 pts lower; Nifty at 25,719; all sectors in red",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
    },
    "date": "2026-12-10",
-   "slot": "1535",
-   "when": "15:35",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-10",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "close-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "All sectors end in the red",
+   "line": "IT and metal stocks weighed alongside Reliance and financials",
+   "more": [
+    "Upstox says the market snapped its gaining streak",
+    "JSW Steel down 3.28%, HCLTech down 2.43%"
+   ],
+   "src": {
+    "title": "Upstox: Market wrap, Dec 10: SENSEX declines 673 pts, NIFTY50 ends at 25,719 as IT, metal stocks drag; RIL dips 3%",
+    "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/"
+   },
+   "date": "2026-12-10",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1605"
+   }
+  },
+  {
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI tonight sets up Friday's open",
+   "line": "November CPI expected at 3.7% year on year",
+   "more": [
+    "The Fed projects two more hikes next year",
+    "A hot print could extend the pressure on IT"
+   ],
+   "src": {
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
     "slot": "1505"
    }
   },
@@ -138,35 +184,10 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US CPI tonight sets up Friday's open",
-   "line": "November CPI expected at 3.7% year on year; release after the NSE close",
-   "more": [
-    "The Fed projects two more hikes next year",
-    "A hot print could add to the pressure on IT"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1505"
    }
   },
   {
