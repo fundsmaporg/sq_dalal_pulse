@@ -1,25 +1,19 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T11:36:14+05:30",
+ "generated_at": "2026-12-10T12:06:17+05:30",
  "date": "2026-12-10",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-10T11:35:00+05:30",
- "nifty": {
-  "value": 25868.8,
-  "pct": -0.36,
-  "chg": -94.55,
-  "asof_quote": "10:53"
- },
+ "asof": "2026-12-10T12:05:00+05:30",
  "mood": {
-  "label": "Modestly lower",
-  "score": -0.2,
-  "summary": "Indian shares are trading modestly lower through late morning, with IT the main weight after the Fed's hawkish hike while defence stocks and a few deal-driven names hold up.",
+  "label": "Rangebound, slightly lower",
+  "score": -0.15,
+  "summary": "Indian shares are stuck in a narrow range slightly below the previous close at midday, with IT and capital-market stocks weighing while defence and a few deal-driven names hold up.",
   "detail": {
    "leaders": "Defence: Nifty India Defence, HAL; Encube Ethicals",
    "laggards": "IT: Nifty IT, Infosys; SAIL and Mphasis on stake sales",
-   "tone": "A live read: a touch weaker than the previous note, with the benchmarks having slipped from an early gain to trade below the previous close. IT remains the weakest sector and defence the firmest.",
+   "tone": "A read on market behaviour rather than a fresh timed print: little changed from the previous note, stuck in a range below the previous close, with capital-market shares now joining IT on the weak side.",
    "watch": [
     "Whether IT selling deepens",
     "Whether defence strength broadens",
@@ -100,25 +94,74 @@
    "key": "it-rebound",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "IT stays the main drag into midday",
-   "line": "IT stocks remain the weakest group as the benchmarks slip below the prior close",
+   "title": "HCLTech, Infosys lead Nifty losers",
+   "line": "IT names top the losers' list as the sector gives back last week's run",
    "more": [
-    "Nifty IT had gained about 8.8% between 3 and 9 December",
-    "Infosys and TCS among the heaviest losers"
+    "JSW Steel is also among the top Nifty losers",
+    "No company-specific trigger reported for the IT selling"
    ],
    "src": {
-    "title": "NewsDrum: Sensex falls 122 points, Nifty slips below 25,900 as IT stocks come under pressure",
-    "url": "https://www.newsdrum.in/business/stock-market-today-december-10-2026-sensex-nifty-fall-it-stocks-us-fed-rate-hike-12882483"
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts, Nifty below 25,900; capital mkts shares down",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
    },
    "thread": "it-sector",
    "date": "2026-12-10",
-   "slot": "1135",
-   "when": "11:35",
+   "slot": "1205",
+   "when": "12:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "1635"
+   }
+  },
+  {
+   "key": "capital-markets-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Capital-market shares slip",
+   "line": "Exchange, broker and depository stocks are among midday decliners",
+   "more": [
+    "Reported in Business Standard's live blog",
+    "No trigger stated in the report"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts, Nifty below 25,900; capital mkts shares down",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   },
+   "date": "2026-12-10",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "us-cpi-1209",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US CPI tonight is the next big test",
+   "line": "November CPI is expected at 3.7% year on year; release comes after the NSE close",
+   "more": [
+    "The Fed projects two more hikes next year",
+    "A hot print could weigh on Friday's open"
+   ],
+   "src": {
+    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-10",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "1505"
    }
   },
   {
@@ -140,35 +183,10 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US CPI due this evening, after the Fed hike",
-   "line": "Economists polled by Dow Jones expect a 3.7% annual rise in November CPI",
-   "more": [
-    "A hot print would firm the case for the two further hikes the Fed projects",
-    "Released after the NSE close, India time"
-   ],
-   "src": {
-    "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
-    "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1505"
    }
   },
   {
