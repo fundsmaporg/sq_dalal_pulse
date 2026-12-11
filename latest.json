@@ -1,59 +1,49 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T10:06:16+05:30",
+ "generated_at": "2026-12-11T10:36:31+05:30",
  "date": "2026-12-11",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-11T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-11T10:35:00+05:30",
  "nifty": {
-  "value": 25549.0,
-  "pct": -0.66,
-  "chg": -170.0,
+  "value": 25723.0,
+  "pct": 0.01,
+  "chg": 3.55,
   "approx": true,
-  "asof_quote": "09:30"
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Broad gap-down",
-  "score": -0.55,
-  "summary": "Indian shares opened sharply lower with broad-based selling after the overnight US tech rout, with metals, realty and consumer durables among the weakest groups.",
+  "label": "Recovering, choppy",
+  "score": -0.15,
+  "summary": "Indian shares have clawed back most of a sharp gap-down and are hovering near the previous close, with pharma and healthcare leading while IT names stay under pressure.",
   "detail": {
-   "leaders": "No sourced early leaders",
-   "laggards": "Metals, realty and consumer durables",
-   "tone": "A live read: weaker than the pre-open cues implied, with the market gapping down and selling spread across sectors rather than confined to IT.",
+   "leaders": "Pharma and healthcare led sector gains",
+   "laggards": "Infosys among the top Nifty losers",
+   "tone": "A live read: much firmer than the previous note, with the market recovering from the early gap-down to trade near the flatline. Later live-blog updates suggest it has since slipped back into a narrow range just below the previous close.",
    "watch": [
-    "Whether the market finds support or extends the slide",
-    "IT stocks after Nvidia's fall",
+    "Whether the recovery holds or fades",
+    "Whether IT selling deepens",
     "Retail demand in the SAIL OFS"
    ],
    "src": {
-    "title": "Telangana Today: Markets open lower; Sensex slumps 500 points",
-    "url": "https://telanganatoday.com/markets-open-lower-sensex-slumps-500-points-nifty-below-26-000"
+    "title": "Business Standard: Stock Market LIVE, 11 December: Sensex stuck in range; Nifty around 25,650",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
    },
    "movers": {
     "down": {
-     "summary": "Metals, realty and consumer durables lead a broad early sell-off",
-     "why": "Selling followed a sharp US tech sell-off and weakness across Asia after a hawkish Fed outlook lifted the dollar.",
+     "summary": "IT stays under pressure after the US tech sell-off",
+     "why": "Overnight selling in US tech on AI funding worries is weighing on Indian IT even as the broader market recovers.",
      "names": [
       {
-       "name": "Nifty Metal",
+       "name": "Infosys",
        "dir": "down",
-       "line": "Among the weakest sectors as the global sell-off spread"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "down",
-       "line": "Rate-sensitive realty sold as US hike bets firm"
-      },
-      {
-       "name": "Nifty Consumer Durables",
-       "dir": "down",
-       "line": "Among the weakest groups in early deals"
+       "line": "Among the top Nifty losers as IT tracks the US tech rout"
       }
      ],
      "src": {
-      "title": "Punjab Kesari: Sensex, Nifty open lower amid negative global cues",
-      "url": "https://english.punjabkesari.com/business/sensex-nifty-open-lower-amid-negative-global-cues"
+      "title": "Business Standard: Stock Market LIVE, 11 December: Sensex stuck in range; Nifty around 25,650",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
      }
     }
    }
@@ -61,14 +51,38 @@
  },
  "insights": [
   {
+   "key": "recovery-1211",
+   "tag": "Opening",
+   "impact": "pos",
+   "title": "Market recovers from early gap-down",
+   "line": "Sensex recovered from a 500-point-plus fall in early deals to near flat by 10 am",
+   "more": [
+    "Pharma and healthcare led the sectors",
+    "Infosys, Titan and Hindalco among the top Nifty losers"
+   ],
+   "src": {
+    "title": "Univest: Stock Market Today 11 Dec: Sensex, Nifty Bounce After Weak Open",
+    "url": "https://univest.in/blogs/stock-market-today-sensex-nifty-recover-gap-down-dow-crash-december-11-2026"
+   },
+   "date": "2026-12-11",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1035"
+   }
+  },
+  {
    "key": "us-markets",
    "tag": "Global",
    "impact": "neg",
-   "title": "Wall Street rout drags Indian open lower",
-   "line": "Sensex fell over 500 points in early deals after US indices lost about 3%",
+   "title": "Wall Street's 3% slide still hangs over trade",
+   "line": "Dow fell 3.13% overnight on AI funding fears and sticky US inflation",
    "more": [
-    "Dow fell 3.13% and Nasdaq about 3% on Thursday",
-    "Analysts quoted by IANS expect India to hold up better than some Asian peers"
+    "Nasdaq fell about 3%",
+    "Analysts expect India to hold up better than some Asian peers"
    ],
    "src": {
     "title": "Telangana Today: Markets open lower; Sensex slumps 500 points",
@@ -76,13 +90,37 @@
    },
    "thread": "global-markets",
    "date": "2026-12-11",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-05",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "psu-banks-1210",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "PSU banks slip about 1%",
+   "line": "Nifty PSU Bank is among the weaker sectors in later trade",
+   "more": [
+    "Reported in Business Standard's live blog",
+    "No trigger stated"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE, 11 December: Sensex stuck in range; Nifty around 25,650",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+   },
+   "date": "2026-12-11",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "1305"
    }
   },
   {
@@ -104,7 +142,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "0700"
@@ -128,7 +166,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
@@ -353,30 +391,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1505"
-   }
-  },
-  {
-   "key": "psu-banks-1210",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks held up through the sell-off",
-   "line": "Central Bank of India and IOB up about 6%; Nifty PSU Bank about 1% higher",
-   "more": [
-    "Business Standard cites credit growth, asset quality and higher-rate margins",
-    "Index up 5.4% over the past week"
-   ],
-   "src": {
-    "title": "Business Standard: Nifty PSU Bank index gains 1%; Central Bank, IOB, Union Bank zoom up to 6%",
-    "url": "https://www.business-standard.com/amp/markets/news/nifty-psu-bank-index-gains-1-central-bank-iob-union-bank-zoom-up-to-6-126121000391_1.html"
-   },
-   "date": "2026-12-10",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "1305"
    }
   },
   {
