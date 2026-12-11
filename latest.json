@@ -1,47 +1,22 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T08:46:06+05:30",
+ "generated_at": "2026-12-11T09:25:55+05:30",
  "date": "2026-12-11",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-11T08:45:00+05:30",
- "nifty": {
-  "value": 25719.45,
-  "pct": -0.94,
-  "chg": -243.9
- },
- "metrics": {
-  "fii_net_cr": {
-   "value": 4985.56,
-   "asof": "2026-12-10 provisional",
-   "approx": true,
-   "src": {
-    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
-   }
-  },
-  "dii_net_cr": {
-   "value": 3944.39,
-   "asof": "2026-12-10 provisional",
-   "approx": true,
-   "src": {
-    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
-   }
-  }
- },
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-11T09:25:00+05:30",
  "mood": {
-  "label": "Weak open likely",
+  "label": "Defensive start",
   "score": -0.45,
-  "summary": "Indian shares are set for a lower open as a steep overnight sell-off on Wall Street and sticky US inflation weigh on sentiment, though pre-open futures point to a modest rather than deep gap.",
+  "summary": "Indian shares begin Friday under pressure from a global tech sell-off and sticky US inflation, with pre-open futures having pointed to a modestly lower start.",
   "detail": {
-   "leaders": "Institutional buying held up on Thursday despite the sell-off",
-   "laggards": "IT and AI-linked names after the US tech rout",
-   "tone": "Forward-looking: still risk-off, but GIFT Nifty is pointing to a smaller gap-down than the overnight US fall alone might suggest.",
+   "leaders": "No sourced early leaders yet",
+   "laggards": "IT and AI-linked names expected to feel the US tech rout",
+   "tone": "A read on how the session is starting rather than a fresh print: no confirmed opening level had been published at writing, so this reflects the pre-open cues, which pointed to a modest gap-down.",
    "watch": [
-    "How far the open gaps lower against GIFT Nifty",
-    "Whether IT extends Thursday's losses",
+    "Whether the open holds above Thursday's lows",
+    "IT stocks after Nvidia's slide and AI funding worries",
     "Retail demand in the SAIL OFS today"
    ],
    "src": {
@@ -51,6 +26,80 @@
   }
  },
  "insights": [
+  {
+   "key": "ai-funding-1210",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "AI funding fears are the main overseas drag",
+   "line": "Nvidia-backed Nscale paused a data-centre build while seeking funding",
+   "more": [
+    "Nvidia flagged partners' difficulty securing financing, land and power",
+    "Chip-heavy Asian markets fell sharply at their open"
+   ],
+   "src": {
+    "title": "Finimize: AI Stocks Slide As Financing Worries Rattle Wall Street",
+    "url": "https://finimize.com/content/ai-stocks-slide-as-financing-worries-rattle-wall-street"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "asia-1211",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Korea, Japan slide as tech rout spreads",
+   "line": "Kospi fell about 4% at the open, triggering a sidecar; Nikkei down about 3%",
+   "more": [
+    "Chipmakers led losses",
+    "Other reports describe broader Asia as mixed"
+   ],
+   "src": {
+    "title": "investingLive: Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
+    "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "sail-ofs-1210",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "SAIL OFS retail window opens today",
+   "line": "Retail can bid for about 2.89 crore shares at the Rs 148 floor",
+   "more": [
+    "Institutional book drew about 6.5-6.7 times demand on Thursday",
+    "SAIL fell nearly 6% on Thursday"
+   ],
+   "src": {
+    "title": "Business Standard: Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
+    "url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
+   },
+   "date": "2026-12-11",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
   {
    "key": "gift-nifty-1211",
    "tag": "Opening",
@@ -69,7 +118,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "0845"
@@ -94,34 +143,10 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-05",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "sail-ofs-1210",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "SAIL OFS opens to retail today",
-   "line": "Non-retail book drew about 6.5-6.7 times demand on Thursday",
-   "more": [
-    "DIPAM cited 6.47 times; another report 6.74 times",
-    "Retail can bid for about 2.89 crore shares at the Rs 148 floor"
-   ],
-   "src": {
-    "title": "Business Standard: Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
-    "url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "0845"
    }
   },
   {
@@ -143,61 +168,10 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "ai-funding-1210",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "AI funding fears hit Nvidia and chip stocks",
-   "line": "Nvidia-backed Nscale paused a data-centre build while it seeks funding",
-   "more": [
-    "Nvidia flagged partners' trouble securing financing, land and power",
-    "Nvidia fell about 5.5%, a sixth drop in seven sessions",
-    "Broadcom bucked the trend after strong results"
-   ],
-   "src": {
-    "title": "Finimize: AI Stocks Slide As Financing Worries Rattle Wall Street",
-    "url": "https://finimize.com/content/ai-stocks-slide-as-financing-worries-rattle-wall-street"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "asia-1211",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Kospi dives 4%, Nikkei 3% at Asia open",
-   "line": "Korea triggered a sidecar to pause programme selling",
-   "more": [
-    "Chipmakers took the heaviest hits",
-    "Selling follows Wall Street's slide on core CPI and Fed bets"
-   ],
-   "src": {
-    "title": "investingLive: Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
-    "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
    }
   },
   {
