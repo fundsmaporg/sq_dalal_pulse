@@ -1,73 +1,69 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T11:06:55+05:30",
+ "generated_at": "2026-12-11T11:36:15+05:30",
  "date": "2026-12-11",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-11T11:05:00+05:30",
- "nifty": {
-  "value": 25671.9,
-  "pct": -0.18,
-  "chg": -47.55,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-11T11:35:00+05:30",
  "mood": {
-  "label": "Rangebound, slightly lower",
+  "label": "Narrow, slightly red",
   "score": -0.2,
-  "summary": "Indian shares are stuck in a narrow range slightly below the previous close, with pharma holding up while IT, metals and consumer durables stay under pressure.",
+  "summary": "Indian shares are idling in a tight range just below the previous close into midday, with pharma and healthcare firm while IT and metal names drag.",
   "detail": {
-   "leaders": "Pharma: Nifty Pharma",
-   "laggards": "IT, metals and consumer durables",
-   "tone": "A live read: a little softer than the previous note, with the early recovery fading into a narrow range just below the previous close. Midcaps and smallcaps are trailing.",
+   "leaders": "Pharma and healthcare: Nifty Pharma, Nifty Healthcare",
+   "laggards": "Infosys and Hindalco; IT and metals",
+   "tone": "A read on market behaviour rather than a fresh timed print: little changed from the previous note, a quiet, narrow range just under the previous close.",
    "watch": [
-    "Whether the market slips further into the red",
-    "Whether pharma's leadership broadens",
+    "Whether the market breaks out of its narrow range",
+    "Whether IT selling deepens",
     "Retail demand in the SAIL OFS"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 200 pts; Nifty around 25,650; Nifty PSU Bank down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty around 25,650; PC Jeweller falls 5%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Pharma leads the sectors as the market looks for shelter",
-     "why": "Pharma has been the market's strongest sector this year and is again the main pocket of buying.",
+     "summary": "Pharma and healthcare are the strongest groups",
+     "why": "Pharma, the year's best-performing sector, is again where buyers are going while most of the market drifts lower.",
      "names": [
       {
        "name": "Nifty Pharma",
        "dir": "up",
        "line": "Extends a run that has lifted it 33% this year"
+      },
+      {
+       "name": "Nifty Healthcare",
+       "dir": "up",
+       "line": "Moves with pharma as the second-strongest sector"
       }
      ],
      "src": {
-      "title": "Business Standard: Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs",
-      "url": "https://www.business-standard.com/amp/markets/news/nifty-pharma-up-33-ytd-dr-reddy-s-laurus-aurobindo-divi-s-at-new-highs-126120700255_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty around 25,650; PC Jeweller falls 5%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
      }
     },
     "down": {
-     "summary": "IT, metals and consumer durables weigh after the global sell-off",
-     "why": "Overnight losses in US tech on AI funding worries, and a stronger dollar after the Fed's hawkish outlook, are weighing on these groups.",
+     "summary": "Infosys and Hindalco lead losses as IT and metals stay weak",
+     "why": "IT is tracking the overnight US tech rout on AI funding worries, while metals are sold as global risk appetite fades.",
      "names": [
       {
-       "name": "Nifty IT",
+       "name": "Infosys",
        "dir": "down",
-       "line": "Tracks the US tech rout led by Nvidia"
+       "move": "-1.72%",
+       "line": "Among the top Nifty losers as IT follows US tech lower"
       },
       {
-       "name": "Nifty Metal",
+       "name": "Hindalco",
        "dir": "down",
-       "line": "Among the weakest sectors as global risk appetite fades"
-      },
-      {
-       "name": "Nifty Consumer Durables",
-       "dir": "down",
-       "line": "Among the weakest sectors through the morning"
+       "move": "-1.36%",
+       "line": "Among the top Nifty losers as metals slide"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 200 pts; Nifty around 25,650; Nifty PSU Bank down 1%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+      "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Fall on Fed Fears",
+      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-11-2026-open-report-sensex-nifty-edge-down-as-fed-caution-offsets-ai-rotation-easing-crude"
      }
     }
    }
@@ -75,22 +71,70 @@
  },
  "insights": [
   {
-   "key": "recovery-1211",
+   "key": "losers-1211",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Early recovery fades into a narrow range",
-   "line": "Sensex down about 150 points at 11 am after recovering from a 500-point-plus fall",
+   "title": "Infosys, Titan, Hindalco top Nifty losers",
+   "line": "Infosys and Titan each down 1.72%; Hindalco down 1.36%",
    "more": [
-    "Midcap and smallcap indices are among the weaker groups",
-    "Nifty PSU Bank is down about 1%"
+    "IT and metals are the weakest sectors",
+    "InterGlobe Aviation led gainers by turnover"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 200 pts; Nifty around 25,650; Nifty PSU Bank down 1%",
+    "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Fall on Fed Fears",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-11-2026-open-report-sensex-nifty-edge-down-as-fed-caution-offsets-ai-rotation-easing-crude"
+   },
+   "date": "2026-12-11",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "pc-jeweller-1211",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "PC Jeweller falls 5%",
+   "line": "Among the notable stock-specific decliners in midday trade",
+   "more": [
+    "Reported in Business Standard's live blog",
+    "No trigger stated"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty around 25,650; PC Jeweller falls 5%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
    },
    "date": "2026-12-11",
-   "slot": "1105",
-   "when": "11:05",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "recovery-1211",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Market stuck in a narrow range",
+   "line": "Sensex down about 100-200 points through the late morning after the early recovery",
+   "more": [
+    "Traders weigh geopolitical tension and inflation risk",
+    "Midcaps and smallcaps trail the benchmarks"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty around 25,650; PC Jeweller falls 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+   },
+   "date": "2026-12-11",
+   "slot": "1135",
+   "when": "11:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -116,7 +160,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1105"
@@ -141,7 +185,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-05",
     "slot": "0800"
