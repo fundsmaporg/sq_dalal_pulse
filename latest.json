@@ -1,55 +1,151 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-10T20:59:53+05:30",
- "date": "2026-12-10",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-10T21:00:00+05:30",
+ "generated_at": "2026-12-11T07:00:18+05:30",
+ "date": "2026-12-11",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-11T07:00:00+05:30",
  "nifty": {
   "value": 25719.45,
   "pct": -0.94,
   "chg": -243.9
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 90.32,
+   "asof": "2026-12-10 Indian afternoon, futures",
+   "approx": true,
+   "src": {
+    "title": "Deccan Herald: Rupee falls 17 paise to close at 92.75 against US dollar",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-17-paise-to-close-at-9275-against-us-dollar-4249252"
+   }
+  },
+  "usd_inr": {
+   "value": 92.75,
+   "asof": "2026-12-10 close (provisional)",
+   "approx": false,
+   "src": {
+    "title": "Deccan Herald: Rupee falls 17 paise to close at 92.75 against US dollar",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-17-paise-to-close-at-9275-against-us-dollar-4249252"
+   }
+  }
+ },
  "mood": {
-  "label": "Soft start likely",
-  "score": -0.35,
-  "summary": "Indian shares face a soft Friday start as Wall Street sells off after US inflation stayed sticky, adding to Thursday's broad, Fed-driven decline at home.",
+  "label": "Risk-off open",
+  "score": -0.6,
+  "summary": "Indian shares face a weak Friday open after a steep Wall Street sell-off on AI funding fears and sticky US inflation spread to Asia, where chip-heavy markets are sliding.",
   "detail": {
-   "leaders": "AI-linked tech found support overseas after Broadcom's results",
-   "laggards": "Rate-sensitive stocks; Reliance, IT and metals after Thursday's fall",
-   "tone": "Forward-looking: a little more cautious than the previous note, as the US inflation data kept the door open to further Fed hikes and Wall Street turned lower in live trade.",
+   "leaders": "Defensives may hold up better; few clear tailwinds overnight",
+   "laggards": "IT and AI-linked names, after Thursday's broad domestic fall",
+   "tone": "Forward-looking: risk appetite into Friday is clearly weaker than the previous note, with the overnight US rout and a sharp fall across Asia setting up a gap-down risk.",
    "watch": [
-    "How Wall Street finishes tonight",
-    "Provisional FII/DII data for Thursday",
-    "GIFT Nifty before Friday's open"
+    "GIFT Nifty and how far Asia's early losses run",
+    "Whether IT stocks extend losses on AI funding worries",
+    "Provisional FII/DII figures for Thursday"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: CPI report sparks Dow sell-off, Nasdaq slips with Jensen Huang's congressional hearing in focus",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+    "title": "CT Post (AP): How major US stock indexes fared Thursday 12/10/2026",
+    "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-thursday-22575175.php"
    }
   }
  },
  "insights": [
   {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street sinks about 3% in broad rout",
+   "line": "Dow -3.13% to 49,148.59; S&P 500 -2.91%; Nasdaq -3.03%",
+   "more": [
+    "Dow's worst day since early November",
+    "Wall Street's VIX jumped to about 26",
+    "S&P 500 down about 3.4% for the week"
+   ],
+   "src": {
+    "title": "CT Post (AP): How major US stock indexes fared Thursday 12/10/2026",
+    "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-thursday-22575175.php"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-05",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "ai-funding-1210",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "AI funding fears hit Nvidia and chip stocks",
+   "line": "Nvidia-backed Nscale paused a data-centre build while it seeks funding",
+   "more": [
+    "Nvidia flagged partners' trouble securing financing, land and power",
+    "Nvidia fell about 5.5%, a sixth drop in seven sessions",
+    "Broadcom bucked the trend after strong results"
+   ],
+   "src": {
+    "title": "Finimize: AI Stocks Slide As Financing Worries Rattle Wall Street",
+    "url": "https://finimize.com/content/ai-stocks-slide-as-financing-worries-rattle-wall-street"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "asia-1211",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Kospi dives 4%, Nikkei 3% at Asia open",
+   "line": "Korea triggered a sidecar to pause programme selling",
+   "more": [
+    "Chipmakers took the heaviest hits",
+    "Selling follows Wall Street's slide on core CPI and Fed bets"
+   ],
+   "src": {
+    "title": "investingLive: Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
+    "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "us-cpi-1209",
    "tag": "Global",
    "impact": "neg",
-   "title": "US CPI 3.7%; core sticky at 2.9%",
-   "line": "Headline fell 0.1% m/m on cheaper energy, in line with forecasts",
+   "title": "Sticky US core inflation keeps hikes in play",
+   "line": "Headline CPI 3.7%; core 2.9%, up from 2.6% in September",
    "more": [
-    "Core rose 0.2% m/m; up from 2.6% annual in September",
-    "Energy fell 4.6% and gasoline 8.6%",
-    "Traders' odds of a January hike reported near 80%"
+    "Traders' January hike odds reported near 80%",
+    "US 10-year yield closed near 4.91% after touching 4.99%"
    ],
    "src": {
-    "title": "CNBC: CPI inflation report November 2026",
-    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    "title": "Longbridge: 10-Year Treasury Yield Falls 4 Basis Points on U.S. CPI",
+    "url": "https://longbridge.com/en/news/308399915"
    },
    "thread": "us-rates",
-   "date": "2026-12-10",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-11",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -58,28 +154,28 @@
    }
   },
   {
-   "key": "us-markets",
-   "tag": "Global",
+   "key": "rupee",
+   "tag": "Macro",
    "impact": "neg",
-   "title": "Dow slides about 1% in live trade after CPI",
-   "line": "S&P 500 down 0.35-0.6%; Nasdaq near flat as Broadcom jumps 7%",
+   "title": "Rupee slips 17 paise to 92.75",
+   "line": "Strong dollar demand after the Fed's hawkish stance weighed on the rupee",
    "more": [
-    "Figures vary by update; session still live",
-    "Investors also weigh scrutiny of Nvidia"
+    "Intraday range 92.42 to 92.81",
+    "Close is provisional"
    ],
    "src": {
-    "title": "Benzinga: Dow Tumbles 500 Points; US Inflation Rate Holds At 3.7%",
-    "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7"
+    "title": "Deccan Herald: Rupee falls 17 paise to close at 92.75 against US dollar",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-17-paise-to-close-at-9275-against-us-dollar-4249252"
    },
-   "thread": "global-markets",
-   "date": "2026-12-10",
-   "slot": "2100",
-   "when": "21:00",
+   "thread": "rupee",
+   "date": "2026-12-11",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0700"
+    "date": "2026-12-05",
+    "slot": "0800"
    }
   },
   {
@@ -98,9 +194,9 @@
    },
    "date": "2026-12-10",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "1800"
@@ -122,7 +218,7 @@
    },
    "date": "2026-12-10",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Thu · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -146,7 +242,7 @@
    },
    "date": "2026-12-10",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -171,12 +267,12 @@
    "thread": "us-rates",
    "date": "2026-12-10",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-04",
-    "slot": "2100"
+    "date": "2026-12-05",
+    "slot": "0800"
    }
   },
   {
@@ -195,7 +291,7 @@
    },
    "date": "2026-12-10",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Thu · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -219,7 +315,7 @@
    },
    "date": "2026-12-10",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Thu · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -243,7 +339,7 @@
    },
    "date": "2026-12-10",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Thu · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -267,7 +363,7 @@
    },
    "date": "2026-12-10",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Thu · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -292,7 +388,7 @@
    "thread": "it-sector",
    "date": "2026-12-10",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Thu · 14:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -316,7 +412,7 @@
    },
    "date": "2026-12-10",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Thu · 13:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -342,7 +438,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-10",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Thu · 12:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -366,7 +462,7 @@
    },
    "date": "2026-12-10",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Thu · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -391,7 +487,7 @@
    },
    "date": "2026-12-10",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Thu · 11:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -415,7 +511,7 @@
    },
    "date": "2026-12-10",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Thu · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -439,7 +535,7 @@
    },
    "date": "2026-12-10",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Thu · 10:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -464,7 +560,7 @@
    },
    "date": "2026-12-10",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Thu · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -489,7 +585,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-10",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Thu · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -513,7 +609,7 @@
    },
    "date": "2026-12-10",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Thu · 10:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -537,7 +633,7 @@
    },
    "date": "2026-12-10",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Thu · 9:25",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -563,7 +659,7 @@
    "thread": "global-markets",
    "date": "2026-12-10",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -587,7 +683,7 @@
    },
    "date": "2026-12-10",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -612,12 +708,12 @@
    "thread": "fii-flows",
    "date": "2026-12-10",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0700"
+    "date": "2026-12-07",
+    "slot": "1035"
    }
   },
   {
@@ -636,7 +732,7 @@
    },
    "date": "2026-12-10",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -661,37 +757,12 @@
    "thread": "crude-iran-war",
    "date": "2026-12-10",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee firms 10 paise to 92.54",
-   "line": "Cheaper crude and a firmer domestic market helped the rupee",
-   "more": [
-    "Previous close was 92.64",
-    "Close is provisional"
-   ],
-   "src": {
-    "title": "Deccan Herald: Rupee rises 10 paise to close at 92.54 against US dollar",
-    "url": "https://www.deccanherald.com/business/markets/rupee-rises-10-paise-to-close-at-9254-against-us-dollar-4247858"
-   },
-   "thread": "rupee",
-   "date": "2026-12-10",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1205"
+    "date": "2026-12-05",
+    "slot": "0800"
    }
   },
   {
@@ -1269,8 +1340,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1035"
+    "date": "2026-12-07",
+    "slot": "1105"
    }
   },
   {
@@ -1366,8 +1437,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1135"
+    "date": "2026-12-07",
+    "slot": "1005"
    }
   },
   {
@@ -2171,277 +2242,6 @@
    "first_seen": {
     "date": "2026-12-05",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "monday-setup-1207",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Expiry week and Fortis board meet ahead",
-   "line": "The weekly Nifty expiry falls on Tuesday; Fortis meets Monday on fundraising",
-   "more": [
-    "Univest: options positioning and weekend cues set Monday's tone",
-    "Fortis Healthcare board meets on 7 December to consider raising funds via bonds"
-   ],
-   "src": {
-    "title": "Univest: Reliance Industries Share Price Prediction for Monday: 7 Dec 2026",
-    "url": "https://univest.in/blogs/reliance-industries-share-price-prediction-for-monday-7-december-2026"
-   },
-   "date": "2026-12-04",
-   "slot": "2100",
-   "when": "Fri · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "market-close-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Three-day losing run snapped",
-   "line": "Banks and IT lead the close higher despite the RBI's 50 bp hike",
-   "more": [
-    "Nifty Bank up 1.33%, Nifty IT up 1.94% at the close",
-    "DSIJ: PSU banks and IT led the rally",
-    "Autos and realty lagged"
-   ],
-   "src": {
-    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
-    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
-   },
-   "date": "2026-12-04",
-   "slot": "1605",
-   "when": "Fri · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1535"
-   }
-  },
-  {
-   "key": "rate-sensitives-1204",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "NBFCs, cement fall after the hike",
-   "line": "Trent, Bajaj Finance and UltraTech end as the top Nifty losers",
-   "more": [
-    "Zee Business: Trent -2.38%, Bajaj Finance -2.30%, UltraTech -2.25%",
-    "Angel One lists larger falls of 2.6-2.9% for the same three",
-    "No company-specific news reported"
-   ],
-   "src": {
-    "title": "Zee Business: Sensex rises 430 points, Nifty closes above 25,650; IT, banking stocks lead gains, auto and realty stocks lag",
-    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-04",
-   "slot": "1605",
-   "when": "Fri · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "bank-rally-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Banks steal the show",
-   "line": "Nifty Bank, PSU Bank and Private Bank outperformed after the hike",
-   "more": [
-    "Axis Bank up over 3%",
-    "Axis, Kotak and HCL Tech the top Nifty gainers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex snaps 3-day losing run, rebounds 430pts, Nifty at 25,693 post MPC outcome",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   },
-   "date": "2026-12-04",
-   "slot": "1535",
-   "when": "Fri · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "rbi-policy",
-   "tag": "Policy",
-   "impact": "neg",
-   "title": "Second hike in a row lifts repo to 6%",
-   "line": "The market rose despite a 50 bp hike larger than most expected",
-   "more": [
-    "NewsBytes: the RBI's second straight hike",
-    "Repo up 75 bp since October"
-   ],
-   "src": {
-    "title": "NewsBytes: Sensex snaps 3-day losing streak after RBI's repo rate hike",
-    "url": "https://www.newsbytesapp.com/news/business/sensex-snaps-3-day-losing-streak-after-rbi-s-repo-rate-hike/story"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-04",
-   "slot": "1535",
-   "when": "Fri · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "breadth",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Midcaps stay in the red",
-   "line": "The rally is narrow, with midcap indices lower while large caps gain",
-   "more": [
-    "Nifty Midcap 50 down 0.73% at 11:41",
-    "Nifty Midcap 100 down 0.55%"
-   ],
-   "src": {
-    "title": "Outlook Money: RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
-    "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement"
-   },
-   "date": "2026-12-04",
-   "slot": "1505",
-   "when": "Fri · 15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "asia-1204",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "India outperforms a weak Asia",
-   "line": "Asian shares fell on Friday on doubts about the tech-led rebound",
-   "more": [
-    "India TV: Asian equities tumbled as doubts resurfaced",
-    "Indian benchmarks are holding a gain after the RBI decision"
-   ],
-   "src": {
-    "title": "India TV: 4 December, 2026 Stock Market Updates: Sensex, Nifty open in green ahead of RBI policy outcome",
-    "url": "https://www.indiatvnews.com/business/markets/4-december-2026-stock-market-updates-sensex-nifty-open-in-green-ahead-of-rbi-policy-outcome-2026-12-04-1061032"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-04",
-   "slot": "1435",
-   "when": "Fri · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "fmcg-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "FMCG holds its gain",
-   "line": "Nifty FMCG is still up about 1% in afternoon trade, per the live blog",
-   "more": [
-    "Consumer staples remain among the gainers",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts, Nifty above 25,600; Nifty FMCG rises 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   },
-   "date": "2026-12-04",
-   "slot": "1435",
-   "when": "Fri · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "stocks-in-news-1204",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Paras Defence jumps 10% on Airbus deal",
-   "line": "The stock surged after an exclusive Airbus drone partnership for Indian forces",
-   "more": [
-    "Paras Defence up 10.43%",
-    "ideaForge up 2%",
-    "Kaynes Technology down 4.67%"
-   ],
-   "src": {
-    "title": "Business Upturn: Defence sector stocks today, December 4: Paras Defence surges 10.43%, ideaForge up 2%; Kaynes Technology falls 4.67%",
-    "url": "https://businessupturn.com/finance/stock-market/defence-sector-stocks-today-december-4-paras-defence-surges-10-43-ideaforge-up-2-kaynes-technology-falls-4-67/"
-   },
-   "date": "2026-12-04",
-   "slot": "1235",
-   "when": "Fri · 12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "gsec-yields",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "10-year yield at 7.39%, rupee firmer",
-   "line": "Bonds and the rupee were in focus after the decision, per a live blog",
-   "more": [
-    "Business Standard: 10-year yield at 7.39%",
-    "Rupee firmed to 92.83 per dollar"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 300 pts; Rupee strengthens to 92.83/$; 10-year yield at 7.39%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-04",
-   "slot": "1035",
-   "when": "Fri · 10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "opening-1204",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Market opens lower on RBI day",
-   "line": "The benchmarks start slightly in the red as the rupee weakens",
-   "more": [
-    "Investing.com: rupee weaker and gold lower at the open",
-    "Decision due at 10 am"
-   ],
-   "src": {
-    "title": "Investing.com: Indian Stocks Open Lower as Rupee Weakens and Gold Slides",
-    "url": "https://in.investing.com/news/stock-market-news/indian-stocks-open-lower-as-rupee-weakens-and-gold-slides-5739358"
-   },
-   "date": "2026-12-04",
-   "slot": "0925",
-   "when": "Fri · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-04",
-    "slot": "0845"
    }
   }
  ]
