@@ -1,37 +1,57 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T16:06:15+05:30",
+ "generated_at": "2026-12-11T16:36:31+05:30",
  "date": "2026-12-11",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-11T16:05:00+05:30",
+ "asof": "2026-12-11T16:35:00+05:30",
  "nifty": {
   "value": 25921.8,
   "chg": 202.35,
   "pct": 0.79
  },
+ "metrics": {
+  "usd_inr": {
+   "value": 92.43,
+   "asof": "2026-12-11 close",
+   "approx": false,
+   "src": {
+    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
+   }
+  },
+  "india_vix": {
+   "value": 14.77,
+   "asof": "2026-12-11 close",
+   "approx": false,
+   "src": {
+    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
+   }
+  }
+ },
  "mood": {
-  "label": "Strong reversal close",
+  "label": "Firm reversal close",
   "score": 0.5,
-  "summary": "Indian shares closed firmly higher after a gap-down start, as autos and banks drove a large-cap rally on a sharp drop in crude, while IT and smaller stocks were left behind.",
+  "summary": "Indian shares finished the week's last session firmly higher after a gap-down open, with autos, private banks and realty leading while IT, media and metals closed lower.",
   "detail": {
-   "leaders": "Autos and banks: Tata Motors PV, Nifty Auto, Nifty Bank",
-   "laggards": "IT and smallcaps: Infosys, HCL Tech, Nifty Smallcap 100",
-   "tone": "A read of the finished session: the market held its afternoon gains through the close, ending near the high after a weak open, though breadth stayed narrow.",
+   "leaders": "Autos, private banks and realty: Tata Motors PV, Nifty Auto, Nifty Private Bank, Nifty Realty",
+   "laggards": "IT, metals and smallcaps: Nifty IT, Nifty Metal, Nifty Smallcap 100",
+   "tone": "A read of the finished session: unchanged in substance from the previous note, with the close confirming a full reversal from the open; provisional flow data was not yet out.",
    "watch": [
     "FII/DII provisional data for the session",
     "Whether Wall Street steadies after its AI-led rout",
-    "SAIL OFS retail subscription outcome"
+    "Crude's next move after the sharp pullback"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922; auto, bank shares shine",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
    },
    "movers": {
     "up": {
-     "summary": "Autos and banks led the large-cap rally into the close",
-     "why": "A roughly 5% pullback in crude lifted sentiment, and buyers piled into auto and bank heavyweights.",
+     "summary": "Autos, private banks and realty led the close",
+     "why": "A sharp pullback in crude lifted sentiment, and buyers concentrated on auto and private-bank heavyweights.",
      "names": [
       {
        "name": "Tata Motors PV",
@@ -42,42 +62,51 @@
       {
        "name": "Nifty Auto",
        "dir": "up",
-       "line": "Auto shares shone, helped by the drop in crude costs"
+       "move": "+~1%",
+       "line": "Auto shares shone as crude costs fell sharply"
       },
       {
-       "name": "Nifty Bank",
+       "name": "Nifty Private Bank",
        "dir": "up",
+       "move": "+~1%",
        "line": "Private banks did the heavy lifting in the afternoon rebound"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "up",
+       "move": "+~1%",
+       "line": "Rate-sensitive realty joined the large-cap rally"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922; auto, bank shares shine",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+      "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+      "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
      }
     },
     "down": {
-     "summary": "IT stocks and smallcaps missed out on the rally",
-     "why": "IT fell even as the market rallied, tracking the AI-led tech sell-off on Wall Street, and buyers stayed in large caps.",
+     "summary": "IT, metals and smallcaps ended in the red",
+     "why": "IT tracked the AI-led tech sell-off on Wall Street, and buyers stayed in large caps rather than moving down the market.",
      "names": [
       {
-       "name": "Infosys",
+       "name": "Nifty IT",
        "dir": "down",
-       "line": "Fell amid the rally as US tech worries hit Indian IT"
+       "line": "Infosys, HCL Tech and TCS slipped as US tech worries hit Indian IT"
       },
       {
-       "name": "HCL Tech",
+       "name": "Nifty Metal",
        "dir": "down",
-       "line": "Among the IT names that slipped while the broader market rose"
+       "line": "Ended lower as the global risk-off mood weighed"
       },
       {
        "name": "Nifty Smallcap 100",
        "dir": "down",
-       "line": "Smaller stocks lagged as buying stayed in large caps"
+       "move": "-0.4%",
+       "line": "Lagged as buying stayed in large caps; midcaps ended flat"
       }
      ],
      "src": {
-      "title": "MSN: Infosys, HCL Tech, TCS, Tech Mahindra: Why IT stocks fell amid market rally today",
-      "url": "https://www.msn.com/en-in/money/topstories/infosys-hcl-tech-tcs-tech-mahindra-why-it-stocks-fell-amid-market-rally-today/ar-AA1WT83k"
+      "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+      "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
      }
     }
    }
@@ -85,23 +114,47 @@
  },
  "insights": [
   {
+   "key": "rupee-1211",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee firms to 92.43 per dollar",
+   "line": "The rupee ended at 92.43 against a previous close of 92.76",
+   "more": [
+    "Gain came alongside a sharp pullback in crude",
+    "India VIX rose 1.72% to 14.77 despite the rally"
+   ],
+   "src": {
+    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
+   },
+   "thread": "rupee",
+   "date": "2026-12-11",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1635"
+   }
+  },
+  {
    "key": "recovery-1211",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Sensex closes 765 points higher",
-   "line": "Sensex settled at 84,605.19 after opening nearly 300 points lower",
+   "title": "Auto, private banks and realty lead",
+   "line": "Each added about 1%; IT, media and metal ended lower",
    "more": [
-    "Auto and bank shares led the gains",
-    "Tata Motors PV was the top Nifty 50 gainer, up about 3.2%",
-    "IT stocks and smallcaps lagged the rally"
+    "Nifty Midcap closed flat; Smallcap down 0.4%",
+    "Tata Motors PV was the top Nifty 50 gainer"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922; auto, bank shares shine",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
+    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
    },
    "date": "2026-12-11",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -125,9 +178,9 @@
    },
    "thread": "crude-iran-war",
    "date": "2026-12-11",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": false,
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-11",
@@ -153,7 +206,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1305"
