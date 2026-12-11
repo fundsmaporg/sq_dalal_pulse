@@ -1,31 +1,139 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T09:25:55+05:30",
+ "generated_at": "2026-12-11T10:06:16+05:30",
  "date": "2026-12-11",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-11T09:25:00+05:30",
+ "asof": "2026-12-11T10:05:00+05:30",
+ "nifty": {
+  "value": 25549.0,
+  "pct": -0.66,
+  "chg": -170.0,
+  "approx": true,
+  "asof_quote": "09:30"
+ },
  "mood": {
-  "label": "Defensive start",
-  "score": -0.45,
-  "summary": "Indian shares begin Friday under pressure from a global tech sell-off and sticky US inflation, with pre-open futures having pointed to a modestly lower start.",
+  "label": "Broad gap-down",
+  "score": -0.55,
+  "summary": "Indian shares opened sharply lower with broad-based selling after the overnight US tech rout, with metals, realty and consumer durables among the weakest groups.",
   "detail": {
-   "leaders": "No sourced early leaders yet",
-   "laggards": "IT and AI-linked names expected to feel the US tech rout",
-   "tone": "A read on how the session is starting rather than a fresh print: no confirmed opening level had been published at writing, so this reflects the pre-open cues, which pointed to a modest gap-down.",
+   "leaders": "No sourced early leaders",
+   "laggards": "Metals, realty and consumer durables",
+   "tone": "A live read: weaker than the pre-open cues implied, with the market gapping down and selling spread across sectors rather than confined to IT.",
    "watch": [
-    "Whether the open holds above Thursday's lows",
-    "IT stocks after Nvidia's slide and AI funding worries",
-    "Retail demand in the SAIL OFS today"
+    "Whether the market finds support or extends the slide",
+    "IT stocks after Nvidia's fall",
+    "Retail demand in the SAIL OFS"
    ],
    "src": {
-    "title": "Upstox: Can Indian stocks recover today? GIFT NIFTY futures signal weak open on Dec 11 amid global selloff",
-    "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-recover-today-gift-nifty-futures-signal-weak-open-on-dec-11-amid-global-selloff-key-things-to-watch/article-204858/"
+    "title": "Telangana Today: Markets open lower; Sensex slumps 500 points",
+    "url": "https://telanganatoday.com/markets-open-lower-sensex-slumps-500-points-nifty-below-26-000"
+   },
+   "movers": {
+    "down": {
+     "summary": "Metals, realty and consumer durables lead a broad early sell-off",
+     "why": "Selling followed a sharp US tech sell-off and weakness across Asia after a hawkish Fed outlook lifted the dollar.",
+     "names": [
+      {
+       "name": "Nifty Metal",
+       "dir": "down",
+       "line": "Among the weakest sectors as the global sell-off spread"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "down",
+       "line": "Rate-sensitive realty sold as US hike bets firm"
+      },
+      {
+       "name": "Nifty Consumer Durables",
+       "dir": "down",
+       "line": "Among the weakest groups in early deals"
+      }
+     ],
+     "src": {
+      "title": "Punjab Kesari: Sensex, Nifty open lower amid negative global cues",
+      "url": "https://english.punjabkesari.com/business/sensex-nifty-open-lower-amid-negative-global-cues"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street rout drags Indian open lower",
+   "line": "Sensex fell over 500 points in early deals after US indices lost about 3%",
+   "more": [
+    "Dow fell 3.13% and Nasdaq about 3% on Thursday",
+    "Analysts quoted by IANS expect India to hold up better than some Asian peers"
+   ],
+   "src": {
+    "title": "Telangana Today: Markets open lower; Sensex slumps 500 points",
+    "url": "https://telanganatoday.com/markets-open-lower-sensex-slumps-500-points-nifty-below-26-000"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-05",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "asia-1211",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Asian weakness adds to the pressure",
+   "line": "A hawkish Fed outlook pushed the dollar higher and hit Asian markets",
+   "more": [
+    "Kospi fell about 4% at the open, triggering a sidecar",
+    "Chipmakers led regional losses"
+   ],
+   "src": {
+    "title": "investingLive: Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
+    "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-11",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "sail-ofs-1210",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "SAIL OFS retail window is open",
+   "line": "Retail can bid for about 2.89 crore shares at the Rs 148 floor",
+   "more": [
+    "Institutional book drew about 6.5-6.7 times demand on Thursday",
+    "SAIL fell nearly 6% on Thursday"
+   ],
+   "src": {
+    "title": "Business Standard: Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
+    "url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
+   },
+   "date": "2026-12-11",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0845"
+   }
+  },
   {
    "key": "ai-funding-1210",
    "tag": "Global",
@@ -45,59 +153,10 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "asia-1211",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Korea, Japan slide as tech rout spreads",
-   "line": "Kospi fell about 4% at the open, triggering a sidecar; Nikkei down about 3%",
-   "more": [
-    "Chipmakers led losses",
-    "Other reports describe broader Asia as mixed"
-   ],
-   "src": {
-    "title": "investingLive: Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
-    "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "sail-ofs-1210",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "SAIL OFS retail window opens today",
-   "line": "Retail can bid for about 2.89 crore shares at the Rs 148 floor",
-   "more": [
-    "Institutional book drew about 6.5-6.7 times demand on Thursday",
-    "SAIL fell nearly 6% on Thursday"
-   ],
-   "src": {
-    "title": "Business Standard: Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
-    "url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "0845"
    }
   },
   {
@@ -122,31 +181,6 @@
    "first_seen": {
     "date": "2026-12-11",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Wall Street's 3% rout sets the tone",
-   "line": "Dow -3.13%, S&P 500 -2.91% on AI funding fears and sticky inflation",
-   "more": [
-    "Reports describe Asian trade as mixed early, though Korea and Japan fell sharply at the open",
-    "Brent crude holds near $90 a barrel"
-   ],
-   "src": {
-    "title": "Upstox: Can Indian stocks recover today? GIFT NIFTY futures signal weak open on Dec 11 amid global selloff",
-    "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-recover-today-gift-nifty-futures-signal-weak-open-on-dec-11-amid-global-selloff-key-things-to-watch/article-204858/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-05",
-    "slot": "0800"
    }
   },
   {
