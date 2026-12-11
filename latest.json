@@ -1,69 +1,107 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T13:36:06+05:30",
+ "generated_at": "2026-12-11T14:06:19+05:30",
  "date": "2026-12-11",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-11T13:35:00+05:30",
+ "asof": "2026-12-11T14:05:00+05:30",
+ "nifty": {
+  "value": 25885.7,
+  "pct": 0.65,
+  "chg": 166.25,
+  "approx": true,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Resilient, holding gains",
-  "score": 0.3,
-  "summary": "Indian shares are holding in positive territory into the afternoon after recovering from a gap-down start, standing out against a deep sell-off across Asia, while IT stays weak.",
+  "label": "Large-cap led rally",
+  "score": 0.4,
+  "summary": "Large caps are carrying Indian shares firmly higher into the last hour and a half, led by banks, financials and autos, while smallcaps and IT lag in a narrow rally.",
   "detail": {
-   "leaders": "Pharma: Nifty Pharma",
-   "laggards": "IT: Nifty IT, Infosys",
-   "tone": "A read on market behaviour rather than a fresh timed print: the midday recovery appears to be holding, with no sign yet of the gains unwinding since the previous note.",
+   "leaders": "Banks, financials and autos: Nifty Bank, Nifty Auto",
+   "laggards": "IT and smallcaps: Nifty IT, Nifty Smallcap 100",
+   "tone": "A live read: the market has extended its turnaround since the previous note and is holding near the day's high, though breadth is narrow, with midcaps flat to lower.",
    "watch": [
-    "Whether the market holds its gains into the close",
-    "Whether IT selling spreads to other sectors",
+    "Whether the rally broadens to midcaps and smallcaps",
+    "Whether IT selling eases or deepens",
     "Retail demand in the SAIL OFS"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+    "title": "Business Today: Why Sensex, Nifty rebounded sharply in afternoon trade: Key triggers",
+    "url": "https://www.businesstoday.in/markets/stocks/story/why-sensex-nifty-rebounded-sharply-in-afternoon-trade-key-triggers-572585-2026-12-11"
    },
    "movers": {
     "up": {
-     "summary": "Pharma remains the strongest group as the wider market stays firm",
-     "why": "Pharma, the year's best-performing sector, kept drawing buyers through the morning and the broader market has since joined in.",
+     "summary": "Banking, financial and auto heavyweights are leading the rebound",
+     "why": "Buying in heavyweight banks, financials and autos is lifting the headline indices, helped by continued foreign buying and softer crude.",
      "names": [
       {
-       "name": "Nifty Pharma",
+       "name": "Nifty Bank",
        "dir": "up",
-       "line": "Extends a run that has lifted it 33% this year"
+       "line": "Banking heavyweights cited as the main driver of the afternoon rebound"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "up",
+       "line": "Auto heavyweights also named among the leaders of the rally"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty around 25,650; PC Jeweller falls 5%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+      "title": "Business Today: Why Sensex, Nifty rebounded sharply in afternoon trade: Key triggers",
+      "url": "https://www.businesstoday.in/markets/stocks/story/why-sensex-nifty-rebounded-sharply-in-afternoon-trade-key-triggers-572585-2026-12-11"
      }
     },
     "down": {
-     "summary": "IT is the clear laggard while the rest of the market holds up",
-     "why": "IT keeps tracking the overnight US tech rout on AI funding worries, even as the wider market recovers.",
+     "summary": "IT and smallcaps are missing out on the rally",
+     "why": "IT keeps tracking the US tech rout on AI funding worries, and the buying has stayed in large caps rather than spreading down the market.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
        "move": "-1%",
-       "line": "Down about 1% at the last update, the main drag on a firm market"
+       "line": "Still down about 1%, the main sector drag as US tech worries linger"
       },
       {
-       "name": "Infosys",
+       "name": "Nifty Smallcap 100",
        "dir": "down",
-       "line": "Among the top Nifty losers this morning as IT followed US tech lower"
+       "move": "-0.6%",
+       "line": "Down about 0.6% as buyers stick to large caps"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+      "title": "Business Today: Why Sensex, Nifty rebounded sharply in afternoon trade: Key triggers",
+      "url": "https://www.businesstoday.in/markets/stocks/story/why-sensex-nifty-rebounded-sharply-in-afternoon-trade-key-triggers-572585-2026-12-11"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "recovery-1211",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Heavyweights drive afternoon rebound",
+   "line": "Banks, financials and autos lead the turnaround from a weak open",
+   "more": [
+    "An analyst cited continued FII buying and weaker crude as support",
+    "Brent futures fell about 3.7%, easing pressure on India as an oil importer",
+    "Gains confined to large caps; Nifty Smallcap 100 down about 0.6%"
+   ],
+   "src": {
+    "title": "Business Today: Why Sensex, Nifty rebounded sharply in afternoon trade: Key triggers",
+    "url": "https://www.businesstoday.in/markets/stocks/story/why-sensex-nifty-rebounded-sharply-in-afternoon-trade-key-triggers-572585-2026-12-11"
+   },
+   "date": "2026-12-11",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1035"
+   }
+  },
   {
    "key": "asia-rout-1211",
    "tag": "Global",
@@ -72,8 +110,7 @@
    "line": "KOSPI fell 5.3% and Nikkei 3.7% after Wall Street's slide",
    "more": [
     "Dow fell about 3.1% on Thursday; S&P 500 and Nasdaq each about 3%",
-    "Reasons cited: sticky US inflation, rate-hike fears and AI funding concerns",
-    "Indian benchmarks have recovered from their gap-down open"
+    "Reasons cited: sticky US inflation, rate-hike fears and AI funding concerns"
    ],
    "src": {
     "title": "Kotak Neo: US stock market today: Dow Jones plunges 1,587 points, S&P 500 and Nasdaq fall around 3%",
@@ -81,9 +118,9 @@
    },
    "thread": "global-markets",
    "date": "2026-12-11",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": false,
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-11",
@@ -101,13 +138,13 @@
     "The Nasdaq's slide came as AI-related selling intensified"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 500 pts; Nifty tops 25,800; Nifty IT down 1%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
    },
    "thread": "it-sector",
    "date": "2026-12-11",
-   "slot": "1335",
-   "when": "13:35",
+   "slot": "1405",
+   "when": "14:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -133,34 +170,10 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "recovery-1211",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Market shrugs off Wall Street rout",
-   "line": "Sensex up about 500 points at the day's high after a gap-down open",
-   "more": [
-    "The session opened lower amid sharp weakness in global risk sentiment",
-    "IT is the one sector still down about 1%"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1035"
    }
   },
   {
