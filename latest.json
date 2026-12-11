@@ -1,28 +1,21 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T13:07:05+05:30",
+ "generated_at": "2026-12-11T13:36:06+05:30",
  "date": "2026-12-11",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-11T13:05:00+05:30",
- "nifty": {
-  "value": 25872.25,
-  "pct": 0.59,
-  "chg": 152.8,
-  "approx": true,
-  "asof_quote": "13:00"
- },
+ "asof": "2026-12-11T13:35:00+05:30",
  "mood": {
-  "label": "Midday turnaround",
-  "score": 0.35,
-  "summary": "Indian shares have turned firmly higher and are trading near the day's high, shrugging off a weak start and the overnight global sell-off, though IT stays under pressure.",
+  "label": "Resilient, holding gains",
+  "score": 0.3,
+  "summary": "Indian shares are holding in positive territory into the afternoon after recovering from a gap-down start, standing out against a deep sell-off across Asia, while IT stays weak.",
   "detail": {
    "leaders": "Pharma: Nifty Pharma",
    "laggards": "IT: Nifty IT, Infosys",
-   "tone": "A live read: much firmer than the previous note, with buyers taking the market from just below the previous close up to the day's high, a sharp break from the quiet morning range.",
+   "tone": "A read on market behaviour rather than a fresh timed print: the midday recovery appears to be holding, with no sign yet of the gains unwinding since the previous note.",
    "watch": [
-    "Whether the market holds the day's high into the close",
+    "Whether the market holds its gains into the close",
     "Whether IT selling spreads to other sectors",
     "Retail demand in the SAIL OFS"
    ],
@@ -32,8 +25,8 @@
    },
    "movers": {
     "up": {
-     "summary": "Pharma remains the strongest group as the wider market turns up",
-     "why": "Pharma, the year's best-performing sector, kept drawing buyers through the morning and is now joined by a broader recovery.",
+     "summary": "Pharma remains the strongest group as the wider market stays firm",
+     "why": "Pharma, the year's best-performing sector, kept drawing buyers through the morning and the broader market has since joined in.",
      "names": [
       {
        "name": "Nifty Pharma",
@@ -47,14 +40,14 @@
      }
     },
     "down": {
-     "summary": "IT is the clear laggard while the rest of the market recovers",
-     "why": "IT keeps tracking the overnight US tech rout on AI funding worries, even as the wider market turns up.",
+     "summary": "IT is the clear laggard while the rest of the market holds up",
+     "why": "IT keeps tracking the overnight US tech rout on AI funding worries, even as the wider market recovers.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
        "move": "-1%",
-       "line": "Down about 1%, the main drag on an otherwise firm market"
+       "line": "Down about 1% at the last update, the main drag on a firm market"
       },
       {
        "name": "Infosys",
@@ -72,27 +65,29 @@
  },
  "insights": [
   {
-   "key": "recovery-1211",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Market shrugs off Wall Street rout",
-   "line": "Sensex up about 500 points at the day's high after a gap-down open",
+   "key": "asia-rout-1211",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "India stands apart from Asia's rout",
+   "line": "KOSPI fell 5.3% and Nikkei 3.7% after Wall Street's slide",
    "more": [
-    "The session opened lower amid sharp weakness in global risk sentiment",
-    "IT is the one sector still down about 1%"
+    "Dow fell about 3.1% on Thursday; S&P 500 and Nasdaq each about 3%",
+    "Reasons cited: sticky US inflation, rate-hike fears and AI funding concerns",
+    "Indian benchmarks have recovered from their gap-down open"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+    "title": "Kotak Neo: US stock market today: Dow Jones plunges 1,587 points, S&P 500 and Nasdaq fall around 3%",
+    "url": "https://www.kotakneo.com/news/global-markets/us-stock-market-today-dow-jones-plunges-1587-points-s-and-p-500-and-nasdaq-fall-around-3-percent-key-reasons-behind-the-crash/"
    },
+   "thread": "global-markets",
    "date": "2026-12-11",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
+   "slot": "1335",
+   "when": "13:35",
+   "updated": false,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-11",
-    "slot": "1035"
+    "slot": "1335"
    }
   },
   {
@@ -103,7 +98,7 @@
    "line": "Nifty IT down about 1% as US tech worries linger",
    "more": [
     "Infosys was among the top Nifty losers in the morning",
-    "The rest of the market has recovered around it"
+    "The Nasdaq's slide came as AI-related selling intensified"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
@@ -111,9 +106,9 @@
    },
    "thread": "it-sector",
    "date": "2026-12-11",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": false,
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-11",
@@ -135,13 +130,37 @@
     "url": "https://www.business-standard.com/amp/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
    },
    "date": "2026-12-11",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "recovery-1211",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Market shrugs off Wall Street rout",
+   "line": "Sensex up about 500 points at the day's high after a gap-down open",
+   "more": [
+    "The session opened lower amid sharp weakness in global risk sentiment",
+    "IT is the one sector still down about 1%"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's high, up 500 pts; Nifty tops 25,800; Nifty IT down 1%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+   },
+   "date": "2026-12-11",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": false,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1035"
    }
   },
   {
