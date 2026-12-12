@@ -1,32 +1,53 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-11T20:59:59+05:30",
- "date": "2026-12-11",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-11T21:00:00+05:30",
+ "generated_at": "2026-12-12T08:00:12+05:30",
+ "date": "2026-12-12",
+ "slot": "0800",
+ "slot_label": "8:00",
+ "stage": "Weekend outlook",
+ "asof": "2026-12-12T08:00:00+05:30",
  "nifty": {
   "value": 25921.8,
   "chg": 202.35,
-  "pct": 0.79
+  "pct": 0.79,
+  "asof_quote": "Fri 11 Dec close"
+ },
+ "metrics": {
+  "fii_net_cr": {
+   "value": -444.45,
+   "asof": "Fri 11 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII data",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   }
+  },
+  "dii_net_cr": {
+   "value": 1272.32,
+   "asof": "Fri 11 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII data",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   }
+  }
  },
  "mood": {
-  "label": "Steadier into Monday",
-  "score": 0.25,
-  "summary": "Indian shares head into the weekend after a firm large-cap reversal, and a steadier Wall Street plus sharply lower oil point to a calmer start to the new week.",
+  "label": "Steady into Monday",
+  "score": 0.2,
+  "summary": "Monday's session sets up on a reasonably firm footing: softer crude and a chip-led bounce on Wall Street help, though US weekly losses and AI-spending worries keep risk appetite in check.",
   "detail": {
-   "leaders": "Autos and private banks, helped by lower crude",
-   "laggards": "IT, still exposed to US tech and AI worries; smallcaps",
-   "tone": "A forward-looking read for Monday: a touch calmer than the previous note, as US stocks are trading roughly flat rather than extending Thursday's rout.",
+   "leaders": "Autos and private banks, still helped by lower crude; IT may find relief after the Nasdaq's chip-led bounce",
+   "laggards": "Smallcaps, which missed Friday's large-cap rally; oil-sensitive names stay hostage to crude swings",
+   "tone": "A look ahead to Monday 14 December, the next session. It follows a week that ended higher for a second straight week after Friday's sharp reversal from a weak open.",
    "watch": [
-    "Where Wall Street settles by Friday's close",
-    "FII/DII provisional figures for Friday",
-    "Whether oil's sharp slide carries into next week"
+    "India's November CPI inflation print, due on 12 December",
+    "Whether foreign selling persists after Friday's small net outflow",
+    "How the OYO parent PRISM IPO book builds before it closes on 15 December"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    "title": "CNBC TV18 via TradingView: Indian benchmarks end higher for second straight week",
+    "url": "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/"
    }
   }
  },
@@ -35,26 +56,78 @@
    "key": "us-futures-1211",
    "tag": "Global",
    "impact": "watch",
-   "title": "Wall Street steadies after AI rout",
-   "line": "US indices trade near flat in Friday's session, live",
+   "title": "Wall Street bounces Friday but loses 3% on week",
+   "line": "Nasdaq up 1.09% on Friday as chips rebound; Dow slips 0.32%",
    "more": [
-    "Falling oil prices are offsetting AI-spending jitters",
-    "Thursday's slide followed hot inflation data and a hawkish Fed",
-    "Nasdaq edging higher while the Dow and S&P 500 hover near flat"
+    "S&P 500 rose 0.28% to 7,066.17, down 3.16% for the week",
+    "Dow fell 3.47% and Nasdaq 2.48% over the week",
+    "AI-boom doubts and sticky inflation weighed after the Fed's hike"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    "title": "CEO Economy: S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
    },
    "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-12",
+   "slot": "0800",
+   "when": "8:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "FIIs turn small net sellers on Friday",
+   "line": "FIIs sold a net Rs 444 crore; DIIs bought a net Rs 1,272 crore",
+   "more": [
+    "Provisional cash-market figures from Kotak Neo",
+    "NSE's own table shows a different aggregate, FII net +Rs 1,347 crore",
+    "FIIs had been net buyers on 9 and 10 December"
+   ],
+   "src": {
+    "title": "Kotak Neo: FII DII data",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-12",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-07",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM IPO 40% booked on Day 1",
+   "line": "OYO parent's Rs 3,350 crore issue at Rs 12-13 closes 15 December",
+   "more": [
+    "QIB portion 51% subscribed; retail 47%",
+    "Listing is scheduled for 18 December",
+    "An earlier Kotak Neo snapshot put Day 1 at 19%"
+   ],
+   "src": {
+    "title": "Millennium Post: OYO parent PRISM IPO subscribed 40% on Day 1",
+    "url": "https://www.millenniumpost.in/business/oyo-parent-prism-ipo-subscribed-40-on-day-1-686634"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-12",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
    }
   },
   {
@@ -74,9 +147,9 @@
    "thread": "crude-iran-war",
    "date": "2026-12-11",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Fri · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1605"
@@ -98,9 +171,9 @@
    },
    "date": "2026-12-11",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Fri · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
@@ -123,7 +196,7 @@
    "thread": "rupee",
    "date": "2026-12-11",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Fri · 16:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -147,7 +220,7 @@
    },
    "date": "2026-12-11",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Fri · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -172,7 +245,7 @@
    "thread": "it-sector",
    "date": "2026-12-11",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Fri · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -197,7 +270,7 @@
    "thread": "global-markets",
    "date": "2026-12-11",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Fri · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -221,7 +294,7 @@
    },
    "date": "2026-12-11",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Fri · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -245,7 +318,7 @@
    },
    "date": "2026-12-11",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Fri · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -269,7 +342,7 @@
    },
    "date": "2026-12-11",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Fri · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -293,7 +366,7 @@
    },
    "date": "2026-12-11",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Fri · 11:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -318,12 +391,12 @@
    "thread": "global-markets",
    "date": "2026-12-11",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Fri · 11:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-05",
-    "slot": "0800"
+    "date": "2026-12-06",
+    "slot": "1400"
    }
   },
   {
@@ -342,7 +415,7 @@
    },
    "date": "2026-12-11",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Fri · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -367,7 +440,7 @@
    "thread": "global-markets",
    "date": "2026-12-11",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Fri · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -392,7 +465,7 @@
    "thread": "global-markets",
    "date": "2026-12-11",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Fri · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -416,37 +489,12 @@
    },
    "date": "2026-12-11",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Fri · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FIIs, DIIs both net buyers on Thursday",
-   "line": "Kotak Neo shows FIIs +Rs 4,985.56 crore and DIIs +Rs 3,944.39 crore",
-   "more": [
-    "Figures not yet confirmed by other trackers",
-    "Large block deals ran through the session"
-   ],
-   "src": {
-    "title": "Kotak Neo: FII DII Data: Today's FII & DII Activities on NSE & BSE",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-11",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1035"
    }
   },
   {
@@ -466,7 +514,7 @@
    "thread": "us-rates",
    "date": "2026-12-11",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Fri · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -491,12 +539,12 @@
    "thread": "rupee",
    "date": "2026-12-11",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Fri · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-05",
-    "slot": "0800"
+    "date": "2026-12-07",
+    "slot": "1800"
    }
   },
   {
@@ -568,7 +616,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "slot": "0800"
    }
   },
@@ -1009,7 +1057,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "slot": "0800"
    }
   },
@@ -2338,11 +2386,11 @@
    "date": "2026-12-06",
    "slot": "outlook",
    "when": "Sun · Outlook",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-05",
-    "slot": "2100"
+    "date": "2026-12-06",
+    "slot": "outlook"
    }
   },
   {
@@ -2392,103 +2440,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-06",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "sebi-roadmap",
-   "tag": "Regulation",
-   "impact": "watch",
-   "title": "SEBI sets out tech roadmap",
-   "line": "The chairman outlined AI, cybersecurity and tokenisation plans for markets",
-   "more": [
-    "A five- and ten-year technology roadmap for market infrastructure",
-    "Separately, SEBI tightened disaster-recovery drill rules on 3 December"
-   ],
-   "src": {
-    "title": "Zee Business: From AI to Tokenisation: SEBI outlines roadmap for India's next-generation capital markets",
-    "url": "https://zeebiz.com/market-news/news-from-ai-to-tokenisation-sebi-outlines-roadmap-for-indias-next-generation-capital-markets-406493"
-   },
-   "date": "2026-12-05",
-   "slot": "1800",
-   "when": "Sat · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-05",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "oecd-india-growth",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "OECD raises India FY27 growth to 7.5%",
-   "line": "Strong domestic demand drives the upgrade, with food and energy prices a risk",
-   "more": [
-    "The OECD warns higher food and energy prices could weigh on consumption",
-    "The RBI also projects 7.5% FY27 growth"
-   ],
-   "src": {
-    "title": "The Open Press: Stock Market Today, 5 December 2026",
-    "url": "https://theopenpress.in/article/stock-market-today-5-december-2026-sensex-nifty-2"
-   },
-   "date": "2026-12-05",
-   "slot": "1400",
-   "when": "Sat · 14:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-05",
-    "slot": "1400"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "OYO parent PRISM eyes December IPO",
-   "line": "PRISM plans to file its red herring prospectus next week",
-   "more": [
-    "Targeting a listing in December",
-    "Adds to a busy primary-market calendar"
-   ],
-   "src": {
-    "title": "India IPO: Daily Market & IPO Updates, 5 December 2026",
-    "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-05th-december-2026"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-05",
-   "slot": "1400",
-   "when": "Sat · 14:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-05",
-    "slot": "1400"
-   }
-  },
-  {
-   "key": "nse-closing-rules",
-   "tag": "Regulation",
-   "impact": "watch",
-   "title": "New NSE closing rules from Monday",
-   "line": "Kotak Neo says a new closing auction and F&O timings start on 7 December",
-   "more": [
-    "Other reports date the F&O close extension to 3:40 pm from August",
-    "Check the NSE circular before relying on the timing"
-   ],
-   "src": {
-    "title": "Kotak Neo: NSE new closing auction and F&O trading rules from 7 December",
-    "url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/"
-   },
-   "date": "2026-12-05",
-   "slot": "0800",
-   "when": "Sat · 8:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-05",
     "slot": "0800"
    }
   }
