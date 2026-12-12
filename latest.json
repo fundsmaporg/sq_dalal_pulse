@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-12T08:00:12+05:30",
+ "generated_at": "2026-12-12T14:00:21+05:30",
  "date": "2026-12-12",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-12T08:00:00+05:30",
+ "asof": "2026-12-12T14:00:00+05:30",
  "nifty": {
   "value": 25921.8,
   "chg": 202.35,
@@ -33,35 +33,60 @@
   }
  },
  "mood": {
-  "label": "Steady into Monday",
-  "score": 0.2,
-  "summary": "Monday's session sets up on a reasonably firm footing: softer crude and a chip-led bounce on Wall Street help, though US weekly losses and AI-spending worries keep risk appetite in check.",
+  "label": "Steady, data-watchful",
+  "score": 0.15,
+  "summary": "Monday's session opens with softer crude and a late-week Wall Street bounce in its favour, but a key inflation print after the close and patchy foreign flows argue for caution.",
   "detail": {
-   "leaders": "Autos and private banks, still helped by lower crude; IT may find relief after the Nasdaq's chip-led bounce",
-   "laggards": "Smallcaps, which missed Friday's large-cap rally; oil-sensitive names stay hostage to crude swings",
-   "tone": "A look ahead to Monday 14 December, the next session. It follows a week that ended higher for a second straight week after Friday's sharp reversal from a weak open.",
+   "leaders": "Autos and private banks, still helped by lower crude; IT may get relief from the Nasdaq's chip-led bounce",
+   "laggards": "Rate-sensitive sectors if inflation stays sticky; smallcaps, which missed Friday's large-cap rally",
+   "tone": "A look ahead to Monday 14 December, an ordinary trading day with no special session this weekend. Since the morning note, the inflation date firmed up: November CPI lands Monday evening, not today.",
    "watch": [
-    "India's November CPI inflation print, due on 12 December",
-    "Whether foreign selling persists after Friday's small net outflow",
-    "How the OYO parent PRISM IPO book builds before it closes on 15 December"
+    "India's November CPI print at 16:00 on Monday, after the close",
+    "Whether foreign investors return as buyers after Friday's small net outflow",
+    "Demand for the OYO parent PRISM IPO before it closes on 15 December"
    ],
    "src": {
-    "title": "CNBC TV18 via TradingView: Indian benchmarks end higher for second straight week",
-    "url": "https://www.tradingview.com/news/cnbctv:b49fe2f34094b:0/"
+    "title": "PIB/MoSPI: CPI press release for October 2026 (next release date)",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
    }
   }
  },
  "insights": [
   {
+   "key": "india-cpi",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "November CPI due Monday at 4 pm",
+   "line": "MoSPI's release falls on 14 December, after Monday's close",
+   "more": [
+    "October CPI was 6.09%, above the RBI's 6% upper band",
+    "The RBI raised the repo rate by 50 bp to 6% this month",
+    "One tracker had listed 12 December; the official schedule says 14 December"
+   ],
+   "src": {
+    "title": "PIB/MoSPI: CPI press release for October 2026 (next release date)",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-12",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-06",
+    "slot": "outlook"
+   }
+  },
+  {
    "key": "us-futures-1211",
    "tag": "Global",
    "impact": "watch",
-   "title": "Wall Street bounces Friday but loses 3% on week",
-   "line": "Nasdaq up 1.09% on Friday as chips rebound; Dow slips 0.32%",
+   "title": "Wall Street ended the week down about 3%",
+   "line": "Friday close: Nasdaq +1.09% on chips; S&P 500 +0.28%; Dow -0.32%",
    "more": [
-    "S&P 500 rose 0.28% to 7,066.17, down 3.16% for the week",
-    "Dow fell 3.47% and Nasdaq 2.48% over the week",
-    "AI-boom doubts and sticky inflation weighed after the Fed's hike"
+    "S&P 500 lost 3.16% on the week, Dow 3.47%, Nasdaq 2.48%",
+    "AI-spending doubts and sticky inflation weighed after the Fed's hike"
    ],
    "src": {
     "title": "CEO Economy: S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
@@ -69,13 +94,38 @@
    },
    "thread": "global-markets",
    "date": "2026-12-12",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM IPO enters its last two days",
+   "line": "OYO parent's Rs 3,350 crore issue at Rs 12-13 closes 15 December",
+   "more": [
+    "Day 1 subscription was about 40%: QIB 51%, retail 47%",
+    "Listing is scheduled for 18 December"
+   ],
+   "src": {
+    "title": "Millennium Post: OYO parent PRISM IPO subscribed 40% on Day 1",
+    "url": "https://www.millenniumpost.in/business/oyo-parent-prism-ipo-subscribed-40-on-day-1-686634"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-12",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
    }
   },
   {
@@ -98,36 +148,10 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-07",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM IPO 40% booked on Day 1",
-   "line": "OYO parent's Rs 3,350 crore issue at Rs 12-13 closes 15 December",
-   "more": [
-    "QIB portion 51% subscribed; retail 47%",
-    "Listing is scheduled for 18 December",
-    "An earlier Kotak Neo snapshot put Day 1 at 19%"
-   ],
-   "src": {
-    "title": "Millennium Post: OYO parent PRISM IPO subscribed 40% on Day 1",
-    "url": "https://www.millenniumpost.in/business/oyo-parent-prism-ipo-subscribed-40-on-day-1-686634"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-12",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
@@ -2317,30 +2341,6 @@
    "first_seen": {
     "date": "2026-12-07",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "india-cpi",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "India CPI due Monday 14 December",
-   "line": "November inflation lands after the RBI's 50 bp hike to 6%",
-   "more": [
-    "The scheduled 12 December falls on a Saturday, so release moves to 14 December",
-    "October CPI was 6.09%, above the RBI's upper tolerance"
-   ],
-   "src": {
-    "title": "TeamLease RegTech: MoSPI CPI release schedule",
-    "url": "https://teamleaseregtech.com/updates/article/61260/mospi-issued-press-release-of-consumer-price-index-on-base-2024100-for/"
-   },
-   "date": "2026-12-06",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-06",
-    "slot": "outlook"
    }
   },
   {
