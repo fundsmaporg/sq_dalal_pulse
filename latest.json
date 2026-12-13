@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-13T08:00:09+05:30",
+ "generated_at": "2026-12-13T14:00:16+05:30",
  "date": "2026-12-13",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-13T08:00:00+05:30",
+ "asof": "2026-12-13T14:00:00+05:30",
  "nifty": {
   "value": 25921.8,
   "chg": 202.35,
@@ -13,6 +13,15 @@
   "asof_quote": "Fri 11 Dec close"
  },
  "metrics": {
+  "brent_usd": {
+   "value": 85,
+   "asof": "Fri 11 Dec close (below $85)",
+   "approx": true,
+   "src": {
+    "title": "ANI: Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
+    "url": "https://www.aninews.in/news/business/markets-likely-to-remain-range-bound-amid-global-cues-crude-oil-weakness-nifty-faces-key-resistance-at-2615020261212181905/"
+   }
+  },
   "fii_net_cr": {
    "value": -444.45,
    "asof": "Fri 11 Dec provisional",
@@ -35,11 +44,11 @@
  "mood": {
   "label": "Steady into Monday",
   "score": 0.15,
-  "summary": "Monday's session sets up on steady ground: cheaper oil and heavy domestic buying underpin the market, while foreign selling and an inflation print due after Monday's close temper the mood.",
+  "summary": "Monday's open looks range-bound: oil below recent levels and strong domestic buying offer support, while foreign selling and Monday evening's inflation data keep a lid on risk appetite.",
   "detail": {
    "leaders": "Autos and private banks, which led Friday's rally on lower crude; domestic-institution favourites",
    "laggards": "Rate-sensitive pockets if inflation stays sticky; smallcaps, which trailed the large-cap rally",
-   "tone": "A look ahead to Monday 14 December. A quiet Sunday morning; the new detail since Saturday is the week's flow tally, with domestic funds buying heavily while foreign investors trimmed.",
+   "tone": "A look ahead to Monday 14 December. Since the morning note: Monday also brings wholesale inflation alongside CPI, and Brent ended the week lower still. The week closed higher, led by large caps.",
    "watch": [
     "India's November CPI at 16:00 on Monday, after the close",
     "Whether foreign investors stay net sellers",
@@ -68,8 +77,8 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-13",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -85,6 +94,7 @@
    "line": "MoSPI's release falls on 14 December, after Monday's close",
    "more": [
     "October CPI was 6.09%, above the RBI's 6% upper band",
+    "WPI inflation, last at 12.29%, is also due Monday",
     "The RBI raised the repo rate by 50 bp to 6% this month"
    ],
    "src": {
@@ -93,13 +103,38 @@
    },
    "thread": "rbi-policy",
    "date": "2026-12-13",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "1400"
+   }
+  },
+  {
+   "key": "crude-pullback-1211",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Brent slips below $85 into the weekend",
+   "line": "Easing geopolitical tension and an ample 2027 supply outlook weigh on oil",
+   "more": [
+    "Reports put Friday's Brent between about $84.50 and $86",
+    "Cheaper oil eases India's import bill and inflation risk"
+   ],
+   "src": {
+    "title": "ANI: Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
+    "url": "https://www.aninews.in/news/business/markets-likely-to-remain-range-bound-amid-global-cues-crude-oil-weakness-nifty-faces-key-resistance-at-2615020261212181905/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-13",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1605"
    }
   },
   {
@@ -118,8 +153,8 @@
    },
    "thread": "mega-ipos-2026",
    "date": "2026-12-13",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -175,31 +210,6 @@
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "crude-pullback-1211",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Oil slides sharply again",
-   "line": "Falling crude cited as a support for US stocks on Friday",
-   "more": [
-    "Brent heads for a weekly loss as the Iran war risk premium eases",
-    "Lower oil eases pressure on India's import bill"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-11",
-   "slot": "2100",
-   "when": "Fri · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1605"
    }
   },
   {
