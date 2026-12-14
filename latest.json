@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-14T06:59:59+05:30",
+ "generated_at": "2026-12-14T08:45:54+05:30",
  "date": "2026-12-14",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-14T07:00:00+05:30",
+ "asof": "2026-12-14T08:45:00+05:30",
  "nifty": {
   "value": 25921.8,
   "chg": 202.35,
@@ -26,8 +26,8 @@
    "asof": "Fri 11 Dec provisional",
    "approx": false,
    "src": {
-    "title": "Kotak Neo: FII DII data",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
    }
   },
   "dii_net_cr": {
@@ -35,31 +35,131 @@
    "asof": "Fri 11 Dec provisional",
    "approx": false,
    "src": {
-    "title": "Kotak Neo: FII DII data",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
    }
   }
  },
  "mood": {
-  "label": "Firm start likely",
+  "label": "Positive open likely",
   "score": 0.35,
-  "summary": "Indian shares look set for a firm start, with Asia rebounding on chip stocks and oil at a four-month low, though inflation data after the close and tonight's Oracle results keep traders measured.",
+  "summary": "Indian shares are set to open higher, with GIFT Nifty pointing up on cheaper oil and a firmer Asia, though inflation data after the close and foreign selling keep the move in check.",
   "detail": {
-   "leaders": "Oil-sensitive sectors such as paints, aviation and OMCs on cheaper crude; private banks and autos",
-   "laggards": "Upstream oil producers on weaker crude; IT stays hostage to the US AI-spending debate",
-   "tone": "A forward-looking read for today's session, the first of the week. Asia's chip-led rebound this morning builds on India's firm finish last Friday.",
+   "leaders": "Oil-sensitive sectors on cheaper crude; private banks and autos after Friday's rally",
+   "laggards": "Upstream oil producers on weaker crude; IT ahead of tonight's Oracle results",
+   "tone": "A pre-open read for today's session: the overnight signal has firmed into a positive indication, in line with the earlier note's view.",
    "watch": [
-    "Whether the Asian rebound holds through the morning",
+    "Whether the opening gain holds beyond the first hour",
     "India's November CPI and WPI at 16:00, after the close",
-    "Oracle's results after the US close, for the AI and IT read-through"
+    "Final-day demand for the OYO parent PRISM IPO tomorrow"
    ],
    "src": {
-    "title": "TradingKey: Japan, South Korea stocks open higher; Kospi, Nikkei 225 rise over 2%",
-    "url": "https://www.tradingkey.com/analysis/stocks/more/262347051-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
    }
   }
  },
  "insights": [
+  {
+   "key": "gift-nifty-1214",
+   "tag": "Opening",
+   "impact": "pos",
+   "title": "GIFT Nifty signals a positive start",
+   "line": "GIFT Nifty at 26,067.5 at 7:01 am, about 0.56% above Friday's Nifty close",
+   "more": [
+    "A later Business Standard reading had it at 26,147.5",
+    "Gains linked to a sharp fall in oil prices",
+    "Asian markets mixed after an early chip-led rebound"
+   ],
+   "src": {
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
+   },
+   "date": "2026-12-14",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-14",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "crude-pullback-1211",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Brent below $86 after weekly slide",
+   "line": "Brent settled at $84.77 on Friday, its lowest since August",
+   "more": [
+    "It fell 7.49% last week on Iran de-escalation hopes",
+    "Cheaper oil eases India's import bill and inflation"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: GIFT Nifty signals positive open; Asia markets mixed; Brent below $86",
+    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-14",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1605"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "FIIs net sellers, DIIs buyers on Friday",
+   "line": "FIIs sold a net Rs 444.45 crore; DIIs bought Rs 1,272.32 crore",
+   "more": [
+    "Domestic buying has offset foreign selling",
+    "Provisional cash-market figures"
+   ],
+   "src": {
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-14",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "1635"
+   }
+  },
+  {
+   "key": "india-cpi",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "CPI and WPI due at 4 pm today",
+   "line": "November inflation lands after the close; October CPI was 6.09%",
+   "more": [
+    "October CPI sat above the RBI's 6% upper band",
+    "The RBI raised the repo rate by 50 bp to 6% this month"
+   ],
+   "src": {
+    "title": "PIB/MoSPI: CPI press release for October 2026 (next release date)",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-14",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "1400"
+   }
+  },
   {
    "key": "asia-rout-1211",
    "tag": "Global",
@@ -80,61 +180,10 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "crude-pullback-1211",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Brent ends week at lowest since August",
-   "line": "Brent settled at $84.77 on Friday, down 6% on the day and 7.49% on the week",
-   "more": [
-    "Iran de-escalation hopes drove the slide",
-    "WTI settled at $77.20, down 7.16% on the week",
-    "Cheaper oil eases India's import bill and inflation"
-   ],
-   "src": {
-    "title": "FinanceFeeds: Oil price today: Brent $84.77 after a 7.5% weekly drop",
-    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-14",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "india-cpi",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "CPI and WPI due at 4 pm today",
-   "line": "November inflation lands after the close; October CPI was 6.09%",
-   "more": [
-    "October CPI sat above the RBI's 6% upper band",
-    "The RBI raised the repo rate by 50 bp to 6% this month"
-   ],
-   "src": {
-    "title": "PIB/MoSPI: CPI press release for October 2026 (next release date)",
-    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-14",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "1400"
    }
   },
   {
@@ -156,7 +205,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
@@ -209,31 +258,6 @@
    "first_seen": {
     "date": "2026-12-13",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "DIIs bought Rs 22,786 crore last week",
-   "line": "FPIs sold a net Rs 1,593 crore over the week, including Rs 444 crore on Friday",
-   "more": [
-    "Domestic buying offset foreign selling as the market rose",
-    "November saw a record Rs 1.56 lakh crore of FPI inflows"
-   ],
-   "src": {
-    "title": "Business Standard: Markets log weekly gains amid inflation concerns as oil prices decline",
-    "url": "https://www.business-standard.com/amp/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-13",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1635"
    }
   },
   {
