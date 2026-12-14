@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-14T16:36:22+05:30",
+ "generated_at": "2026-12-14T17:59:57+05:30",
  "date": "2026-12-14",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-14T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-14T18:00:00+05:30",
  "nifty": {
   "value": 25885.85,
   "chg": -35.95,
@@ -13,66 +13,21 @@
   "approx": true
  },
  "mood": {
-  "label": "Slightly lower close",
-  "score": -0.1,
-  "summary": "Indian shares ended a listless session slightly lower, with PSU banks, IT, FMCG and autos weighing and pharma and realty holding up, ahead of an inflation print that undershot forecasts.",
+  "label": "Steady into Tuesday",
+  "score": 0.15,
+  "summary": "Tuesday's session sets up a little steadier, as retail inflation undershot forecasts and US futures firmed, though Oracle's results overnight will decide the mood for IT.",
   "detail": {
-   "leaders": "Pharma and realty: Nifty Pharma, Nifty Realty",
-   "laggards": "Autos on the ABS draft: TVS Motor, Hero MotoCorp; PSU banks, IT and FMCG",
-   "tone": "A read of the finished session: unchanged in substance from the previous note; the news since is that retail inflation, released after the close, came in below expectations.",
+   "leaders": "Rate-sensitive sectors such as banks and realty, if the softer CPI eases rate worries",
+   "laggards": "Two-wheeler makers still digesting the ABS draft; IT hostage to Oracle's results",
+   "tone": "A forward-looking read for Tuesday 15 December. Monday closed slightly lower in a listless session; since then CPI came in below forecasts and US futures are pointing higher.",
    "watch": [
-    "How the market reads the softer-than-expected CPI at Tuesday's open",
-    "Oracle's results after the US close tonight",
-    "FII/DII provisional data for the session"
+    "Oracle's results after the US close and the reaction in Indian IT",
+    "FII/DII provisional data for Monday",
+    "Final-day demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "Upstox: Market Wrap, Dec 14: SENSEX falls 174 points, NIFTY50 settles at 25,886; PSBs, IT, FMCG drag",
-    "url": "https://upstox.com/news/market-news/trading/market-wrap-dec-14-sensex-falls-174-points-nifty-50-settles-at-25-886-ps-bs-it-fmcg-drag/article-205005/"
-   },
-   "movers": {
-    "up": {
-     "summary": "Pharma and realty were the day's firmest sectors",
-     "why": "Pharma held gains led by Sun Pharma, while realty also finished about 1% higher.",
-     "names": [
-      {
-       "name": "Nifty Pharma",
-       "dir": "up",
-       "move": "+~1%",
-       "line": "Sun Pharma, which has just completed its Organon buy, led the sector early"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "up",
-       "move": "+~1%",
-       "line": "Among the two sectors that rose about 1% at the close"
-      }
-     ],
-     "src": {
-      "title": "Business Standard: Stock Market Close: Sensex ends flat, Nifty at 25,932; realty, pharma indices rise 1% each",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-     }
-    },
-    "down": {
-     "summary": "Two-wheeler makers slid on a proposed ABS mandate",
-     "why": "A government draft to require dual-channel ABS on most two-wheelers from April 2028 weighed on autos.",
-     "names": [
-      {
-       "name": "TVS Motor",
-       "dir": "down",
-       "move": "-4%",
-       "line": "Entry-level bikes, most exposed to the ABS rule, are 50-55% of its volumes"
-      },
-      {
-       "name": "Hero MotoCorp",
-       "dir": "down",
-       "line": "Among the top midcap losers as the ABS draft weighed"
-      }
-     ],
-     "src": {
-      "title": "Business Today: Hero MotoCorp, TVS, Bajaj Auto: Why two wheeler stocks are falling; ABS draft impact",
-      "url": "https://businesstoday.in/markets/stocks/story/hero-motocorp-tvs-bajaj-auto-why-two-wheeler-stocks-are-falling-abs-draft-impact-573005-2026-12-14"
-     }
-    }
+    "title": "BeInCrypto: Stock futures rise as Oracle earnings put AI debt fears to the test",
+    "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
    }
   }
  },
@@ -81,11 +36,10 @@
    "key": "india-cpi",
    "tag": "Macro",
    "impact": "watch",
-   "title": "CPI rises to 6.17%, below 6.30% forecast",
-   "line": "November retail inflation, highest of 2026, but under economists' estimates",
+   "title": "CPI at 6.17% undershoots 6.30% forecast",
+   "line": "November retail inflation rose from 6.09% but less than expected",
    "more": [
-    "Up from 6.09% in October; food inflation rose to 9.04%",
-    "Rural inflation 6.74%, urban 5.46%",
+    "Food inflation rose to 9.04%",
     "Still above the RBI's 6% upper band after this month's 50 bp hike"
    ],
    "src": {
@@ -94,13 +48,64 @@
    },
    "thread": "rbi-policy",
    "date": "2026-12-14",
-   "slot": "1635",
-   "when": "16:35",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "1400"
+   }
+  },
+  {
+   "key": "us-ai-earnings-1214",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Oracle reports tonight; options imply ~15% move",
+   "line": "US futures edged higher ahead of the results, a test of AI spending",
+   "more": [
+    "Investors want strong cloud revenue and data-centre updates",
+    "Mizuho expects a beat but cut its target to $250 from $320",
+    "S&P 500 fell 3.2% last week, Nasdaq 2.5%"
+   ],
+   "src": {
+    "title": "BeInCrypto: Stock futures rise as Oracle earnings put AI debt fears to the test",
+    "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-14",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-13",
+    "slot": "outlook"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM IPO closes on Tuesday",
+   "line": "OYO parent's Rs 3,350 crore issue at Rs 12-13 shuts on 15 December",
+   "more": [
+    "Day 1 subscription was about 40%",
+    "Listing is scheduled for 18 December"
+   ],
+   "src": {
+    "title": "Millennium Post: OYO parent PRISM IPO subscribed 40% on Day 1",
+    "url": "https://www.millenniumpost.in/business/oyo-parent-prism-ipo-subscribed-40-on-day-1-686634"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-14",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
    }
   },
   {
@@ -122,7 +127,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-14",
     "slot": "1435"
@@ -146,7 +151,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-14",
     "slot": "1035"
@@ -170,7 +175,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-14",
     "slot": "1235"
@@ -223,31 +228,6 @@
    "first_seen": {
     "date": "2026-12-14",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "us-ai-earnings-1214",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Oracle reports after the US close tonight",
-   "line": "Consensus about $1.89 a share on roughly $21.3 billion revenue",
-   "more": [
-    "Cloud growth, capex and funding needs are the focus",
-    "Micron follows on Thursday"
-   ],
-   "src": {
-    "title": "Investing.com: Stocks to watch in the week ahead: December 14-18, 2026",
-    "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-14",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-13",
-    "slot": "outlook"
    }
   },
   {
@@ -373,31 +353,6 @@
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM IPO closes Tuesday",
-   "line": "OYO parent's Rs 3,350 crore issue at Rs 12-13 shuts on 15 December",
-   "more": [
-    "Day 1 subscription was about 40%",
-    "Listing is scheduled for 18 December"
-   ],
-   "src": {
-    "title": "Millennium Post: OYO parent PRISM IPO subscribed 40% on Day 1",
-    "url": "https://www.millenniumpost.in/business/oyo-parent-prism-ipo-subscribed-40-on-day-1-686634"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-13",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
