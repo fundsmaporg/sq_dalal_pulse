@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-14T17:59:57+05:30",
+ "generated_at": "2026-12-14T21:00:23+05:30",
  "date": "2026-12-14",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-14T18:00:00+05:30",
+ "asof": "2026-12-14T21:00:00+05:30",
  "nifty": {
   "value": 25885.85,
   "chg": -35.95,
@@ -13,25 +13,76 @@
   "approx": true
  },
  "mood": {
-  "label": "Steady into Tuesday",
-  "score": 0.15,
-  "summary": "Tuesday's session sets up a little steadier, as retail inflation undershot forecasts and US futures firmed, though Oracle's results overnight will decide the mood for IT.",
+  "label": "Firmer into Tuesday",
+  "score": 0.2,
+  "summary": "Tuesday's session sets up on a mildly firmer footing, with Wall Street's tech-led rebound and a softer CPI helping, though Oracle's results tonight and fresh Iran rhetoric are risks.",
   "detail": {
-   "leaders": "Rate-sensitive sectors such as banks and realty, if the softer CPI eases rate worries",
-   "laggards": "Two-wheeler makers still digesting the ABS draft; IT hostage to Oracle's results",
-   "tone": "A forward-looking read for Tuesday 15 December. Monday closed slightly lower in a listless session; since then CPI came in below forecasts and US futures are pointing higher.",
+   "leaders": "IT, if Wall Street's tech rebound and Oracle's results hold up; rate-sensitives on the softer CPI",
+   "laggards": "Two-wheeler makers digesting the ABS draft; oil-sensitive names if Iran tensions lift crude",
+   "tone": "A forward-looking read for Tuesday 15 December: a touch firmer than the previous note, as US stocks are trading higher led by technology.",
    "watch": [
-    "Oracle's results after the US close and the reaction in Indian IT",
-    "FII/DII provisional data for Monday",
-    "Final-day demand for the OYO parent PRISM IPO"
+    "Oracle's results after the US close and the read-through for Indian IT",
+    "Any follow-through on Trump's Iran remarks for crude",
+    "FII/DII provisional data for Monday"
    ],
    "src": {
-    "title": "BeInCrypto: Stock futures rise as Oracle earnings put AI debt fears to the test",
-    "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
+    "title": "AroundPrague: Stock Market Today: Dow edges up 91 points, Nasdaq gains 1% as Oracle rallies before earnings",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-ai-earnings-1214",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street rises as Oracle rallies pre-results",
+   "line": "Nasdaq up about 1% and S&P 500 about 0.6% in US trade, live",
+   "more": [
+    "Oracle up 5.5% to $102.53 ahead of results after the close",
+    "Options price a roughly 15% post-earnings move",
+    "Tech shares lead the rebound after two losing weeks"
+   ],
+   "src": {
+    "title": "AroundPrague: Stock Market Today: Dow edges up 91 points, Nasdaq gains 1% as Oracle rallies before earnings",
+    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-14",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-13",
+    "slot": "outlook"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Trump hints at renewed action against Iran",
+   "line": "Remarks reported as US futures rose; details not yet confirmed",
+   "more": [
+    "Brent had settled at $84.77 on Friday, lowest since August",
+    "A renewed offensive would threaten the recent oil slide"
+   ],
+   "src": {
+    "title": "Benzinga: Stock Market Today: Dow Jones, S&P 500 futures rise as Trump hints at renewed US offensive against Iran",
+    "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-14",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-08",
+    "slot": "0700"
+   }
+  },
   {
    "key": "india-cpi",
    "tag": "Macro",
@@ -40,7 +91,7 @@
    "line": "November retail inflation rose from 6.09% but less than expected",
    "more": [
     "Food inflation rose to 9.04%",
-    "Still above the RBI's 6% upper band after this month's 50 bp hike"
+    "Still above the RBI's 6% upper band"
    ],
    "src": {
     "title": "Business Standard: Retail inflation rises to 6.17% in November as food inflation hits 9.04%",
@@ -48,39 +99,13 @@
    },
    "thread": "rbi-policy",
    "date": "2026-12-14",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "us-ai-earnings-1214",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Oracle reports tonight; options imply ~15% move",
-   "line": "US futures edged higher ahead of the results, a test of AI spending",
-   "more": [
-    "Investors want strong cloud revenue and data-centre updates",
-    "Mizuho expects a beat but cut its target to $250 from $320",
-    "S&P 500 fell 3.2% last week, Nasdaq 2.5%"
-   ],
-   "src": {
-    "title": "BeInCrypto: Stock futures rise as Oracle earnings put AI debt fears to the test",
-    "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-14",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-13",
-    "slot": "outlook"
    }
   },
   {
@@ -102,7 +127,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
@@ -1259,31 +1284,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Brent slips below $90 on US stock build",
-   "line": "Brent fell 1.16% to settle at $89.70, lowest close in over two weeks",
-   "more": [
-    "US crude stocks rose 2.4 million barrels to 424.6 million",
-    "Another report puts the February contract settle at $90.10"
-   ],
-   "src": {
-    "title": "Nation Thailand: Brent falls 1.16% on December 9 as US crude stocks rise",
-    "url": "https://www.nationthailand.com/news/world/40074465"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-10",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "0700"
    }
   },
   {
