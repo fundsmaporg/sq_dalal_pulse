@@ -1,61 +1,34 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-14T08:45:54+05:30",
+ "generated_at": "2026-12-14T09:26:18+05:30",
  "date": "2026-12-14",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-14T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-14T09:25:00+05:30",
  "nifty": {
-  "value": 25921.8,
-  "chg": 202.35,
-  "pct": 0.79
- },
- "metrics": {
-  "brent_usd": {
-   "value": 84.77,
-   "asof": "Fri 11 Dec settlement",
-   "approx": false,
-   "src": {
-    "title": "Trading Economics: Brent crude oil",
-    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-   }
-  },
-  "fii_net_cr": {
-   "value": -444.45,
-   "asof": "Fri 11 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
-   }
-  },
-  "dii_net_cr": {
-   "value": 1272.32,
-   "asof": "Fri 11 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
-   }
-  }
+  "value": 25989.15,
+  "chg": 67.35,
+  "pct": 0.26,
+  "approx": true,
+  "asof_quote": "09:15"
  },
  "mood": {
-  "label": "Positive open likely",
-  "score": 0.35,
-  "summary": "Indian shares are set to open higher, with GIFT Nifty pointing up on cheaper oil and a firmer Asia, though inflation data after the close and foreign selling keep the move in check.",
+  "label": "Higher, then rangebound",
+  "score": 0.25,
+  "summary": "Indian shares opened higher on cheaper oil and the India-Canada trade deal, then settled into a narrow range, with state-run banks the clear drag in early trade.",
   "detail": {
-   "leaders": "Oil-sensitive sectors on cheaper crude; private banks and autos after Friday's rally",
-   "laggards": "Upstream oil producers on weaker crude; IT ahead of tonight's Oracle results",
-   "tone": "A pre-open read for today's session: the overnight signal has firmed into a positive indication, in line with the earlier note's view.",
+   "leaders": "Broad early buying on softer oil and the trade deal",
+   "laggards": "State-run banks, with Nifty PSU Bank the weakest group",
+   "tone": "A live read just after the open: the positive pre-open signal carried through to the opening trades, but the early push has flattened out.",
    "watch": [
-    "Whether the opening gain holds beyond the first hour",
-    "India's November CPI and WPI at 16:00, after the close",
-    "Final-day demand for the OYO parent PRISM IPO tomorrow"
+    "Whether the market breaks out of its early range",
+    "Whether PSU bank weakness spreads to private lenders",
+    "India's November CPI and WPI at 16:00"
    ],
    "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
+    "title": "Business Standard: Stock Market LIVE: Sensex in narrow range, Nifty around 25,900; Nifty PSU Bank down over 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
    }
   }
  },
@@ -64,25 +37,74 @@
    "key": "gift-nifty-1214",
    "tag": "Opening",
    "impact": "pos",
-   "title": "GIFT Nifty signals a positive start",
-   "line": "GIFT Nifty at 26,067.5 at 7:01 am, about 0.56% above Friday's Nifty close",
+   "title": "Market opens higher on oil and trade deal",
+   "line": "Sensex opened at 84,916.24 against Friday's 84,605.19",
    "more": [
-    "A later Business Standard reading had it at 26,147.5",
-    "Gains linked to a sharp fall in oil prices",
-    "Asian markets mixed after an early chip-led rebound"
+    "Pre-open gains credited to softer oil and the India-Canada pact",
+    "Sensex was up about 271 points at 9:15 am",
+    "Nifty PSU Bank fell more than 2% in early trade"
    ],
    "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
+    "title": "Zee Business: Stock Market Today: Sensex jumps 300 points, Nifty nears 26,000; PSU Banks drag",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-jumps-300-points-nifty-nears-26000-psu-banks-drag-406952"
    },
    "date": "2026-12-14",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-14",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "india-canada-cepa",
+   "tag": "Policy",
+   "impact": "pos",
+   "title": "Canada trade pact lifts early sentiment",
+   "line": "The deal concluded over the weekend was cited as a support at the open",
+   "more": [
+    "Goyal says 97.7% of India's exports to Canada get duty-free access",
+    "Signing is planned for 2027"
+   ],
+   "src": {
+    "title": "HDFC Sky: Stock market today, Dec 14: Sensex, Nifty signal higher start on softer oil, Canada trade deal",
+    "url": "https://hdfcsky.com/news/pre-open-points-to-higher-start-on-softer-oil-canada-trade-deal-dec-14-2026"
+   },
+   "date": "2026-12-14",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-13",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "india-cpi",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "CPI and WPI due at 4 pm today",
+   "line": "November inflation lands after the close; October CPI was 6.09%",
+   "more": [
+    "October CPI sat above the RBI's 6% upper band",
+    "The RBI raised the repo rate by 50 bp to 6% this month"
+   ],
+   "src": {
+    "title": "PIB/MoSPI: CPI press release for October 2026 (next release date)",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-14",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "1400"
    }
   },
   {
@@ -104,7 +126,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1605"
@@ -129,35 +151,10 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
     "slot": "1635"
-   }
-  },
-  {
-   "key": "india-cpi",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "CPI and WPI due at 4 pm today",
-   "line": "November inflation lands after the close; October CPI was 6.09%",
-   "more": [
-    "October CPI sat above the RBI's 6% upper band",
-    "The RBI raised the repo rate by 50 bp to 6% this month"
-   ],
-   "src": {
-    "title": "PIB/MoSPI: CPI press release for October 2026 (next release date)",
-    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-14",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "1400"
    }
   },
   {
@@ -234,30 +231,6 @@
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
-   }
-  },
-  {
-   "key": "india-canada-cepa",
-   "tag": "Policy",
-   "impact": "pos",
-   "title": "India and Canada conclude trade pact",
-   "line": "Goyal says 97.7% of India's exports to Canada will get duty-free access",
-   "more": [
-    "Talks concluded after seven rounds; signing planned for 2027",
-    "No concessions on sensitive items such as dairy, sugar and autos"
-   ],
-   "src": {
-    "title": "The Tribune: India-Canada CEPA a 'done deal', Goyal says; 97.7% of exports to get duty-free access",
-    "url": "https://tribuneindia.com/news/business/india-canada-cepa-a-done-deal-goyal-says-97-7-of-exports-to-get-duty-free-access"
-   },
-   "date": "2026-12-13",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-13",
-    "slot": "1800"
    }
   },
   {
