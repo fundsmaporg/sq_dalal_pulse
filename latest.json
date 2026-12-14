@@ -1,25 +1,24 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-13T21:00:17+05:30",
- "date": "2026-12-13",
- "slot": "outlook",
- "slot_label": "Outlook",
- "stage": "Weekend outlook",
- "asof": "2026-12-13T21:00:00+05:30",
+ "generated_at": "2026-12-14T06:59:59+05:30",
+ "date": "2026-12-14",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-14T07:00:00+05:30",
  "nifty": {
   "value": 25921.8,
   "chg": 202.35,
-  "pct": 0.79,
-  "asof_quote": "Fri 11 Dec close"
+  "pct": 0.79
  },
  "metrics": {
   "brent_usd": {
-   "value": 85,
-   "asof": "Fri 11 Dec close (below $85)",
-   "approx": true,
+   "value": 84.77,
+   "asof": "Fri 11 Dec settlement",
+   "approx": false,
    "src": {
-    "title": "ANI: Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
-    "url": "https://www.aninews.in/news/business/markets-likely-to-remain-range-bound-amid-global-cues-crude-oil-weakness-nifty-faces-key-resistance-at-2615020261212181905/"
+    "title": "Trading Economics: Brent crude oil",
+    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
    }
   },
   "fii_net_cr": {
@@ -42,34 +41,85 @@
   }
  },
  "mood": {
-  "label": "Mildly constructive start",
-  "score": 0.2,
-  "summary": "The week opens Monday on a mildly constructive note, helped by cheaper oil, steady domestic buying and a new trade deal, but inflation data and a US AI-earnings test keep risk appetite measured.",
+  "label": "Firm start likely",
+  "score": 0.35,
+  "summary": "Indian shares look set for a firm start, with Asia rebounding on chip stocks and oil at a four-month low, though inflation data after the close and tonight's Oracle results keep traders measured.",
   "detail": {
-   "leaders": "Autos and private banks on lower crude; exporters on the India-Canada trade pact",
-   "laggards": "IT, facing a US AI-earnings test from Oracle and Micron; rate-sensitives if inflation stays sticky",
-   "tone": "The week-ahead outlook for Monday 14 December, a normal trading day. It follows a week that closed higher on a large-cap rally; the weekend added a trade deal and little else.",
+   "leaders": "Oil-sensitive sectors such as paints, aviation and OMCs on cheaper crude; private banks and autos",
+   "laggards": "Upstream oil producers on weaker crude; IT stays hostage to the US AI-spending debate",
+   "tone": "A forward-looking read for today's session, the first of the week. Asia's chip-led rebound this morning builds on India's firm finish last Friday.",
    "watch": [
-    "India's November CPI and WPI after Monday's close",
-    "Oracle's results late Monday US time, a read on AI spending for IT",
-    "Whether FPIs return as buyers after a week of net selling"
+    "Whether the Asian rebound holds through the morning",
+    "India's November CPI and WPI at 16:00, after the close",
+    "Oracle's results after the US close, for the AI and IT read-through"
    ],
    "src": {
-    "title": "ANI: Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
-    "url": "https://www.aninews.in/news/business/markets-likely-to-remain-range-bound-amid-global-cues-crude-oil-weakness-nifty-faces-key-resistance-at-2615020261212181905/"
+    "title": "TradingKey: Japan, South Korea stocks open higher; Kospi, Nikkei 225 rise over 2%",
+    "url": "https://www.tradingkey.com/analysis/stocks/more/262347051-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
    }
   }
  },
  "insights": [
   {
+   "key": "asia-rout-1211",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Asia rebounds as chip stocks recover",
+   "line": "Kospi up about 2% and Nikkei 1.5-2% early, after Friday's sharp falls",
+   "more": [
+    "Kospi had closed down 5.36% on Friday",
+    "Gains follow a stabilisation in US chip stocks",
+    "Japan's Tankan factory index rose to +27 from +24"
+   ],
+   "src": {
+    "title": "MLQ: Nikkei rises 1.5% and Kospi 2% as Tankan shows factory mood at +27",
+    "url": "https://mlq.ai/news/nikkei-rises-15-and-kospi-2-as-tankan-shows-factory-mood-at-27/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-14",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "crude-pullback-1211",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Brent ends week at lowest since August",
+   "line": "Brent settled at $84.77 on Friday, down 6% on the day and 7.49% on the week",
+   "more": [
+    "Iran de-escalation hopes drove the slide",
+    "WTI settled at $77.20, down 7.16% on the week",
+    "Cheaper oil eases India's import bill and inflation"
+   ],
+   "src": {
+    "title": "FinanceFeeds: Oil price today: Brent $84.77 after a 7.5% weekly drop",
+    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-14",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1605"
+   }
+  },
+  {
    "key": "india-cpi",
    "tag": "Macro",
    "impact": "watch",
-   "title": "CPI and WPI due Monday evening",
-   "line": "November inflation lands at 16:00 on 14 December, after the close",
+   "title": "CPI and WPI due at 4 pm today",
+   "line": "November inflation lands after the close; October CPI was 6.09%",
    "more": [
-    "October CPI was 6.09%, above the RBI's 6% upper band",
-    "WPI inflation was last at 12.29%",
+    "October CPI sat above the RBI's 6% upper band",
     "The RBI raised the repo rate by 50 bp to 6% this month"
    ],
    "src": {
@@ -77,9 +127,9 @@
     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10457_20261112_15543001.pdf"
    },
    "thread": "rbi-policy",
-   "date": "2026-12-13",
-   "slot": "outlook",
-   "when": "Outlook",
+   "date": "2026-12-14",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -91,22 +141,21 @@
    "key": "us-ai-earnings-1214",
    "tag": "Global",
    "impact": "watch",
-   "title": "Oracle, Micron test the AI trade this week",
-   "line": "Oracle reports after Monday's US close; Micron on Thursday",
+   "title": "Oracle reports after the US close tonight",
+   "line": "Consensus about $1.89 a share on roughly $21.3 billion revenue",
    "more": [
-    "Oracle consensus: about $1.89 a share on roughly $21.3 billion revenue",
-    "Investors will watch Oracle's cloud growth, capex and funding needs",
-    "Micron is about half the market value reporting that week"
+    "Cloud growth, capex and funding needs are the focus",
+    "Micron follows on Thursday"
    ],
    "src": {
     "title": "Investing.com: Stocks to watch in the week ahead: December 14-18, 2026",
     "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
    },
    "thread": "it-sector",
-   "date": "2026-12-13",
-   "slot": "outlook",
-   "when": "Outlook",
-   "updated": false,
+   "date": "2026-12-14",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-13",
@@ -130,9 +179,9 @@
    "thread": "us-rates",
    "date": "2026-12-13",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
@@ -154,9 +203,9 @@
    },
    "date": "2026-12-13",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "1800"
@@ -179,12 +228,12 @@
    "thread": "fii-flows",
    "date": "2026-12-13",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1035"
+    "date": "2026-12-08",
+    "slot": "1635"
    }
   },
   {
@@ -204,37 +253,12 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-13",
    "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "crude-pullback-1211",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Brent slips below $85 into the weekend",
-   "line": "Easing geopolitical tension and an ample 2027 supply outlook weigh on oil",
-   "more": [
-    "Reports put Friday's Brent between about $84.50 and $86",
-    "Cheaper oil eases India's import bill and inflation risk"
-   ],
-   "src": {
-    "title": "ANI: Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
-    "url": "https://www.aninews.in/news/business/markets-likely-to-remain-range-bound-amid-global-cues-crude-oil-weakness-nifty-faces-key-resistance-at-2615020261212181905/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-13",
-   "slot": "1800",
-   "when": "18:00",
+   "when": "Sun · Outlook",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1605"
+    "date": "2026-12-12",
+    "slot": "0800"
    }
   },
   {
@@ -386,31 +410,6 @@
    }
   },
   {
-   "key": "asia-rout-1211",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "India withstands global AI stock rout",
-   "line": "Benchmarks rose while KOSPI fell 5.3% and Nikkei 3.7%",
-   "more": [
-    "Wall Street's sell-off was driven by AI and tech stocks",
-    "Analysts cited India's limited exposure to AI-heavy US stocks"
-   ],
-   "src": {
-    "title": "National Herald: Sensex edges higher, Nifty slips as India withstands global AI stock rout",
-    "url": "https://www.nationalheraldindia.com/business/sensex-edges-higher-nifty-slips-as-india-withstands-global-ai-stock-rout"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "1535",
-   "when": "Fri · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1335"
-   }
-  },
-  {
    "key": "losers-1211",
    "tag": "Stocks",
    "impact": "neg",
@@ -527,7 +526,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slot": "0700"
    }
   },
@@ -675,8 +674,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1800"
+    "date": "2026-12-08",
+    "slot": "1405"
    }
   },
   {
@@ -748,7 +747,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slot": "0700"
    }
   },
@@ -1189,7 +1188,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slot": "0700"
    }
   },
@@ -1768,7 +1767,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slot": "1105"
    }
   },
@@ -1865,8 +1864,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1005"
+    "date": "2026-12-08",
+    "slot": "0925"
    }
   },
   {
@@ -2059,8 +2058,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1800"
+    "date": "2026-12-08",
+    "slot": "0845"
    }
   },
   {
@@ -2158,296 +2157,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-08",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "late-buying-1207",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Metals, durables, pharma join late rally",
-   "line": "Buying broadens beyond IT into the close",
-   "more": [
-    "Nifty Metal, Consumer Durables, Healthcare and Pharma among top gainers",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex ends choppy trade 681 pts up on buying in IT stocks; Nifty at 25,921",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
-   },
-   "date": "2026-12-07",
-   "slot": "1605",
-   "when": "Mon · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1505"
-   }
-  },
-  {
-   "key": "pharma-1207",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Pharma, healthcare outperform late",
-   "line": "Nifty Pharma and Nifty Healthcare among the day's better sectors",
-   "more": [
-    "Business Standard closing-auction update",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 400 points, Nifty at 25,832 in closing auction session",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
-   },
-   "date": "2026-12-07",
-   "slot": "1535",
-   "when": "Mon · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "delta-corp-1207",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Delta Corp shares surge 16%",
-   "line": "The casino and gaming firm is among the day's biggest gainers",
-   "more": [
-    "Business Standard live blog headline",
-    "No trigger reported yet"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 100 pts; Nifty tops 25,700; Delta Corp shares surge 16%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
-   },
-   "date": "2026-12-07",
-   "slot": "1305",
-   "when": "Mon · 13:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "bank-midcaps-1207",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "DCB Bank, RBL Bank rally",
-   "line": "Smaller private lenders gain while the wider banking pack is mixed",
-   "more": [
-    "DCB Bank up 6.06%, RBL Bank up 3.67%",
-    "City Union Bank up 2.63%"
-   ],
-   "src": {
-    "title": "Business Upturn: Banking sector stocks today, December 7: DCB Bank jumps 6.06%, RBL Bank rises 3.67%, City Union Bank up 2.63%",
-    "url": "https://businessupturn.com/finance/stock-market/banking-sector-stocks-today-december-7-dcb-bank-jumps-6-06-rbl-bank-rises-3-67-city-union-bank-up-2-63/"
-   },
-   "date": "2026-12-07",
-   "slot": "1305",
-   "when": "Mon · 13:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "ev-stocks-1207",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Ola Electric falls 5.6%",
-   "line": "EV names trade lower while two-wheeler makers like Bajaj Auto gain",
-   "more": [
-    "Ola Electric down 5.64%",
-    "Bajaj Auto up 1.81%"
-   ],
-   "src": {
-    "title": "Business Upturn: Auto sector stocks today, December 7: Ola Electric falls 5.64%, VST Tillers 1.10%, Force Motors down 1.09%",
-    "url": "https://businessupturn.com/finance/stock-market/auto-sector-stocks-today-december-7-ola-electric-falls-5-64-vst-tillers-1-10-force-motors-down-1-09/"
-   },
-   "date": "2026-12-07",
-   "slot": "1305",
-   "when": "Mon · 13:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "midday-losers-1207",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "SBI Life, Kotak lead midday losers",
-   "line": "SBI Life and Kotak Mahindra Bank are down about 1.7% each at noon",
-   "more": [
-    "Max Healthcare also among the losers",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "HDFC Sky: Top Gainers & Losers Today, December 7, 2026 at 12:00 PM IST",
-    "url": "https://hdfcsky.com/news/top-gainers-losers-december-7-2026-at-12-pm"
-   },
-   "date": "2026-12-07",
-   "slot": "1235",
-   "when": "Mon · 12:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "dr-reddys-fda",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Dr Reddy's holds record after FDA nod",
-   "line": "The stock stays near a record after US approval for two biosimilars",
-   "more": [
-    "Up 3.45% earlier in the session",
-    "Biosimilars to Amgen's Prolia and Xgeva"
-   ],
-   "src": {
-    "title": "Upstox: Dr. Reddy's Lab shares gain 4% to hit 52-week high on receiving US FDA approval for Denosumab biosimilars",
-    "url": "https://upstox.com/news/market-news/stocks/dr-reddy-s-lab-shares-gain-4-to-hit-52-week-high-on-receiving-us-fda-approval-for-denosumab-biosimilars/article-204567/"
-   },
-   "date": "2026-12-07",
-   "slot": "1235",
-   "when": "Mon · 12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "oswal-pumps-1207",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Oswal Pumps surge still unexplained",
-   "line": "No fresh order or filing has been reported for today's 10% jump",
-   "more": [
-    "Recent rallies followed solar pump orders, most recently in late October",
-    "Check exchange filings for any update"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty tops 25,700; Oswal Pumps shares surge 10%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
-   },
-   "date": "2026-12-07",
-   "slot": "1135",
-   "when": "Mon · 11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "hg-infra-1207",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "H.G. Infra shares jump 13%",
-   "line": "The construction company's stock surges in morning trade",
-   "more": [
-    "Business Standard live blog headline",
-    "Reason not yet reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex rises 100 pts, Nifty tops 25,750; H.G. Infra shares jump 13%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
-   },
-   "date": "2026-12-07",
-   "slot": "1005",
-   "when": "Mon · 10:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "opening-1207",
-   "tag": "Opening",
-   "impact": "pos",
-   "title": "IT, pharma and healthcare lead early",
-   "line": "Realty is the weakest sector as the market holds modest gains",
-   "more": [
-    "Zee Business: Nifty IT up 1.7% early",
-    "Upstox: Reliance, Trent and Kotak Mahindra Bank among early losers"
-   ],
-   "src": {
-    "title": "Zee Business: Stock Market Today: Sensex nears 84,000, Nifty above 25,700; Nifty IT up 1.7%",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-nears-84000-nifty-above-25700-nifty-it-up-17-406553"
-   },
-   "date": "2026-12-07",
-   "slot": "1005",
-   "when": "Mon · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "stocks-in-news-1207",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "IOC, Poonawalla Fincorp in focus",
-   "line": "IOC approves ₹16,649 cr of projects; Poonawalla Fincorp closes a ₹3,000 cr QIP",
-   "more": [
-    "SBI MF raises its stake in Mahindra Lifespace to 8.16%",
-    "Adani Ports plans to double cargo capacity over a decade"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch Today (Dec 7): SpiceJet, Vodafone Idea, BPCL, Dr Reddy's, IOC and more",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-7-spicejet-vodafone-idea-bpcl-dr-reddy-s-ioc-and-more-406548"
-   },
-   "date": "2026-12-07",
-   "slot": "0925",
-   "when": "Mon · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "asia-1207",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Seoul opens higher after AI rout",
-   "line": "KOSPI opened about 1.9% higher on bargain hunting after Friday's 5% fall",
-   "more": [
-    "Friday: KOSPI down 5.01%, Nikkei down 2.7% on OpenAI revenue worries",
-    "SoftBank fell 7% on Friday",
-    "No Monday Nikkei open found yet"
-   ],
-   "src": {
-    "title": "Korea Times: Seoul stocks open nearly 2% higher on bargain hunting despite AI jitters",
-    "url": "https://koreatimes.co.kr/economy/20261207/seoul-stocks-open-nearly-2-higher-on-bargain-hunting-despite-ai-jitters"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-07",
-   "slot": "0700",
-   "when": "Mon · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-07",
     "slot": "0700"
    }
   }
