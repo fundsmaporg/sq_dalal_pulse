@@ -1,49 +1,49 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-14T14:06:05+05:30",
+ "generated_at": "2026-12-14T14:36:06+05:30",
  "date": "2026-12-14",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-14T14:05:00+05:30",
+ "asof": "2026-12-14T14:35:00+05:30",
+ "nifty": {
+  "value": 25869.65,
+  "chg": -52.12,
+  "pct": -0.2,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Quiet, mildly red",
+  "label": "Narrow, negative bias",
   "score": -0.15,
-  "summary": "Indian shares are drifting in a tight band below the previous close into the last stretch, with state-run banks, broker stocks and two-wheelers weighing and pharma lending support.",
+  "summary": "Indian shares remain stuck just below the previous close in a narrow afternoon range, with state-run banks and two-wheelers weighing and smallcaps holding small gains.",
   "detail": {
-   "leaders": "Pharma holds up: Sun Pharma, Nifty Pharma",
-   "laggards": "Two-wheelers and state-run banks: TVS Motor, Hero MotoCorp, Nifty PSU Bank",
-   "tone": "A read on market behaviour rather than a fresh timed print: a quiet stretch with no clear change from the previous note, as the market waits for the 4 pm inflation data.",
+   "leaders": "Smallcaps: Nifty Smallcap 100",
+   "laggards": "Two-wheeler makers on the ABS draft: TVS Motor, Hero MotoCorp",
+   "tone": "A live read: slightly steadier than the previous note, as the benchmarks pared a little of their loss but stayed in a narrow, negative range; the wholesale inflation print is out.",
    "watch": [
-    "Whether the two-wheeler selling spreads across autos",
-    "India's November CPI and WPI at 16:00",
+    "India's November CPI at 16:00",
+    "Whether PSU bank selling eases into the close",
     "Oracle's results after the US close tonight"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty near 25,850; Nifty PSU Bank drops 3%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty near 25,850; India's WPI eases to 11.92%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Pharma is the standout gainer in a flat market",
-     "why": "Pharma is drawing buyers led by Sun Pharma, which has just closed a large US acquisition.",
+     "summary": "Smallcaps hold small gains while the benchmarks slip",
+     "why": "Buying in smaller stocks has held up even as heavyweights drag the headline indices lower.",
      "names": [
       {
-       "name": "Sun Pharma",
+       "name": "Nifty Smallcap 100",
        "dir": "up",
-       "move": "+3.27%",
-       "line": "Top Nifty gainer after completing its acquisition of US-based Organon"
-      },
-      {
-       "name": "Nifty Pharma",
-       "dir": "up",
-       "move": "+1.26%",
-       "line": "Sector gauge lifted by Sun Pharma's surge"
+       "move": "+0.26%",
+       "line": "In the green at the 1 pm update while the Nifty slipped"
       }
      ],
      "src": {
-      "title": "HDFC Sky: Sensex, Nifty flat as oil prices rise; Sun Pharma gains",
-      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-14-2026-open-report-sensex-nifty-trade-flat-as-oil-climbs-all-eyes-on-inflation-data"
+      "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty near 25,850; Nifty PSU Bank drops 3%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
      }
     },
     "down": {
@@ -72,23 +72,47 @@
  },
  "insights": [
   {
+   "key": "wpi-inflation",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "WPI inflation eases to 11.92%",
+   "line": "Wholesale inflation for November cooled from 12.29% the previous month",
+   "more": [
+    "Retail CPI for November is still due at 16:00",
+    "The RBI raised the repo rate by 50 bp to 6% this month"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty near 25,850; India's WPI eases to 11.92%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-14",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-14",
+    "slot": "1435"
+   }
+  },
+  {
    "key": "capmkt-1214",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Capital-market stocks slide up to 6%",
-   "line": "Angel One and BSE lead losses among brokers and exchanges",
+   "title": "PSU banks and brokers weigh on market",
+   "line": "Nifty PSU Bank down about 3%; Angel One and BSE fell up to 6% earlier",
    "more": [
-    "Nifty PSU Bank also down about 3%",
-    "No specific trigger for the capital-market fall has been reported",
-    "Nifty SmallCap 100 up 0.26% at 1 pm; MidCap 100 flat"
+    "No specific trigger for either move has been reported",
+    "Quick Heal hit a 10% upper circuit in a quiet tape"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 400 pts; Angel One, BSE & capital market shares fall up to 6%",
+    "title": "Business Standard: Stock Market LIVE: Sensex down 300 pts, Nifty below 25,900; Sun Pharma, Bajaj Finserv top losers",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
    },
    "date": "2026-12-14",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1435",
+   "when": "14:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -101,18 +125,18 @@
    "tag": "Regulation",
    "impact": "neg",
    "title": "ABS draft keeps two-wheelers under pressure",
-   "line": "Hero MotoCorp among top midcap losers; Swiggy also weak",
+   "line": "Govt proposes dual-channel ABS on most two-wheelers from April 2028",
    "more": [
-    "Govt proposes dual-channel ABS on most two-wheelers from April 2028",
-    "TVS Motor touched a low of Rs 4,243, down 5.53%"
+    "TVS Motor touched a low of Rs 4,243, down 5.53%",
+    "Hero MotoCorp among top midcap losers"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Swiggy, Hero MotoCorp top MidCap losers",
-    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    "title": "Business Today: Hero MotoCorp, TVS, Bajaj Auto: Why two wheeler stocks are falling; ABS draft impact",
+    "url": "https://businesstoday.in/markets/stocks/story/hero-motocorp-tvs-bajaj-auto-why-two-wheeler-stocks-are-falling-abs-draft-impact-573005-2026-12-14"
    },
    "date": "2026-12-14",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1435",
+   "when": "14:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -138,7 +162,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-14",
     "slot": "1035"
@@ -163,7 +187,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "1400"
