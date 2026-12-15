@@ -1,33 +1,56 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T08:46:29+05:30",
+ "generated_at": "2026-12-15T09:26:14+05:30",
  "date": "2026-12-15",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-15T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-15T09:25:00+05:30",
  "nifty": {
-  "value": 25885.85,
-  "chg": -35.95,
-  "pct": -0.14,
-  "approx": true
+  "value": 25983.2,
+  "chg": 47,
+  "pct": 0.18,
+  "approx": true,
+  "asof_quote": "09:16"
  },
  "mood": {
-  "label": "Gap-up open likely",
-  "score": 0.4,
-  "summary": "Indian shares are set for a gap-up open as an India-US interim trade deal lifts sentiment, outweighing a weak overnight lead from Wall Street and a soft start in Asia.",
+  "label": "Firm, deal-led open",
+  "score": 0.35,
+  "summary": "Indian shares opened higher on the India-US interim trade deal, with pharma and healthcare leading the early buying, though the gains are more measured than the pre-open signal suggested.",
   "detail": {
-   "leaders": "Export sectors named in the trade deal: auto components, textiles, gems and jewellery, pharma",
-   "laggards": "IT and banks may lag if the US sell-off and AI financing worries carry over",
-   "tone": "A pre-open read for today's session: much firmer than the previous note, as the trade deal news has turned a soft setup into a gap-up signal.",
+   "leaders": "Pharma and healthcare: Nifty Pharma, Nifty Healthcare",
+   "laggards": "No clear laggard group reported in the first trades",
+   "tone": "A live read just after the open: in line with the previous note's gap-up call, though the opening move is smaller than GIFT Nifty implied.",
    "watch": [
-    "Whether the gap-up holds after the first hour",
-    "Details and signing timeline of the trade pact",
+    "Whether the market holds above the previous close after the first hour",
+    "Export sectors such as textiles and auto parts on the deal",
     "Final-day demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "Business Today: India US trade deal: Stocks to watch as Gift Nifty signals gap up start",
-    "url": "https://www.businesstoday.in/markets/stocks/story/india-us-trade-deal-stocks-to-watch-as-gift-nifty-signals-gap-up-start-market-outlook-573256-2026-12-15"
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 26,000; pharma, healthcare shares outperform",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "Pharma and healthcare lead the opening gains",
+     "why": "Pharma is among the export sectors expected to gain from the interim India-US trade deal.",
+     "names": [
+      {
+       "name": "Nifty Pharma",
+       "dir": "up",
+       "line": "Pharma named among export sectors in focus after the trade deal"
+      },
+      {
+       "name": "Nifty Healthcare",
+       "dir": "up",
+       "line": "Outperformed in early trade alongside pharma"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 26,000; pharma, healthcare shares outperform",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+     }
+    }
    }
   }
  },
@@ -36,22 +59,21 @@
    "key": "india-us-trade",
    "tag": "Policy",
    "impact": "pos",
-   "title": "India, US conclude interim trade deal",
-   "line": "Eligible Indian goods to face a 17% US tariff, per reports of the joint statement",
+   "title": "Trade deal lifts the open",
+   "line": "Sensex opened at 84,907.71 against a previous close of 84,602.55",
    "more": [
-    "About $16bn of exports, over 1,850 categories, exempt from the extra levy",
-    "Auto parts quota, aircraft-part relief and gems preference reported",
-    "Takes effect after signing; an earlier framework cited 18%"
+    "Interim pact sets a 17% US tariff on eligible Indian exports, per reports",
+    "Implementation depends on signing and legal procedures"
    ],
    "src": {
-    "title": "ANI: 17% US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
-    "url": "https://www.aninews.in/news/business/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal20261215045902/"
+    "title": "Zee Business: India-US trade deal lifts D-Street mood; Sensex opens near 84,900, Nifty above 26,000",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-india-us-trade-deal-lifts-d-street-mood-sensex-opens-near-84900-nifty-above-26000-407021"
    },
    "thread": "india-us-trade",
    "date": "2026-12-15",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-15",
@@ -62,20 +84,20 @@
    "key": "gift-nifty-1215",
    "tag": "Opening",
    "impact": "pos",
-   "title": "GIFT Nifty points to a gap-up start",
-   "line": "Readings of about 26,060-26,098 ahead of the open",
+   "title": "Open smaller than GIFT Nifty signalled",
+   "line": "Nifty up about 47 points in opening trade after GIFT pointed higher",
    "more": [
-    "Upstox cites a roughly 128-point higher open",
-    "Business Today puts resistance at 26,100, support at 25,885"
+    "GIFT Nifty was near 26,057 before the open",
+    "Sensex later up about 200 points; Nifty briefly topped 26,000"
    ],
    "src": {
-    "title": "Upstox: GIFT NIFTY futures hint gap-up opening on Dec 15; key things which could move markets",
-    "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
+    "title": "Trade Brains: Sensex & Nifty live updates, 15 December: India-US trade deal in focus",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-15-december-india-us-trade-deal-in-focus-textile-pharma-and-export-stocks-to-watch-12909897"
    },
    "date": "2026-12-15",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-15",
@@ -86,11 +108,11 @@
    "key": "us-close-1214",
    "tag": "Global",
    "impact": "neg",
-   "title": "Wall Street fell overnight, S&P 500 -1.15%",
-   "line": "Tech and banks reversed an early gain on AI financing and rate worries",
+   "title": "Wall Street's overnight slide is the offset",
+   "line": "S&P 500 fell 1.15% on AI financing and rate worries",
    "more": [
-    "Dow down 494 points; Nasdaq down 1.18%",
-    "Oracle beat estimates after the close"
+    "Oracle beat estimates after the close",
+    "Asia opened lower"
    ],
    "src": {
     "title": "Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
@@ -98,8 +120,8 @@
    },
    "thread": "global-markets",
    "date": "2026-12-15",
-   "slot": "0845",
-   "when": "8:45",
+   "slot": "0925",
+   "when": "9:25",
    "updated": true,
    "is_new": true,
    "first_seen": {
