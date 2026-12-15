@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T07:00:25+05:30",
+ "generated_at": "2026-12-15T08:46:29+05:30",
  "date": "2026-12-15",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-15T07:00:00+05:30",
+ "asof": "2026-12-15T08:45:00+05:30",
  "nifty": {
   "value": 25885.85,
   "chg": -35.95,
@@ -13,34 +13,84 @@
   "approx": true
  },
  "mood": {
-  "label": "Soft start likely",
-  "score": -0.15,
-  "summary": "Indian shares face a soft to flat start, as Wall Street reversed lower overnight and Asia opened in the red, though Oracle's strong results offer some relief for tech sentiment.",
+  "label": "Gap-up open likely",
+  "score": 0.4,
+  "summary": "Indian shares are set for a gap-up open as an India-US interim trade deal lifts sentiment, outweighing a weak overnight lead from Wall Street and a soft start in Asia.",
   "detail": {
-   "leaders": "IT may find support after Oracle's beat and 80% cloud growth",
-   "laggards": "Banks and rate-sensitives if US rate worries spread; two-wheelers still digesting the ABS draft",
-   "tone": "A forward-looking read for today's session: softer than the previous note, as the US rebound faded into a broad sell-off and Asia opened lower.",
+   "leaders": "Export sectors named in the trade deal: auto components, textiles, gems and jewellery, pharma",
+   "laggards": "IT and banks may lag if the US sell-off and AI financing worries carry over",
+   "tone": "A pre-open read for today's session: much firmer than the previous note, as the trade deal news has turned a soft setup into a gap-up signal.",
    "watch": [
-    "Whether Oracle's after-hours gain holds and lifts Indian IT",
-    "Asian markets' direction after a weak open",
+    "Whether the gap-up holds after the first hour",
+    "Details and signing timeline of the trade pact",
     "Final-day demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "CEO Economy: S&P 500 sinks 1.15% to 6,984.58 as Dow falls 494 points and Nasdaq drops 1.18%",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+    "title": "Business Today: India US trade deal: Stocks to watch as Gift Nifty signals gap up start",
+    "url": "https://www.businesstoday.in/markets/stocks/story/india-us-trade-deal-stocks-to-watch-as-gift-nifty-signals-gap-up-start-market-outlook-573256-2026-12-15"
    }
   }
  },
  "insights": [
   {
+   "key": "india-us-trade",
+   "tag": "Policy",
+   "impact": "pos",
+   "title": "India, US conclude interim trade deal",
+   "line": "Eligible Indian goods to face a 17% US tariff, per reports of the joint statement",
+   "more": [
+    "About $16bn of exports, over 1,850 categories, exempt from the extra levy",
+    "Auto parts quota, aircraft-part relief and gems preference reported",
+    "Takes effect after signing; an earlier framework cited 18%"
+   ],
+   "src": {
+    "title": "ANI: 17% US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+    "url": "https://www.aninews.in/news/business/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal20261215045902/"
+   },
+   "thread": "india-us-trade",
+   "date": "2026-12-15",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "gift-nifty-1215",
+   "tag": "Opening",
+   "impact": "pos",
+   "title": "GIFT Nifty points to a gap-up start",
+   "line": "Readings of about 26,060-26,098 ahead of the open",
+   "more": [
+    "Upstox cites a roughly 128-point higher open",
+    "Business Today puts resistance at 26,100, support at 25,885"
+   ],
+   "src": {
+    "title": "Upstox: GIFT NIFTY futures hint gap-up opening on Dec 15; key things which could move markets",
+    "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
+   },
+   "date": "2026-12-15",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "us-close-1214",
    "tag": "Global",
    "impact": "neg",
-   "title": "Wall Street reverses lower, S&P 500 -1.15%",
-   "line": "S&P 500 closed at 6,984.58 after erasing a morning gain of nearly 1%",
+   "title": "Wall Street fell overnight, S&P 500 -1.15%",
+   "line": "Tech and banks reversed an early gain on AI financing and rate worries",
    "more": [
-    "Dow fell 494 points to 48,499.55; Nasdaq down 1.18%",
-    "Chipmakers, big tech and banks sold off on AI financing and rate worries"
+    "Dow down 494 points; Nasdaq down 1.18%",
+    "Oracle beat estimates after the close"
    ],
    "src": {
     "title": "Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
@@ -48,9 +98,9 @@
    },
    "thread": "global-markets",
    "date": "2026-12-15",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": false,
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-15",
@@ -77,7 +127,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
@@ -102,7 +152,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "0700"
