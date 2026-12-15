@@ -1,91 +1,122 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T16:36:30+05:30",
+ "generated_at": "2026-12-15T18:00:14+05:30",
  "date": "2026-12-15",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-15T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-15T18:00:00+05:30",
  "nifty": {
   "value": 25900.6,
   "pct": -0.12,
   "chg": -30.9
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 84.68,
+   "asof": "2026-12-15 02:41 UTC",
+   "approx": true,
+   "src": {
+    "title": "OilPriceAPI: Oil prices today, WTI and Brent",
+    "url": "https://www.oilpriceapi.com/oil-prices-today"
+   }
+  }
+ },
  "mood": {
-  "label": "Expiry-day drift",
-  "score": -0.15,
-  "summary": "Indian benchmarks closed marginally lower on weekly expiry as profit booking in banks, oil and IT heavyweights offset pharma strength, while midcaps and smallcaps finished flat.",
+  "label": "Cautious into Wednesday",
+  "score": 0.0,
+  "summary": "Indian equities head into Wednesday on a cautious footing after a slightly lower close, with firmer US futures and tonight's US producer-price data setting the tone.",
   "detail": {
-   "leaders": "Pharma and capital goods: Sun Pharma, L&T, Nifty Pharma",
-   "laggards": "IT, banks and oil heavyweights: Infosys, ICICI Bank, Reliance",
-   "tone": "A read on the finished session: unchanged from the previous note, with the close confirmed slightly lower and the broader market flat; today's provisional flow data was not yet out.",
+   "leaders": "Pharma after Sun Pharma's Organon close; trade-deal exporters",
+   "laggards": "IT heavyweights such as Infosys; oil-linked Reliance",
+   "tone": "A forward-looking read for the next session: steadier than the previous note's close reading, as US futures firmed after Oracle's results, though US inflation data is still to come.",
    "watch": [
+    "US November PPI tonight and Wall Street's reaction",
     "Provisional FII and DII flows for today",
-    "Wall Street's reaction to Monday's tech sell-off",
-    "PRISM IPO allotment on Wednesday ahead of its Friday listing"
+    "Allotment of the PRISM IPO on Wednesday"
    ],
    "src": {
-    "title": "DSIJ: Closing Bell: Nifty 50 ends at 25,900, Sensex falls 143 points due to profit booking",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-ends-at-25900-sensex-falls-143-points-due-to-profit-booking-61013"
-   },
-   "movers": {
-    "up": {
-     "summary": "Sun Pharma led a pharma rally while exporters held deal gains",
-     "why": "Pharma outperformed on Sun Pharma's completed Organon buy, while some capital-goods names also gained.",
-     "names": [
-      {
-       "name": "Sun Pharma",
-       "dir": "up",
-       "move": "+2.57%",
-       "line": "Top Sensex gainer after completing its roughly $11.75bn Organon acquisition"
-      },
-      {
-       "name": "Nifty Pharma",
-       "dir": "up",
-       "move": "+1.2%",
-       "line": "Best sector of the day, led by Sun Pharma's rally"
-      },
-      {
-       "name": "L&T",
-       "dir": "up",
-       "move": "+2.04%",
-       "line": "Among the top Sensex gainers on a day of selective buying"
-      }
-     ],
-     "src": {
-      "title": "Zee Business: Closing Bell: Sensex falls 143 points, Nifty below 25,950 despite India-US trade deal",
-      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-lower-despite-india-us-trade-deal-optimism-pharma-auto-stocks-gain-407063"
-     }
-    },
-    "down": {
-     "summary": "Heavyweights in IT, banks and oil dragged the benchmarks lower",
-     "why": "Profit booking in index heavyweights, particularly IT, banking and oil-related shares, outweighed the trade-deal optimism.",
-     "names": [
-      {
-       "name": "Infosys",
-       "dir": "down",
-       "line": "IT heavyweight weighed down by weak global tech cues all day"
-      },
-      {
-       "name": "ICICI Bank",
-       "dir": "down",
-       "line": "Among the bank heavyweights that dragged the Sensex"
-      },
-      {
-       "name": "Reliance Industries",
-       "dir": "down",
-       "line": "Oil-related heavyweight as Nifty Oil and Gas was among the worst sectors"
-      }
-     ],
-     "src": {
-      "title": "Zee Business: Closing Bell: Sensex falls 143 points, Nifty below 25,950 despite India-US trade deal",
-      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-lower-despite-india-us-trade-deal-optimism-pharma-auto-stocks-gain-407063"
-     }
-    }
+    "title": "FinanceFeeds: Dow Jones 48,500: Tuesday futures rise after Oracle beat, PPI today",
+    "url": "https://financefeeds.com/dow-jones-48500-tuesday-futures-rise-oracle-beat-ppi-today-bull-49500-bear-48150"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-ppi-1215",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US producer prices due tonight",
+   "line": "November PPI is released at 8:30 am ET, or 7 pm IST",
+   "more": [
+    "Economists expect a 0.2% monthly fall, mostly on cheaper fuel",
+    "October PPI rose 0.3% on the month and 6.5% on the year"
+   ],
+   "src": {
+    "title": "PrimeXBT: US PPI preview: can producer prices cool as 2026 comes to an end?",
+    "url": "https://primexbt.com/market-research/us-ppi-preview-can-producer-prices-cool-as-2026-comes-to-an-end/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-15",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "us-futures-1215",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US futures firm after Monday's slide",
+   "line": "Dow and Nasdaq futures rose as Oracle's beat eased AI-spending worries",
+   "more": [
+    "The Dow fell 494 points on Monday as tech and banks slid",
+    "Snapshots put Nasdaq 100 futures up about 0.45% to 0.73%"
+   ],
+   "src": {
+    "title": "Investing.com: U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+    "url": "https://investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-15",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "infosys-1215",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Infosys ends 2.11% lower",
+   "line": "IT heavyweight closed at Rs 1,164.10, the day's biggest index drag",
+   "more": [
+    "Reliance fell 0.99% to Rs 1,271",
+    "TCS bucked the trend, rising 0.59%"
+   ],
+   "src": {
+    "title": "Univest: Infosys share price prediction for tomorrow, 16 Dec 2026",
+    "url": "https://univest.in/blogs/infosys-share-price-prediction-for-tomorrow-16-december-2026"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-15",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1800"
+   }
+  },
   {
    "key": "expiry-1215",
    "tag": "Stocks",
@@ -104,7 +135,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1635"
@@ -128,7 +159,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1205"
@@ -153,7 +184,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
     "slot": "0700"
