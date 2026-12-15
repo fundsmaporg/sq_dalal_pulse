@@ -1,60 +1,66 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T12:06:25+05:30",
+ "generated_at": "2026-12-15T12:36:13+05:30",
  "date": "2026-12-15",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-15T12:05:00+05:30",
+ "asof": "2026-12-15T12:35:00+05:30",
+ "nifty": {
+  "value": 25876.5,
+  "pct": -0.21,
+  "chg": -55.0,
+  "asof_quote": "12:00"
+ },
  "mood": {
-  "label": "Rangebound, soft",
+  "label": "Stuck in range",
   "score": -0.1,
-  "summary": "Indian benchmarks are stuck in a narrow band just below the previous close, with autos and private banks steady while metals and realty lag and trade-deal exporters keep rallying.",
+  "summary": "Indian benchmarks are stuck in a tight range below the previous close, with midcaps and smallcaps lagging while textile and seafood exporters stay in demand on the India-US trade deal.",
   "detail": {
-   "leaders": "Trade-deal exporters: Apex Frozen Foods, Avanti Feeds, Trident",
+   "leaders": "Textile exporters: Arvind, Trident, Gokaldas Exports",
    "laggards": "IT heavyweight Infosys",
-   "tone": "A live read on market behaviour rather than a fresh timed print: slightly softer than the previous note, as the late-morning recovery stalled and the benchmarks drifted back within their range.",
+   "tone": "A live read: little changed from the previous note, with the benchmarks rangebound and the broader market now trailing the headline indices.",
    "watch": [
-    "Whether autos and private banks can lift the benchmarks back above the previous close",
+    "Whether midcap and smallcap weakness spreads into the afternoon",
     "Profit booking in exporters if the deal's signing slips",
     "Closing demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty around 25,900; CMPDI shares jump 8%",
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts, Nifty around 25,900; SMIDs underperform",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Seafood and textile exporters lead on the India-US trade deal",
-     "why": "The interim deal cuts the US tariff on eligible Indian goods and gives marine products preferential treatment.",
+     "summary": "Textile exporters lead as the deal lowers US tariffs on Indian apparel",
+     "why": "The interim deal sets a 17% US tariff on eligible Indian goods, below the 25% the industry had expected.",
      "names": [
       {
-       "name": "Apex Frozen Foods",
+       "name": "Arvind",
        "dir": "up",
-       "move": "up ~15%",
-       "line": "Shrimp exporter with heavy US exposure tops the trade-deal pack"
-      },
-      {
-       "name": "Avanti Feeds",
-       "dir": "up",
-       "move": "up ~8.5%",
-       "line": "Shrimp feed and processing name rides the same seafood tailwind"
+       "move": "up ~11%",
+       "line": "Denim and apparel maker is the standout gainer in the textile pack"
       },
       {
        "name": "Trident",
        "dir": "up",
-       "move": "up ~8%",
-       "line": "Home-textile exporter jumps as the deal improves US market access"
+       "move": "+7.95%",
+       "line": "Home-textile exporter jumps on better access to the US market"
+      },
+      {
+       "name": "Gokaldas Exports",
+       "dir": "up",
+       "move": "+7.3%",
+       "line": "Garment exporter with large US-brand clients rides the deal"
       }
      ],
      "src": {
-      "title": "Business Standard: India-US trade deal impact: Gokaldas, Avanti, Apex Frozen zoom up to 15%",
-      "url": "https://www.business-standard.com/amp/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html"
+      "title": "Deccan Herald: From textiles to jewellery, seafood, footwear... How stock market reacted to India-US trade deal",
+      "url": "https://www.deccanherald.com/business/markets/from-textiles-to-jewellery-seafood-footwear-how-stock-market-reacted-to-india-us-trade-deal-4254746"
      }
     },
     "down": {
-     "summary": "Infosys remains the main drag as overseas tech weakness spills over",
-     "why": "Weak cues from Wall Street and Asia have outweighed the trade deal for index heavyweights through the morning.",
+     "summary": "Infosys stays the main index drag on overseas tech weakness",
+     "why": "Weak cues from Wall Street and Asia have weighed on index heavyweights all day, offsetting the trade-deal cheer.",
      "names": [
       {
        "name": "Infosys",
@@ -75,20 +81,21 @@
    "key": "india-us-trade",
    "tag": "Policy",
    "impact": "pos",
-   "title": "Trident joins the textile rally",
-   "line": "Home-textile maker jumps about 8% on the India-US interim trade deal",
+   "title": "Arvind leads textile rally on deal",
+   "line": "Arvind up 11%, Trident ~8%, Gokaldas 7.3% as exporters cheer a 17% US tariff",
    "more": [
-    "Seafood names Apex Frozen and Avanti Feeds lead the deal trade",
-    "Interim pact sets a 17% US tariff on eligible Indian goods"
+    "The 17% rate is below the 25% the industry had expected",
+    "Welspun Living up about 6% and Vardhman Textiles 4.45%",
+    "Deal reportedly signed on the sidelines of the G20 summit in Miami"
    ],
    "src": {
-    "title": "QuantMirror: Trident shares jump 8% after India-US trade deal media reports",
-    "url": "https://quantmirror.org/news/trident-shares-jump-8-after-india-us-trade-deal-media-reports-will-rally-d208802b"
+    "title": "Deccan Herald: From textiles to jewellery, seafood, footwear... How stock market reacted to India-US trade deal",
+    "url": "https://www.deccanherald.com/business/markets/from-textiles-to-jewellery-seafood-footwear-how-stock-market-reacted-to-india-us-trade-deal-4254746"
    },
    "thread": "india-us-trade",
    "date": "2026-12-15",
-   "slot": "1205",
-   "when": "12:05",
+   "slot": "1235",
+   "when": "12:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -97,23 +104,47 @@
    }
   },
   {
+   "key": "smid-lag-1215",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Midcaps, smallcaps underperform",
+   "line": "Broader indices trail the benchmarks despite the rally in export names",
+   "more": [
+    "Business Standard: Nifty MidCap 100 and SmallCap 100 lag",
+    "Benchmarks have stayed in a narrow range all morning"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts, Nifty around 25,900; SMIDs underperform",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+   },
+   "date": "2026-12-15",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1235"
+   }
+  },
+  {
    "key": "sector-split-1215",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Autos, private banks steady; metals lag",
-   "line": "Nifty Auto and Nifty Private Bank outperform while metal and realty fall most",
+   "title": "Autos, private banks hold up",
+   "line": "Nifty Auto and Nifty Private Bank outperform; metal and realty weakest",
    "more": [
-    "Business Standard: indices stuck in a narrow range on the trade deal",
-    "Nifty IT slipped about 0.3%"
+    "Nifty IT slipped about 0.3% in the morning",
+    "Infosys and Kotak Bank among the main Sensex drags"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty around 25,900; CMPDI shares jump 8%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
    },
    "date": "2026-12-15",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": false,
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-15",
@@ -138,7 +169,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1205"
