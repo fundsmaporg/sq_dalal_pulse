@@ -1,54 +1,60 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T14:06:16+05:30",
+ "generated_at": "2026-12-15T14:36:08+05:30",
  "date": "2026-12-15",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-15T14:05:00+05:30",
+ "asof": "2026-12-15T14:35:00+05:30",
+ "nifty": {
+  "value": 25951.85,
+  "pct": 0.08,
+  "chg": 20.35,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Mild weakness persists",
-  "score": -0.1,
-  "summary": "Indian benchmarks remain mildly in the red in a narrow afternoon range, with Kotak Bank weighing on financials while trade-deal exporters hold their sharp gains.",
+  "label": "Afternoon recovery",
+  "score": 0.1,
+  "summary": "Indian benchmarks have climbed back to around the previous close in afternoon trade, led by autos and private banks, while realty, FMCG and capital-market stocks lag.",
   "detail": {
-   "leaders": "Trade-deal exporters: Mirza International, Vaibhav Global",
+   "leaders": "Auto parts: Bharat Forge, Sona BLW",
    "laggards": "Kotak Mahindra Bank",
-   "tone": "A live read on market behaviour rather than a fresh timed print: a touch weaker than the previous note, with the benchmarks unable to climb back to the previous close.",
+   "tone": "A live read: firmer than the previous note, as the benchmarks clawed back to the previous close with autos and private banks doing the lifting.",
    "watch": [
-    "Whether the benchmarks recover the previous close in the last hour",
-    "Any update from Kotak on restoring its digital services",
-    "Grey-market tone for PRISM after bidding closes"
+    "Whether the recovery holds through the closing hour",
+    "Capital-market stocks, which are sliding without a clear trigger",
+    "Any update from Kotak on restoring its digital services"
    ],
    "src": {
-    "title": "Business Standard Hindi: Stock Market LIVE: market weakness persists, Sensex below 84,500; Kotak Bank, PowerGrid top losers",
-    "url": "https://hindi.business-standard.com/markets/stock-market/stock-market-live-updates-15th-december-sensex-nifty-india-us-trade-deal-modi-trump-meeting-gift-nifty-crude-oil-id-17950535383"
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty near 26,000; Bharat Forge gains 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Footwear and jewellery exporters hold the lead on the India-US deal",
-     "why": "The interim deal sets a 17% US tariff on eligible Indian goods and gives diamonds and jewellery preferential access.",
+     "summary": "Auto-parts makers with big US sales gain on the trade deal",
+     "why": "The interim deal locks in a 17% US tariff and a preferential quota for Indian auto parts.",
      "names": [
       {
-       "name": "Mirza International",
+       "name": "Bharat Forge",
        "dir": "up",
-       "move": "+17%",
-       "line": "Leather-footwear exporter leads its sector as the deal eases US access"
+       "move": "up ~3%",
+       "line": "Earns about 38% of revenue in the US, so lower tariffs matter most"
       },
       {
-       "name": "Vaibhav Global",
+       "name": "Sona BLW Precision Forgings",
        "dir": "up",
-       "move": "+14.86%",
-       "line": "US-focused jewellery retailer tops the deal-linked names"
+       "move": "up ~3%",
+       "line": "US-exposed drivetrain parts maker rides the auto-parts quota"
       }
      ],
      "src": {
-      "title": "Business Today: India US trade deal: Gokaldas, Goldiam, Avanti Feeds, Welspun Living and other stocks rally up to 16%",
-      "url": "https://www.businesstoday.in/markets/trending-stocks/story/india-us-trade-deal-gokaldas-exports-goldiam-avanti-feeds-welspun-living-and-other-stocks-rally-up-to-16-573331-2026-12-15"
+      "title": "Way Thinker: India-US trade deal buoys 6 sectors, these 48 stocks could see a sharp rise",
+      "url": "https://waythinker.com/business/india-us-trade-deal-buoys-6-sectors-these-48-stocks-could-see-a-sharp-rise/"
      }
     },
     "down": {
-     "summary": "Kotak Bank leads Sensex losers after a cloud security scare",
-     "why": "Financials are the drag, with Kotak hit by its suspension of digital services as a precaution.",
+     "summary": "Kotak Bank stays among the top Sensex losers after a cloud security scare",
+     "why": "The lender suspended some digital services as a precaution, which keeps the stock under pressure.",
      "names": [
       {
        "name": "Kotak Mahindra Bank",
@@ -66,6 +72,80 @@
   }
  },
  "insights": [
+  {
+   "key": "india-us-trade",
+   "tag": "Policy",
+   "impact": "pos",
+   "title": "Auto parts join the trade-deal rally",
+   "line": "Bharat Forge, Sona BLW and Balkrishna Industries rise about 3%",
+   "more": [
+    "Deal includes a preferential quota for Indian auto parts",
+    "Bharat Forge earns about 38% of its revenue in the US",
+    "Formal steps to implement the deal are still pending"
+   ],
+   "src": {
+    "title": "Way Thinker: India-US trade deal buoys 6 sectors, these 48 stocks could see a sharp rise",
+    "url": "https://waythinker.com/business/india-us-trade-deal-buoys-6-sectors-these-48-stocks-could-see-a-sharp-rise/"
+   },
+   "thread": "india-us-trade",
+   "date": "2026-12-15",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "capmkt-1215",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Capital-market stocks slide up to 4%",
+   "line": "Brokers and market-infrastructure names fall in afternoon trade",
+   "more": [
+    "Angel One down about 2%, per Univest",
+    "No specific trigger reported so far"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty below 26,000; capital mkt shares decline up to 4%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+   },
+   "date": "2026-12-15",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "sector-split-1215",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Realty and FMCG lag as autos lead",
+   "line": "Nifty Auto and private banks outperform; realty and FMCG fall most",
+   "more": [
+    "Business Standard sector read at 2 pm",
+    "Benchmarks have been stuck in a narrow range all day"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty near 26,000; Bharat Forge gains 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+   },
+   "date": "2026-12-15",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1205"
+   }
+  },
   {
    "key": "oyo-ipo",
    "tag": "Listing",
@@ -86,7 +166,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
@@ -111,35 +191,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "india-us-trade",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Exporter rally rests on a pending signature",
-   "line": "Deal-linked stocks have surged though the pact is not yet in force",
-   "more": [
-    "The deal takes effect only once the final text is signed",
-    "Analysts warn a signing delay could trigger profit booking"
-   ],
-   "src": {
-    "title": "Business Today: India US trade deal: Gokaldas, Goldiam, Avanti Feeds, Welspun Living and other stocks rally up to 16%",
-    "url": "https://www.businesstoday.in/markets/trending-stocks/story/india-us-trade-deal-gokaldas-exports-goldiam-avanti-feeds-welspun-living-and-other-stocks-rally-up-to-16-573331-2026-12-15"
-   },
-   "thread": "india-us-trade",
-   "date": "2026-12-15",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-15",
-    "slot": "0845"
    }
   },
   {
@@ -189,30 +244,6 @@
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1235"
-   }
-  },
-  {
-   "key": "sector-split-1215",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Autos, private banks hold up",
-   "line": "Nifty Auto and Nifty Private Bank outperform; metal and realty weakest",
-   "more": [
-    "Nifty IT slipped about 0.3% in the morning",
-    "Infosys and Kotak Bank among the main Sensex drags"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty around 25,900; CMPDI shares jump 8%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
-   },
-   "date": "2026-12-15",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-15",
-    "slot": "1205"
    }
   },
   {
