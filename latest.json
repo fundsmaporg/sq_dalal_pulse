@@ -1,48 +1,77 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T10:06:21+05:30",
+ "generated_at": "2026-12-15T10:37:33+05:30",
  "date": "2026-12-15",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-15T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-15T10:35:00+05:30",
+ "nifty": {
+  "value": 25857.45,
+  "pct": -0.29,
+  "chg": -74.05,
+  "asof_quote": "10:00"
+ },
  "mood": {
-  "label": "Gains pared",
-  "score": 0.15,
-  "summary": "Indian shares have pared most of their trade-deal opening gains and are hovering just above the previous close, with IT and pharma holding firm while the early enthusiasm fades.",
+  "label": "Deal rally fizzles",
+  "score": -0.1,
+  "summary": "Indian benchmarks have slipped below the previous close as weak global tech cues outweigh the trade deal, though seafood and textile exporters are rallying hard in a split market.",
   "detail": {
-   "leaders": "IT and pharma: Tech Mahindra, Nifty Pharma",
-   "laggards": "No clear laggard group reported yet",
-   "tone": "A read on market behaviour rather than a fresh timed print: softer than the previous note, as the benchmarks gave back most of the opening pop.",
+   "leaders": "Trade-deal exporters: Apex Frozen Foods, Avanti Feeds",
+   "laggards": "IT and autos: Infosys, M&M",
+   "tone": "A live read: weaker than the previous note, with the benchmarks now below the previous close while trade-deal stocks keep climbing, so the index understates the action beneath it.",
    "watch": [
-    "Whether the market slips back below the previous close",
-    "Export stocks such as textiles and auto parts on the deal",
+    "Whether index heavyweights recover ground lost to weak global cues",
+    "Profit booking in exporters if the deal's signing slips",
     "Final-day demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty around 26,000; pharma, healthcare shares outperform",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty below 25,900; Infosys, M&M shares top losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT and pharma hold the market's early gains",
-     "why": "IT is taking comfort from Oracle's strong results overnight, while pharma is among the sectors seen gaining from the trade deal.",
+     "summary": "Seafood exporters lead as the trade deal favours shrimp shipments",
+     "why": "Marine products get preferential treatment under the interim India-US deal, and the US is a key market for Indian shrimp.",
      "names": [
       {
-       "name": "Tech Mahindra",
+       "name": "Apex Frozen Foods",
        "dir": "up",
-       "move": "+1.64%",
-       "line": "Top Sensex gainer as IT stocks gain after Oracle's beat"
+       "move": "up ~15%",
+       "line": "Shrimp exporter with heavy US exposure, top of the trade-deal pack"
       },
       {
-       "name": "Nifty Pharma",
+       "name": "Avanti Feeds",
        "dir": "up",
-       "line": "Pharma named among export sectors in focus after the trade deal"
+       "move": "up ~8.5%",
+       "line": "Shrimp feed and processing name rides the same seafood tailwind"
       }
      ],
      "src": {
-      "title": "Khanlist: Sensex, Nifty open higher on India-US trade deal optimism; IT stocks gain",
-      "url": "https://khanlist.com/story/sensex-nifty-open-higher-on-india-us-trade-deal-optimism-it-e0757390"
+      "title": "Business Standard: India-US trade deal impact: Gokaldas, Avanti, Apex Frozen zoom up to 15%",
+      "url": "https://www.business-standard.com/amp/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html"
+     }
+    },
+    "down": {
+     "summary": "Infosys and M&M are the heaviest drags on the benchmarks",
+     "why": "Weak cues from Wall Street and Asia are outweighing the trade-deal optimism for heavyweight index names.",
+     "names": [
+      {
+       "name": "Infosys",
+       "dir": "down",
+       "move": "-1.66%",
+       "line": "Top loser in early trade as global tech selling weighs on IT"
+      },
+      {
+       "name": "M&M",
+       "dir": "down",
+       "move": "-0.81%",
+       "line": "Among the top Sensex losers despite the deal's export cheer"
+      }
+     ],
+     "src": {
+      "title": "HDFC Sky: Sensex, Nifty fall despite India-US trade deal",
+      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-15-2026-open-report-sensex-nifty-slip-in-early-trade-as-weak-global-cues-offset-india-us-trade-deal"
      }
     }
    }
@@ -53,44 +82,21 @@
    "key": "india-us-trade",
    "tag": "Policy",
    "impact": "pos",
-   "title": "Exporters in focus on India-US deal",
-   "line": "Textiles, gems and jewellery and auto components seen as likely beneficiaries",
+   "title": "Seafood, textile exporters jump on deal",
+   "line": "Apex Frozen up ~15%, Avanti Feeds ~8.5% as marine products win preferential terms",
    "more": [
-    "Analysts expect midcaps and smallcaps to gain more than the Nifty",
-    "Interim pact sets a 17% US tariff on eligible Indian goods, per reports"
+    "Pact aims to double bilateral trade to $500bn by 2030",
+    "ICICI Securities: 5% more US apparel share could add $4bn of exports",
+    "Deal not yet in force; a signing delay could trigger profit booking"
    ],
    "src": {
-    "title": "Zee Business: India-US Trade Deal: Which stocks could rally? Anil Singhvi names textiles, auto ancillary picks",
-    "url": "https://www.zeebiz.com/market-news/news-india-us-trade-deal-which-stocks-could-rally-anil-singhvi-names-textiles-auto-ancillary-picks-407019"
+    "title": "Business Standard: India-US trade deal impact: Gokaldas, Avanti, Apex Frozen zoom up to 15%",
+    "url": "https://www.business-standard.com/amp/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html"
    },
    "thread": "india-us-trade",
    "date": "2026-12-15",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-15",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "gift-nifty-1215",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Opening pop fades",
-   "line": "Sensex pared most gains after opening near 84,907",
-   "more": [
-    "Sensex was up only about 0.07% at 9:28 am",
-    "Eternal and HDFC Bank also among early gainers"
-   ],
-   "src": {
-    "title": "Khanlist: Sensex, Nifty open higher on India-US trade deal optimism; IT stocks gain",
-    "url": "https://khanlist.com/story/sensex-nifty-open-higher-on-india-us-trade-deal-optimism-it-e0757390"
-   },
-   "date": "2026-12-15",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -100,27 +106,51 @@
   },
   {
    "key": "us-ai-earnings-1214",
-   "tag": "Results",
-   "impact": "pos",
-   "title": "Oracle beat lifts IT",
-   "line": "Tech Mahindra leads Sensex gainers after Oracle's results",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Global tech selling drags Infosys",
+   "line": "Weak Wall Street and Asian cues outweigh the trade deal for index heavyweights",
    "more": [
-    "Oracle's cloud revenue rose 80%",
-    "Adjusted EPS $2.04 vs $1.89 expected"
+    "Infosys fell 1.66% in early trade, the top loser",
+    "M&M was down 0.81%"
    ],
    "src": {
-    "title": "Benzinga: Oracle tops Q2 estimates as cloud revenue jumps 80%",
-    "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+    "title": "HDFC Sky: Sensex, Nifty fall despite India-US trade deal",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-15-2026-open-report-sensex-nifty-slip-in-early-trade-as-weak-global-cues-offset-india-us-trade-deal"
    },
    "thread": "it-sector",
    "date": "2026-12-15",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
+   }
+  },
+  {
+   "key": "gift-nifty-1215",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "Opening gains fully reversed",
+   "line": "Nifty slipped below 25,900 after opening above 26,000",
+   "more": [
+    "Business Standard: Sensex down about 244 points by 10 am",
+    "Realty and metal among the weakest sectors"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 200 pts, Nifty below 25,900; Infosys, M&M shares top losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+   },
+   "date": "2026-12-15",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0845"
    }
   },
   {
