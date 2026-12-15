@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-14T21:00:23+05:30",
- "date": "2026-12-14",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-14T21:00:00+05:30",
+ "generated_at": "2026-12-15T07:00:25+05:30",
+ "date": "2026-12-15",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-15T07:00:00+05:30",
  "nifty": {
   "value": 25885.85,
   "chg": -35.95,
@@ -13,49 +13,99 @@
   "approx": true
  },
  "mood": {
-  "label": "Firmer into Tuesday",
-  "score": 0.2,
-  "summary": "Tuesday's session sets up on a mildly firmer footing, with Wall Street's tech-led rebound and a softer CPI helping, though Oracle's results tonight and fresh Iran rhetoric are risks.",
+  "label": "Soft start likely",
+  "score": -0.15,
+  "summary": "Indian shares face a soft to flat start, as Wall Street reversed lower overnight and Asia opened in the red, though Oracle's strong results offer some relief for tech sentiment.",
   "detail": {
-   "leaders": "IT, if Wall Street's tech rebound and Oracle's results hold up; rate-sensitives on the softer CPI",
-   "laggards": "Two-wheeler makers digesting the ABS draft; oil-sensitive names if Iran tensions lift crude",
-   "tone": "A forward-looking read for Tuesday 15 December: a touch firmer than the previous note, as US stocks are trading higher led by technology.",
+   "leaders": "IT may find support after Oracle's beat and 80% cloud growth",
+   "laggards": "Banks and rate-sensitives if US rate worries spread; two-wheelers still digesting the ABS draft",
+   "tone": "A forward-looking read for today's session: softer than the previous note, as the US rebound faded into a broad sell-off and Asia opened lower.",
    "watch": [
-    "Oracle's results after the US close and the read-through for Indian IT",
-    "Any follow-through on Trump's Iran remarks for crude",
-    "FII/DII provisional data for Monday"
+    "Whether Oracle's after-hours gain holds and lifts Indian IT",
+    "Asian markets' direction after a weak open",
+    "Final-day demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "AroundPrague: Stock Market Today: Dow edges up 91 points, Nasdaq gains 1% as Oracle rallies before earnings",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
+    "title": "CEO Economy: S&P 500 sinks 1.15% to 6,984.58 as Dow falls 494 points and Nasdaq drops 1.18%",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
    }
   }
  },
  "insights": [
   {
-   "key": "us-ai-earnings-1214",
+   "key": "us-close-1214",
    "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street rises as Oracle rallies pre-results",
-   "line": "Nasdaq up about 1% and S&P 500 about 0.6% in US trade, live",
+   "impact": "neg",
+   "title": "Wall Street reverses lower, S&P 500 -1.15%",
+   "line": "S&P 500 closed at 6,984.58 after erasing a morning gain of nearly 1%",
    "more": [
-    "Oracle up 5.5% to $102.53 ahead of results after the close",
-    "Options price a roughly 15% post-earnings move",
-    "Tech shares lead the rebound after two losing weeks"
+    "Dow fell 494 points to 48,499.55; Nasdaq down 1.18%",
+    "Chipmakers, big tech and banks sold off on AI financing and rate worries"
    ],
    "src": {
-    "title": "AroundPrague: Stock Market Today: Dow edges up 91 points, Nasdaq gains 1% as Oracle rallies before earnings",
-    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
+    "title": "Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-15",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "us-ai-earnings-1214",
+   "tag": "Results",
+   "impact": "pos",
+   "title": "Oracle beats; cloud revenue up 80%",
+   "line": "Adjusted EPS $2.04 vs $1.89 expected; revenue $22.1bn vs about $21.3bn",
+   "more": [
+    "Shares rose in extended trade; reports range from about 1% to 6%",
+    "Backlog fell to about $638bn; free cash flow negative",
+    "FY27 revenue guided above $90bn"
+   ],
+   "src": {
+    "title": "Benzinga: Oracle tops Q2 estimates as cloud revenue jumps 80%",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
    },
    "thread": "it-sector",
-   "date": "2026-12-14",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-15",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
+   }
+  },
+  {
+   "key": "asia-open-1215",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Asia opens lower on AI financing worries",
+   "line": "Nikkei down 0.81% and Kospi 1.35% at the open",
+   "more": [
+    "GIFT Nifty near-month futures were 16 points lower early",
+    "US rate-hike expectations also weighed on tech"
+   ],
+   "src": {
+    "title": "CNBC: Stock market today: Live updates",
+    "url": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-15",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0700"
    }
   },
   {
@@ -75,11 +125,11 @@
    "thread": "crude-iran-war",
    "date": "2026-12-14",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Mon · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "slot": "0700"
    }
   },
@@ -100,9 +150,9 @@
    "thread": "rbi-policy",
    "date": "2026-12-14",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Mon · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "1400"
@@ -125,7 +175,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-14",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Mon · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -150,7 +200,7 @@
    "thread": "rbi-policy",
    "date": "2026-12-14",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Mon · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -174,7 +224,7 @@
    },
    "date": "2026-12-14",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Mon · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -198,7 +248,7 @@
    },
    "date": "2026-12-14",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Mon · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -222,7 +272,7 @@
    },
    "date": "2026-12-14",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Mon · 14:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -247,7 +297,7 @@
    },
    "date": "2026-12-14",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Mon · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -271,7 +321,7 @@
    },
    "date": "2026-12-14",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Mon · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -296,7 +346,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-14",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Mon · 8:45",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -321,12 +371,12 @@
    "thread": "fii-flows",
    "date": "2026-12-14",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Mon · 8:45",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1635"
+    "date": "2026-12-09",
+    "slot": "0700"
    }
   },
   {
@@ -347,7 +397,7 @@
    "thread": "global-markets",
    "date": "2026-12-14",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Mon · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -645,7 +695,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "slot": "0700"
    }
   },
@@ -793,8 +843,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1405"
+    "date": "2026-12-09",
+    "slot": "1135"
    }
   },
   {
@@ -866,7 +916,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "slot": "0700"
    }
   },
@@ -1790,467 +1840,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-09",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "tesla-spacex-1208",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Tesla fell 10.7% as SpaceX talks ended",
-   "line": "Benzinga confirms Monday's slide after merger talks collapsed over valuation",
-   "more": [
-    "Adds to pressure on US megacap tech",
-    "Earlier single-source report now corroborated"
-   ],
-   "src": {
-    "title": "Benzinga: Stock Market Today: Tesla Tumbles 10.7%, SpaceX Talks Collapse",
-    "url": "https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
-   },
-   "date": "2026-12-08",
-   "slot": "2100",
-   "when": "Tue · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "banks-drag-1208",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Banks drag as investors await the Fed",
-   "line": "NationPress: banking weakness offset gains in select sectors",
-   "more": [
-    "Nifty could not hold above 26,000 into the close",
-    "Investors largely on the sidelines before Wednesday's Fed outcome"
-   ],
-   "src": {
-    "title": "NationPress: Sensex dips 71 points to 84,406 as banks drag ahead of Fed",
-    "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
-   },
-   "date": "2026-12-08",
-   "slot": "1635",
-   "when": "Tue · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1505"
-   }
-  },
-  {
-   "key": "realty-stocks",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Realty pack shines into the close",
-   "line": "Realty was the standout sector, helped by Godrej Properties' launch sales",
-   "more": [
-    "Godrej Properties' Bandra Bay sold Rs 2,300 crore on day one",
-    "Realty was Monday's weakest sector"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1605",
-   "when": "Tue · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "top-gainers-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Titan, HCLTech, Tata Steel top gainers",
-   "line": "Zee Business names them among the session's top Nifty gainers",
-   "more": [
-    "HCLTech recovered after early IT weakness",
-    "No stock-specific triggers reported for Titan or Tata Steel"
-   ],
-   "src": {
-    "title": "Zee Business: Closing Bell: Sensex, Nifty end higher for 3rd straight session; Titan, HCLTech, Tata Steel among top gainers",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-higher-for-3rd-straight-session-406657"
-   },
-   "date": "2026-12-08",
-   "slot": "1605",
-   "when": "Tue · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "nifty500-high-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Broader market outperforms benchmarks",
-   "line": "Midcap and smallcap indices keep rising even as the Sensex fades",
-   "more": [
-    "Business Standard: midcaps and smallcaps higher at 3 PM",
-    "Nifty 500 touched a two-year-plus high earlier in the day"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off 500 pts from day's high, Nifty below 26,000; bank shares drag",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1535",
-   "when": "Tue · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "psu-bank-realty-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Durables, realty, autos lead sectors",
-   "line": "Consumer durables topped sectors at 1:08 PM; realty and autos also strong",
-   "more": [
-    "Zee Business: Nifty Consumer Durables +2.41%, Realty +1.70%, Auto +1.22%",
-    "Midcap and smallcap indices still rising at 3 PM"
-   ],
-   "src": {
-    "title": "Zee Business: Stock Market Today: Sensex rises over 300 points, Nifty reclaims 26,000; Auto, IT & Realty stocks lead gains",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-rises-over-300-points-nifty-reclaims-26000-auto-it-realty-stocks-lead-gains-406650"
-   },
-   "date": "2026-12-08",
-   "slot": "1505",
-   "when": "Tue · 15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "it-sector",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "IT reverses its early losses",
-   "line": "Nifty IT fell 1.47% early but was among afternoon gainers",
-   "more": [
-    "Early: Tech Mahindra -3.5%, TCS -1.68%, HCLTech -1.40%",
-    "Zee Business: IT among the leaders by early afternoon"
-   ],
-   "src": {
-    "title": "Zee Business: Stock Market Today: Sensex rises over 300 points, Nifty reclaims 26,000; Auto, IT & Realty stocks lead gains",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-rises-over-300-points-nifty-reclaims-26000-auto-it-realty-stocks-lead-gains-406650"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-08",
-   "slot": "1505",
-   "when": "Tue · 15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "godrej-bandra-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Godrej Properties sells Rs 2,300 cr on launch",
-   "line": "Bandra Bay launch-day sales lift the stock and support realty",
-   "more": [
-    "Upstox: shares up 1.5%",
-    "Nifty Realty has been among the day's top sectors"
-   ],
-   "src": {
-    "title": "Upstox: Godrej Properties' Bandra Bay sells homes Rs 2,300 crore on launch day; shares rise 1.5%",
-    "url": "https://upstox.com/news/market-news/stocks/godrej-properties-bandra-bay-sells-homes-2-300-crore-on-launch-day-shares-rise-1-5/article-204633/"
-   },
-   "date": "2026-12-08",
-   "slot": "1435",
-   "when": "Tue · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "solarworld-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Solarworld jumps 13.76% on Rs 650 cr order",
-   "line": "Solar EPC order for projects up to 200 MW in Maharashtra",
-   "more": [
-    "HDFC Sky: shares surged in afternoon trade",
-    "Order disclosed in a 8 December regulatory filing"
-   ],
-   "src": {
-    "title": "HDFC Sky: Solarworld Energy Bags Rs 650 Cr Order; Shares Rise 13.76%",
-    "url": "https://hdfcsky.com/news/solarworld-energy-solutions-650-crore-solar-epc-order"
-   },
-   "date": "2026-12-08",
-   "slot": "1435",
-   "when": "Tue · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "jsw-steel-output-1208",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "JSW Steel output up 16% in November",
-   "line": "Crude steel production rises; shares edge up 0.24%",
-   "more": [
-    "HDFC Sky report on November production",
-    "Muted share reaction"
-   ],
-   "src": {
-    "title": "HDFC Sky: JSW Steel Production Rises 16%; Shares Gain 0.24%",
-    "url": "https://hdfcsky.com/news/jsw-steel-november-2026-crude-steel-production"
-   },
-   "date": "2026-12-08",
-   "slot": "1435",
-   "when": "Tue · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "amca-consortium-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "AMCA project worth Rs 15,000 crore",
-   "line": "Bharat Forge-led consortium to build five AMCA prototypes with ADA",
-   "more": [
-    "Data Patterns +12.38% at 10:07; Bharat Forge hit a session high",
-    "Stake split reported as 50/30/20 or 40/30/30 (sources differ)",
-    "Brokerages kept neutral ratings on Bharat Forge, per Investing.com"
-   ],
-   "src": {
-    "title": "Kotak Neo: Data Patterns Share Price Surges Nearly 14% on Rs 15,000 Crore AMCA Project Buzz as BEL Shares Slide",
-    "url": "https://kotakneo.com/news/stocks/data-patterns-share-price-surges-nearly-14-percent-on-rupees-15000-crore-amca-project-buzz-as-bel-shares-slide"
-   },
-   "date": "2026-12-08",
-   "slot": "1335",
-   "when": "Tue · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "bel-1208",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "BEL slides as AMCA rivals rally",
-   "line": "Defence PSU lags while consortium winners jump",
-   "more": [
-    "Kotak Neo headline pairs BEL's fall with Data Patterns' surge",
-    "No BEL-specific news reported"
-   ],
-   "src": {
-    "title": "Kotak Neo: Data Patterns Share Price Surges Nearly 14% on Rs 15,000 Crore AMCA Project Buzz as BEL Shares Slide",
-    "url": "https://kotakneo.com/news/stocks/data-patterns-share-price-surges-nearly-14-percent-on-rupees-15000-crore-amca-project-buzz-as-bel-shares-slide"
-   },
-   "date": "2026-12-08",
-   "slot": "1335",
-   "when": "Tue · 13:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "ipos-1208",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Milestone Gears IPO off to a slow start",
-   "line": "Issue was subscribed just 0.01x by 11:30 on day one",
-   "more": [
-    "Retail 0.02x; QIB and bHNI nil at that point",
-    "Rs 975 crore issue at Rs 211-222; anchors put in Rs 292.5 crore",
-    "Bidding closes 10 December; listing due 15 December"
-   ],
-   "src": {
-    "title": "ScanX: Milestone Gears IPO Day 1: Subscribed 0.01x; Retail leads demand at 0.02x",
-    "url": "https://scanx.trade/stock-market-news/ipo/milestone-gears-ipo-day-1-subscribed-0-01x-retail-leads-demand-0-02x-check-allotment-status/58255808"
-   },
-   "date": "2026-12-08",
-   "slot": "1305",
-   "when": "Tue · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "india-vix-1208",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "VIX down over 6%",
-   "line": "Volatility gauge keeps falling as the rally holds ahead of the Fed",
-   "more": [
-    "Business Standard headline: VIX drops over 6%",
-    "Signals reduced demand for hedges"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 400 pts, Nifty above 26,000; VIX drops over 6%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "1235",
-   "when": "Tue · 12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "fortis-fundraise-1207",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Fortis approves Gleneagles buy, Rs 2,000 cr raise",
-   "line": "ScanX: board clears Gleneagles Healthcare acquisition and fundraise",
-   "more": [
-    "Fundraise reported as Rs 2,000 crore from Northern TK Venture",
-    "Exchange filing not seen in this run; share-price snapshots conflict"
-   ],
-   "src": {
-    "title": "ScanX: Stocks to Watch Today, December 8, 2026: Fortis Healthcare, Hiliks Technologies and more",
-    "url": "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-8-2026-fortis-healthcare-hiliks/58239033"
-   },
-   "date": "2026-12-08",
-   "slot": "1205",
-   "when": "Tue · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "hiliks-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Hiliks wins order bigger than its market cap",
-   "line": "Rs 67 crore railway signalling order lifts the small-cap",
-   "more": [
-    "ScanX: order value exceeds the company's market capitalisation",
-    "Boosts order-book coverage"
-   ],
-   "src": {
-    "title": "ScanX: Stocks to Watch Today, December 8, 2026: Fortis Healthcare, Hiliks Technologies and more",
-    "url": "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-8-2026-fortis-healthcare-hiliks/58239033"
-   },
-   "date": "2026-12-08",
-   "slot": "1205",
-   "when": "Tue · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "paints-crude-1208",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Asian Paints up 3.27%, leads Sensex",
-   "line": "Paint maker extends gains as oil-sensitive stocks benefit from softer crude",
-   "more": [
-    "DSIJ: Asian Paints the top Sensex gainer",
-    "Upstox flagged oil-sensitives with Brent below $90"
-   ],
-   "src": {
-    "title": "DSIJ: Sensex Jumps 600 Points, Nifty 50 Trades Above 26,000 as Asian Paints Gains 3.27 Per Cent",
-    "url": "https://insights.dsij.in/dsijarticledetail/sensex-jumps-600-points-nifty-50-trades-above-26000-as-asian-paints-gains-327-per-cent-60837"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-08",
-   "slot": "1205",
-   "when": "Tue · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "opening-1208",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Lacklustre open as IT gives back gains",
-   "line": "Flat start despite a mildly positive offshore cue; IT is the drag",
-   "more": [
-    "Business Standard: Nifty IT down about 1%, ending a two-day winning run",
-    "Sensex slipped 97 points in the pre-open session"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex flat, Nifty below 25,900; Nifty IT snaps 2-day winning streak, down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
-   },
-   "date": "2026-12-08",
-   "slot": "0925",
-   "when": "Tue · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "asia-1208",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Asian chip stocks open lower",
-   "line": "Nikkei and Kospi drop at the open as the tech slide reaches Asia",
-   "more": [
-    "MLQ.ai: Nikkei about -1.4%, Kospi about -2% early, SK Hynix leading",
-    "An earlier report had milder moves (Nikkei -1%, Kospi -0.7%)"
-   ],
-   "src": {
-    "title": "MLQ.ai: Nikkei falls 1.4% and Kospi 2% at the open as chip stocks follow Nvidia",
-    "url": "https://mlq.ai/news/nikkei-falls-14-and-kospi-2-at-the-open-as-chip-stocks-follow-nvidia/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-08",
-   "slot": "0700",
-   "when": "Tue · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-08",
     "slot": "0700"
    }
   }
