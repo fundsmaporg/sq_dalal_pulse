@@ -1,65 +1,105 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T15:36:38+05:30",
+ "generated_at": "2026-12-15T16:06:25+05:30",
  "date": "2026-12-15",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-15T15:35:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-15T16:05:00+05:30",
+ "nifty": {
+  "value": 25900.6,
+  "pct": -0.12,
+  "chg": -30.9
+ },
+ "metrics": {
+  "fii_net_cr": {
+   "value": 1742,
+   "asof": "2026-12-14 provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII data today (14 Dec): FII +1,742 Cr, DII +812 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": 812,
+   "asof": "2026-12-14 provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII data today (14 Dec): FII +1,742 Cr, DII +812 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  }
+ },
  "mood": {
-  "label": "Flat finish",
-  "score": 0.0,
-  "summary": "Indian benchmarks ended a choppy, rangebound session close to the previous close, with trade-deal exporters and auto-parts makers outperforming while midcaps and financials lagged.",
+  "label": "Slips despite deal",
+  "score": -0.15,
+  "summary": "Indian benchmarks ended a volatile session slightly lower for a second straight day, as selling in IT, bank and oil heavyweights outweighed gains in pharma and trade-deal exporters.",
   "detail": {
-   "leaders": "Auto parts: Bharat Forge, Sona BLW",
-   "laggards": "Kotak Mahindra Bank",
-   "tone": "A read on market behaviour rather than a fresh print, as closing figures were not yet published: the benchmarks finished much as in the previous note, hugging the previous close.",
+   "leaders": "Pharma and capital goods: Sun Pharma, L&T, Nifty Pharma",
+   "laggards": "IT, banks and oil heavyweights: Infosys, ICICI Bank, Reliance",
+   "tone": "A read on the finished session: a touch weaker than the previous note, with the benchmarks slipping just below the previous close at the bell after a choppy day.",
    "watch": [
-    "Official closing figures and the day's sector wrap",
-    "Provisional FII and DII flow data",
-    "Overnight Wall Street trade after Monday's tech sell-off"
+    "Provisional FII and DII flows for today",
+    "Wall Street's reaction to Monday's tech sell-off",
+    "Follow-through in exporters as the deal's final text is awaited"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts; GE Shipping, Sterlite Tech top MidCap losers",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+    "title": "Business Standard: Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Auto-parts makers with big US sales held gains on the trade deal",
-     "why": "The interim deal locks in a 17% US tariff and a preferential quota for Indian auto parts.",
+     "summary": "Sun Pharma leads a pharma rally as exporters hold deal gains",
+     "why": "Pharma outperformed on Sun Pharma's completed Organon buy, while some capital-goods names also gained.",
      "names": [
       {
-       "name": "Bharat Forge",
+       "name": "Sun Pharma",
        "dir": "up",
-       "move": "up ~3%",
-       "line": "Earns about 38% of revenue in the US, so lower tariffs matter most"
+       "move": "+2.57%",
+       "line": "Top Sensex gainer after completing its roughly $11.75bn Organon acquisition"
       },
       {
-       "name": "Sona BLW Precision Forgings",
+       "name": "Nifty Pharma",
        "dir": "up",
-       "move": "up ~3%",
-       "line": "US-exposed drivetrain parts maker rides the auto-parts quota"
+       "move": "+1.2%",
+       "line": "Best sector of the day, led by Sun Pharma's rally"
+      },
+      {
+       "name": "L&T",
+       "dir": "up",
+       "move": "+2.04%",
+       "line": "Among the top Sensex gainers on a day of selective buying"
       }
      ],
      "src": {
-      "title": "Way Thinker: India-US trade deal buoys 6 sectors, these 48 stocks could see a sharp rise",
-      "url": "https://waythinker.com/business/india-us-trade-deal-buoys-6-sectors-these-48-stocks-could-see-a-sharp-rise/"
+      "title": "Zee Business: Closing Bell: Sensex falls 143 points, Nifty below 25,950 despite India-US trade deal",
+      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-lower-despite-india-us-trade-deal-optimism-pharma-auto-stocks-gain-407063"
      }
     },
     "down": {
-     "summary": "Kotak Bank stayed a drag after its cloud security scare",
-     "why": "The lender suspended some digital services as a precaution, keeping the stock under pressure all session.",
+     "summary": "Heavyweights in IT, banks and oil dragged the benchmarks lower",
+     "why": "Selling in index heavyweights, particularly IT, banking and oil-related shares, outweighed the trade-deal optimism.",
      "names": [
       {
-       "name": "Kotak Mahindra Bank",
+       "name": "Infosys",
        "dir": "down",
-       "move": "-1.5%",
-       "line": "Suspended net banking, app and UPI after suspicious cloud activity"
+       "line": "IT heavyweight weighed down by weak global tech cues all day"
+      },
+      {
+       "name": "ICICI Bank",
+       "dir": "down",
+       "line": "Among the bank heavyweights that dragged the Sensex"
+      },
+      {
+       "name": "Reliance Industries",
+       "dir": "down",
+       "line": "Oil-related heavyweight among the notable losers"
       }
      ],
      "src": {
-      "title": "Business Standard Hindi: Stock Market LIVE: market weakness persists, Sensex below 84,500; Kotak Bank, PowerGrid top losers",
-      "url": "https://hindi.business-standard.com/markets/stock-market/stock-market-live-updates-15th-december-sensex-nifty-india-us-trade-deal-modi-trump-meeting-gift-nifty-crude-oil-id-17950535383"
+      "title": "Zee Business: Closing Bell: Sensex falls 143 points, Nifty below 25,950 despite India-US trade deal",
+      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-lower-despite-india-us-trade-deal-optimism-pharma-auto-stocks-gain-407063"
      }
     }
    }
@@ -67,28 +107,78 @@
  },
  "insights": [
   {
-   "key": "india-us-trade",
-   "tag": "Policy",
+   "key": "sun-pharma-organon",
+   "tag": "Stocks",
    "impact": "pos",
-   "title": "Not all auto-parts makers gain equally",
-   "line": "Motherson sells the most in the US but ships little of it from India",
+   "title": "Sun Pharma tops Sensex after Organon deal",
+   "line": "Shares rise 2.57% as Sun completes its roughly $11.75bn Organon acquisition",
    "more": [
-    "Exporters such as Bharat Forge stand to gain more from the 17% rate",
-    "The deal includes a preferential quota for Indian auto parts"
+    "Stock up about 5% in three sessions, near a record high",
+    "Nomura has a target price of Rs 2,260",
+    "Organon is now a wholly owned subsidiary"
    ],
    "src": {
-    "title": "Upstox: India-US trade deal: which auto parts makers could gain more?",
-    "url": "https://upstox.com/news/market-news/stocks/india-us-trade-deal-which-auto-parts-makers-could-gain-more-motherson-sells-the-most-in-the-us-but-ships-little-from-india/article-205067/"
+    "title": "Business Standard: Sun Pharma shares rally 5% in 3 days, near record high; here's why",
+    "url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html"
+   },
+   "date": "2026-12-15",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1605"
+   }
+  },
+  {
+   "key": "india-us-trade",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Deal cheer stays in the exporters",
+   "line": "Benchmarks closed lower as investors stayed cautious despite the interim pact",
+   "more": [
+    "Pharma and auto stocks gained while IT, banks and oil lagged",
+    "Exporters in textiles, seafood and jewellery rallied sharply"
+   ],
+   "src": {
+    "title": "Zee Business: Closing Bell: Sensex falls 143 points, Nifty below 25,950 despite India-US trade deal",
+    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-lower-despite-india-us-trade-deal-optimism-pharma-auto-stocks-gain-407063"
    },
    "thread": "india-us-trade",
    "date": "2026-12-15",
-   "slot": "1535",
-   "when": "15:35",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs net buyers on Monday",
+   "line": "Provisional data shows foreign funds bought about Rs 1,742 crore on 14 December",
+   "more": [
+    "Domestic institutions added about Rs 812 crore",
+    "Aggregator figures; official NSE data may differ"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII data today (14 Dec): FII +1,742 Cr, DII +812 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-15",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-09",
+    "slot": "0700"
    }
   },
   {
@@ -109,7 +199,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1235"
@@ -133,7 +223,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1535"
@@ -704,31 +794,6 @@
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FIIs net sellers, DIIs buyers on Friday",
-   "line": "FIIs sold a net Rs 444.45 crore; DIIs bought Rs 1,272.32 crore",
-   "more": [
-    "Domestic buying has offset foreign selling",
-    "Provisional cash-market figures"
-   ],
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; crude oil in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-14",
-   "slot": "0845",
-   "when": "Mon · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0700"
    }
   },
   {
