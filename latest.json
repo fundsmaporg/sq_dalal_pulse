@@ -1,54 +1,48 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T09:26:14+05:30",
+ "generated_at": "2026-12-15T10:06:21+05:30",
  "date": "2026-12-15",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-15T09:25:00+05:30",
- "nifty": {
-  "value": 25983.2,
-  "chg": 47,
-  "pct": 0.18,
-  "approx": true,
-  "asof_quote": "09:16"
- },
+ "asof": "2026-12-15T10:05:00+05:30",
  "mood": {
-  "label": "Firm, deal-led open",
-  "score": 0.35,
-  "summary": "Indian shares opened higher on the India-US interim trade deal, with pharma and healthcare leading the early buying, though the gains are more measured than the pre-open signal suggested.",
+  "label": "Gains pared",
+  "score": 0.15,
+  "summary": "Indian shares have pared most of their trade-deal opening gains and are hovering just above the previous close, with IT and pharma holding firm while the early enthusiasm fades.",
   "detail": {
-   "leaders": "Pharma and healthcare: Nifty Pharma, Nifty Healthcare",
-   "laggards": "No clear laggard group reported in the first trades",
-   "tone": "A live read just after the open: in line with the previous note's gap-up call, though the opening move is smaller than GIFT Nifty implied.",
+   "leaders": "IT and pharma: Tech Mahindra, Nifty Pharma",
+   "laggards": "No clear laggard group reported yet",
+   "tone": "A read on market behaviour rather than a fresh timed print: softer than the previous note, as the benchmarks gave back most of the opening pop.",
    "watch": [
-    "Whether the market holds above the previous close after the first hour",
-    "Export sectors such as textiles and auto parts on the deal",
+    "Whether the market slips back below the previous close",
+    "Export stocks such as textiles and auto parts on the deal",
     "Final-day demand for the OYO parent PRISM IPO"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 26,000; pharma, healthcare shares outperform",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex off highs, Nifty around 26,000; pharma, healthcare shares outperform",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Pharma and healthcare lead the opening gains",
-     "why": "Pharma is among the export sectors expected to gain from the interim India-US trade deal.",
+     "summary": "IT and pharma hold the market's early gains",
+     "why": "IT is taking comfort from Oracle's strong results overnight, while pharma is among the sectors seen gaining from the trade deal.",
      "names": [
+      {
+       "name": "Tech Mahindra",
+       "dir": "up",
+       "move": "+1.64%",
+       "line": "Top Sensex gainer as IT stocks gain after Oracle's beat"
+      },
       {
        "name": "Nifty Pharma",
        "dir": "up",
        "line": "Pharma named among export sectors in focus after the trade deal"
-      },
-      {
-       "name": "Nifty Healthcare",
-       "dir": "up",
-       "line": "Outperformed in early trade alongside pharma"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 26,000; pharma, healthcare shares outperform",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+      "title": "Khanlist: Sensex, Nifty open higher on India-US trade deal optimism; IT stocks gain",
+      "url": "https://khanlist.com/story/sensex-nifty-open-higher-on-india-us-trade-deal-optimism-it-e0757390"
      }
     }
    }
@@ -59,20 +53,20 @@
    "key": "india-us-trade",
    "tag": "Policy",
    "impact": "pos",
-   "title": "Trade deal lifts the open",
-   "line": "Sensex opened at 84,907.71 against a previous close of 84,602.55",
+   "title": "Exporters in focus on India-US deal",
+   "line": "Textiles, gems and jewellery and auto components seen as likely beneficiaries",
    "more": [
-    "Interim pact sets a 17% US tariff on eligible Indian exports, per reports",
-    "Implementation depends on signing and legal procedures"
+    "Analysts expect midcaps and smallcaps to gain more than the Nifty",
+    "Interim pact sets a 17% US tariff on eligible Indian goods, per reports"
    ],
    "src": {
-    "title": "Zee Business: India-US trade deal lifts D-Street mood; Sensex opens near 84,900, Nifty above 26,000",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-india-us-trade-deal-lifts-d-street-mood-sensex-opens-near-84900-nifty-above-26000-407021"
+    "title": "Zee Business: India-US Trade Deal: Which stocks could rally? Anil Singhvi names textiles, auto ancillary picks",
+    "url": "https://www.zeebiz.com/market-news/news-india-us-trade-deal-which-stocks-could-rally-anil-singhvi-names-textiles-auto-ancillary-picks-407019"
    },
    "thread": "india-us-trade",
    "date": "2026-12-15",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -83,25 +77,50 @@
   {
    "key": "gift-nifty-1215",
    "tag": "Opening",
-   "impact": "pos",
-   "title": "Open smaller than GIFT Nifty signalled",
-   "line": "Nifty up about 47 points in opening trade after GIFT pointed higher",
+   "impact": "watch",
+   "title": "Opening pop fades",
+   "line": "Sensex pared most gains after opening near 84,907",
    "more": [
-    "GIFT Nifty was near 26,057 before the open",
-    "Sensex later up about 200 points; Nifty briefly topped 26,000"
+    "Sensex was up only about 0.07% at 9:28 am",
+    "Eternal and HDFC Bank also among early gainers"
    ],
    "src": {
-    "title": "Trade Brains: Sensex & Nifty live updates, 15 December: India-US trade deal in focus",
-    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-15-december-india-us-trade-deal-in-focus-textile-pharma-and-export-stocks-to-watch-12909897"
+    "title": "Khanlist: Sensex, Nifty open higher on India-US trade deal optimism; IT stocks gain",
+    "url": "https://khanlist.com/story/sensex-nifty-open-higher-on-india-us-trade-deal-optimism-it-e0757390"
    },
    "date": "2026-12-15",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "us-ai-earnings-1214",
+   "tag": "Results",
+   "impact": "pos",
+   "title": "Oracle beat lifts IT",
+   "line": "Tech Mahindra leads Sensex gainers after Oracle's results",
+   "more": [
+    "Oracle's cloud revenue rose 80%",
+    "Adjusted EPS $2.04 vs $1.89 expected"
+   ],
+   "src": {
+    "title": "Benzinga: Oracle tops Q2 estimates as cloud revenue jumps 80%",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-15",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-13",
+    "slot": "outlook"
    }
   },
   {
@@ -123,36 +142,10 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "us-ai-earnings-1214",
-   "tag": "Results",
-   "impact": "pos",
-   "title": "Oracle beats; cloud revenue up 80%",
-   "line": "Adjusted EPS $2.04 vs $1.89 expected; revenue $22.1bn vs about $21.3bn",
-   "more": [
-    "Shares rose in extended trade; reports range from about 1% to 6%",
-    "Backlog fell to about $638bn; free cash flow negative",
-    "FY27 revenue guided above $90bn"
-   ],
-   "src": {
-    "title": "Benzinga: Oracle tops Q2 estimates as cloud revenue jumps 80%",
-    "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-15",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-13",
-    "slot": "outlook"
    }
   },
   {
