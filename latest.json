@@ -1,36 +1,182 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-15T21:00:23+05:30",
- "date": "2026-12-15",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-15T21:00:00+05:30",
+ "generated_at": "2026-12-16T07:00:19+05:30",
+ "date": "2026-12-16",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-16T07:00:00+05:30",
  "nifty": {
   "value": 25900.6,
   "pct": -0.12,
   "chg": -30.9
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 83.8,
+   "asof": "2026-12-15 intraday",
+   "approx": true,
+   "src": {
+    "title": "Invezz: Oil price today: Brent hits lowest since early August as surplus fears bite",
+    "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears"
+   }
+  },
+  "usd_inr": {
+   "value": 92.0,
+   "asof": "2026-12-15 close",
+   "approx": true,
+   "src": {
+    "title": "Business Standard: Rupee settles at 92/$, highest since March 10, on India-US interim deal",
+    "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
+   }
+  }
+ },
  "mood": {
-  "label": "Mixed cues ahead",
-  "score": 0.0,
-  "summary": "Indian equities look set for a cautious, stock-specific start on Wednesday, with Wall Street split tonight between Oracle-led tech gains and a softer Dow after mixed US inflation data.",
+  "label": "Weak start likely",
+  "score": -0.4,
+  "summary": "Indian equities face a weak start on Wednesday after a sharp overnight sell-off on Wall Street and in Asian chip stocks, though a firmer rupee and softer crude offer some cushion.",
   "detail": {
-   "leaders": "IT could find support from Oracle's US rally; pharma momentum",
-   "laggards": "Rate-sensitive financials if US core inflation keeps yields firm",
-   "tone": "A forward-looking read for Wednesday: much like the previous note, as tonight's US data cut both ways and the US session is still live.",
+   "leaders": "Oil importers and paint makers may draw comfort from softer crude",
+   "laggards": "IT and rate-sensitive financials after the US sell-off and Fed hike worries",
+   "tone": "A forward-looking read for Wednesday's session: weaker than the previous note, as the US market reversed into a steep loss on hotter core inflation and Asia followed lower.",
    "watch": [
-    "How Wall Street finishes after the hotter core PPI",
-    "GIFT Nifty in early Wednesday trade",
-    "Today's provisional FII and DII flows, still unpublished"
+    "GIFT Nifty before the open",
+    "Whether Fed hike bets keep rising",
+    "Foreign fund flows after Tuesday's session"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow slips, S&P 500 and Nasdaq pare gains as Oracle stock rises, bitcoin drops",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+    "title": "Yahoo Finance: Dow plunges nearly 800 points, erasing gains for 2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1215",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Dow drops 786 points",
+   "line": "S&P 500 fell 1.30% and the Nasdaq 0.87% as early gains reversed",
+   "more": [
+    "Dow and Nasdaq are now down for 2026",
+    "Fifth straight loss for the Dow",
+    "Oracle bucked the slide, rising 9.86%"
+   ],
+   "src": {
+    "title": "Yahoo Finance: Dow plunges nearly 800 points, erasing gains for 2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-16",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fed-jan-hike",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Hot core PPI lifts Fed hike bets",
+   "line": "Core producer prices rose 0.4% against 0.2% expected; January hike odds near 85%",
+   "more": [
+    "Headline PPI fell 0.1% on cheaper gasoline",
+    "The 10-year Treasury yield eased to about 4.83% as investors sought safety"
+   ],
+   "src": {
+    "title": "TalkMarkets: Fed rate decision: core PPI rose 0.4% as headline fell 0.1%",
+    "url": "https://talkmarkets.com/article/fed-rate-decision-core-ppi-rose-04-as-headline-fell-01"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-16",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "asia-open-1216",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Asian chip stocks slide",
+   "line": "Nikkei down about 1.9% and Kospi 2.4% in early trade",
+   "more": [
+    "Nvidia fell more than 3% on a report it is halting shipments to China",
+    "SK Hynix and Samsung Electronics led the Korean decline"
+   ],
+   "src": {
+    "title": "MLQ: Nikkei falls 1.9% and Kospi 2.4% as Nvidia's slide hits Asian chip stocks",
+    "url": "https://mlq.ai/news/nikkei-falls-19-and-kospi-24-as-nvidias-slide-hits-asian-chip-stocks/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-16",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "rupee-deal-1215",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Rupee at strongest close since March",
+   "line": "Rupee settled near 92 per dollar on the India-US interim trade deal",
+   "more": [
+    "Previous close was about 92.19",
+    "The RBI reportedly stepped in to cap gains"
+   ],
+   "src": {
+    "title": "Business Standard: Rupee settles at 92/$, highest since March 10, on India-US interim deal",
+    "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
+   },
+   "thread": "rupee",
+   "date": "2026-12-16",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "crude-pullback-1211",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "Brent at lowest since early August",
+   "line": "Brent dipped to about $83.80 on worries about a 2027 supply surplus",
+   "more": [
+    "Surplus fears outweighed tanker attacks near the Strait of Hormuz",
+    "Lower crude eases India's import bill"
+   ],
+   "src": {
+    "title": "Invezz: Oil price today: Brent hits lowest since early August as surplus fears bite",
+    "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-16",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "1605"
+   }
+  },
   {
    "key": "us-ppi-1215",
    "tag": "Global",
@@ -49,9 +195,9 @@
    "thread": "us-rates",
    "date": "2026-12-15",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1800"
@@ -74,9 +220,9 @@
    "thread": "global-markets",
    "date": "2026-12-15",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "2100"
@@ -99,9 +245,9 @@
    "thread": "it-sector",
    "date": "2026-12-15",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
@@ -124,7 +270,7 @@
    "thread": "global-markets",
    "date": "2026-12-15",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Tue · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -149,7 +295,7 @@
    "thread": "it-sector",
    "date": "2026-12-15",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Tue · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -173,7 +319,7 @@
    },
    "date": "2026-12-15",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Tue · 16:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -197,7 +343,7 @@
    },
    "date": "2026-12-15",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Tue · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -222,11 +368,11 @@
    "thread": "fii-flows",
    "date": "2026-12-15",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Tue · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slot": "0700"
    }
   },
@@ -247,7 +393,7 @@
    },
    "date": "2026-12-15",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Tue · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -272,7 +418,7 @@
    "thread": "india-us-trade",
    "date": "2026-12-15",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Tue · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -296,7 +442,7 @@
    },
    "date": "2026-12-15",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Tue · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -320,38 +466,12 @@
    },
    "date": "2026-12-15",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Tue · 15:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1535"
-   }
-  },
-  {
-   "key": "rupee-deal-1215",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee firms on the trade deal",
-   "line": "Rupee strengthened to about 92.01 per dollar in early trade, a two-week high",
-   "more": [
-    "It touched 91.87 earlier in the session",
-    "Prior close was about 92.19 per dollar",
-    "FXStreet describes the move as a nine-month high"
-   ],
-   "src": {
-    "title": "The Hawk: Rupee rises against dollar after India-US interim trade pact",
-    "url": "https://www.thehawk.in/news/economy-and-business/market/rupee-rises-20-paise-against-dollar-after-india-us-interim-trade-pact"
-   },
-   "thread": "rupee",
-   "date": "2026-12-15",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-15",
-    "slot": "1505"
    }
   },
   {
@@ -371,7 +491,7 @@
    "thread": "us-rates",
    "date": "2026-12-15",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Tue · 15:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -395,7 +515,7 @@
    },
    "date": "2026-12-15",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Tue · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -421,7 +541,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-15",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Tue · 14:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -446,7 +566,7 @@
    },
    "date": "2026-12-15",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Tue · 14:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -471,7 +591,7 @@
    "thread": "it-sector",
    "date": "2026-12-15",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Tue · 13:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -495,7 +615,7 @@
    },
    "date": "2026-12-15",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Tue · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -519,7 +639,7 @@
    },
    "date": "2026-12-15",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Tue · 11:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -543,7 +663,7 @@
    },
    "date": "2026-12-15",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Tue · 11:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -567,7 +687,7 @@
    },
    "date": "2026-12-15",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Tue · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -592,7 +712,7 @@
    "thread": "global-markets",
    "date": "2026-12-15",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Tue · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -617,7 +737,7 @@
    "thread": "global-markets",
    "date": "2026-12-15",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Tue · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -646,7 +766,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slot": "0700"
    }
   },
@@ -819,31 +939,6 @@
    "first_seen": {
     "date": "2026-12-13",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "crude-pullback-1211",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Brent below $86 after weekly slide",
-   "line": "Brent settled at $84.77 on Friday, its lowest since August",
-   "more": [
-    "It fell 7.49% last week on Iran de-escalation hopes",
-    "Cheaper oil eases India's import bill and inflation"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: GIFT Nifty signals positive open; Asia markets mixed; Brent below $86",
-    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-14",
-   "slot": "0845",
-   "when": "Mon · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1605"
    }
   },
   {
@@ -1162,7 +1257,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slot": "0700"
    }
   },
@@ -1285,8 +1380,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1505"
+    "date": "2026-12-10",
+    "slot": "0700"
    }
   },
   {
@@ -1310,8 +1405,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1135"
+    "date": "2026-12-10",
+    "slot": "0700"
    }
   },
   {
@@ -1383,7 +1478,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slot": "0700"
    }
   },
@@ -1480,8 +1575,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1635"
+    "date": "2026-12-10",
+    "slot": "1035"
    }
   },
   {
@@ -1600,11 +1695,11 @@
    "date": "2026-12-10",
    "slot": "1035",
    "when": "Thu · 10:35",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1405"
+    "date": "2026-12-10",
+    "slot": "1035"
    }
   },
   {
@@ -1801,513 +1896,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "tata-power-sjvn-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Tata Power wins SJVN storage order",
-   "line": "Order to supply 330 MW / 2,640 MWh of battery storage",
-   "more": [
-    "Listed among stocks to watch for Thursday",
-    "Order value not stated in the report"
-   ],
-   "src": {
-    "title": "Samco: Stocks to Watch Today: Swiggy, Tata Power, Zydus and market highlights, December 10",
-    "url": "https://www.samco.in/knowledge-center/articles/stocks-to-watch-today-swiggy-tata-power-zydus-and-market-highlights-december-10/"
-   },
-   "date": "2026-12-09",
-   "slot": "1800",
-   "when": "Wed · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "power-grid-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Power Grid board clears Rs 374 crore spend",
-   "line": "Investment to install optical ground wire on lines in North India",
-   "more": [
-    "Approved investment of about Rs 373.9 crore",
-    "Reported on 9 December"
-   ],
-   "src": {
-    "title": "Trendlyne: Market trades higher, Power Grid Corp approves a Rs 374 crore investment",
-    "url": "https://trendlyne.com/posts/5978404/market-trades-higher-power-grid-corp-approves-a-rs-374-crore-investment"
-   },
-   "date": "2026-12-09",
-   "slot": "1800",
-   "when": "Wed · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "asia-1209",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "India holds up as Asia's tech stocks slip",
-   "line": "Doubts over the AI spending boom weighed on Asian technology shares",
-   "more": [
-    "Indian equities showed relative resilience, per the HDFC Sky close report",
-    "The Nifty PSU Bank index gained 1.2%"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex, Nifty End Higher as IT, PSU Banks Rally",
-    "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-09",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "sectors-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "IT, PSU banks lead; durables, realty lag",
-   "line": "Nifty IT rose 1.41% while Nifty Consumer Durables fell 1.67%",
-   "more": [
-    "Nifty Realty fell 1.24% after leading the previous session",
-    "HCLTech gained 3.19%; Adani Enterprises fell 2.06%",
-    "Declines outnumbered advances in the broader market"
-   ],
-   "src": {
-    "title": "Angel One: Top Gainers and Losers on December 9, 2026: Eternal and HCLTech Gain, While Adani Enterprises Drops Over 2%",
-    "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-9-2026-eternal-and-hcltech-gain-while-adani-enterprises-drops-over-2"
-   },
-   "date": "2026-12-09",
-   "slot": "1605",
-   "when": "Wed · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "paytm-block-1209",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Paytm block deal of about Rs 2,000 crore",
-   "line": "1.17 crore shares changed hands at Rs 1,709.15 in the morning block window",
-   "more": [
-    "Floor price was set at Rs 1,707.40 a share",
-    "Stock was down 3.24% at 9:26 am on the NSE"
-   ],
-   "src": {
-    "title": "Upstox: Paytm block deal: Shares worth Rs 1,999.71 crore change hands in Session 1",
-    "url": "https://upstox.com/news/market-news/stocks/paytm-block-deal-shares-worth-1-999-71-crore-change-hands-in-session-1-here-is-what-we-know/article-204706/"
-   },
-   "date": "2026-12-09",
-   "slot": "1535",
-   "when": "Wed · 15:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1535"
-   }
-  },
-  {
-   "key": "apl-apollo-offer-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Tata Steel trims APL Apollo deal structure",
-   "line": "Buys about 16.47% from a promoter entity, down from 26.38% planned",
-   "more": [
-    "Separate Rs 16,756 crore open offer for 26% at Rs 2,301.40",
-    "Planned tubes and colour-coated business transfers terminated",
-    "Holding could reach 42.47% if the offer is fully taken up"
-   ],
-   "src": {
-    "title": "Kotak Neo: Tata Steel APL Apollo Open Offer: 26% Stake Acquisition at Rs 2,301.40 per Share",
-    "url": "https://www.kotakneo.com/news/stocks/tata-steel-apl-apollo-open-offer-26-percent-stake-acquisition-at-2301-40-per-share-to-begin-on-15-january-2027/"
-   },
-   "date": "2026-12-09",
-   "slot": "1505",
-   "when": "Wed · 15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "yes-bank-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "YES Bank rises about 4%",
-   "line": "Supreme Court deferred a contempt hearing on AT-1 bond restoration",
-   "more": [
-    "HDFC Sky trending-stocks report",
-    "Ola Electric also up about 4% after Mukul Agrawal took a 1.09% stake"
-   ],
-   "src": {
-    "title": "HDFC Sky: Ola Electric, YES Bank Shares Rally Nearly 4%",
-    "url": "https://hdfcsky.com/news/trending-stocks-today-december-9-2026-ola-electric-yes-bank-pc-jeweller-vodafone-idea-in-focus"
-   },
-   "date": "2026-12-09",
-   "slot": "1435",
-   "when": "Wed · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "metals-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "APL Apollo up 3.46%; NALCO lags metals",
-   "line": "Metal stocks are mixed in afternoon trade",
-   "more": [
-    "Vedanta up 1.48%; NALCO down 1.44%",
-    "No specific triggers reported"
-   ],
-   "src": {
-    "title": "Business Upturn: Metal sector stocks today, December 9: APL Apollo Tubes jumps 3.46%, Vedanta up 1.48%; NALCO down 1.44%",
-    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-9-apl-apollo-tubes-jumps-3-46-vedanta-up-1-48-nalco-down-1-44/"
-   },
-   "date": "2026-12-09",
-   "slot": "1435",
-   "when": "Wed · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "top-gainers-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal and IT names stay on top",
-   "line": "Eternal, HCLTech and TCS remain the leading Nifty gainers",
-   "more": [
-    "Business Standard live blog",
-    "No specific trigger reported for the IT gains"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,950; Eternal, HCLTech & TCS top gainers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1335",
-   "when": "Wed · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "ipos-1209",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "InCred, Veritas IPOs in day one of bidding",
-   "line": "InCred drew only about 1-2% subscription by late morning",
-   "more": [
-    "Both issues close on 11 December",
-    "InCred listing due 16 December"
-   ],
-   "src": {
-    "title": "Upstox: InCred Holdings IPO subscribed 2% so far on Day 1",
-    "url": "https://upstox.com/news/market-news/ipo/in-cred-holdings-ipo-subscribed-2-so-far-on-day-1-check-price-band-and-lot-size/article-204721/"
-   },
-   "date": "2026-12-09",
-   "slot": "1335",
-   "when": "Wed · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "eternal-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal holds gains near 52-week high",
-   "line": "Stock remains among the day's top Nifty gainers",
-   "more": [
-    "Kotak raised its target, per Equitypandit",
-    "Blinkit targets 3,500 stores by March 2027"
-   ],
-   "src": {
-    "title": "Equitypandit: Eternal Hits 52-Week High as Quick Commerce Rivals Retreat",
-    "url": "https://www.equitypandit.com/eternal-hits-52-week-high-as-quick-commerce-rivals-retreat/"
-   },
-   "date": "2026-12-09",
-   "slot": "1235",
-   "when": "Wed · 12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "gains-fade-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Sensex recovers part of its dip by noon",
-   "line": "Business Standard: benchmarks back up after slipping near flat late morning",
-   "more": [
-    "Gains remain below the early-morning peak",
-    "Banks continue to provide the main support"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,900; Nifty Realty down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "realty-1209",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Realty stays down about 1%",
-   "line": "Nifty Realty remains among the weakest sectors at midday",
-   "more": [
-    "Realty was Monday's top sector before slipping",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts, Nifty above 25,900; Nifty Realty down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "early-leaders-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Eternal, Titan, Power Grid led early",
-   "line": "HDFC Sky names them as early leaders despite weak Asian markets",
-   "more": [
-    "Reports describe rotation into India ahead of the Fed",
-    "Titan's intraday move differs across sources"
-   ],
-   "src": {
-    "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Trade Higher",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-9-2026-open-report-sensex-nifty-gain-as-weak-asia-prompts-rotation-to-india-ahead-of-fed"
-   },
-   "date": "2026-12-09",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "banks-lead-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Banking indices carry the gains",
-   "line": "PSU Bank, Private Bank and Bank Nifty lead sectors at 11 AM",
-   "more": [
-    "Business Standard: IT and FMCG underperform",
-    "No specific trigger reported for bank strength"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty near 25,900; Nifty Realty down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1135",
-   "when": "Wed · 11:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "psu-banks-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks lead as domestic funds keep buying",
-   "line": "Nifty PSU Bank was the top sector at the open, up about 1.2%",
-   "more": [
-    "NationPress: DIIs bought while FIIs sold on Tuesday",
-    "Free Press Journal: a Fed hike is priced in; guidance is the key"
-   ],
-   "src": {
-    "title": "NationPress: Sensex climbs nearly 400 points to 84,791 as PSU banks lead gains",
-    "url": "https://www.nationpress.com/business/sensex-up-400-as-psu-banks-lead-early-rally"
-   },
-   "date": "2026-12-09",
-   "slot": "1035",
-   "when": "Wed · 10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "broad-market-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Smallcaps outpace midcaps",
-   "line": "Nifty SmallCap 100 rose 0.68% while MidCap 100 slipped 0.15% at 10 AM",
-   "more": [
-    "Business Standard live blog figures",
-    "Points to selective rather than broad buying"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 25,950; Nifty PSU Bank gains 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1035",
-   "when": "Wed · 10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "fmcg-weak-1209",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "FMCG lags; HUL the top Nifty loser",
-   "line": "Nifty FMCG is the weakest sector so far",
-   "more": [
-    "Tech Mahindra, UltraTech and Asian Paints also among early losers",
-    "No specific trigger reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 26,000; Nifty PSU Bank gains 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "1005",
-   "when": "Wed · 10:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "opening-1209",
-   "tag": "Opening",
-   "impact": "pos",
-   "title": "Mildly higher open; banks and IT advance",
-   "line": "Benchmarks edge up at the open on Fed day",
-   "more": [
-    "Business Standard: bank and IT shares advance early",
-    "Sensex was up in the pre-open session"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 200 pts, Nifty tops 25,900; bank & IT shares advance",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
-   },
-   "date": "2026-12-09",
-   "slot": "0925",
-   "when": "Wed · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "hudco-dharavi-1209",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "HUDCO funds Dharavi project's first phase",
-   "line": "Reported Rs 5,000 crore financing for Dharavi redevelopment Phase I",
-   "more": [
-    "Business Upturn and ScanX both list the sanction",
-    "Dixon starts a camera housing plant; Infosys signs an AI tie-up with Titan"
-   ],
-   "src": {
-    "title": "Business Upturn: Top stocks to watch today, December 9: HUDCO, Godrej Properties, Dixon Technologies, Tata Steel, Adani Power, Infosys and more",
-    "url": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/"
-   },
-   "date": "2026-12-09",
-   "slot": "0845",
-   "when": "Wed · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "adani-power-gqg-1209",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Adani Power in focus after GQG exit",
-   "line": "GQG sold 56 crore shares at Rs 181.12 each, per Business Upturn",
-   "more": [
-    "Another report cites a 3.8% stake and about Rs 13,700 crore",
-    "Domestic funds absorbed most of the supply"
-   ],
-   "src": {
-    "title": "Business Upturn: Top stocks to watch today, December 9: HUDCO, Godrej Properties, Dixon Technologies, Tata Steel, Adani Power, Infosys and more",
-    "url": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-9-hudco-godrej-properties-dixon-technologies-tata-steel-adani-power-infosys-and-more/"
-   },
-   "date": "2026-12-09",
-   "slot": "0845",
-   "when": "Wed · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-09",
-    "slot": "0700"
    }
   }
  ]
