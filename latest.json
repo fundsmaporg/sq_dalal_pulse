@@ -1,60 +1,60 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T11:06:13+05:30",
+ "generated_at": "2026-12-16T11:36:19+05:30",
  "date": "2026-12-16",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-16T11:05:00+05:30",
+ "asof": "2026-12-16T11:35:00+05:30",
  "nifty": {
-  "value": 25738.4,
-  "pct": -0.63,
-  "approx": true,
-  "asof_quote": "10:00"
+  "value": 25786.6,
+  "pct": -0.44,
+  "chg": -114.0,
+  "asof_quote": "11:00"
  },
  "mood": {
-  "label": "Heavyweights drag",
-  "score": -0.4,
-  "summary": "Indian benchmarks are trading well below the previous close, dragged by IT and bank heavyweights, though midcaps and smallcaps are holding up far better than the headline indices.",
+  "label": "Losses pared slightly",
+  "score": -0.35,
+  "summary": "Indian benchmarks have pared some losses but stay firmly in the red, with IT and state-run banks the weakest pockets while the broader market holds up better.",
   "detail": {
    "leaders": "No clear outperformers reported among large caps",
-   "laggards": "IT and banks: HCL Tech, Infosys, Nifty Bank",
-   "tone": "A live read: slightly firmer than the previous note's low point, with losses pared a little, though the benchmarks remain deep in the red.",
+   "laggards": "PSU banks and IT: Bank of Maharashtra, Nifty PSU Bank, Nifty IT",
+   "tone": "A live read: a little firmer than the previous note, as the benchmarks clawed back part of the morning slide, though selling in PSU banks has intensified.",
    "watch": [
-    "Whether bank selling deepens or stabilises",
-    "Breadth holding up beyond the heavyweights",
+    "Whether PSU bank selling spreads to private lenders",
+    "Any comment from Bank of Maharashtra on its farm-loan book",
     "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts; Nifty IT slips 2%, Bank of Maharashtra tanks 10%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
    },
    "movers": {
     "down": {
-     "summary": "IT majors and banks are the main drags on the benchmarks",
-     "why": "Hot US inflation data revived Fed rate-hike fears, hitting US-exposed IT exporters and rate-sensitive banks.",
+     "summary": "State-run banks and IT are the weakest pockets of the market",
+     "why": "PSU lenders are hit by worries over farm-loan exposure, while IT tracks the US tech sell-off on Fed hike fears.",
      "names": [
       {
-       "name": "HCL Tech",
+       "name": "Bank of Maharashtra",
        "dir": "down",
-       "move": "-2.51%",
-       "line": "Among the top losers as the US tech sell-off spills into Indian IT"
+       "move": "down ~10%",
+       "line": "Biggest fall in 2.5 years on worries over its Maharashtra farm-loan exposure"
       },
       {
-       "name": "Infosys",
+       "name": "Nifty PSU Bank",
        "dir": "down",
-       "move": "-2.04%",
-       "line": "Extends its slide on weak US tech cues"
+       "move": "down ~2%",
+       "line": "State lenders slide as Bank of Maharashtra and Union Bank lead losses"
       },
       {
-       "name": "Nifty Bank",
+       "name": "Nifty IT",
        "dir": "down",
-       "move": "down ~1%",
-       "line": "Rate-sensitive lenders slip as US rate-hike bets rise"
+       "move": "down ~2%",
+       "line": "US tech sell-off and Fed hike bets weigh on exporters"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts; Nifty IT slips 2%, Bank of Maharashtra tanks 10%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
      }
     }
@@ -62,6 +62,80 @@
   }
  },
  "insights": [
+  {
+   "key": "mahabank-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Bank of Maharashtra plunges about 10%",
+   "line": "Biggest one-day fall in 2.5 years drags PSU bank stocks lower",
+   "more": [
+    "About 52% of its advances are in Maharashtra, Rs 1.71 lakh crore",
+    "Reports link the fall to a state drought-relief package and farm-loan worries",
+    "Management says it has seen no significant stress in its farm book"
+   ],
+   "src": {
+    "title": "CNBC TV18 via TradingView: Bank of Maharashtra shares, 16 December",
+    "url": "https://www.tradingview.com/news/cnbctv:32f7245d2094b:0/"
+   },
+   "date": "2026-12-16",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "PSU banks lead lender sell-off",
+   "line": "Union Bank, Bank of India and Ujjivan SFB also fall sharply",
+   "more": [
+    "ICICI Bank down about 1.3%; HDFC Bank only slightly lower",
+    "Kotak Neo puts the Nifty PSU Bank decline at over 3%"
+   ],
+   "src": {
+    "title": "Business Upturn: Banking sector stocks fall today: Bank of Maharashtra plunges 9.25%, Ujjivan SFB falls 5.67%",
+    "url": "https://businessupturn.com/finance/stock-market/banking-sector-stocks-fall-today-bank-of-maharashtra-plunges-9-25-ujjivan-sfb-falls-5-67-bank-of-india-down-3-68/"
+   },
+   "date": "2026-12-16",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "it-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty IT slips about 2%",
+   "line": "IT remains the weakest sector alongside PSU banks",
+   "more": [
+    "Hot US core inflation revived Fed rate-hike bets",
+    "HCL Tech and Infosys among the biggest losers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts; Nifty IT slips 2%, Bank of Maharashtra tanks 10%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-16",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1005"
+   }
+  },
   {
    "key": "smid-hold-1216",
    "tag": "Stocks",
@@ -80,59 +154,10 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Nifty Bank down about 1%",
-   "line": "Banks join IT as the main drag on the benchmarks",
-   "more": [
-    "Fed rate-hike fears weigh on rate-sensitive stocks",
-    "Bank Nifty closed Tuesday about 0.5% lower"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
-   },
-   "date": "2026-12-16",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "it-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "HCL Tech, Trent, Infosys top losers",
-   "line": "DSIJ lists the three as the biggest Nifty 50 losers in early trade",
-   "more": [
-    "Nifty IT has the steepest sector decline",
-    "Nifty Realty led the sector gainers"
-   ],
-   "src": {
-    "title": "DSIJ: Opening Bell: Sensex falls 198 points, Nifty 50 declines 41 points as global weakness weighs",
-    "url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-falls-198-points-nifty-50-declines-41-points-as-global-weakness-weighs-on-sentiment-61020"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-16",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1005"
    }
   },
   {
