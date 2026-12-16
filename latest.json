@@ -1,36 +1,112 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T18:00:26+05:30",
+ "generated_at": "2026-12-16T21:00:06+05:30",
  "date": "2026-12-16",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-16T18:00:00+05:30",
+ "asof": "2026-12-16T21:00:00+05:30",
  "nifty": {
   "value": 25666.7,
   "pct": -0.9,
   "chg": -233.9
  },
  "mood": {
-  "label": "Fragile into Thursday",
-  "score": -0.25,
-  "summary": "Indian equities head into Thursday after a heavy sell-off, with a rebound in US tech futures and tonight's India-EU trade pact signing offering possible relief.",
+  "label": "Tentative relief",
+  "score": 0.05,
+  "summary": "Indian equities could steady on Thursday after a heavy sell-off, as US tech stocks rebound in live trade and the India-EU trade pact moves to signing in Brussels.",
   "detail": {
-   "leaders": "IT could find relief if the US tech rebound holds; pharma momentum",
-   "laggards": "PSU banks still digesting the pension ruling; rate-sensitive financials",
-   "tone": "A forward-looking read for Thursday: slightly better than the closing read, as US futures pointed higher before the US session, though the sell-off's causes remain.",
+   "leaders": "IT may find support from the US tech rebound; exporters on the EU pact",
+   "laggards": "PSU banks still under pressure from the pension ruling",
+   "tone": "A forward-looking read for Thursday: firmer than the previous note, with US tech recovering in live trade, though the US session is still running.",
    "watch": [
-    "US November retail sales tonight and Wall Street's reaction",
-    "India-EU FTA signing in Brussels at 8:30 pm",
+    "How Wall Street finishes tonight",
+    "Final confirmation and details of the India-EU FTA signing",
     "Today's provisional FII and DII flows, still unpublished"
    ],
    "src": {
-    "title": "TipRanks: Stock market today, Dec. 16: futures rise as chip stocks rally ahead of retail sales",
-    "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+    "title": "Bloomberg: Stock market today: Dow, S&P live updates for December 16",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates"
    }
   }
  },
  "insights": [
+  {
+   "key": "india-eu-fta",
+   "tag": "Policy",
+   "impact": "pos",
+   "title": "India-EU pact signed in Brussels",
+   "line": "Reports say the FTA was signed during PM Modi's visit; Parliament consent still needed",
+   "more": [
+    "EU to cut tariffs on 99.5% of goods from India over seven years",
+    "India to cut or remove duties on 96.6% of EU goods exports",
+    "Some reports were filed before the ceremony was confirmed"
+   ],
+   "src": {
+    "title": "Clash Report: India-EU free trade agreement signed in Brussels, tariffs cut",
+    "url": "https://clashreport.com/world/articles/india-eu-free-trade-agreement-signed-brussels-gsbkgnnwmcq"
+   },
+   "thread": "india-eu-fta",
+   "date": "2026-12-16",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-live-1216",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US tech rebounds in live trade",
+   "line": "Nasdaq 100 up about 1.5% and S&P 500 about 0.5% in Wednesday trade",
+   "more": [
+    "Nvidia rebounded after hitting a 2026 low earlier in the week",
+    "Investors still expect further Fed rate hikes next year"
+   ],
+   "src": {
+    "title": "Bloomberg: Stock market today: Dow, S&P live updates for December 16",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-16",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "us-retail-1216",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US retail sales flat in November",
+   "line": "Sales were unchanged at $748.7bn as gas station receipts fell 5.3%",
+   "more": [
+    "Excluding gas stations, sales rose 0.5%",
+    "October was revised to a 0.3% gain"
+   ],
+   "src": {
+    "title": "AP via Fox16: Retail sales flatten in November from October as shoppers spent less on gas",
+    "url": "https://www.fox16.com/news/business/ap-retail-sales-flatten-in-november-from-october-as-shoppers-spent-less-on-gas/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-16",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1800"
+   }
+  },
   {
    "key": "us-futures-1216",
    "tag": "Global",
@@ -50,60 +126,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "us-retail-1216",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US retail sales due tonight",
-   "line": "November figures out at 8:30 am ET, or 7 pm IST",
-   "more": [
-    "Economists expect sales to be flat",
-    "The data will test bets on a January Fed hike"
-   ],
-   "src": {
-    "title": "The Company Chronicle: Before the bell: Nasdaq futures jump 1% after Tuesday's selloff, retail sales due at 8:30",
-    "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-16",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "india-eu-fta",
-   "tag": "Policy",
-   "impact": "pos",
-   "title": "India-EU FTA signing at 8:30 pm",
-   "line": "Pact to be signed in Brussels during PM Modi's visit",
-   "more": [
-    "Over 99% of Indian exports by value to get preferential EU access",
-    "European Parliament consent still needed before tariffs fall"
-   ],
-   "src": {
-    "title": "India TV: India-EU FTA signing on December 16 at 8:30 pm",
-    "url": "https://www.indiatvnews.com/news/world/india-eu-fta-signing-on-december-16-at-8-30-pm-how-the-landmark-deal-could-reshape-new-delhi-s-global-trade-strategy-2026-12-15-1061963"
-   },
-   "thread": "india-eu-fta",
-   "date": "2026-12-16",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
    }
   },
   {
