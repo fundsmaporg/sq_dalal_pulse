@@ -1,56 +1,128 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T08:46:35+05:30",
+ "generated_at": "2026-12-16T09:26:10+05:30",
  "date": "2026-12-16",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-16T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-16T09:25:00+05:30",
  "nifty": {
-  "value": 25900.6,
-  "pct": -0.12,
-  "chg": -30.9
- },
- "metrics": {
-  "fii_net_cr": {
-   "value": 1068.2,
-   "asof": "2026-12-15 provisional",
-   "approx": false,
-   "src": {
-    "title": "Anand Rathi: FII DII data",
-    "url": "https://anandrathi.com/share-market-today/fii-dii-data"
-   }
-  },
-  "dii_net_cr": {
-   "value": -2475.95,
-   "asof": "2026-12-15 provisional",
-   "approx": false,
-   "src": {
-    "title": "Anand Rathi: FII DII data",
-    "url": "https://anandrathi.com/share-market-today/fii-dii-data"
-   }
-  }
+  "value": 25859.25,
+  "pct": -0.16,
+  "chg": -41.35,
+  "asof_quote": "09:17"
  },
  "mood": {
-  "label": "Lower open likely",
-  "score": -0.35,
-  "summary": "Indian equities are set to open lower on Wednesday as a steep overnight US sell-off and Fed hike worries weigh, with foreign buying and the India-EU trade pact offering some offset.",
+  "label": "Soft open",
+  "score": -0.3,
+  "summary": "Indian benchmarks opened lower in line with weak global cues, with IT stocks leading the early declines after the overnight US tech sell-off and Fed hike worries.",
   "detail": {
-   "leaders": "Export-linked names could draw interest ahead of the India-EU pact signing",
-   "laggards": "IT and rate-sensitive stocks after Wall Street's slide",
-   "tone": "A forward-looking read for the open: much as in the previous note, with the GIFT Nifty confirming a softer start after the overnight US and Asian declines.",
+   "leaders": "No clear outperformers reported in the first minutes",
+   "laggards": "IT shares: Nifty IT",
+   "tone": "A live read just after the open: in line with the previous note's call for a weaker start, with selling so far concentrated in IT.",
    "watch": [
-    "How far the opening dip runs before buyers step in",
-    "India-EU FTA signing in Brussels this evening",
-    "Debuts of InCred Holdings and Veritas Finance"
+    "Whether buyers step in around the early lows",
+    "How InCred Holdings and Veritas Finance trade on debut",
+    "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 16 December 2026: GIFT Nifty points to weak start; India-EU FTA, crude oil and global cues in focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-16-december-2026-gift-nifty-points-to-weak-start-india-eu-fta-crude-oil-and-global-cues-remain-in-focus/"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty around 25,800; IT shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "movers": {
+    "down": {
+     "summary": "IT shares lead early losses after the US tech sell-off",
+     "why": "Wall Street's tech slide and fresh pressure on Nvidia are weighing on Indian IT, which earns heavily from US clients.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "Tracks the overnight US tech sell-off and Nvidia's after-hours slide"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty around 25,800; IT shares weigh",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "open-1216",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Benchmarks open lower; IT weighs",
+   "line": "Weak global cues pull the market down at the start of trade",
+   "more": [
+    "Business Standard: IT shares are the main drag in early trade",
+    "GIFT Nifty had pointed to a weak start before the bell"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty around 25,800; IT shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "date": "2026-12-16",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "nvidia-1216",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Nvidia slips further after hours",
+   "line": "Stock fell as much as 1.5% after hours, extending a steep slide since October",
+   "more": [
+    "About $2.9 trillion of market value lost since its October 6 high",
+    "US lawmakers urged suspending Nvidia's China export licences"
+   ],
+   "src": {
+    "title": "Investing.com: Why is NVIDIA stock falling after-hours today?",
+    "url": "https://ph.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-2755169"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-16",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "nbfc-listings-1216",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "InCred lists with flat grey market",
+   "line": "Rs 1,494 crore IPO priced at Rs 130 debuts today with a GMP of zero",
+   "more": [
+    "Final book was about 4.4 times subscribed",
+    "Veritas Finance also lists today"
+   ],
+   "src": {
+    "title": "IPO Guru: InCred Holdings IPO lists 16 Dec at Rs 130, GMP Rs 0",
+    "url": "https://www.ipoguru.in/news/incred-holdings-ipo-listing-date-gmp"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-16",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
   {
    "key": "gift-nifty-1216",
    "tag": "Opening",
@@ -69,7 +141,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0845"
@@ -94,7 +166,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0845"
@@ -119,7 +191,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0700"
@@ -143,32 +215,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "nbfc-listings-1216",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "InCred, Veritas Finance list today",
-   "line": "Two NBFC IPOs debut with muted grey-market premiums",
-   "more": [
-    "InCred was subscribed 4.5 times; Veritas 1.06 times",
-    "Grey-market premiums were near zero to low single digits"
-   ],
-   "src": {
-    "title": "Goodreturns: InCred Holdings vs Veritas Finance IPO",
-    "url": "https://www.goodreturns.in/personal-finance/incred-holdings-vs-veritas-finance-ipo-two-big-nbfc-ipos-open-today-check-gmp-price-band-more-1552463.html"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-16",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0845"
