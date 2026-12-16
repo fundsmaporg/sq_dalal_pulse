@@ -1,37 +1,43 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T13:37:30+05:30",
+ "generated_at": "2026-12-16T14:06:11+05:30",
  "date": "2026-12-16",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-16T13:35:00+05:30",
+ "asof": "2026-12-16T14:05:00+05:30",
+ "nifty": {
+  "value": 25690.95,
+  "pct": -0.81,
+  "chg": -209.65,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Heavy afternoon selling",
+  "label": "Lows hold firm",
   "score": -0.55,
-  "summary": "Indian benchmarks remain near the day's lows in afternoon trade, with PSU banks and IT extending a heavy sell-off and only a handful of stock-specific gainers.",
+  "summary": "Indian benchmarks are holding near the day's lows into the final stretch, with IT and state-run banks still the heaviest drags and little sign of bargain hunting.",
   "detail": {
    "leaders": "Stock-specific gainers: Samvardhana Motherson",
-   "laggards": "PSU banks and IT: Nifty PSU Bank, Nifty IT, Bank of Maharashtra",
-   "tone": "A live read on market behaviour rather than a fresh timed print: much as in the previous note, with losses extending into the afternoon and no meaningful bounce.",
+   "laggards": "IT and PSU banks: Nifty IT, Bank of India, Bank of Maharashtra",
+   "tone": "A live read: much as in the previous note, with the benchmarks pinned near the lows and IT selling a touch heavier.",
    "watch": [
-    "Whether selling eases before the final hour",
-    "Any recovery in PSU banks after the pension-ruling sell-off",
+    "Whether the lows hold into the close",
+    "Any clarity on the India-US deal's final text",
     "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "Upstox: Samvardhana Motherson, BoM among buzzing stocks as Sensex drops over 750 pts, Nifty below 25,700",
-    "url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-bo-m-among-buzzing-stocks-as-sensex-drops-over-750-pts-nifty-below-25-700/article-205134/"
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex slumps 700 pts; BoI, Bank of Maharashtra top MidCap losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Motherson bucks the slide on two overseas acquisitions",
-     "why": "Company-specific deal news is the only clear source of buying in a weak market.",
+     "summary": "Motherson stands out on two overseas acquisitions",
+     "why": "Company-specific deal news is one of the few sources of buying in a weak market.",
      "names": [
       {
        "name": "Samvardhana Motherson",
        "dir": "up",
-       "line": "Signed deals for a majority of IMI and a tender offer for Japan's Akebono Brake"
+       "line": "Deals for a majority of IMI and a tender offer for Japan's Akebono Brake"
       }
      ],
      "src": {
@@ -40,36 +46,109 @@
      }
     },
     "down": {
-     "summary": "PSU banks and IT extend losses through the afternoon",
-     "why": "A Supreme Court pension ruling weighs on state lenders, while US rate-hike fears hit IT exporters.",
+     "summary": "IT and state-run lenders remain the main drags",
+     "why": "Higher US rate expectations hit IT exporters, while a pension ruling weighs on PSU banks.",
      "names": [
-      {
-       "name": "Nifty PSU Bank",
-       "dir": "down",
-       "move": "down ~3%",
-       "line": "Pension-cost worries drive the steepest sector fall"
-      },
       {
        "name": "Nifty IT",
        "dir": "down",
-       "move": "down ~2.3%",
-       "line": "US tech sell-off and Fed hike bets weigh on exporters"
+       "move": "down ~2.5%",
+       "line": "Rising US rate expectations keep pressure on exporters"
+      },
+      {
+       "name": "Bank of India",
+       "dir": "down",
+       "line": "Top midcap loser as the Supreme Court pension order lifts costs"
       },
       {
        "name": "Bank of Maharashtra",
        "dir": "down",
-       "line": "Among the day's most active losers after its worst fall in 2.5 years"
+       "line": "Top midcap loser on pension and farm-loan worries"
       }
      ],
      "src": {
-      "title": "DSIJ: Sensex falls 848 points, Nifty slips below 25,700; PSU bank and IT stocks drag markets",
-      "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-848-points-nifty-slips-below-25700-psu-bank-and-it-stocks-drag-markets-61026"
+      "title": "Business Standard: Stock Market Crash LIVE: Sensex slumps 700 pts; BoI, Bank of Maharashtra top MidCap losers",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "india-us-trade",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Deal ambiguity adds to the selling",
+   "line": "Business Standard cites higher rates and India-US deal uncertainty as drags",
+   "more": [
+    "The interim deal awaits a final text and legal steps",
+    "Export stocks had rallied on the deal on Tuesday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex slumps 700 pts; BoI, Bank of Maharashtra top MidCap losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "thread": "india-us-trade",
+   "date": "2026-12-16",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-15",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "BoI, Bank of Maharashtra top midcap losers",
+   "line": "PSU lenders lead declines among midcaps as well as large caps",
+   "more": [
+    "A Supreme Court ruling lifts pension costs for state banks",
+    "Nifty PSU Bank remains the weakest sector"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex slumps 700 pts; BoI, Bank of Maharashtra top MidCap losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "date": "2026-12-16",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "it-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty IT down about 2.5%",
+   "line": "IT losses widen in the afternoon on US rate-hike fears",
+   "more": [
+    "HCL Tech, Infosys and Tech Mahindra among the decliners",
+    "Hot US core inflation revived January hike bets"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex slumps 700 pts; BoI, Bank of Maharashtra top MidCap losers",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-16",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1005"
+   }
+  },
   {
    "key": "motherson-deals-1216",
    "tag": "Stocks",
@@ -88,59 +167,10 @@
    "slot": "1335",
    "when": "13:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU Bank index down 3-4%",
-   "line": "State-run lenders stay the weakest sector into the afternoon",
-   "more": [
-    "DSIJ puts the fall at about 3% at 12:35 pm; The Reader says over 4%",
-    "Supreme Court pension ruling raises PSU banks' costs"
-   ],
-   "src": {
-    "title": "DSIJ: Sensex falls 848 points, Nifty slips below 25,700; PSU bank and IT stocks drag markets",
-    "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-848-points-nifty-slips-below-25700-psu-bank-and-it-stocks-drag-markets-61026"
-   },
-   "date": "2026-12-16",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "it-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT index down 2-3%",
-   "line": "IT exporters extend losses as US rate-hike fears linger",
-   "more": [
-    "DSIJ: IT down about 2.3%; The Reader: about 3%",
-    "HCL Tech and Infosys among the biggest drags"
-   ],
-   "src": {
-    "title": "The Reader: Sensex crashes over 800 points, Nifty sheds 215 points as PSU banks, IT stocks drag",
-    "url": "https://thereader.ai/news/market/sensex-crashes-over-800-points-nifty-sheds-215-points-as-psu-banks-it-stocks-drag-6b223f3de4ce610f00e744d3"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-16",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1005"
    }
   },
   {
@@ -760,31 +790,6 @@
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "india-us-trade",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Deal cheer stays in the exporters",
-   "line": "Benchmarks closed lower as investors stayed cautious despite the interim pact",
-   "more": [
-    "Pharma and auto stocks gained while IT, banks and oil lagged",
-    "Exporters in textiles, seafood and jewellery rallied sharply"
-   ],
-   "src": {
-    "title": "Zee Business: Closing Bell: Sensex falls 143 points, Nifty below 25,950 despite India-US trade deal",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-end-lower-despite-india-us-trade-deal-optimism-pharma-auto-stocks-gain-407063"
-   },
-   "thread": "india-us-trade",
-   "date": "2026-12-15",
-   "slot": "1605",
-   "when": "Tue · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-15",
-    "slot": "0845"
    }
   },
   {
