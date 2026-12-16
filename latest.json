@@ -1,61 +1,61 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T10:36:41+05:30",
+ "generated_at": "2026-12-16T11:06:13+05:30",
  "date": "2026-12-16",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-16T10:35:00+05:30",
+ "asof": "2026-12-16T11:05:00+05:30",
  "nifty": {
-  "value": 25727.6,
-  "pct": -0.67,
-  "chg": -173.0,
-  "asof_quote": "09:51"
+  "value": 25738.4,
+  "pct": -0.63,
+  "approx": true,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Selling deepens",
-  "score": -0.5,
-  "summary": "Indian benchmarks are sharply lower as IT heavyweights lead a broad sell-off on renewed worries about a US rate hike, with selling deepening after a soft open.",
+  "label": "Heavyweights drag",
+  "score": -0.4,
+  "summary": "Indian benchmarks are trading well below the previous close, dragged by IT and bank heavyweights, though midcaps and smallcaps are holding up far better than the headline indices.",
   "detail": {
-   "leaders": "No clear outperformers reported",
-   "laggards": "IT heavyweights: HCL Tech, Infosys, TCS",
-   "tone": "A live read: clearly weaker than the previous note, as early losses widened and IT selling intensified.",
+   "leaders": "No clear outperformers reported among large caps",
+   "laggards": "IT and banks: HCL Tech, Infosys, Nifty Bank",
+   "tone": "A live read: slightly firmer than the previous note's low point, with losses pared a little, though the benchmarks remain deep in the red.",
    "watch": [
-    "Whether IT selling spreads into banks and other heavyweights",
-    "Any bounce in US futures before Europe opens",
+    "Whether bank selling deepens or stabilises",
+    "Breadth holding up beyond the heavyweights",
     "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "HDFC Sky: Sensex falls 689 points, Nifty slips 173; IT stocks drag",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
    },
    "movers": {
     "down": {
-     "summary": "IT majors lead the slide as US rate-hike fears resurface",
-     "why": "Hot US core inflation revived bets on a Fed hike and deepened the US tech sell-off, hitting Indian IT exporters hardest.",
+     "summary": "IT majors and banks are the main drags on the benchmarks",
+     "why": "Hot US inflation data revived Fed rate-hike fears, hitting US-exposed IT exporters and rate-sensitive banks.",
      "names": [
       {
        "name": "HCL Tech",
        "dir": "down",
        "move": "-2.51%",
-       "line": "Top Sensex loser as the US tech sell-off spills into Indian IT"
+       "line": "Among the top losers as the US tech sell-off spills into Indian IT"
       },
       {
        "name": "Infosys",
        "dir": "down",
        "move": "-2.04%",
-       "line": "Extends Tuesday's slide on weak US tech cues"
+       "line": "Extends its slide on weak US tech cues"
       },
       {
-       "name": "TCS",
+       "name": "Nifty Bank",
        "dir": "down",
-       "move": "-1.24%",
-       "line": "Joins the IT sell-off on worries about US client spending"
+       "move": "down ~1%",
+       "line": "Rate-sensitive lenders slip as US rate-hike bets rise"
       }
      ],
      "src": {
-      "title": "HDFC Sky: Sensex falls 689 points, Nifty slips 173; IT stocks drag",
-      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
      }
     }
    }
@@ -63,23 +63,71 @@
  },
  "insights": [
   {
+   "key": "smid-hold-1216",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Midcaps, smallcaps hold steady",
+   "line": "Broader indices barely move while the benchmarks fall sharply",
+   "more": [
+    "Nifty MidCap 100 down 0.05%; SmallCap 100 up 0.03%",
+    "Media, metal and realty indices among early gainers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "date": "2026-12-16",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty Bank down about 1%",
+   "line": "Banks join IT as the main drag on the benchmarks",
+   "more": [
+    "Fed rate-hike fears weigh on rate-sensitive stocks",
+    "Bank Nifty closed Tuesday about 0.5% lower"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "date": "2026-12-16",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
    "key": "it-slide-1216",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "HCL Tech, Infosys, TCS lead losses",
-   "line": "HCL Tech down 2.51%, Infosys 2.04% and TCS 1.24% as Fed fears resurface",
+   "title": "HCL Tech, Trent, Infosys top losers",
+   "line": "DSIJ lists the three as the biggest Nifty 50 losers in early trade",
    "more": [
-    "Reports tie the sell-off to hot US inflation data",
-    "Tech Mahindra is also among the decliners"
+    "Nifty IT has the steepest sector decline",
+    "Nifty Realty led the sector gainers"
    ],
    "src": {
-    "title": "HDFC Sky: Sensex falls 689 points, Nifty slips 173; IT stocks drag",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
+    "title": "DSIJ: Opening Bell: Sensex falls 198 points, Nifty 50 declines 41 points as global weakness weighs",
+    "url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-falls-198-points-nifty-50-declines-41-points-as-global-weakness-weighs-on-sentiment-61020"
    },
    "thread": "it-sector",
    "date": "2026-12-16",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -105,7 +153,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1035"
@@ -130,7 +178,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0700"
