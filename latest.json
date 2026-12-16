@@ -1,45 +1,49 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T12:06:17+05:30",
+ "generated_at": "2026-12-16T12:36:10+05:30",
  "date": "2026-12-16",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-16T12:05:00+05:30",
- "nifty": {
-  "value": 25755.15,
-  "pct": -0.56,
-  "chg": -145.45,
-  "approx": true,
-  "asof_quote": "12:00"
+ "asof": "2026-12-16T12:35:00+05:30",
+ "metrics": {
+  "usd_inr": {
+   "value": 92.1,
+   "asof": "2026-12-16 early trade",
+   "approx": false,
+   "src": {
+    "title": "Deccan Herald: Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade-4256026"
+   }
+  }
  },
  "mood": {
-  "label": "Selling resumes",
-  "score": -0.45,
-  "summary": "Indian benchmarks have slipped back toward the day's lows by midday, with IT and state-run banks leading a broad sell-off on US rate-hike fears and pension-cost worries.",
+  "label": "At day's lows",
+  "score": -0.55,
+  "summary": "Indian benchmarks have sunk to the session's lows as state-run banks and IT extend their slide, turning a soft open into a broad, heavy sell-off.",
   "detail": {
    "leaders": "No clear outperformers reported among large caps",
    "laggards": "PSU banks and IT: Bank of Maharashtra, Bank of India, Nifty IT",
-   "tone": "A live read: weaker than the previous note, as the late-morning recovery faded and the benchmarks slid back toward the session's lows.",
+   "tone": "A live read on market behaviour rather than a fresh timed print: weaker than the previous note, with the benchmarks now at the day's lows and PSU banks the heaviest weight.",
    "watch": [
-    "Whether PSU bank selling spreads further",
-    "Any rebound in IT if US futures steady",
+    "Whether dip buyers show up at the day's lows",
+    "Any widening of the PSU bank sell-off into private lenders",
     "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Crash LIVE: Sensex drops 500 pts, Nifty below 25,800; Nifty IT slips 2%",
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex at day's low, plunges 800 pts, Nifty below 25,700; PSU banks weigh",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
    },
    "movers": {
     "down": {
-     "summary": "State-run lenders and IT lead the midday decline",
-     "why": "PSU banks face higher pension costs after a Supreme Court ruling, while IT tracks the US tech sell-off on Fed hike fears.",
+     "summary": "PSU banks and IT drag the benchmarks to the day's lows",
+     "why": "PSU lenders face higher pension costs after a Supreme Court ruling, while IT tracks the US tech sell-off on Fed hike fears.",
      "names": [
       {
        "name": "Bank of Maharashtra",
        "dir": "down",
        "move": "-10.61%",
-       "line": "Steepest fall among PSU lenders; farm-loan and pension worries cited"
+       "line": "Steepest fall among PSU lenders on pension and farm-loan worries"
       },
       {
        "name": "Bank of India",
@@ -55,14 +59,88 @@
       }
      ],
      "src": {
-      "title": "Business Upturn: PSU stocks today, December 16: Bank of Maharashtra plunges 10.61%, Bank of India falls 4.22%",
-      "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-16-bank-of-maharashtra-plunges-10-61-bank-of-india-falls-4-22-concor-bhel-gain-over-2/"
+      "title": "Business Standard: Stock Market Crash LIVE: Sensex at day's low, plunges 800 pts, Nifty below 25,700; PSU banks weigh",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "PSU banks drag Sensex to day's low",
+   "line": "State-run lenders are the heaviest weight as the sell-off deepens",
+   "more": [
+    "Supreme Court pension ruling raises PSU banks' costs",
+    "Bank of Maharashtra has had its worst day in 2.5 years"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex at day's low, plunges 800 pts, Nifty below 25,700; PSU banks weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   "date": "2026-12-16",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "rupee-1216",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Rupee slips from a nine-month high",
+   "line": "Rupee fell 11 paise to 92.10 per dollar in early trade on a stronger dollar",
+   "more": [
+    "It closed at 91.99 on Tuesday, a nine-month high",
+    "Foreign inflows and the US trade deal cushioned the fall"
+   ],
+   "src": {
+    "title": "Deccan Herald: Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade-4256026"
+   },
+   "thread": "rupee",
+   "date": "2026-12-16",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "india-eu-fta",
+   "tag": "Policy",
+   "impact": "pos",
+   "title": "EU Council cleared tonight's FTA signing",
+   "line": "Signing set for 8:30 pm IST in Brussels during PM Modi's visit",
+   "more": [
+    "The EU Council authorised the signing ahead of the visit",
+    "European Parliament consent is still needed before tariffs fall"
+   ],
+   "src": {
+    "title": "Business Standard: EU Council clears India-EU FTA signing ahead of Modi's visit to Brussels",
+    "url": "https://www.business-standard.com/amp/economy/news/india-eu-free-trade-agreement-council-approval-december-16-signing-modi-brussels-visit-126121000583_1.html"
+   },
+   "thread": "india-eu-fta",
+   "date": "2026-12-16",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
   {
    "key": "mahabank-1216",
    "tag": "Stocks",
@@ -82,7 +160,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1135"
@@ -107,7 +185,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1005"
@@ -131,34 +209,10 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU banks lead lender sell-off",
-   "line": "Union Bank, Bank of India and Ujjivan SFB also fall sharply",
-   "more": [
-    "ICICI Bank down about 1.3%; HDFC Bank only slightly lower",
-    "Kotak Neo puts the Nifty PSU Bank decline at over 3%"
-   ],
-   "src": {
-    "title": "Business Upturn: Banking sector stocks fall today: Bank of Maharashtra plunges 9.25%, Ujjivan SFB falls 5.67%",
-    "url": "https://businessupturn.com/finance/stock-market/banking-sector-stocks-fall-today-bank-of-maharashtra-plunges-9-25-ujjivan-sfb-falls-5-67-bank-of-india-down-3-68/"
-   },
-   "date": "2026-12-16",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
-    "slot": "1105"
+    "slot": "1205"
    }
   },
   {
@@ -346,31 +400,6 @@
     "title": "Kotak Neo: Pre-Market 16 December 2026: GIFT Nifty points to weak start; India-EU FTA, crude oil and global cues in focus",
     "url": "https://www.kotakneo.com/news/market-news/pre-market-16-december-2026-gift-nifty-points-to-weak-start-india-eu-fta-crude-oil-and-global-cues-remain-in-focus/"
    },
-   "date": "2026-12-16",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "india-eu-fta",
-   "tag": "Policy",
-   "impact": "pos",
-   "title": "India-EU trade pact signing tonight",
-   "line": "Deal to be signed in Brussels at 8:30 pm IST during PM Modi's visit",
-   "more": [
-    "Over 99% of Indian exports by value to get preferential EU access",
-    "Needs European Parliament consent before tariff cuts begin"
-   ],
-   "src": {
-    "title": "India TV: India-EU FTA signing on December 16 at 8:30 pm",
-    "url": "https://www.indiatvnews.com/news/world/india-eu-fta-signing-on-december-16-at-8-30-pm-how-the-landmark-deal-could-reshape-new-delhi-s-global-trade-strategy-2026-12-15-1061963"
-   },
-   "thread": "india-eu-fta",
    "date": "2026-12-16",
    "slot": "0845",
    "when": "8:45",
