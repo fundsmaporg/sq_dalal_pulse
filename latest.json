@@ -1,56 +1,179 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T07:00:19+05:30",
+ "generated_at": "2026-12-16T08:46:35+05:30",
  "date": "2026-12-16",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-16T07:00:00+05:30",
+ "asof": "2026-12-16T08:45:00+05:30",
  "nifty": {
   "value": 25900.6,
   "pct": -0.12,
   "chg": -30.9
  },
  "metrics": {
-  "brent_usd": {
-   "value": 83.8,
-   "asof": "2026-12-15 intraday",
-   "approx": true,
+  "fii_net_cr": {
+   "value": 1068.2,
+   "asof": "2026-12-15 provisional",
+   "approx": false,
    "src": {
-    "title": "Invezz: Oil price today: Brent hits lowest since early August as surplus fears bite",
-    "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears"
+    "title": "Anand Rathi: FII DII data",
+    "url": "https://anandrathi.com/share-market-today/fii-dii-data"
    }
   },
-  "usd_inr": {
-   "value": 92.0,
-   "asof": "2026-12-15 close",
-   "approx": true,
+  "dii_net_cr": {
+   "value": -2475.95,
+   "asof": "2026-12-15 provisional",
+   "approx": false,
    "src": {
-    "title": "Business Standard: Rupee settles at 92/$, highest since March 10, on India-US interim deal",
-    "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
+    "title": "Anand Rathi: FII DII data",
+    "url": "https://anandrathi.com/share-market-today/fii-dii-data"
    }
   }
  },
  "mood": {
-  "label": "Weak start likely",
-  "score": -0.4,
-  "summary": "Indian equities face a weak start on Wednesday after a sharp overnight sell-off on Wall Street and in Asian chip stocks, though a firmer rupee and softer crude offer some cushion.",
+  "label": "Lower open likely",
+  "score": -0.35,
+  "summary": "Indian equities are set to open lower on Wednesday as a steep overnight US sell-off and Fed hike worries weigh, with foreign buying and the India-EU trade pact offering some offset.",
   "detail": {
-   "leaders": "Oil importers and paint makers may draw comfort from softer crude",
-   "laggards": "IT and rate-sensitive financials after the US sell-off and Fed hike worries",
-   "tone": "A forward-looking read for Wednesday's session: weaker than the previous note, as the US market reversed into a steep loss on hotter core inflation and Asia followed lower.",
+   "leaders": "Export-linked names could draw interest ahead of the India-EU pact signing",
+   "laggards": "IT and rate-sensitive stocks after Wall Street's slide",
+   "tone": "A forward-looking read for the open: much as in the previous note, with the GIFT Nifty confirming a softer start after the overnight US and Asian declines.",
    "watch": [
-    "GIFT Nifty before the open",
-    "Whether Fed hike bets keep rising",
-    "Foreign fund flows after Tuesday's session"
+    "How far the opening dip runs before buyers step in",
+    "India-EU FTA signing in Brussels this evening",
+    "Debuts of InCred Holdings and Veritas Finance"
    ],
    "src": {
-    "title": "Yahoo Finance: Dow plunges nearly 800 points, erasing gains for 2026",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
+    "title": "Kotak Neo: Pre-Market 16 December 2026: GIFT Nifty points to weak start; India-EU FTA, crude oil and global cues in focus",
+    "url": "https://www.kotakneo.com/news/market-news/pre-market-16-december-2026-gift-nifty-points-to-weak-start-india-eu-fta-crude-oil-and-global-cues-remain-in-focus/"
    }
   }
  },
  "insights": [
+  {
+   "key": "gift-nifty-1216",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "GIFT Nifty signals a lower start",
+   "line": "Futures point to a weak open after Wall Street's steep reversal",
+   "more": [
+    "Kotak Neo: GIFT Nifty down about 0.71% at 7:35 am",
+    "Fed hike worries and AI-return doubts drove the US slide"
+   ],
+   "src": {
+    "title": "Kotak Neo: Pre-Market 16 December 2026: GIFT Nifty points to weak start; India-EU FTA, crude oil and global cues in focus",
+    "url": "https://www.kotakneo.com/news/market-news/pre-market-16-december-2026-gift-nifty-points-to-weak-start-india-eu-fta-crude-oil-and-global-cues-remain-in-focus/"
+   },
+   "date": "2026-12-16",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "india-eu-fta",
+   "tag": "Policy",
+   "impact": "pos",
+   "title": "India-EU trade pact signing tonight",
+   "line": "Deal to be signed in Brussels at 8:30 pm IST during PM Modi's visit",
+   "more": [
+    "Over 99% of Indian exports by value to get preferential EU access",
+    "Needs European Parliament consent before tariff cuts begin"
+   ],
+   "src": {
+    "title": "India TV: India-EU FTA signing on December 16 at 8:30 pm",
+    "url": "https://www.indiatvnews.com/news/world/india-eu-fta-signing-on-december-16-at-8-30-pm-how-the-landmark-deal-could-reshape-new-delhi-s-global-trade-strategy-2026-12-15-1061963"
+   },
+   "thread": "india-eu-fta",
+   "date": "2026-12-16",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "FIIs buy, DIIs sell on Tuesday",
+   "line": "FIIs net bought Rs 1,068 crore while DIIs sold Rs 2,476 crore, provisionally",
+   "more": [
+    "Second straight day of FII net buying",
+    "An NSE table shows a slightly different FII figure of Rs 890 crore"
+   ],
+   "src": {
+    "title": "Anand Rathi: FII DII data",
+    "url": "https://anandrathi.com/share-market-today/fii-dii-data"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-16",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-10",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "stocks-1216",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Maruti price hike, Nykaa deal in focus",
+   "line": "Maruti to raise prices by up to Rs 30,000; Nykaa to buy majority of 82°E",
+   "more": [
+    "Sansera Engineering may see a block deal of about Rs 1,841 crore",
+    "Patanjali Foods board to consider a buyback; GAIL an interim dividend"
+   ],
+   "src": {
+    "title": "Zee Business: Stocks to watch today (Dec 16): Maruti Suzuki, Nykaa, GAIL, Patanjali Foods and more",
+    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-16-maruti-suzuki-nykaa-gail-patanjali-foods-and-more-407101"
+   },
+   "date": "2026-12-16",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "nbfc-listings-1216",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "InCred, Veritas Finance list today",
+   "line": "Two NBFC IPOs debut with muted grey-market premiums",
+   "more": [
+    "InCred was subscribed 4.5 times; Veritas 1.06 times",
+    "Grey-market premiums were near zero to low single digits"
+   ],
+   "src": {
+    "title": "Goodreturns: InCred Holdings vs Veritas Finance IPO",
+    "url": "https://www.goodreturns.in/personal-finance/incred-holdings-vs-veritas-finance-ipo-two-big-nbfc-ipos-open-today-check-gmp-price-band-more-1552463.html"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-16",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
   {
    "key": "us-close-1215",
    "tag": "Global",
@@ -71,7 +194,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0700"
@@ -96,7 +219,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0700"
@@ -121,7 +244,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0700"
@@ -146,7 +269,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1505"
@@ -171,7 +294,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1605"
@@ -349,31 +472,6 @@
    "first_seen": {
     "date": "2026-12-15",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "Monday's FII buying confirmed",
-   "line": "DSIJ provisional data: FIIs bought Rs 1,741.99 crore, DIIs Rs 812.33 crore on 14 December",
-   "more": [
-    "Today's provisional figures were not yet published",
-    "Aggregator and DSIJ figures agree for Monday"
-   ],
-   "src": {
-    "title": "Daily Financial: CPI lands softer than feared at 6.17% and a US trade deal is done",
-    "url": "https://dailyfinancial.in/cpi-lands-softer-than-feared-at-6-17-and-a-us-trade-deal-is-done-is-this-the-day-the-nifty-breaks-26000/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-15",
-   "slot": "1635",
-   "when": "Tue · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-10",
-    "slot": "0700"
    }
   },
   {
