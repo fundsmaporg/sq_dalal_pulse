@@ -1,65 +1,60 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T12:36:10+05:30",
+ "generated_at": "2026-12-16T13:06:29+05:30",
  "date": "2026-12-16",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-16T12:35:00+05:30",
- "metrics": {
-  "usd_inr": {
-   "value": 92.1,
-   "asof": "2026-12-16 early trade",
-   "approx": false,
-   "src": {
-    "title": "Deccan Herald: Rupee falls by 11 paise to 92.10 against US dollar in early trade",
-    "url": "https://www.deccanherald.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade-4256026"
-   }
-  }
+ "asof": "2026-12-16T13:05:00+05:30",
+ "nifty": {
+  "value": 25693.65,
+  "pct": -0.8,
+  "chg": -207.2,
+  "approx": true,
+  "asof_quote": "13:00"
  },
  "mood": {
-  "label": "At day's lows",
+  "label": "Pinned near lows",
   "score": -0.55,
-  "summary": "Indian benchmarks have sunk to the session's lows as state-run banks and IT extend their slide, turning a soft open into a broad, heavy sell-off.",
+  "summary": "Indian benchmarks are stuck near the day's lows in early afternoon, with PSU banks, IT and private lenders all under pressure and few buyers stepping in.",
   "detail": {
    "leaders": "No clear outperformers reported among large caps",
-   "laggards": "PSU banks and IT: Bank of Maharashtra, Bank of India, Nifty IT",
-   "tone": "A live read on market behaviour rather than a fresh timed print: weaker than the previous note, with the benchmarks now at the day's lows and PSU banks the heaviest weight.",
+   "laggards": "PSU banks, IT and banks: Bank of Maharashtra, Nifty IT, Nifty Bank",
+   "tone": "A live read: much as in the previous note, with the benchmarks holding near the day's lows and no sign yet of a sustained bounce.",
    "watch": [
-    "Whether dip buyers show up at the day's lows",
-    "Any widening of the PSU bank sell-off into private lenders",
+    "Whether the day's lows hold into the final two hours",
+    "Any stabilising in US futures before Europe opens",
     "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Crash LIVE: Sensex at day's low, plunges 800 pts, Nifty below 25,700; PSU banks weigh",
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex plunges nearly 800 pts, Nifty below 25,700; PSU banks weigh",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
    },
    "movers": {
     "down": {
-     "summary": "PSU banks and IT drag the benchmarks to the day's lows",
-     "why": "PSU lenders face higher pension costs after a Supreme Court ruling, while IT tracks the US tech sell-off on Fed hike fears.",
+     "summary": "PSU banks, IT and private lenders are the weakest sectors",
+     "why": "A Supreme Court pension ruling weighs on state lenders, while US rate-hike fears hit IT and banks.",
      "names": [
       {
        "name": "Bank of Maharashtra",
        "dir": "down",
        "move": "-10.61%",
-       "line": "Steepest fall among PSU lenders on pension and farm-loan worries"
-      },
-      {
-       "name": "Bank of India",
-       "dir": "down",
-       "move": "-4.22%",
-       "line": "Hit by the Supreme Court order to revise retiree pensions"
+       "line": "Worst day in 2.5 years on pension and farm-loan worries"
       },
       {
        "name": "Nifty IT",
        "dir": "down",
        "move": "down ~2%",
        "line": "US tech sell-off and Fed hike bets weigh on exporters"
+      },
+      {
+       "name": "Nifty Bank",
+       "dir": "down",
+       "line": "Private lenders join the slide as rate-hike fears spread"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Crash LIVE: Sensex at day's low, plunges 800 pts, Nifty below 25,700; PSU banks weigh",
+      "title": "Business Standard: Stock Market Crash LIVE: Sensex plunges nearly 800 pts, Nifty below 25,700; PSU banks weigh",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
      }
     }
@@ -71,19 +66,19 @@
    "key": "bank-slide-1216",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "PSU banks drag Sensex to day's low",
-   "line": "State-run lenders are the heaviest weight as the sell-off deepens",
+   "title": "Bank Nifty joins PSU, IT slide",
+   "line": "PSU Bank, IT and Bank indices are the three weakest sectors at 1 pm",
    "more": [
-    "Supreme Court pension ruling raises PSU banks' costs",
-    "Bank of Maharashtra has had its worst day in 2.5 years"
+    "Business Standard: PSU bank and IT shares lead the drag",
+    "Supreme Court pension ruling weighs on state lenders"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Crash LIVE: Sensex at day's low, plunges 800 pts, Nifty below 25,700; PSU banks weigh",
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex plunges nearly 800 pts, Nifty below 25,700; PSU banks weigh",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
    },
    "date": "2026-12-16",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -92,14 +87,39 @@
    }
   },
   {
+   "key": "fed-jan-hike",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US rate-hike fears keep pressure on",
+   "line": "Hot US core producer prices revived bets on a January Fed hike",
+   "more": [
+    "IT exporters and rate-sensitive lenders are hit hardest",
+    "Wall Street fell sharply overnight"
+   ],
+   "src": {
+    "title": "HDFC Sky: Sensex falls 689 points, Nifty slips 173; IT stocks drag",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-16",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "rupee-1216",
    "tag": "Macro",
    "impact": "neg",
-   "title": "Rupee slips from a nine-month high",
-   "line": "Rupee fell 11 paise to 92.10 per dollar in early trade on a stronger dollar",
+   "title": "Rupee off its nine-month high",
+   "line": "Rupee traded near 92.10 per dollar in early trade on a firmer dollar",
    "more": [
-    "It closed at 91.99 on Tuesday, a nine-month high",
-    "Foreign inflows and the US trade deal cushioned the fall"
+    "Tuesday's close of 91.99 was the strongest since March",
+    "Higher crude and dollar strength weighed"
    ],
    "src": {
     "title": "Deccan Herald: Rupee falls by 11 paise to 92.10 against US dollar in early trade",
@@ -107,9 +127,9 @@
    },
    "thread": "rupee",
    "date": "2026-12-16",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-16",
@@ -135,7 +155,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0845"
@@ -261,31 +281,6 @@
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "fed-jan-hike",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Fed hike fears hit Indian equities",
-   "line": "Hot US core producer prices revived bets on a January rate hike",
-   "more": [
-    "Weak Wall Street cues added to the pressure",
-    "Rate-sensitive banks also slipped in early trade"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex falls 689 points, Nifty slips 173; IT stocks drag",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-16",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0700"
    }
   },
   {
