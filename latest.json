@@ -1,54 +1,123 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-16T09:26:10+05:30",
+ "generated_at": "2026-12-16T10:06:18+05:30",
  "date": "2026-12-16",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-16T09:25:00+05:30",
- "nifty": {
-  "value": 25859.25,
-  "pct": -0.16,
-  "chg": -41.35,
-  "asof_quote": "09:17"
- },
+ "asof": "2026-12-16T10:05:00+05:30",
  "mood": {
-  "label": "Soft open",
+  "label": "IT drags lower",
   "score": -0.3,
-  "summary": "Indian benchmarks opened lower in line with weak global cues, with IT stocks leading the early declines after the overnight US tech sell-off and Fed hike worries.",
+  "summary": "Indian benchmarks are trading lower in the first hour, with IT stocks leading the losses and banks also soft, while two NBFC debuts met a cold reception.",
   "detail": {
-   "leaders": "No clear outperformers reported in the first minutes",
+   "leaders": "No clear outperformers reported so far",
    "laggards": "IT shares: Nifty IT",
-   "tone": "A live read just after the open: in line with the previous note's call for a weaker start, with selling so far concentrated in IT.",
+   "tone": "A live read on market behaviour rather than a fresh timed print: a touch weaker than the previous note, with IT selling deepening and banks joining in.",
    "watch": [
-    "Whether buyers step in around the early lows",
-    "How InCred Holdings and Veritas Finance trade on debut",
+    "Whether IT selling spreads to other heavyweights",
+    "Trade in Veritas Finance and InCred after weak debuts",
     "India-EU FTA signing in Brussels this evening"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty around 25,800; IT shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+    "title": "Trade Brains: Sensex & Nifty 50 live updates, 16 December",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
    },
    "movers": {
     "down": {
-     "summary": "IT shares lead early losses after the US tech sell-off",
-     "why": "Wall Street's tech slide and fresh pressure on Nvidia are weighing on Indian IT, which earns heavily from US clients.",
+     "summary": "IT is the weakest sector after the overnight US tech sell-off",
+     "why": "Wall Street's tech slide and fresh pressure on Nvidia weigh on Indian IT, which earns heavily from US clients.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "Tracks the overnight US tech sell-off and Nvidia's after-hours slide"
+       "move": "-1.54%",
+       "line": "Leads sectoral losses as the US tech sell-off spills over"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty around 25,800; IT shares weigh",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+      "title": "Trade Brains: Sensex & Nifty 50 live updates, 16 December",
+      "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "nbfc-listings-1216",
+   "tag": "Listing",
+   "impact": "neg",
+   "title": "Veritas lists 7% below issue price",
+   "line": "Veritas Finance debuted at Rs 325 vs Rs 351; InCred slipped below its Rs 130 price",
+   "more": [
+    "InCred opened at Rs 129.80 on the NSE, a 0.15% discount",
+    "Veritas was subscribed only 1.06 times; InCred 4.41 times"
+   ],
+   "src": {
+    "title": "Business Today: Veritas Finance shares list at 7% discount on BSE, NSE; InCred Holdings disappoints on debut",
+    "url": "https://www.businesstoday.in/markets/trending-stocks/story/veritas-finance-shares-lists-at-7-discount-on-bse-nse-incred-holdings-disappoints-on-debut-573603-2026-12-16"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-16",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "it-slide-1216",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty IT leads sector losses",
+   "line": "IT index down 1.54% and Nifty Bank 0.56% in early trade",
+   "more": [
+    "Follows a steep US tech sell-off and Nvidia's after-hours slide",
+    "Hot US core inflation has lifted bets on a January Fed hike"
+   ],
+   "src": {
+    "title": "Trade Brains: Sensex & Nifty 50 live updates, 16 December",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-16",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "stocks-1216",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Maruti hike, Nykaa's 82°E stake",
+   "line": "Maruti caps its January price rise at Rs 30,000; Nykaa buys 55% of 82°E",
+   "more": [
+    "Maruti has not said which models are affected",
+    "Nykaa's deal is worth up to Rs 40.4 crore, due by January 31"
+   ],
+   "src": {
+    "title": "Business Today: Maruti Suzuki shares in focus as company announces price hike from January",
+    "url": "https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-shares-in-focus-as-company-announces-price-hike-from-january-check-details-573588-2026-12-16"
+   },
+   "date": "2026-12-16",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "0845"
+   }
+  },
   {
    "key": "open-1216",
    "tag": "Opening",
@@ -67,7 +136,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0925"
@@ -92,35 +161,10 @@
    "slot": "0925",
    "when": "9:25",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0925"
-   }
-  },
-  {
-   "key": "nbfc-listings-1216",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "InCred lists with flat grey market",
-   "line": "Rs 1,494 crore IPO priced at Rs 130 debuts today with a GMP of zero",
-   "more": [
-    "Final book was about 4.4 times subscribed",
-    "Veritas Finance also lists today"
-   ],
-   "src": {
-    "title": "IPO Guru: InCred Holdings IPO lists 16 Dec at Rs 130, GMP Rs 0",
-    "url": "https://www.ipoguru.in/news/incred-holdings-ipo-listing-date-gmp"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-16",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
    }
   },
   {
@@ -195,30 +239,6 @@
    "first_seen": {
     "date": "2026-12-10",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "stocks-1216",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Maruti price hike, Nykaa deal in focus",
-   "line": "Maruti to raise prices by up to Rs 30,000; Nykaa to buy majority of 82°E",
-   "more": [
-    "Sansera Engineering may see a block deal of about Rs 1,841 crore",
-    "Patanjali Foods board to consider a buyback; GAIL an interim dividend"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to watch today (Dec 16): Maruti Suzuki, Nykaa, GAIL, Patanjali Foods and more",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-16-maruti-suzuki-nykaa-gail-patanjali-foods-and-more-407101"
-   },
-   "date": "2026-12-16",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
    }
   },
   {
