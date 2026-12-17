@@ -1,56 +1,163 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T07:01:29+05:30",
+ "generated_at": "2026-12-17T08:46:17+05:30",
  "date": "2026-12-17",
- "slot": "0700",
- "slot_label": "7:00",
+ "slot": "0845",
+ "slot_label": "8:45",
  "stage": "Pre-market mood",
- "asof": "2026-12-17T07:00:00+05:30",
+ "asof": "2026-12-17T08:45:00+05:30",
  "nifty": {
   "value": 25666.7,
   "pct": -0.9,
   "chg": -233.9
  },
  "metrics": {
-  "brent_usd": {
-   "value": 85.54,
-   "asof": "2026-12-16 intraday",
-   "approx": true,
-   "src": {
-    "title": "FinanceFeeds: Oil price today: Brent $85.54 after surprise US stock draw",
-    "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/"
-   }
-  },
-  "usd_inr": {
-   "value": 92.11,
-   "asof": "2026-12-16 close",
+  "fii_net_cr": {
+   "value": 1984.41,
+   "asof": "2026-12-16 provisional",
    "approx": false,
    "src": {
-    "title": "Metro Vaartha: Rupee sheds 12 paise to settle at 92.11 against US dollar",
-    "url": "https://english.metrovaartha.com/economy/market/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar"
+    "title": "StockEdge: FII DII data based on activity on NSE, BSE",
+    "url": "https://web.stockedge.com/fii-activity"
+   }
+  },
+  "dii_net_cr": {
+   "value": -426.36,
+   "asof": "2026-12-16 provisional",
+   "approx": false,
+   "src": {
+    "title": "StockEdge: FII DII data based on activity on NSE, BSE",
+    "url": "https://web.stockedge.com/fii-activity"
+   }
+  },
+  "india_vix": {
+   "value": 14.57,
+   "asof": "2026-12-16 close",
+   "approx": true,
+   "src": {
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals muted start; India-EU FTA and global tech rally in focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-india-eu-fta-pmi-at-7-month-high-and-global-tech-rally-in-focus-61039"
    }
   }
  },
  "mood": {
-  "label": "Rebound likely",
-  "score": 0.35,
-  "summary": "Indian equities look set for a firmer start on Thursday after a chip-led rebound on Wall Street and gains in Asia, with the newly signed India-EU trade pact adding support.",
+  "label": "Cautious open",
+  "score": 0.0,
+  "summary": "Indian equities are set for a cautious, possibly softer start on Thursday despite Wall Street's chip-led rebound, with foreign buying and the India-EU pact offering support.",
   "detail": {
-   "leaders": "IT may recover with US tech; exporters on the EU trade pact",
-   "laggards": "Oil-sensitive sectors as crude rebounds; PSU banks after the pension ruling",
-   "tone": "A forward-looking read for Thursday's session: firmer than the previous note, as the US rebound held to the close and Asia followed higher.",
+   "leaders": "IT may track the US chip rebound; exporters on the EU trade pact",
+   "laggards": "PSU banks still digesting the pension ruling; oil-sensitive names as crude firms",
+   "tone": "A forward-looking read for the open: more cautious than the previous note, as GIFT Nifty slipped below the previous close despite firmer overnight cues.",
    "watch": [
-    "GIFT Nifty before the open",
-    "Whether foreign funds keep buying after Wednesday's sell-off",
-    "Crude's rebound after a surprise US stock draw"
+    "Whether the open holds above Wednesday's lows",
+    "Follow-through in IT after the US chip rally",
+    "Block deal in Honasa Consumer"
    ],
    "src": {
-    "title": "CEO Economy: S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+    "title": "Zee Business: India-EU FTA: what does the trade deal mean for Sensex, Nifty and key sectors?",
+    "url": "https://zeebiz.com/market-news/news-india-eu-fta-what-does-the-trade-deal-mean-for-sensex-nifty-and-key-sectors-407201"
    }
   }
  },
  "insights": [
+  {
+   "key": "gift-nifty-1217",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "GIFT Nifty points to a soft start",
+   "line": "Futures slipped through the morning despite Wall Street's rebound",
+   "more": [
+    "DSIJ called the 7 am reading a muted start",
+    "Zee Business saw GIFT Nifty about 99 points below Nifty futures' close at 8:15 am"
+   ],
+   "src": {
+    "title": "Zee Business: India-EU FTA: what does the trade deal mean for Sensex, Nifty and key sectors?",
+    "url": "https://zeebiz.com/market-news/news-india-eu-fta-what-does-the-trade-deal-mean-for-sensex-nifty-and-key-sectors-407201"
+   },
+   "date": "2026-12-17",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs bought Rs 1,984 crore on Wednesday",
+   "line": "Foreign funds were net buyers even as the market fell sharply; DIIs sold Rs 426 crore",
+   "more": [
+    "Third straight session of FII net buying",
+    "India VIX rose to about 14.57"
+   ],
+   "src": {
+    "title": "StockEdge: FII DII data based on activity on NSE, BSE",
+    "url": "https://web.stockedge.com/fii-activity"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-17",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "stocks-1217",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Patanjali buyback, Honasa block deal",
+   "line": "Patanjali Foods approves a Rs 965 crore buyback at up to Rs 400 a share",
+   "more": [
+    "Peak XV and Sequoia to sell 9.9% of Honasa Consumer, about Rs 1,600 crore",
+    "Apar Industries arm to buy 50% plus one share of Belgium's Lessius for EUR 60m"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stocks to watch today, December 17: Patanjali Foods, Jio Financial, Honasa Consumer, Hindalco, Maruti Suzuki",
+    "url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-17-patanjali-foods-jio-financial-honasa-consumer-hindalco-maruti-suzuki-and-more/"
+   },
+   "date": "2026-12-17",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM shares list on Friday",
+   "line": "OYO parent's Rs 3,350 crore IPO was subscribed 1.74 times",
+   "more": [
+    "Demat credits are due today",
+    "Grey-market premium was near zero ahead of listing"
+   ],
+   "src": {
+    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
+    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-17",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
   {
    "key": "us-close-1216",
    "tag": "Global",
@@ -71,7 +178,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "0700"
@@ -97,7 +204,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "0845"
@@ -122,7 +229,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "0700"
@@ -147,7 +254,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-11",
     "slot": "1605"
@@ -172,7 +279,7 @@
    "slot": "0700",
    "when": "7:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1235"
@@ -396,31 +503,6 @@
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1535"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM allotment done; listing Friday",
-   "line": "OYO parent's IPO allotment is finalised today after 1.74 times subscription",
-   "more": [
-    "Refunds and demat credits are due on 17 December",
-    "Shares list on the NSE and BSE on 18 December"
-   ],
-   "src": {
-    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
-    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-16",
-   "slot": "1535",
-   "when": "Wed · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
@@ -713,31 +795,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "FIIs buy, DIIs sell on Tuesday",
-   "line": "FIIs net bought Rs 1,068 crore while DIIs sold Rs 2,476 crore, provisionally",
-   "more": [
-    "Second straight day of FII net buying",
-    "An NSE table shows a slightly different FII figure of Rs 890 crore"
-   ],
-   "src": {
-    "title": "Anand Rathi: FII DII data",
-    "url": "https://anandrathi.com/share-market-today/fii-dii-data"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-16",
-   "slot": "0845",
-   "when": "Wed · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
     "slot": "0845"
    }
   },
