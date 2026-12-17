@@ -1,22 +1,22 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T14:36:03+05:30",
+ "generated_at": "2026-12-17T15:05:55+05:30",
  "date": "2026-12-17",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-17T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-17T15:05:00+05:30",
  "mood": {
-  "label": "Gyrating near flat",
+  "label": "Holding near flat",
   "score": 0.0,
-  "summary": "Indian benchmarks are swinging between small gains and losses in the afternoon, while midcaps and smallcaps outperform and volatility eases.",
+  "summary": "Indian shares are holding close to the flat line into the final half hour, with the broader market outperforming and IT, autos and FMCG still the main drags.",
   "detail": {
    "leaders": "PSU banks among the sectors still in the green",
    "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A live read on market behaviour rather than a fresh print: steadier than the previous note, with the benchmarks swinging around the flat line and fear gauges easing.",
+   "tone": "A live read on market behaviour rather than a fresh print: a quiet stretch, little changed from the previous note, with the market holding its recovery.",
    "watch": [
     "Which side of the flat line the benchmarks close on",
-    "Whether the broader market keeps outperforming",
+    "FII/DII provisional figures after the close",
     "Oil's direction"
    ],
    "src": {
@@ -72,19 +72,68 @@
    "key": "smid-recovery-1217",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Broader markets shine",
-   "line": "Midcaps and smallcaps are outperforming as the benchmarks swing around flat",
+   "title": "Broader markets keep outperforming",
+   "line": "Midcaps and smallcaps have led the recovery from the morning lows",
    "more": [
-    "Ircon International jumped about 10% earlier in the afternoon",
-    "Tata Elxsi and CMPDI were among the top smallcap gainers"
+    "Ircon International jumped about 10% in the afternoon",
+    "India VIX eased about 3%"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "date": "2026-12-17",
-   "slot": "1435",
-   "when": "14:35",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "crude",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Oil remains the day's main headwind",
+   "line": "Higher oil prices weighed on fuel-sensitive stocks such as IndiGo",
+   "more": [
+    "Analysts also cited sticky inflation",
+    "IndiGo has been the top Nifty loser through the session"
+   ],
+   "src": {
+    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-17",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "asia-ai-rotation-1217",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Funds rotate to Asia's AI stocks",
+   "line": "HDFC Sky cites a shift of money into AI-heavy Asian tech as a drag on India",
+   "more": [
+    "IT stocks have been among the weakest all day",
+    "Infosys fell about 2% in the morning"
+   ],
+   "src": {
+    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
+   },
+   "date": "2026-12-17",
+   "slot": "1505",
+   "when": "15:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -111,7 +160,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1435"
@@ -135,7 +184,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1135"
@@ -163,30 +212,6 @@
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "asia-ai-rotation-1217",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Funds rotate to Asia's AI stocks",
-   "line": "HDFC Sky cites a shift of money into AI-heavy Asian tech as a drag on India",
-   "more": [
-    "Rising oil prices and sticky inflation also weighed",
-    "IT stocks remain among the weakest"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
-   },
-   "date": "2026-12-17",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1305"
    }
   },
   {
@@ -284,31 +309,6 @@
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "crude",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil-sensitive stocks hit as crude climbs",
-   "line": "Oil's advance on supply concerns hurt fuel users such as IndiGo",
-   "more": [
-    "IndiGo was the top Nifty loser through the morning",
-    "Business Standard cited higher oil as a drag on the market"
-   ],
-   "src": {
-    "title": "Upstox: Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers",
-    "url": "https://upstox.com/news/market-news/trading/stock-market-today-nifty-50-and-sensex-open-in-red-oil-and-rate-sensitive-stocks-suffer-losses-indi-go-nestle-eicher-motors-top-losers/article-205187/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-17",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1035"
    }
   },
   {
