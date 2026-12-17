@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T16:36:18+05:30",
+ "generated_at": "2026-12-17T18:00:11+05:30",
  "date": "2026-12-17",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-17T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-17T18:00:00+05:30",
  "nifty": {
   "value": 25660.25,
   "pct": -0.03,
@@ -13,67 +13,99 @@
   "approx": true
  },
  "mood": {
-  "label": "Steady at close",
+  "label": "Steady into Friday",
   "score": 0.0,
-  "summary": "Indian shares finished Thursday little changed after a volatile day, recovering a sharp morning fall as pharma and smaller stocks offset weakness in IT.",
+  "summary": "Indian equities head into Friday on a steadier footing after a session that swung from a sharp morning sell-off to a flat finish, with oil and inflation still the main worries.",
   "detail": {
-   "leaders": "PSU banks among the sectors that held up through the session",
-   "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A read on the finished session: the market recovered a deep morning loss to end little changed, unchanged from the previous note as no fresh closing detail has emerged.",
+   "leaders": "Pharma, metals and PSU banks held up on Thursday; smaller stocks outperformed",
+   "laggards": "IT, autos and FMCG were the weak spots; oil-sensitive names under pressure",
+   "tone": "A forward-looking read: about as steady as the previous note, as no major post-close news has emerged so far.",
    "watch": [
-    "FII/DII provisional figures, due by early evening",
-    "Oil's direction overnight",
-    "US market tone and GIFT Nifty tomorrow morning"
+    "Thursday's provisional FII/DII figures",
+    "Oil prices overnight",
+    "PRISM (OYO) listing on Friday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   }
+  }
+ },
+ "insights": [
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM shares list on Friday",
+   "line": "OYO parent's Rs 3,350 crore IPO was subscribed 1.74 times",
+   "more": [
+    "Listing is due on Friday, December 18",
+    "Grey-market premium was near zero ahead of listing"
+   ],
+   "src": {
+    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
+    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-17",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Thursday flow data still awaited",
+   "line": "Latest available data shows FIIs bought Rs 1,984 crore on Wednesday",
+   "more": [
+    "DIIs were net sellers of Rs 426 crore on Wednesday",
+    "One tracker shows FIIs net buyers of about Rs 3,541 crore so far in December"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (16 Dec): FII +1,984 Cr, DII -426 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-17",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "smid-recovery-1217",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Smaller stocks outshone the benchmarks",
+   "line": "Midcaps and smallcaps led Thursday's recovery from the morning lows",
+   "more": [
+    "Ircon International jumped about 10% in the afternoon",
+    "Nifty IT fell the most; pharma and healthcare rose the most"
    ],
    "src": {
     "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
-   "movers": {
-    "up": {
-     "summary": "PSU banks recovered after Wednesday's pension-ruling rout",
-     "why": "PSU banks were the one sector in the green during the early slide and stayed among the gainers.",
-     "names": [
-      {
-       "name": "Nifty PSU Bank",
-       "dir": "up",
-       "line": "Bounced after the Supreme Court pension ruling drove a sharp fall"
-      }
-     ],
-     "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-     }
-    },
-    "down": {
-     "summary": "Oil- and rate-sensitive names led the losers",
-     "why": "Upstox tied the weakness to rising oil, drought and inflation worries, which hit fuel users and rate-sensitive sectors.",
-     "names": [
-      {
-       "name": "IndiGo",
-       "dir": "down",
-       "line": "Top Nifty loser for much of the day as crude climbed"
-      },
-      {
-       "name": "Eicher Motors",
-       "dir": "down",
-       "line": "Rate-sensitive autos hit as inflation worries built"
-      },
-      {
-       "name": "Nestle India",
-       "dir": "down",
-       "line": "Among top losers as drought and inflation worries weighed on FMCG"
-      }
-     ],
-     "src": {
-      "title": "Upstox: Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers",
-      "url": "https://upstox.com/news/market-news/trading/stock-market-today-nifty-50-and-sensex-open-in-red-oil-and-rate-sensitive-stocks-suffer-losses-indi-go-nestle-eicher-motors-top-losers/article-205187/"
-     }
-    }
+   "date": "2026-12-17",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1305"
    }
-  }
- },
- "insights": [
+  },
   {
    "key": "close-1217",
    "tag": "Stocks",
@@ -93,59 +125,10 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "smid-recovery-1217",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Broader markets outperform",
-   "line": "Midcaps and smallcaps led the recovery from the morning lows",
-   "more": [
-    "Ircon International jumped about 10% in the afternoon",
-    "India VIX eased about 3% during the day"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Thursday flow data still awaited",
-   "line": "Provisional FII/DII figures had not been published by 4:30 pm",
-   "more": [
-    "On Wednesday FIIs bought a net Rs 1,984 crore while DIIs sold Rs 426 crore",
-    "Exchanges usually release the provisional numbers by about 6 pm"
-   ],
-   "src": {
-    "title": "INDmoney: FII DII Data Today",
-    "url": "https://www.indmoney.com/share-market-today/fii-dii-data"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-17",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0845"
    }
   },
   {
@@ -461,31 +444,6 @@
    "first_seen": {
     "date": "2026-12-17",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM shares list on Friday",
-   "line": "OYO parent's Rs 3,350 crore IPO was subscribed 1.74 times",
-   "more": [
-    "Demat credits are due today",
-    "Grey-market premium was near zero ahead of listing"
-   ],
-   "src": {
-    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
-    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-17",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
