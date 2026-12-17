@@ -1,30 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T11:36:24+05:30",
+ "generated_at": "2026-12-17T12:06:20+05:30",
  "date": "2026-12-17",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-17T11:35:00+05:30",
- "nifty": {
-  "value": 25577.0,
-  "pct": -0.35,
-  "chg": -89.7,
-  "approx": false,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-17T12:05:00+05:30",
  "mood": {
-  "label": "Losses pared",
-  "score": -0.15,
-  "summary": "Indian shares have pared most of the morning's losses as metals, banks and pharma lend support, though IT, autos and FMCG remain under pressure and the market is still slightly lower.",
+  "label": "Mildly negative",
+  "score": -0.2,
+  "summary": "Indian shares are trading modestly lower around midday after recovering much of an early slide, with banks and metals offering support while IT, autos and FMCG stay weak.",
   "detail": {
    "leaders": "PSU banks among the sectors backing the recovery",
    "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A live read: clearly firmer than the previous note, as the market has recovered much of its morning slide.",
+   "tone": "A live read on market behaviour rather than a fresh print: little changed from the previous note, with the market holding most of its recovery.",
    "watch": [
-    "Whether the recovery extends into positive territory",
-    "Oil's direction after its overnight jump",
-    "Whether IT, autos and FMCG stabilise"
+    "Whether the market can turn positive in the afternoon",
+    "Oil's direction",
+    "Whether IT selling eases"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty below 25,600; Tata Elxsi, CMPDI tops SmallCap gainers",
@@ -33,7 +26,7 @@
    "movers": {
     "up": {
      "summary": "PSU banks help the market claw back after Wednesday's pension-ruling rout",
-     "why": "Banks, along with metals and pharma, are supporting the recovery, per Business Standard.",
+     "why": "PSU banks were the one sector in the green during the early slide, and banks have since helped the recovery.",
      "names": [
       {
        "name": "Nifty PSU Bank",
@@ -42,8 +35,8 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty below 25,600; Tata Elxsi, CMPDI tops SmallCap gainers",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+      "title": "Kotak Neo: Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-update-17-december-2026-sensex-slumps-over-500-pts-nifty50-below-25500-in-early-trading/"
      }
     },
     "down": {
@@ -76,6 +69,79 @@
  },
  "insights": [
   {
+   "key": "infosys-it-1217",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Infosys drops about 2%, weighing on IT",
+   "line": "Infosys has been among the top Nifty losers through the morning",
+   "more": [
+    "Nifty IT was among the worst-hit sectors at 11 am",
+    "IT fell sharply on Wednesday too"
+   ],
+   "src": {
+    "title": "India TV: 17 December, 2026 Stock Market Updates: Sensex falls 129 points, Nifty below 25,600, Infosys drops 2%",
+    "url": "https://www.indiatvnews.com/business/markets/17-december-2026-stock-market-updates-sensex-falls-129-points-nifty-below-25-600-infosys-drops-2-pc-2026-12-17-1062094"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-17",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "PSU banks the lone early gainer",
+   "line": "Nifty PSU Bank was the only sector in the green during the early slide",
+   "more": [
+    "Banks later helped the wider market pare losses",
+    "The rebound follows the sell-off on the Supreme Court pension ruling"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-17-december-2026-sensex-slumps-over-500-pts-nifty50-below-25500-in-early-trading/"
+   },
+   "date": "2026-12-17",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "drought-inflation-1217",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Drought and inflation worries weigh",
+   "line": "Upstox links the weak start to intensifying drought and rising inflation",
+   "more": [
+    "Oil- and rate-sensitive stocks were hit hardest",
+    "IndiGo, Nestle and Eicher Motors were the top losers early"
+   ],
+   "src": {
+    "title": "Upstox: Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers",
+    "url": "https://upstox.com/news/market-news/trading/stock-market-today-nifty-50-and-sensex-open-in-red-oil-and-rate-sensitive-stocks-suffer-losses-indi-go-nestle-eicher-motors-top-losers/article-205187/"
+   },
+   "date": "2026-12-17",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1135"
+   }
+  },
+  {
    "key": "recovery-1217",
    "tag": "Stocks",
    "impact": "pos",
@@ -93,31 +159,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "drought-inflation-1217",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Drought and inflation worries weigh",
-   "line": "Upstox links the weak start to intensifying drought and rising inflation",
-   "more": [
-    "Oil- and rate-sensitive stocks suffered the biggest losses at the open",
-    "IndiGo, Nestle and Eicher Motors were the top Nifty losers early"
-   ],
-   "src": {
-    "title": "Upstox: Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers",
-    "url": "https://upstox.com/news/market-news/trading/stock-market-today-nifty-50-and-sensex-open-in-red-oil-and-rate-sensitive-stocks-suffer-losses-indi-go-nestle-eicher-motors-top-losers/article-205187/"
-   },
-   "date": "2026-12-17",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1135"
@@ -142,34 +184,10 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "PSU banks bounce after pension-ruling rout",
-   "line": "The Supreme Court ordered pension revisions for eligible bank retirees",
-   "more": [
-    "Revisions apply retrospectively from March 2019, to be implemented within three months",
-    "Morgan Stanley flagged the ruling as a headwind for state-run banks"
-   ],
-   "src": {
-    "title": "Upstox: SBI, PNB, Bank of India: Nifty PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks",
-    "url": "https://upstox.com/news/market-news/stocks/sbi-pnb-bank-of-india-nifty-psu-bank-falls-3-after-sc-revises-pension-norms-morgan-stanley-flags-risks/article-204997/"
-   },
-   "date": "2026-12-17",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1105"
    }
   },
   {
