@@ -1,37 +1,43 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T15:36:03+05:30",
+ "generated_at": "2026-12-17T16:06:22+05:30",
  "date": "2026-12-17",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-17T15:35:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-17T16:05:00+05:30",
+ "nifty": {
+  "value": 25660.25,
+  "pct": -0.03,
+  "chg": -6.45,
+  "approx": true
+ },
  "mood": {
-  "label": "Flat into close",
+  "label": "Flat finish",
   "score": 0.0,
-  "summary": "Indian shares traded near the flat line into the final half hour after recovering from a deep morning slide, with midcaps and smallcaps outperforming and IT, autos and FMCG lagging.",
+  "summary": "Indian shares ended a volatile session essentially flat after clawing back a deep morning slide, with midcaps and smallcaps shining while IT lagged and pharma led.",
   "detail": {
-   "leaders": "PSU banks among the sectors still in the green",
+   "leaders": "PSU banks among the sectors that held up through the session",
    "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A live read on market behaviour rather than a fresh print: little changed from the previous note, with the market holding its recovery through the final half hour.",
+   "tone": "A read on the finished session: the market recovered a deep morning loss to end little changed, broadly in line with the previous note.",
    "watch": [
-    "Official closing levels and the sector wrap",
-    "FII/DII provisional figures after the close",
-    "Oil's direction overnight"
+    "FII/DII provisional figures, due by early evening",
+    "Oil's direction overnight",
+    "US market tone and GIFT Nifty tomorrow morning"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "PSU banks hold gains after Wednesday's pension-ruling rout",
-     "why": "PSU banks were the one sector in the green during the early slide and remain among the gainers.",
+     "summary": "PSU banks recovered after Wednesday's pension-ruling rout",
+     "why": "PSU banks were the one sector in the green during the early slide and stayed among the gainers.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "up",
-       "line": "Recovering after the Supreme Court pension ruling drove a sharp fall"
+       "line": "Bounced after the Supreme Court pension ruling drove a sharp fall"
       }
      ],
      "src": {
@@ -40,23 +46,23 @@
      }
     },
     "down": {
-     "summary": "Oil- and rate-sensitive names lead the losers",
-     "why": "Upstox ties the weakness to rising oil, drought and inflation worries, which hit fuel users and rate-sensitive sectors.",
+     "summary": "Oil- and rate-sensitive names led the losers",
+     "why": "Upstox tied the weakness to rising oil, drought and inflation worries, which hit fuel users and rate-sensitive sectors.",
      "names": [
       {
        "name": "IndiGo",
        "dir": "down",
-       "line": "Top Nifty loser; an oil-sensitive stock as crude climbs"
+       "line": "Top Nifty loser for much of the day as crude climbed"
       },
       {
        "name": "Eicher Motors",
        "dir": "down",
-       "line": "Rate-sensitive autos hit as inflation worries build"
+       "line": "Rate-sensitive autos hit as inflation worries built"
       },
       {
        "name": "Nestle India",
        "dir": "down",
-       "line": "Among top losers as drought and inflation worries weigh on FMCG"
+       "line": "Among top losers as drought and inflation worries weighed on FMCG"
       }
      ],
      "src": {
@@ -69,27 +75,77 @@
  },
  "insights": [
   {
+   "key": "close-1217",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Muted close after a volatile day",
+   "line": "Sensex edged higher and the Nifty ended little changed; SMIDs shone",
+   "more": [
+    "Nifty IT declined the most among sectors",
+    "Nifty Pharma and Nifty Healthcare rose the most",
+    "Business Standard's figures for the Nifty close differ slightly between headline and text"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "date": "2026-12-17",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1605"
+   }
+  },
+  {
    "key": "smid-recovery-1217",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Broader markets keep outperforming",
-   "line": "Midcaps and smallcaps have led the recovery from the morning lows",
+   "title": "Broader markets outperform",
+   "line": "Midcaps and smallcaps led the recovery from the morning lows",
    "more": [
     "Ircon International jumped about 10% in the afternoon",
-    "India VIX eased about 3%"
+    "India VIX eased about 3% during the day"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "date": "2026-12-17",
-   "slot": "1535",
-   "when": "15:35",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1305"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Flow data due this evening",
+   "line": "Provisional FII/DII figures are usually published by about 6 pm",
+   "more": [
+    "FIIs were net buyers on each of the last three sessions",
+    "The figures will show whether foreign buying held up on a volatile day"
+   ],
+   "src": {
+    "title": "INDmoney: FII DII Data Today",
+    "url": "https://www.indmoney.com/share-market-today/fii-dii-data"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-17",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-11",
+    "slot": "0845"
    }
   },
   {
@@ -111,7 +167,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1035"
@@ -135,7 +191,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1135"
@@ -404,31 +460,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs bought Rs 1,984 crore on Wednesday",
-   "line": "Foreign funds were net buyers even as the market fell sharply; DIIs sold Rs 426 crore",
-   "more": [
-    "Third straight session of FII net buying",
-    "Flows are a cushion against the weak open"
-   ],
-   "src": {
-    "title": "StockEdge: FII DII data based on activity on NSE, BSE",
-    "url": "https://web.stockedge.com/fii-activity"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-17",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
     "slot": "0845"
    }
   },
