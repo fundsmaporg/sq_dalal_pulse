@@ -1,34 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T14:06:04+05:30",
+ "generated_at": "2026-12-17T14:36:03+05:30",
  "date": "2026-12-17",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-17T14:05:00+05:30",
- "nifty": {
-  "value": 25613.0,
-  "pct": -0.21,
-  "chg": -53.7,
-  "approx": false,
-  "asof_quote": "14:00"
- },
+ "asof": "2026-12-17T14:35:00+05:30",
  "mood": {
-  "label": "Mild drift lower",
-  "score": -0.15,
-  "summary": "Indian shares have drifted slightly lower in afternoon trade after hovering near flat, with IT, autos and FMCG still weighing while metals, pharma and PSU banks hold gains.",
+  "label": "Gyrating near flat",
+  "score": 0.0,
+  "summary": "Indian benchmarks are swinging between small gains and losses in the afternoon, while midcaps and smallcaps outperform and volatility eases.",
   "detail": {
    "leaders": "PSU banks among the sectors still in the green",
    "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A live read: a little softer than the previous note, as the market slipped back from the flat line, though trade remains volatile.",
+   "tone": "A live read on market behaviour rather than a fresh print: steadier than the previous note, with the benchmarks swinging around the flat line and fear gauges easing.",
    "watch": [
-    "Whether selling picks up into the close",
-    "Oil's direction",
-    "Whether IT selling eases"
+    "Which side of the flat line the benchmarks close on",
+    "Whether the broader market keeps outperforming",
+    "Oil's direction"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "movers": {
     "up": {
@@ -76,6 +69,79 @@
  },
  "insights": [
   {
+   "key": "smid-recovery-1217",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Broader markets shine",
+   "line": "Midcaps and smallcaps are outperforming as the benchmarks swing around flat",
+   "more": [
+    "Ircon International jumped about 10% earlier in the afternoon",
+    "Tata Elxsi and CMPDI were among the top smallcap gainers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "date": "2026-12-17",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "vix-1217",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "India VIX dips about 3%",
+   "line": "Expected volatility is easing even as the benchmarks gyrate",
+   "more": [
+    "The fall comes after the VIX rose on Wednesday's sharp selloff",
+    "The benchmarks have recovered from a deep morning loss"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "thread": "volatility",
+   "date": "2026-12-17",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "recovery-1217",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Sector split persists",
+   "line": "Metals, pharma, healthcare and PSU banks gain; IT, autos and FMCG lag",
+   "more": [
+    "Nifty IT, Nifty Auto and Nifty FMCG remained the worst hit at 2 pm",
+    "Benchmarks have swung between gains and losses"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "date": "2026-12-17",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1135"
+   }
+  },
+  {
    "key": "ircon-1217",
    "tag": "Stocks",
    "impact": "watch",
@@ -93,34 +159,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "recovery-1217",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Sector split persists into the afternoon",
-   "line": "Metals, pharma, healthcare and PSU banks gain; IT, autos and FMCG lag",
-   "more": [
-    "Nifty IT, Nifty Auto and Nifty FMCG remained the worst hit at 2 pm",
-    "The benchmarks have swung between losses and the flat line"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1135"
    }
   },
   {
@@ -140,30 +182,6 @@
    "date": "2026-12-17",
    "slot": "1405",
    "when": "14:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "smid-recovery-1217",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Broader market outpaces the benchmarks",
-   "line": "Both the Nifty Midcap 100 and Smallcap 100 were higher at 1 pm",
-   "more": [
-    "Smallcaps were gaining slightly more than midcaps",
-    "Tata Elxsi and CMPDI were among the top smallcap gainers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; SMIDs recover",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1335",
-   "when": "13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
