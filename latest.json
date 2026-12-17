@@ -1,28 +1,21 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T13:06:29+05:30",
+ "generated_at": "2026-12-17T13:36:12+05:30",
  "date": "2026-12-17",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-17T13:05:00+05:30",
- "nifty": {
-  "value": 25655.4,
-  "pct": -0.04,
-  "chg": -11.3,
-  "approx": false,
-  "asof_quote": "13:00"
- },
+ "asof": "2026-12-17T13:35:00+05:30",
  "mood": {
-  "label": "Flat, volatile",
+  "label": "Rangebound near flat",
   "score": 0.0,
-  "summary": "Indian shares are trading around the flat line after a sharp early slide, with midcaps and smallcaps recovering and pharma, metals and banks offsetting weak IT, autos and FMCG.",
+  "summary": "Indian shares are rangebound around the flat line in the afternoon, with midcaps and smallcaps edging higher while IT, autos and FMCG continue to drag.",
   "detail": {
    "leaders": "PSU banks among the sectors backing the recovery",
    "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A live read: slightly firmer than the previous note, with the broader market joining the recovery, though trade stays choppy.",
+   "tone": "A live read on market behaviour rather than a fresh print: little changed from the previous note, with the market holding its recovery in a narrow range.",
    "watch": [
-    "Whether the benchmarks hold above the flat line into the close",
+    "Whether the benchmarks break out of the range into the close",
     "Oil's direction",
     "Whether IT selling eases"
    ],
@@ -79,24 +72,48 @@
    "key": "smid-recovery-1217",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Midcaps and smallcaps recover",
-   "line": "The broader market has joined the rebound from the morning's lows",
+   "title": "Broader market outpaces the benchmarks",
+   "line": "Both the Nifty Midcap 100 and Smallcap 100 were higher at 1 pm",
    "more": [
-    "Tata Elxsi and CMPDI were among the top smallcap gainers",
-    "Pharma, metals and banks continue to support the benchmarks"
+    "Smallcaps were gaining slightly more than midcaps",
+    "Tata Elxsi and CMPDI were among the top smallcap gainers"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; SMIDs recover",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "date": "2026-12-17",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": false,
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1305"
+   }
+  },
+  {
+   "key": "pharma-1217",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Pharma and healthcare still lead sectors",
+   "line": "Nifty Pharma and Nifty Healthcare were up about 1% each at midday",
+   "more": [
+    "Metals and PSU banks were also in the green",
+    "IT, autos and FMCG remained the weakest sectors"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty Pharma, Nifty Healthcare rise 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "date": "2026-12-17",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1235"
    }
   },
   {
@@ -106,7 +123,7 @@
    "title": "Funds rotate to Asia's AI stocks",
    "line": "HDFC Sky cites a shift of money into AI-heavy Asian tech as a drag on India",
    "more": [
-    "Rising oil prices also weighed on the open",
+    "Rising oil prices and sticky inflation also weighed",
     "Infosys and IT were among the weakest through the morning"
    ],
    "src": {
@@ -114,9 +131,9 @@
     "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
    },
    "date": "2026-12-17",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": false,
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-17",
@@ -141,34 +158,10 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "pharma-1217",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Pharma and healthcare lead sector gainers",
-   "line": "Nifty Pharma and Nifty Healthcare rose about 1% each by midday",
-   "more": [
-    "Metals and PSU banks were also in the green",
-    "The gains helped the benchmarks recover most of the morning's fall"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty Pharma, Nifty Healthcare rise 1% each",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
-    "slot": "1235"
+    "slot": "1135"
    }
   },
   {
