@@ -1,16 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T08:46:17+05:30",
+ "generated_at": "2026-12-17T09:27:11+05:30",
  "date": "2026-12-17",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-17T08:45:00+05:30",
- "nifty": {
-  "value": 25666.7,
-  "pct": -0.9,
-  "chg": -233.9
- },
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-17T09:25:00+05:30",
  "metrics": {
   "fii_net_cr": {
    "value": 1984.41,
@@ -29,59 +24,50 @@
     "title": "StockEdge: FII DII data based on activity on NSE, BSE",
     "url": "https://web.stockedge.com/fii-activity"
    }
-  },
-  "india_vix": {
-   "value": 14.57,
-   "asof": "2026-12-16 close",
-   "approx": true,
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals muted start; India-EU FTA and global tech rally in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-muted-start-india-eu-fta-pmi-at-7-month-high-and-global-tech-rally-in-focus-61039"
-   }
   }
  },
  "mood": {
-  "label": "Cautious open",
-  "score": 0.0,
-  "summary": "Indian equities are set for a cautious, possibly softer start on Thursday despite Wall Street's chip-led rebound, with foreign buying and the India-EU pact offering support.",
+  "label": "Soft open",
+  "score": -0.3,
+  "summary": "Indian shares opened lower on Thursday as firmer crude weighed, though PSU banks bounced after Wednesday's pension-ruling selloff and foreign buying offered a cushion.",
   "detail": {
-   "leaders": "IT may track the US chip rebound; exporters on the EU trade pact",
-   "laggards": "PSU banks still digesting the pension ruling; oil-sensitive names as crude firms",
-   "tone": "A forward-looking read for the open: more cautious than the previous note, as GIFT Nifty slipped below the previous close despite firmer overnight cues.",
+   "leaders": "PSU banks rebounding after Wednesday's sharp fall",
+   "laggards": "Broad weakness at the open as crude climbed about 3%",
+   "tone": "The cautious pre-open read played out: a lower start, with a partial bounce in the hardest-hit pocket from Wednesday.",
    "watch": [
-    "Whether the open holds above Wednesday's lows",
-    "Follow-through in IT after the US chip rally",
-    "Block deal in Honasa Consumer"
+    "Whether PSU banks' rebound holds",
+    "Crude's move after the overnight jump",
+    "Honasa Consumer block deal pricing"
    ],
    "src": {
-    "title": "Zee Business: India-EU FTA: what does the trade deal mean for Sensex, Nifty and key sectors?",
-    "url": "https://zeebiz.com/market-news/news-india-eu-fta-what-does-the-trade-deal-mean-for-sensex-nifty-and-key-sectors-407201"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 300 pts, Nifty tests 25,500; Nifty PSU Bank rebounds",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    }
   }
  },
  "insights": [
   {
-   "key": "gift-nifty-1217",
+   "key": "open-1217",
    "tag": "Opening",
-   "impact": "watch",
-   "title": "GIFT Nifty points to a soft start",
-   "line": "Futures slipped through the morning despite Wall Street's rebound",
+   "impact": "neg",
+   "title": "Markets open lower; PSU banks bounce",
+   "line": "Benchmarks slipped at the open while the PSU Bank index rebounded",
    "more": [
-    "DSIJ called the 7 am reading a muted start",
-    "Zee Business saw GIFT Nifty about 99 points below Nifty futures' close at 8:15 am"
+    "The soft GIFT Nifty signal held through the open",
+    "PSU banks had fallen 3.75% on Wednesday on the pension ruling"
    ],
    "src": {
-    "title": "Zee Business: India-EU FTA: what does the trade deal mean for Sensex, Nifty and key sectors?",
-    "url": "https://zeebiz.com/market-news/news-india-eu-fta-what-does-the-trade-deal-mean-for-sensex-nifty-and-key-sectors-407201"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 300 pts, Nifty tests 25,500; Nifty PSU Bank rebounds",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "date": "2026-12-17",
-   "slot": "0845",
-   "when": "8:45",
+   "slot": "0925",
+   "when": "9:25",
    "updated": false,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-17",
-    "slot": "0845"
+    "slot": "0925"
    }
   },
   {
@@ -92,7 +78,7 @@
    "line": "Foreign funds were net buyers even as the market fell sharply; DIIs sold Rs 426 crore",
    "more": [
     "Third straight session of FII net buying",
-    "India VIX rose to about 14.57"
+    "Flows are a cushion against the weak open"
    ],
    "src": {
     "title": "StockEdge: FII DII data based on activity on NSE, BSE",
@@ -100,8 +86,8 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-17",
-   "slot": "0845",
-   "when": "8:45",
+   "slot": "0925",
+   "when": "9:25",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -117,16 +103,16 @@
    "line": "Patanjali Foods approves a Rs 965 crore buyback at up to Rs 400 a share",
    "more": [
     "Peak XV and Sequoia to sell 9.9% of Honasa Consumer, about Rs 1,600 crore",
-    "Apar Industries arm to buy 50% plus one share of Belgium's Lessius for EUR 60m"
+    "Floor price reported at Rs 501 a share"
    ],
    "src": {
     "title": "Kotak Neo: Stocks to watch today, December 17: Patanjali Foods, Jio Financial, Honasa Consumer, Hindalco, Maruti Suzuki",
     "url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-17-patanjali-foods-jio-financial-honasa-consumer-hindalco-maruti-suzuki-and-more/"
    },
    "date": "2026-12-17",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-17",
@@ -149,13 +135,37 @@
    },
    "thread": "mega-ipos-2026",
    "date": "2026-12-17",
-   "slot": "0845",
-   "when": "8:45",
+   "slot": "0925",
+   "when": "9:25",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "gift-nifty-1217",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "GIFT Nifty points to a soft start",
+   "line": "Futures slipped through the morning despite Wall Street's rebound",
+   "more": [
+    "DSIJ called the 7 am reading a muted start",
+    "Zee Business saw GIFT Nifty about 99 points below Nifty futures' close at 8:15 am"
+   ],
+   "src": {
+    "title": "Zee Business: India-EU FTA: what does the trade deal mean for Sensex, Nifty and key sectors?",
+    "url": "https://zeebiz.com/market-news/news-india-eu-fta-what-does-the-trade-deal-mean-for-sensex-nifty-and-key-sectors-407201"
+   },
+   "date": "2026-12-17",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": false,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "0845"
    }
   },
   {
