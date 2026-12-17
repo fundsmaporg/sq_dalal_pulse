@@ -1,48 +1,56 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T10:06:39+05:30",
+ "generated_at": "2026-12-17T10:36:19+05:30",
  "date": "2026-12-17",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-17T10:05:00+05:30",
- "nifty": {
-  "value": 25470.15,
-  "pct": -0.77,
-  "chg": -196.55,
-  "approx": false,
-  "asof_quote": "10:00"
- },
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-17T10:35:00+05:30",
  "mood": {
-  "label": "Selling deepens",
-  "score": -0.45,
-  "summary": "Selling has deepened through the first hour, with autos and FMCG leading the decline and only metals and PSU banks holding small gains in an otherwise broad retreat.",
+  "label": "Selling eases slightly",
+  "score": -0.4,
+  "summary": "Indian shares remain in the red but have trimmed part of the morning's slide, with autos and FMCG still the weakest sectors as firmer oil prices weigh on sentiment.",
   "detail": {
-   "leaders": "PSU banks clawing back after Wednesday's pension-ruling selloff",
-   "laggards": "Autos and FMCG lead the decline; IndiGo, Infosys, Shriram Finance among the weakest",
-   "tone": "A live read: weaker than the previous note, as the soft open turned into broader selling, with sector gains small and narrow.",
+   "leaders": "PSU banks still among the few sectors in the green",
+   "laggards": "Autos and FMCG weakest; IndiGo hit as oil climbs",
+   "tone": "A live read on market behaviour rather than a fresh print: the market is slightly less weak than in the previous note, but the selling remains broad.",
    "watch": [
+    "Whether oil's advance continues",
     "Whether PSU banks' bounce spreads to other financials",
-    "Pricing and demand in the Honasa Consumer block deal",
-    "Any let-up in selling in autos and FMCG"
+    "Any let-up in autos and FMCG"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex declines 500 pts, Nifty breaks 25,500; Nifty Auto, Nifty FMCG down 1% each",
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "movers": {
     "up": {
-     "summary": "PSU banks recover part of Wednesday's sharp pension-ruling loss",
-     "why": "Lenders hit hardest on Wednesday are seeing some bargain-hunting, one of only two sectors in the green.",
+     "summary": "PSU banks hold small gains after Wednesday's pension-ruling selloff",
+     "why": "Lenders that fell hardest on Wednesday are among the only sectors gaining this morning.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "up",
-       "line": "Bouncing after a 3.75% slide on the Supreme Court pension ruling"
+       "line": "Recovering part of a 3.75% fall on the Supreme Court pension ruling"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex declines 500 pts, Nifty breaks 25,500; Nifty Auto, Nifty FMCG down 1% each",
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+     }
+    },
+    "down": {
+     "summary": "Oil-sensitive names and consumer sectors lead the decline",
+     "why": "Oil prices advanced on renewed supply concerns, which Business Standard cites as a drag on the market.",
+     "names": [
+      {
+       "name": "IndiGo",
+       "dir": "down",
+       "line": "Among the top Nifty losers; fuel is the airline's biggest cost as oil rises"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
      }
     }
@@ -51,22 +59,71 @@
  },
  "insights": [
   {
-   "key": "open-1217",
-   "tag": "Opening",
+   "key": "crude",
+   "tag": "Global",
    "impact": "neg",
-   "title": "Autos and FMCG drag; few sectors in the green",
-   "line": "Only Nifty Metal and Nifty PSU Bank were gaining in the 10 am update",
+   "title": "Oil climbs on renewed supply concerns",
+   "line": "Business Standard cites higher oil prices as a drag on Indian shares",
    "more": [
-    "Nifty Auto and Nifty FMCG were down about 1% each",
-    "IndiGo, Infosys and Shriram Finance were the top Nifty losers"
+    "IndiGo was among the top Nifty losers this morning",
+    "Nifty Auto and Nifty FMCG were down about 1% each"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex declines 500 pts, Nifty breaks 25,500; Nifty Auto, Nifty FMCG down 1% each",
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-17",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "ai-chip-rebound",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "AI trade revives globally",
+   "line": "Renewed appetite for AI stocks is in focus, per Business Standard's live blog",
+   "more": [
+    "Comes after a chip-led rally on Wall Street on Wednesday",
+    "Infosys was still among the top Nifty losers this morning"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "date": "2026-12-17",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "open-1217",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Only metals and PSU banks gaining",
+   "line": "Gains in the two sectors were modest, at up to about 0.3%",
+   "more": [
+    "Shriram Finance was also among the top Nifty losers",
+    "Autos and FMCG remain the weakest sectors"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "date": "2026-12-17",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -92,7 +149,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1005"
@@ -116,7 +173,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "0845"
