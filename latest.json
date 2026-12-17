@@ -1,23 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T10:36:19+05:30",
+ "generated_at": "2026-12-17T11:06:18+05:30",
  "date": "2026-12-17",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-17T10:35:00+05:30",
+ "asof": "2026-12-17T11:05:00+05:30",
  "mood": {
-  "label": "Selling eases slightly",
+  "label": "Weak, steadying",
   "score": -0.4,
-  "summary": "Indian shares remain in the red but have trimmed part of the morning's slide, with autos and FMCG still the weakest sectors as firmer oil prices weigh on sentiment.",
+  "summary": "Indian shares are holding in negative territory after a weak morning, with selling broad across autos and FMCG while PSU banks stand out as one of the few pockets of strength.",
   "detail": {
    "leaders": "PSU banks still among the few sectors in the green",
    "laggards": "Autos and FMCG weakest; IndiGo hit as oil climbs",
-   "tone": "A live read on market behaviour rather than a fresh print: the market is slightly less weak than in the previous note, but the selling remains broad.",
+   "tone": "A live read on market behaviour rather than a fresh print: little has changed from the previous note, with the market weak but no longer sliding.",
    "watch": [
     "Whether oil's advance continues",
     "Whether PSU banks' bounce spreads to other financials",
-    "Any let-up in autos and FMCG"
+    "Execution and pricing of the Honasa Consumer block deal"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
@@ -31,7 +31,7 @@
       {
        "name": "Nifty PSU Bank",
        "dir": "up",
-       "line": "Recovering part of a 3.75% fall on the Supreme Court pension ruling"
+       "line": "Recovering part of the slide on the Supreme Court pension ruling"
       }
      ],
      "src": {
@@ -59,14 +59,62 @@
  },
  "insights": [
   {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "PSU banks bounce after pension-ruling rout",
+   "line": "The Supreme Court ordered pension revisions for eligible bank retirees",
+   "more": [
+    "Revisions apply retrospectively from March 2019, to be implemented within three months",
+    "Morgan Stanley flagged the ruling as a headwind for state-run banks"
+   ],
+   "src": {
+    "title": "Upstox: SBI, PNB, Bank of India: Nifty PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks",
+    "url": "https://upstox.com/news/market-news/stocks/sbi-pnb-bank-of-india-nifty-psu-bank-falls-3-after-sc-revises-pension-norms-morgan-stanley-flags-risks/article-204997/"
+   },
+   "date": "2026-12-17",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "honasa-block",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Honasa block deal follows a September sale",
+   "line": "Peak XV, Sequoia and Redwood reported to sell 9.9% for about Rs 1,600 crore",
+   "more": [
+    "In September, a Rs 643 crore block deal saw about 4.4% of equity change hands",
+    "The stock fell about 5% after that deal, per Kotak Neo"
+   ],
+   "src": {
+    "title": "Kotak Neo: Honasa Consumer Shares Fall 5% After Rs 643-Crore Block Deal",
+    "url": "https://www.kotakneo.com/news/stocks/honasa-consumer-share-price-block-deal-643-crore/"
+   },
+   "date": "2026-12-17",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1005"
+   }
+  },
+  {
    "key": "crude",
    "tag": "Global",
    "impact": "neg",
-   "title": "Oil climbs on renewed supply concerns",
-   "line": "Business Standard cites higher oil prices as a drag on Indian shares",
+   "title": "Firmer oil weighs on Indian shares",
+   "line": "Business Standard ties the morning's fall to oil's advance on supply concerns",
    "more": [
-    "IndiGo was among the top Nifty losers this morning",
-    "Nifty Auto and Nifty FMCG were down about 1% each"
+    "IndiGo was among the top Nifty losers",
+    "Autos and FMCG were the weakest sectors"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
@@ -74,9 +122,9 @@
    },
    "thread": "crude-iran-war",
    "date": "2026-12-17",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": false,
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-17",
@@ -101,7 +149,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1035"
@@ -125,34 +173,10 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "honasa-block",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Peak XV, Sequoia to sell 9.9% of Honasa",
-   "line": "Mamaearth parent's block deal is reported at about Rs 1,600 crore",
-   "more": [
-    "Floor price reported at Rs 501 a share",
-    "Redwood Trust also listed among the sellers, per a CNBC-TV18 report"
-   ],
-   "src": {
-    "title": "Angel One: Stocks to Watch Today: Honasa Consumer, Apar Industries, Relaxo Footwears and Others (December 17, 2026)",
-    "url": "https://www.angelone.in/news/market-updates/stocks-to-watch-today-honasa-consumer-apar-industries-relaxo-footwears-and-others-december-17-2026"
-   },
-   "date": "2026-12-17",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
-    "slot": "1005"
+    "slot": "0925"
    }
   },
   {
@@ -550,30 +574,6 @@
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU Bank index falls nearly 4%",
-   "line": "Worst sector of the day after a Supreme Court pension ruling",
-   "more": [
-    "Bank of Maharashtra had its worst day in 2.5 years",
-    "Bank Nifty fell about 1.3% to 1.5%"
-   ],
-   "src": {
-    "title": "Industry Wired: Closing Bell: Sensex crashes 820 points, Nifty below 25,700 as PSU banks tumble",
-    "url": "https://industrywired.com/stocks/closing-bell-sensex-crashes-820-points-nifty-below-25700-as-psu-banks-tumble-12915121"
-   },
-   "date": "2026-12-16",
-   "slot": "1605",
-   "when": "Wed · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1105"
    }
   },
   {
