@@ -1,33 +1,33 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T12:36:07+05:30",
+ "generated_at": "2026-12-17T13:06:29+05:30",
  "date": "2026-12-17",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-17T12:35:00+05:30",
+ "asof": "2026-12-17T13:05:00+05:30",
  "nifty": {
-  "value": 25622.0,
-  "pct": -0.17,
-  "chg": -44.7,
+  "value": 25655.4,
+  "pct": -0.04,
+  "chg": -11.3,
   "approx": false,
-  "asof_quote": "12:00"
+  "asof_quote": "13:00"
  },
  "mood": {
-  "label": "Choppy near flat",
-  "score": -0.05,
-  "summary": "Indian shares are hovering just below flat in choppy midday trade, with pharma, healthcare, metals and PSU banks offsetting continued weakness in IT, autos and FMCG.",
+  "label": "Flat, volatile",
+  "score": 0.0,
+  "summary": "Indian shares are trading around the flat line after a sharp early slide, with midcaps and smallcaps recovering and pharma, metals and banks offsetting weak IT, autos and FMCG.",
   "detail": {
    "leaders": "PSU banks among the sectors backing the recovery",
    "laggards": "IndiGo hit by oil; Eicher Motors and Nestle by inflation worries",
-   "tone": "A live read: firmer than the previous note, with the market recovering almost all of its early losses but trading volatile.",
+   "tone": "A live read: slightly firmer than the previous note, with the broader market joining the recovery, though trade stays choppy.",
    "watch": [
-    "Whether the market turns positive in the afternoon",
-    "Whether pharma's gains hold",
-    "Oil's direction"
+    "Whether the benchmarks hold above the flat line into the close",
+    "Oil's direction",
+    "Whether IT selling eases"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty Pharma, Nifty Healthcare rise 1% each",
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; SMIDs recover",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
    },
    "movers": {
@@ -76,6 +76,78 @@
  },
  "insights": [
   {
+   "key": "smid-recovery-1217",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Midcaps and smallcaps recover",
+   "line": "The broader market has joined the rebound from the morning's lows",
+   "more": [
+    "Tata Elxsi and CMPDI were among the top smallcap gainers",
+    "Pharma, metals and banks continue to support the benchmarks"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; SMIDs recover",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   "date": "2026-12-17",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "asia-ai-rotation-1217",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Funds rotate to Asia's AI stocks",
+   "line": "HDFC Sky cites a shift of money into AI-heavy Asian tech as a drag on India",
+   "more": [
+    "Rising oil prices also weighed on the open",
+    "Infosys and IT were among the weakest through the morning"
+   ],
+   "src": {
+    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
+   },
+   "date": "2026-12-17",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "drought-inflation-1217",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Sticky inflation adds to the worries",
+   "line": "Analysts flag sticky inflation alongside oil as drags on Indian shares",
+   "more": [
+    "Upstox links the day's weakness to intensifying drought and rising inflation",
+    "Rate-sensitive stocks such as Eicher Motors were among the early losers"
+   ],
+   "src": {
+    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
+   },
+   "date": "2026-12-17",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1135"
+   }
+  },
+  {
    "key": "pharma-1217",
    "tag": "Stocks",
    "impact": "pos",
@@ -93,7 +165,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1235"
@@ -117,31 +189,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "drought-inflation-1217",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Drought and inflation worries weigh",
-   "line": "Upstox links the day's weakness to intensifying drought and rising inflation",
-   "more": [
-    "Oil- and rate-sensitive stocks were hit hardest",
-    "IndiGo, Nestle and Eicher Motors were the top losers early"
-   ],
-   "src": {
-    "title": "Upstox: Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers",
-    "url": "https://upstox.com/news/market-news/trading/stock-market-today-nifty-50-and-sensex-open-in-red-oil-and-rate-sensitive-stocks-suffer-losses-indi-go-nestle-eicher-motors-top-losers/article-205187/"
-   },
-   "date": "2026-12-17",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1135"
