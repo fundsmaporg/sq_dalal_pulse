@@ -1,36 +1,112 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T18:00:15+05:30",
+ "generated_at": "2026-12-18T21:00:09+05:30",
  "date": "2026-12-18",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-18T18:00:00+05:30",
+ "asof": "2026-12-18T21:00:00+05:30",
  "nifty": {
   "value": 25728.55,
   "pct": 0.27,
   "chg": 68.3
  },
  "mood": {
-  "label": "Steady into Monday",
-  "score": 0.15,
-  "summary": "Indian equities head into the weekend on a steadier note after two days of recovery, though high oil prices and above-target inflation keep caution in place.",
+  "label": "Cautious into Monday",
+  "score": 0.05,
+  "summary": "Indian equities head into the weekend after a recovery week's close, but a cooling of the US chip rally and oil near $90 point to a cautious start next week.",
   "detail": {
-   "leaders": "PSU banks, pharma and IT led Friday's recovery",
-   "laggards": "Realty and oil-sensitive names lagged",
-   "tone": "A forward-looking read: about as steady as the previous note, with no major post-close news found so far.",
+   "leaders": "PSU banks and pharma led Friday's recovery",
+   "laggards": "IT may feel the cooling of the US chip rally",
+   "tone": "A forward-looking read: more cautious than the previous note, as the tech rally that lifted global markets this week has stalled in US trade.",
    "watch": [
+    "How Wall Street closes after Micron's slide",
     "Friday's FII/DII provisional figures",
-    "RBI policy minutes",
-    "Oil prices and US markets over the weekend"
+    "Oil prices over the weekend"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    "title": "Investing.com (Reuters): S&P 500, Nasdaq open subdued as Micron results halt AI rally",
+    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-live-1218",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Micron halts the US chip rally",
+   "line": "S&P 500 and Nasdaq opened subdued after Micron flagged demand headwinds",
+   "more": [
+    "Micron shares fell about 8% despite a record quarter",
+    "A midday feed had the Dow up 0.27% and the Nasdaq down 0.29%",
+    "Reports differ on the size of the Dow's gain"
+   ],
+   "src": {
+    "title": "Investing.com (Reuters): S&P 500, Nasdaq open subdued as Micron results halt AI rally",
+    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-18",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "micron-results-1217",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Micron slides on guidance worries",
+   "line": "Guidance missed the most bullish estimates and margin worries grew",
+   "more": [
+    "The stock fell to roughly $788",
+    "The slide reverses part of Thursday's chip-led surge"
+   ],
+   "src": {
+    "title": "Investing.com (Reuters): S&P 500, Nasdaq open subdued as Micron results halt AI rally",
+    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-18",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Friday flow data still not found",
+   "line": "Provisional FII/DII figures for Friday had not surfaced in searches by 9 pm",
+   "more": [
+    "FIIs and DIIs were both net buyers on Thursday",
+    "Exchanges usually publish the numbers by about 6 pm"
+   ],
+   "src": {
+    "title": "INDmoney: FII DII Data Today",
+    "url": "https://www.indmoney.com/share-market-today/fii-dii-data"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-18",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
   {
    "key": "close-1218",
    "tag": "Stocks",
@@ -49,7 +125,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1605"
@@ -74,35 +150,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Friday flow data still awaited",
-   "line": "Provisional FII/DII figures for Friday had not surfaced by 6 pm",
-   "more": [
-    "FIIs and DIIs were both net buyers on Thursday",
-    "The numbers will show whether foreign buying continued into the week's end"
-   ],
-   "src": {
-    "title": "INDmoney: FII DII Data Today",
-    "url": "https://www.indmoney.com/share-market-today/fii-dii-data"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-18",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
@@ -464,31 +515,6 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "micron-results-1217",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Micron beats but slips after hours",
-   "line": "Results topped estimates, yet the stock fell in extended trade",
-   "more": [
-    "Micron had closed up 7.24% ahead of the report",
-    "Reported record revenue of $63.61 billion, per one source"
-   ],
-   "src": {
-    "title": "The Company Chronicle: Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
-    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-18",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
