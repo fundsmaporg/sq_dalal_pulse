@@ -1,31 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T14:36:19+05:30",
+ "generated_at": "2026-12-18T15:06:14+05:30",
  "date": "2026-12-18",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-18T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-18T15:05:00+05:30",
+ "nifty": {
+  "value": 25761.2,
+  "pct": 0.39,
+  "chg": 100.95,
+  "approx": false,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Rangebound, firm",
-  "score": 0.15,
-  "summary": "Indian shares are trading in a tight range in the final hour approach, with metals, IT and state-run banks firm and FMCG, autos and private banks soft.",
+  "label": "Gains extend",
+  "score": 0.3,
+  "summary": "Indian shares have extended gains in afternoon trade, with metals, IT, state-run banks and pharma in front, while FMCG, autos and private banks lag.",
   "detail": {
    "leaders": "IT among the sectors leading the market",
    "laggards": "IndiGo the worst Sensex loser as crude firms",
-   "tone": "A live read on market behaviour rather than a fresh print: a quiet stretch, unchanged from the previous note, with no fresh index print found.",
+   "tone": "A live read: firmer than the previous note, as the market has climbed toward the day's best levels.",
    "watch": [
+    "Whether the gains hold into the close",
     "RBI policy minutes due today",
-    "Brent's move toward $90",
-    "Whether the range breaks into the close"
+    "Brent's move toward $90"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range in choppy trade, Nifty tops 25,700; SMIDs trade mixed",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT helps keep the market in the green",
+     "summary": "IT helps lead the afternoon gains",
      "why": "IT took its cue from the overnight chip-led rally on Wall Street.",
      "names": [
       {
@@ -35,8 +42,8 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; VIX drops 6%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
      }
     },
     "down": {
@@ -59,6 +66,79 @@
  },
  "insights": [
   {
+   "key": "pharma-1218",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Wockhardt, Sun Pharma lead pharma gains",
+   "line": "Pharma joins metals, IT and PSU banks among the afternoon's leaders",
+   "more": [
+    "No specific trigger for the pharma move had been reported",
+    "Nifty FMCG, Nifty Auto and Nifty Private Bank remained the weakest"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "sectors-1218",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Metals, IT and PSU banks lead the day",
+   "line": "The same sectors have led since the market recovered from its weak open",
+   "more": [
+    "Nifty PSU Bank gained about 2% earlier in the session",
+    "India VIX fell about 6% around midday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "rbi-minutes-1218",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI minutes still awaited",
+   "line": "Minutes of the meeting that raised the repo rate 50 bp to 6.00% are due today",
+   "more": [
+    "The RBI sees inflation above or near 6% for the next three quarters",
+    "Oil near $90 adds to price pressures"
+   ],
+   "src": {
+    "title": "RBI: Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
+    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-18",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "midday-1218",
    "tag": "Stocks",
    "impact": "pos",
@@ -76,7 +156,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1335"
@@ -100,35 +180,10 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "rbi-minutes-1218",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI minutes still awaited",
-   "line": "Minutes of the meeting that raised the repo rate 50 bp to 6.00% are due today",
-   "more": [
-    "The RBI sees inflation above or near 6% for the next three quarters",
-    "Oil near $90 adds to price pressures"
-   ],
-   "src": {
-    "title": "RBI: Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
-    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-18",
-   "slot": "1435",
-   "when": "14:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
    }
   },
   {
@@ -179,30 +234,6 @@
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "sectors-1218",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks firm in a choppy market",
-   "line": "The benchmarks swing in choppy trade while Nifty PSU Bank holds a gain of about 2%",
-   "more": [
-    "Metals and IT also outperformed in the morning",
-    "Nifty FMCG, Nifty Auto and Nifty Private Bank declined the most"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1135"
    }
   },
   {
