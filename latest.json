@@ -1,31 +1,37 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T15:36:00+05:30",
+ "generated_at": "2026-12-18T16:06:22+05:30",
  "date": "2026-12-18",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-18T15:35:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-18T16:05:00+05:30",
+ "nifty": {
+  "value": 25728.55,
+  "pct": 0.27,
+  "chg": 68.3,
+  "approx": true
+ },
  "mood": {
-  "label": "Firm into close",
+  "label": "Recovery extends",
   "score": 0.25,
-  "summary": "Indian shares head into the close in positive territory after recovering from a weak start, led by metals, IT, state-run banks and pharma.",
+  "summary": "Indian shares closed Friday modestly higher, recovering from a weak open as state-run banks and pharma led, while FMCG, autos and private banks lagged.",
   "detail": {
-   "leaders": "IT among the sectors leading the market",
-   "laggards": "IndiGo the worst Sensex loser as crude firms",
-   "tone": "A live read on market behaviour rather than a fresh print: no newer update was found, so this assumes the afternoon gains broadly held.",
+   "leaders": "IT among the sectors that led the session",
+   "laggards": "IndiGo among the worst Sensex losers as crude firmed",
+   "tone": "A read on the finished session: a second day of recovery, slightly softer than the afternoon peak but well above the morning low.",
    "watch": [
-    "Official closing levels",
     "FII/DII provisional figures this evening",
-    "RBI policy minutes due today"
+    "RBI policy minutes",
+    "Oil prices over the weekend"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    "title": "Zee Business: Closing Bell: Sensex, Nifty extend recovery for 2nd day! PSU Bank index jumps 3%, Pharma gains 1.5%",
+    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
    },
    "movers": {
     "up": {
-     "summary": "IT helps lead the afternoon gains",
+     "summary": "IT helped lead the day's recovery",
      "why": "IT took its cue from the overnight chip-led rally on Wall Street.",
      "names": [
       {
@@ -40,13 +46,13 @@
      }
     },
     "down": {
-     "summary": "Oil-sensitive names lead the losers as crude climbs",
-     "why": "Brent crude is nearing $90 a barrel, raising cost worries for fuel-heavy businesses.",
+     "summary": "Oil-sensitive names led the losers as crude climbed",
+     "why": "Brent crude neared $90 a barrel, raising cost worries for fuel-heavy businesses.",
      "names": [
       {
        "name": "IndiGo",
        "dir": "down",
-       "line": "Worst Sensex loser; fuel is the airline's biggest cost as Brent nears $90"
+       "line": "Worst Sensex loser in the morning as Brent neared $90"
       }
      ],
      "src": {
@@ -58,6 +64,80 @@
   }
  },
  "insights": [
+  {
+   "key": "close-1218",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Sensex, Nifty extend recovery for a 2nd day",
+   "line": "Benchmarks closed higher after a weak open; Nifty PSU Bank jumped about 3%",
+   "more": [
+    "Nifty Pharma gained about 1.5%, led earlier by Wockhardt and Sun Pharma",
+    "The Sensex added about 68 points"
+   ],
+   "src": {
+    "title": "Zee Business: Closing Bell: Sensex, Nifty extend recovery for 2nd day! PSU Bank index jumps 3%, Pharma gains 1.5%",
+    "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
+   },
+   "date": "2026-12-18",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1605"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "pos",
+   "title": "PRISM debuted at a 3.85% premium",
+   "line": "OYO parent listed at Rs 13.50 against its Rs 13 issue price",
+   "more": [
+    "The IPO was subscribed 1.74 times",
+    "Listing beat the muted grey-market signal"
+   ],
+   "src": {
+    "title": "Upstox: OYO shares list at nearly 4% premium on NSE, BSE; here's how much investors made per lot",
+    "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-18",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "rbi-minutes-1218",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI minutes due today",
+   "line": "Minutes of the meeting that raised the repo rate 50 bp to 6.00% are due",
+   "more": [
+    "The RBI sees inflation above or near 6% for the next three quarters",
+    "Oil near $90 adds to price pressures"
+   ],
+   "src": {
+    "title": "RBI: Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
+    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-18",
+   "slot": "1605",
+   "when": "16:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0845"
+   }
+  },
   {
    "key": "pharma-1218",
    "tag": "Stocks",
@@ -76,7 +156,7 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1505"
@@ -100,35 +180,10 @@
    "slot": "1535",
    "when": "15:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "rbi-minutes-1218",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI minutes still awaited",
-   "line": "Minutes of the meeting that raised the repo rate 50 bp to 6.00% are due today",
-   "more": [
-    "The RBI sees inflation above or near 6% for the next three quarters",
-    "Oil near $90 adds to price pressures"
-   ],
-   "src": {
-    "title": "RBI: Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
-    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-18",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
    }
   },
   {
@@ -251,31 +306,6 @@
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "pos",
-   "title": "PRISM lists at a 3.85% premium",
-   "line": "OYO parent's shares opened at Rs 13.50 on NSE and BSE against a Rs 13 issue price",
-   "more": [
-    "The IPO was subscribed 1.74 times; retail 2.64 times, employees 13.11 times",
-    "Investors made about Rs 576.5 per lot at the listing price"
-   ],
-   "src": {
-    "title": "Upstox: OYO shares list at nearly 4% premium on NSE, BSE; here's how much investors made per lot",
-    "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-18",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
