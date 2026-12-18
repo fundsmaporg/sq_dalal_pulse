@@ -1,27 +1,34 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T10:06:04+05:30",
+ "generated_at": "2026-12-18T10:36:21+05:30",
  "date": "2026-12-18",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-18T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-18T10:35:00+05:30",
+ "nifty": {
+  "value": 25626.3,
+  "pct": -0.13,
+  "chg": -33.95,
+  "approx": false,
+  "asof_quote": "10:00"
+ },
  "mood": {
-  "label": "Soft and choppy",
-  "score": -0.15,
-  "summary": "Indian shares are trading on a soft, choppy note after an early gain faded, with tech stocks holding up better than the rest of the market.",
+  "label": "Volatile, slightly lower",
+  "score": -0.1,
+  "summary": "Indian shares are trading slightly lower in a volatile morning, with oil-sensitive stocks under pressure as crude firms and the market unable to build on strong overnight cues.",
   "detail": {
    "leaders": "IT and metals were firm at the open",
-   "laggards": "Broad selling pulled the benchmarks below the flat line",
-   "tone": "A live read on market behaviour rather than a fresh print: little changed from the previous note, with the market still struggling to hold gains.",
+   "laggards": "IndiGo the worst Sensex loser as crude firms",
+   "tone": "A live read: a touch steadier than the previous note, with losses small but the market still volatile.",
    "watch": [
-    "Whether the market can regain the opening gain",
-    "PRISM (OYO) debut",
+    "Brent's move toward $90",
+    "PRISM (OYO) trading debut",
     "RBI policy minutes later today"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls nearly 200 pts, Nifty below 25,600; BSE shares jump over 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
    },
    "movers": {
     "up": {
@@ -38,34 +45,98 @@
       "title": "Business Upturn: Stock market opening today, December 18: Sensex rises over 100 points, Nifty above 25,700; metal and IT stocks gain",
       "url": "https://businessupturn.com/finance/stock-market/stock-market-opening-today-december-18-sensex-rises-over-100-points-nifty-above-25-700-metal-and-it-stocks-gain/"
      }
+    },
+    "down": {
+     "summary": "Oil-sensitive names lead the losers as crude climbs",
+     "why": "Brent crude is nearing $90 a barrel, raising cost worries for fuel-heavy businesses.",
+     "names": [
+      {
+       "name": "IndiGo",
+       "dir": "down",
+       "line": "Worst Sensex loser; fuel is the airline's biggest cost as Brent nears $90"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+     }
     }
    }
   }
  },
  "insights": [
   {
+   "key": "crude",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent crude nears $90",
+   "line": "Firmer oil is weighing on fuel-sensitive stocks such as IndiGo",
+   "more": [
+    "IndiGo was the worst Sensex loser at 10 am",
+    "Oil was also a drag on Thursday's session"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-18",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
+   }
+  },
+  {
    "key": "oyo-ipo",
    "tag": "Listing",
    "impact": "watch",
-   "title": "PRISM debut expected to be muted",
-   "line": "Grey-market premium was about Rs 0.10 against the Rs 13 upper price band",
+   "title": "PRISM shares begin trading",
+   "line": "Normal trading starts at 10 am after a special pre-open session",
    "more": [
-    "That implied a listing gain of under 1% before trading began",
-    "Employees got a Rs 1 per share discount"
+    "Anchor investors bought 115.93 crore shares at Rs 13, raising Rs 1,507 crore",
+    "Grey-market premium was about Rs 0.10 before listing"
    ],
    "src": {
-    "title": "Goodreturns: OYO IPO Day 3: Rs. 3,350 Crore Issue Fully Subscribed, But GMP Slips To Rs. 0.10; Muted Listing Ahead?",
-    "url": "https://www.goodreturns.in/news/oyo-ipo-day-3-rs-3-350-crore-issue-fully-subscribed-but-gmp-slips-to-rs-0-10-muted-listing-ahea-1553955.html"
+    "title": "GMP IPO Watch: PRISM (OYO) listing price",
+    "url": "https://www.gmpipowatch.in/ipo/oyo/listing-price"
    },
    "thread": "mega-ipos-2026",
    "date": "2026-12-18",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "adani-ports-1218",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Adani Ports leads Sensex gainers",
+   "line": "The ports operator was the top Sensex gainer at 10 am",
+   "more": [
+    "No trigger for the move had been reported",
+    "BSE shares were also among the early standout gainers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1035"
    }
   },
   {
@@ -86,7 +157,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0925"
@@ -110,7 +181,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0925"
@@ -313,31 +384,6 @@
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1605"
-   }
-  },
-  {
-   "key": "crude",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil remains the day's main headwind",
-   "line": "Higher oil prices weighed on fuel-sensitive stocks such as IndiGo",
-   "more": [
-    "Analysts also cited sticky inflation",
-    "IndiGo has been the top Nifty loser through the session"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-17",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1035"
    }
   },
   {
