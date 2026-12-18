@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-17T20:59:56+05:30",
- "date": "2026-12-17",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-17T21:00:00+05:30",
+ "generated_at": "2026-12-18T07:00:20+05:30",
+ "date": "2026-12-18",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-18T07:00:00+05:30",
  "nifty": {
   "value": 25660.25,
   "pct": -0.03,
@@ -13,25 +13,101 @@
   "approx": true
  },
  "mood": {
-  "label": "Upbeat cues ahead",
-  "score": 0.3,
-  "summary": "Indian equities look set for a firmer Friday as a strong, chip-led rally on Wall Street lifts global risk appetite after a flat close at home.",
+  "label": "Firm start likely",
+  "score": 0.4,
+  "summary": "Indian equities look set for a firmer Friday open after a powerful, chip-led rally on Wall Street, though oil and inflation worries linger in the background.",
   "detail": {
-   "leaders": "IT and chip-linked names may track Wall Street's tech rally",
-   "laggards": "Oil-sensitive sectors stay exposed if crude keeps climbing",
-   "tone": "A forward-looking read: more upbeat than the previous note, as US stocks are rallying strongly in live trade.",
+   "leaders": "IT and tech-linked stocks may track the US chip rally",
+   "laggards": "Oil-sensitive names stay exposed if crude stays firm",
+   "tone": "A forward-looking read: more upbeat than the previous note, now that Wall Street has locked in a broad, strong close.",
    "watch": [
-    "Whether Wall Street holds its gains into the close",
-    "Micron's results after the US close",
-    "PRISM (OYO) listing on Friday"
+    "GIFT Nifty and Asian trade this morning",
+    "Micron's after-hours slide spilling into chip stocks",
+    "PRISM (OYO) listing today"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    "title": "Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1217",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street rallies hard, led by chips",
+   "line": "S&P 500 rose 3.19% and Nasdaq 4.14%; Dow added 1,057 points (2.21%)",
+   "more": [
+    "All 11 S&P 500 sectors closed higher",
+    "Nvidia jumped about 12%",
+    "S&P 500 ended at 7,196.60"
+   ],
+   "src": {
+    "title": "Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-18",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "micron-results-1217",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Micron beats but slips after hours",
+   "line": "Results topped estimates, yet the stock fell in extended trade",
+   "more": [
+    "Micron had closed up 7.24% ahead of the report",
+    "Reported record revenue of $63.61 billion, per one source"
+   ],
+   "src": {
+    "title": "The Company Chronicle: Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-18",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM shares list today",
+   "line": "OYO parent's Rs 3,350 crore IPO was subscribed 1.74 times",
+   "more": [
+    "Listing is due on Friday, December 18",
+    "Grey-market premium was near zero ahead of listing"
+   ],
+   "src": {
+    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
+    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-18",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
   {
    "key": "us-live-1217",
    "tag": "Global",
@@ -50,37 +126,12 @@
    "thread": "global-markets",
    "date": "2026-12-17",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM shares list on Friday",
-   "line": "OYO parent's Rs 3,350 crore IPO was subscribed 1.74 times",
-   "more": [
-    "Listing is due on Friday, December 18",
-    "Grey-market premium was near zero ahead of listing"
-   ],
-   "src": {
-    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
-    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-17",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
@@ -100,12 +151,12 @@
    "thread": "fii-flows",
    "date": "2026-12-17",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0845"
+    "date": "2026-12-12",
+    "slot": "0800"
    }
   },
   {
@@ -124,7 +175,7 @@
    },
    "date": "2026-12-17",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Thu · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -149,7 +200,7 @@
    },
    "date": "2026-12-17",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -174,7 +225,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-17",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Thu · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -198,7 +249,7 @@
    },
    "date": "2026-12-17",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Thu · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -222,7 +273,7 @@
    },
    "date": "2026-12-17",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Thu · 15:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -247,7 +298,7 @@
    "thread": "volatility",
    "date": "2026-12-17",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Thu · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -271,7 +322,7 @@
    },
    "date": "2026-12-17",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Thu · 14:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -295,7 +346,7 @@
    },
    "date": "2026-12-17",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Thu · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -319,7 +370,7 @@
    },
    "date": "2026-12-17",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Thu · 13:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -344,7 +395,7 @@
    "thread": "it-sector",
    "date": "2026-12-17",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Thu · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -368,7 +419,7 @@
    },
    "date": "2026-12-17",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Thu · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -392,7 +443,7 @@
    },
    "date": "2026-12-17",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Thu · 11:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -416,7 +467,7 @@
    },
    "date": "2026-12-17",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Thu · 10:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -440,7 +491,7 @@
    },
    "date": "2026-12-17",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Thu · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -464,7 +515,7 @@
    },
    "date": "2026-12-17",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Thu · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -488,7 +539,7 @@
    },
    "date": "2026-12-17",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -514,7 +565,7 @@
    "thread": "global-markets",
    "date": "2026-12-17",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -540,7 +591,7 @@
    "thread": "india-eu-fta",
    "date": "2026-12-17",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -565,7 +616,7 @@
    "thread": "global-markets",
    "date": "2026-12-17",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -590,12 +641,12 @@
    "thread": "crude-iran-war",
    "date": "2026-12-17",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1605"
+    "date": "2026-12-13",
+    "slot": "1400"
    }
   },
   {
@@ -615,7 +666,7 @@
    "thread": "rupee",
    "date": "2026-12-17",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -1870,11 +1921,11 @@
    "date": "2026-12-14",
    "slot": "0700",
    "when": "Mon · 7:00",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1335"
+    "date": "2026-12-14",
+    "slot": "0700"
    }
   },
   {
@@ -1948,375 +1999,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "sail-ofs-1210",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "SAIL OFS non-retail clears at Rs 155.75",
-   "line": "Clearing price well above the Rs 148 floor; retail result awaited",
-   "more": [
-    "Non-retail book was 6.74 times subscribed",
-    "Govt is exercising the full greenshoe option"
-   ],
-   "src": {
-    "title": "CNBC TV18 via TradingView: SAIL OFS, 11 December",
-    "url": "https://www.tradingview.com/news/cnbctv:7b6e0c80a094b:0/"
-   },
-   "date": "2026-12-11",
-   "slot": "2100",
-   "when": "Fri · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "rupee-1211",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee firms to 92.43 per dollar",
-   "line": "The rupee ended at 92.43 against a previous close of 92.76",
-   "more": [
-    "Gain came alongside a sharp pullback in crude",
-    "India VIX rose 1.72% to 14.77 despite the rally"
-   ],
-   "src": {
-    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
-    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
-   },
-   "thread": "rupee",
-   "date": "2026-12-11",
-   "slot": "1635",
-   "when": "Fri · 16:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1635"
-   }
-  },
-  {
-   "key": "recovery-1211",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Auto, private banks and realty lead",
-   "line": "Each added about 1%; IT, media and metal ended lower",
-   "more": [
-    "Nifty Midcap closed flat; Smallcap down 0.4%",
-    "Tata Motors PV was the top Nifty 50 gainer"
-   ],
-   "src": {
-    "title": "ChiniMandi: Sensex up 760 points, Nifty above 25900",
-    "url": "https://chinimandi.com/sensex-up-760-points-nifty-above-25900"
-   },
-   "date": "2026-12-11",
-   "slot": "1635",
-   "when": "Fri · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "it-drag-1211",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "IT falls even as market rallies",
-   "line": "Infosys, HCL Tech, TCS and Tech Mahindra slipped amid the rally",
-   "more": [
-    "The drag followed an AI-led tech sell-off on Wall Street",
-    "IT was the main sector to miss out on the rebound"
-   ],
-   "src": {
-    "title": "MSN: Infosys, HCL Tech, TCS, Tech Mahindra: Why IT stocks fell amid market rally today",
-    "url": "https://www.msn.com/en-in/money/topstories/infosys-hcl-tech-tcs-tech-mahindra-why-it-stocks-fell-amid-market-rally-today/ar-AA1WT83k"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-11",
-   "slot": "1605",
-   "when": "Fri · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "losers-1211",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Infosys, Titan, Hindalco among Nifty laggards",
-   "line": "Infosys and Titan each down about 1.7%; Hindalco about 1.4%",
-   "more": [
-    "Moves from the morning session",
-    "IT tracks the US tech sell-off"
-   ],
-   "src": {
-    "title": "HDFC Sky: Stock Market Today: Sensex, Nifty Fall on Fed Fears",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-11-2026-open-report-sensex-nifty-edge-down-as-fed-caution-offsets-ai-rotation-easing-crude"
-   },
-   "date": "2026-12-11",
-   "slot": "1235",
-   "when": "Fri · 12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "midcap-losers-1211",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "GE Vernova, Kalyan Jewellers lead midcap losses",
-   "line": "Both top the Nifty Midcap losers' list in midday trade",
-   "more": [
-    "Reported in Business Standard's live blog",
-    "No trigger stated for either stock"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, down 70 pts; GE Vernova, Kalyan Jewellers top MidCap losses",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "1205",
-   "when": "Fri · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "pharma-1211",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Pharma, healthcare hold the lead",
-   "line": "Still the strongest sectors as the market trades mixed",
-   "more": [
-    "Nifty Pharma up about 33% so far this year",
-    "Dr Reddy's, Laurus, Aurobindo and Divi's hit record highs earlier this week"
-   ],
-   "src": {
-    "title": "Business Standard: Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs",
-    "url": "https://www.business-standard.com/amp/markets/news/nifty-pharma-up-33-ytd-dr-reddy-s-laurus-aurobindo-divi-s-at-new-highs-126120700255_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "1205",
-   "when": "Fri · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "pc-jeweller-1211",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PC Jeweller falls 5%",
-   "line": "Among the notable stock-specific decliners in midday trade",
-   "more": [
-    "Reported in Business Standard's live blog",
-    "No trigger stated"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty around 25,650; PC Jeweller falls 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "1135",
-   "when": "Fri · 11:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "us-markets",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Global sell-off still sets the tone",
-   "line": "Traders weigh geopolitical tension and inflation risk after Wall Street's slide",
-   "more": [
-    "Dow fell 3.13% overnight",
-    "IT, metals and consumer durables are the weakest Indian sectors"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Update 11 December 2026: Sensex Fell Over 250 Pts; Nifty 50 Below 25,650 in Early Trading",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-11-december-2026-sensex-fell-over-250-pts-nifty-50-below-25650-in-early-trading/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "1105",
-   "when": "Fri · 11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "psu-banks-1210",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU banks slip about 1%",
-   "line": "Nifty PSU Bank is among the weaker sectors in later trade",
-   "more": [
-    "Reported in Business Standard's live blog",
-    "No trigger stated"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE, 11 December: Sensex stuck in range; Nifty around 25,650",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-   },
-   "date": "2026-12-11",
-   "slot": "1035",
-   "when": "Fri · 10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "asia-1211",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Asian weakness adds to the pressure",
-   "line": "A hawkish Fed outlook pushed the dollar higher and hit Asian markets",
-   "more": [
-    "Kospi fell about 4% at the open, triggering a sidecar",
-    "Chipmakers led regional losses"
-   ],
-   "src": {
-    "title": "investingLive: Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
-    "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "1005",
-   "when": "Fri · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "ai-funding-1210",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "AI funding fears are the main overseas drag",
-   "line": "Nvidia-backed Nscale paused a data-centre build while seeking funding",
-   "more": [
-    "Nvidia flagged partners' difficulty securing financing, land and power",
-    "Chip-heavy Asian markets fell sharply at their open"
-   ],
-   "src": {
-    "title": "Finimize: AI Stocks Slide As Financing Worries Rattle Wall Street",
-    "url": "https://finimize.com/content/ai-stocks-slide-as-financing-worries-rattle-wall-street"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-11",
-   "slot": "0925",
-   "when": "Fri · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "gift-nifty-1211",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "GIFT Nifty signals a weak start",
-   "line": "About 25,650 at 7:01 am, 0.27% below Thursday's Nifty close",
-   "more": [
-    "Another reading: 25,636 at 7:24 am, down 0.23%",
-    "One outlet reported a much larger 1.44% drop; treat with caution"
-   ],
-   "src": {
-    "title": "Upstox: Can Indian stocks recover today? GIFT NIFTY futures signal weak open on Dec 11 amid global selloff",
-    "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-recover-today-gift-nifty-futures-signal-weak-open-on-dec-11-amid-global-selloff-key-things-to-watch/article-204858/"
-   },
-   "date": "2026-12-11",
-   "slot": "0845",
-   "when": "Fri · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-cpi-1209",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Sticky US core inflation keeps hikes in play",
-   "line": "Headline CPI 3.7%; core 2.9%, up from 2.6% in September",
-   "more": [
-    "Traders' January hike odds reported near 80%",
-    "US 10-year yield closed near 4.91% after touching 4.99%"
-   ],
-   "src": {
-    "title": "Longbridge: 10-Year Treasury Yield Falls 4 Basis Points on U.S. CPI",
-    "url": "https://longbridge.com/en/news/308399915"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-11",
-   "slot": "0700",
-   "when": "Fri · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee slips 17 paise to 92.75",
-   "line": "Strong dollar demand after the Fed's hawkish stance weighed on the rupee",
-   "more": [
-    "Intraday range 92.42 to 92.81",
-    "Close is provisional"
-   ],
-   "src": {
-    "title": "Deccan Herald: Rupee falls 17 paise to close at 92.75 against US dollar",
-    "url": "https://www.deccanherald.com/business/markets/rupee-falls-17-paise-to-close-at-9275-against-us-dollar-4249252"
-   },
-   "thread": "rupee",
-   "date": "2026-12-11",
-   "slot": "0700",
-   "when": "Fri · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-11",
-    "slot": "0700"
+    "date": "2026-12-12",
+    "slot": "0800"
    }
   }
  ]
