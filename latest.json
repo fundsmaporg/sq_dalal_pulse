@@ -1,34 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T10:36:21+05:30",
+ "generated_at": "2026-12-18T11:06:17+05:30",
  "date": "2026-12-18",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-18T10:35:00+05:30",
- "nifty": {
-  "value": 25626.3,
-  "pct": -0.13,
-  "chg": -33.95,
-  "approx": false,
-  "asof_quote": "10:00"
- },
+ "asof": "2026-12-18T11:05:00+05:30",
  "mood": {
-  "label": "Volatile, slightly lower",
-  "score": -0.1,
-  "summary": "Indian shares are trading slightly lower in a volatile morning, with oil-sensitive stocks under pressure as crude firms and the market unable to build on strong overnight cues.",
+  "label": "Tentative recovery",
+  "score": 0.05,
+  "summary": "Indian shares are attempting a tentative recovery after a weak morning, though trade remains choppy and some midcap names are under heavy selling.",
   "detail": {
    "leaders": "IT and metals were firm at the open",
    "laggards": "IndiGo the worst Sensex loser as crude firms",
-   "tone": "A live read: a touch steadier than the previous note, with losses small but the market still volatile.",
+   "tone": "A live read on market behaviour rather than a fresh print: slightly firmer than the previous note, though reports of the current level conflict.",
    "watch": [
+    "Whether the recovery holds into the afternoon",
     "Brent's move toward $90",
-    "PRISM (OYO) trading debut",
     "RBI policy minutes later today"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts; Premier Energies, Waaree Energies tops MidCap losers",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
    },
    "movers": {
     "up": {
@@ -66,6 +59,80 @@
  },
  "insights": [
   {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "pos",
+   "title": "PRISM lists at a 3.85% premium",
+   "line": "OYO parent's shares opened at Rs 13.50 on NSE and BSE against a Rs 13 issue price",
+   "more": [
+    "The IPO was subscribed 1.74 times; retail 2.64 times, employees 13.11 times",
+    "Investors made about Rs 576.5 per lot at the listing price"
+   ],
+   "src": {
+    "title": "Upstox: OYO shares list at nearly 4% premium on NSE, BSE; here's how much investors made per lot",
+    "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-18",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "boj-1218",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "BoJ rate hike keeps investors cautious",
+   "line": "HDFC Sky cites the Bank of Japan's hike, with oil, as a reason for the weak open",
+   "more": [
+    "Brent crude was nearing $90 a barrel",
+    "The Nifty has been stuck in a narrow range for weeks"
+   ],
+   "src": {
+    "title": "HDFC Sky: Sensex Falls 350 Points, Nifty Slips Below 25,600",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-18-2026-open-report-sensex-nifty-open-lower-as-crude-oil-global-cues-and-boj-rate-hike-keep-investors-cautious"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-18",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "solar-1218",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Premier Energies, Waaree lead midcap losers",
+   "line": "Solar makers are among the weakest midcap stocks this morning",
+   "more": [
+    "No trigger for the fall had been reported by 11 am",
+    "The selling comes as the wider market tries to recover"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts; Premier Energies, Waaree Energies tops MidCap losers",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1105"
+   }
+  },
+  {
    "key": "crude",
    "tag": "Global",
    "impact": "neg",
@@ -84,35 +151,10 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM shares begin trading",
-   "line": "Normal trading starts at 10 am after a special pre-open session",
-   "more": [
-    "Anchor investors bought 115.93 crore shares at Rs 13, raising Rs 1,507 crore",
-    "Grey-market premium was about Rs 0.10 before listing"
-   ],
-   "src": {
-    "title": "GMP IPO Watch: PRISM (OYO) listing price",
-    "url": "https://www.gmpipowatch.in/ipo/oyo/listing-price"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-18",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
@@ -133,7 +175,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1035"
