@@ -1,31 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T12:36:15+05:30",
+ "generated_at": "2026-12-18T13:06:09+05:30",
  "date": "2026-12-18",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-18T12:35:00+05:30",
+ "asof": "2026-12-18T13:05:00+05:30",
+ "nifty": {
+  "value": 25729.85,
+  "pct": 0.27,
+  "chg": 69.6,
+  "approx": false,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Choppy near flat",
-  "score": 0.0,
-  "summary": "Indian shares are swinging between small gains and losses in choppy early-afternoon trade, with state-run banks firm and FMCG, autos and private banks under pressure.",
+  "label": "Steady gains",
+  "score": 0.2,
+  "summary": "Indian shares are holding modest gains in early-afternoon trade as volatility eases, with metals, IT and state-run banks leading and FMCG, autos and private banks lagging.",
   "detail": {
-   "leaders": "IT among the sectors leading the recovery",
+   "leaders": "IT among the sectors leading the market",
    "laggards": "IndiGo the worst Sensex loser as crude firms",
-   "tone": "A live read on market behaviour rather than a fresh print: a touch softer than the previous note, as the benchmarks slip back and forth across the flat line.",
+   "tone": "A live read: firmer than the previous note, as the market has steadied in positive territory and the fear gauge has dropped.",
    "watch": [
     "RBI policy minutes due today",
     "Brent's move toward $90",
     "Whether FMCG and private banks stabilise"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; VIX drops 6%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT helps lead the turnaround",
+     "summary": "IT helps lead the market higher",
      "why": "IT took its cue from the overnight chip-led rally on Wall Street.",
      "names": [
       {
@@ -35,7 +42,7 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
+      "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; VIX drops 6%",
       "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
      }
     },
@@ -62,25 +69,75 @@
    "key": "rbi-minutes-1218",
    "tag": "Policy",
    "impact": "watch",
-   "title": "RBI minutes due today",
-   "line": "Minutes of the December 2-4 policy meeting are due 14 days after the meeting",
+   "title": "RBI minutes due after a 50 bp hike",
+   "line": "The MPC raised the repo rate to 6.00% on December 4; minutes are due today",
    "more": [
-    "Markets will look for clues on the rate path",
-    "Oil near $90 adds to the inflation debate"
+    "The RBI kept a stance of calibrated tightening",
+    "It projects FY27 CPI inflation at 5.3%, with Q3 at 6.3% and Q4 at 6.1%"
    ],
    "src": {
-    "title": "RBI press release: Monetary Policy Statement, October 2026 (next meeting December 2-4, 2026)",
-    "url": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx?prid=63839"
+    "title": "RBI: Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
+    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
    },
    "thread": "rbi-policy",
    "date": "2026-12-18",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "vix-1218",
+   "tag": "Macro",
+   "impact": "pos",
+   "title": "India VIX drops about 6%",
+   "line": "Expected volatility eased as the benchmarks steadied in positive territory",
+   "more": [
+    "Metals, IT and PSU banks led the gains",
+    "FMCG, autos and private banks declined the most"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; VIX drops 6%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "thread": "volatility",
+   "date": "2026-12-18",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "crude",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent nears $90 a barrel",
+   "line": "High energy prices and the inflation outlook remain the main worries",
+   "more": [
+    "IndiGo was the worst Sensex loser in the morning",
+    "Oil adds to inflation that the RBI already sees above 6% near term"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-18",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
    }
   },
   {
@@ -101,35 +158,10 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "crude",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Brent nears $90 a barrel",
-   "line": "High energy prices and the inflation outlook are shaping the day's moves",
-   "more": [
-    "IndiGo was the worst Sensex loser in the morning",
-    "A Bank of Japan rate hike also kept investors cautious early on"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-18",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1035"
    }
   },
   {
