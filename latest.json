@@ -1,42 +1,49 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T11:06:17+05:30",
+ "generated_at": "2026-12-18T11:36:11+05:30",
  "date": "2026-12-18",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-18T11:05:00+05:30",
+ "asof": "2026-12-18T11:35:00+05:30",
+ "nifty": {
+  "value": 25719.85,
+  "pct": 0.23,
+  "chg": 59.6,
+  "approx": false,
+  "asof_quote": "11:00"
+ },
  "mood": {
-  "label": "Tentative recovery",
-  "score": 0.05,
-  "summary": "Indian shares are attempting a tentative recovery after a weak morning, though trade remains choppy and some midcap names are under heavy selling.",
+  "label": "Edging higher",
+  "score": 0.15,
+  "summary": "Indian shares have turned modestly higher after a weak start, led by metals, IT and state-run banks, while FMCG, autos and private banks lag.",
   "detail": {
-   "leaders": "IT and metals were firm at the open",
+   "leaders": "IT among the sectors leading the recovery",
    "laggards": "IndiGo the worst Sensex loser as crude firms",
-   "tone": "A live read on market behaviour rather than a fresh print: slightly firmer than the previous note, though reports of the current level conflict.",
+   "tone": "A live read: firmer than the previous note, as the benchmarks have moved from losses into gains.",
    "watch": [
-    "Whether the recovery holds into the afternoon",
+    "Whether the gains hold into the afternoon",
     "Brent's move toward $90",
     "RBI policy minutes later today"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts; Premier Energies, Waaree Energies tops MidCap losers",
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT and metals led the opening gains",
+     "summary": "IT helps lead the turnaround",
      "why": "IT took its cue from the overnight chip-led rally on Wall Street.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "up",
-       "line": "Tracked the overnight surge in US chip and tech stocks at the open"
+       "line": "Tracked the overnight surge in US chip and tech stocks"
       }
      ],
      "src": {
-      "title": "Business Upturn: Stock market opening today, December 18: Sensex rises over 100 points, Nifty above 25,700; metal and IT stocks gain",
-      "url": "https://businessupturn.com/finance/stock-market/stock-market-opening-today-december-18-sensex-rises-over-100-points-nifty-above-25-700-metal-and-it-stocks-gain/"
+      "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
      }
     },
     "down": {
@@ -59,6 +66,79 @@
  },
  "insights": [
   {
+   "key": "sectors-1218",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Metals, IT and PSU banks lead the turn",
+   "line": "Nifty Metal, Nifty IT and Nifty PSU Bank outperformed at 11 am",
+   "more": [
+    "Nifty FMCG, Nifty Auto and Nifty Private Bank declined the most",
+    "Premier Energies and Waaree Energies were top midcap losers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "bank-slide-1216",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Nifty PSU Bank gains 2%",
+   "line": "State-run lenders extend their rebound from this week's pension-ruling selloff",
+   "more": [
+    "The index fell sharply on Wednesday after the Supreme Court ruling",
+    "PSU banks were among the few gainers on Thursday too"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-16",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "crude",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Energy prices and inflation in focus",
+   "line": "High energy prices and the inflation outlook are shaping the day's moves",
+   "more": [
+    "Brent crude was nearing $90 a barrel",
+    "IndiGo was the worst Sensex loser at 10 am"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-18",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
+   }
+  },
+  {
    "key": "oyo-ipo",
    "tag": "Listing",
    "impact": "pos",
@@ -77,7 +157,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
@@ -102,7 +182,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1105"
@@ -126,35 +206,10 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "crude",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Brent crude nears $90",
-   "line": "Firmer oil is weighing on fuel-sensitive stocks such as IndiGo",
-   "more": [
-    "IndiGo was the worst Sensex loser at 10 am",
-    "Oil was also a drag on Thursday's session"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-18",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1035"
    }
   },
   {
@@ -596,30 +651,6 @@
    "first_seen": {
     "date": "2026-12-17",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "PSU banks the lone early gainer",
-   "line": "Nifty PSU Bank was the only sector in the green during the early slide",
-   "more": [
-    "Banks later helped the wider market pare losses",
-    "The rebound follows the sell-off on the Supreme Court pension ruling"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-17-december-2026-sensex-slumps-over-500-pts-nifty50-below-25500-in-early-trading/"
-   },
-   "date": "2026-12-17",
-   "slot": "1205",
-   "when": "Thu · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1105"
    }
   },
   {
