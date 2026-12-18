@@ -1,30 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T11:36:11+05:30",
+ "generated_at": "2026-12-18T12:06:15+05:30",
  "date": "2026-12-18",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-18T11:35:00+05:30",
- "nifty": {
-  "value": 25719.85,
-  "pct": 0.23,
-  "chg": 59.6,
-  "approx": false,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-18T12:05:00+05:30",
  "mood": {
-  "label": "Edging higher",
+  "label": "Modest gains hold",
   "score": 0.15,
-  "summary": "Indian shares have turned modestly higher after a weak start, led by metals, IT and state-run banks, while FMCG, autos and private banks lag.",
+  "summary": "Indian shares are holding modest gains around midday, with metals, IT and state-run banks in front while FMCG, autos and private banks drag.",
   "detail": {
    "leaders": "IT among the sectors leading the recovery",
    "laggards": "IndiGo the worst Sensex loser as crude firms",
-   "tone": "A live read: firmer than the previous note, as the benchmarks have moved from losses into gains.",
+   "tone": "A live read on market behaviour rather than a fresh print: little changed from the previous note, with the recovery holding but not extending.",
    "watch": [
-    "Whether the gains hold into the afternoon",
+    "RBI policy minutes due today",
     "Brent's move toward $90",
-    "RBI policy minutes later today"
+    "Whether FMCG and private banks stabilise"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
@@ -66,27 +59,77 @@
  },
  "insights": [
   {
+   "key": "rbi-minutes-1218",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI minutes due today",
+   "line": "Minutes of the December 2-4 policy meeting are due 14 days after the meeting",
+   "more": [
+    "Markets will look for clues on the rate path",
+    "Oil near $90 adds to the inflation debate"
+   ],
+   "src": {
+    "title": "RBI press release: Monetary Policy Statement, October 2026 (next meeting December 2-4, 2026)",
+    "url": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx?prid=63839"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-18",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "sectors-1218",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Metals, IT and PSU banks lead the turn",
-   "line": "Nifty Metal, Nifty IT and Nifty PSU Bank outperformed at 11 am",
+   "title": "Metals, IT and PSU banks lead",
+   "line": "Nifty Metal, Nifty IT and Nifty PSU Bank outperformed in late-morning trade",
    "more": [
-    "Nifty FMCG, Nifty Auto and Nifty Private Bank declined the most",
-    "Premier Energies and Waaree Energies were top midcap losers"
+    "Nifty PSU Bank gained about 2%",
+    "Nifty FMCG, Nifty Auto and Nifty Private Bank declined the most"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
    },
    "date": "2026-12-18",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": false,
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "1135"
+   }
+  },
+  {
+   "key": "crude",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent nears $90 a barrel",
+   "line": "High energy prices and the inflation outlook are shaping the day's moves",
+   "more": [
+    "IndiGo was the worst Sensex loser in the morning",
+    "A Bank of Japan rate hike also kept investors cautious early on"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-18",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-17",
+    "slot": "1035"
    }
   },
   {
@@ -107,35 +150,10 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-16",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "crude",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Energy prices and inflation in focus",
-   "line": "High energy prices and the inflation outlook are shaping the day's moves",
-   "more": [
-    "Brent crude was nearing $90 a barrel",
-    "IndiGo was the worst Sensex loser at 10 am"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-18",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1035"
    }
   },
   {
@@ -356,31 +374,6 @@
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "rbi-minutes-1218",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI policy minutes due today",
-   "line": "Traders will look for signals on the rate path from the minutes",
-   "more": [
-    "The Bank of Japan's decision is also in focus",
-    "Oil prices remain on the watchlist"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-18-december-2026-gift-nifty-signals-positive-opening-as-wall-street-rallies-rbi-minutes-in-focus/"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-18",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
    }
   },
   {
