@@ -1,56 +1,121 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T08:46:03+05:30",
+ "generated_at": "2026-12-18T09:26:06+05:30",
  "date": "2026-12-18",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-18T08:45:00+05:30",
- "nifty": {
-  "value": 25660.25,
-  "pct": -0.03,
-  "chg": -6.45
- },
- "metrics": {
-  "fii_net_cr": {
-   "value": 1472.66,
-   "asof": "2026-12-17 provisional",
-   "approx": false,
-   "src": {
-    "title": "Kotak Neo: Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-18-december-2026-gift-nifty-signals-positive-opening-as-wall-street-rallies-rbi-minutes-in-focus/"
-   }
-  },
-  "dii_net_cr": {
-   "value": 1350.49,
-   "asof": "2026-12-17 provisional",
-   "approx": false,
-   "src": {
-    "title": "Kotak Neo: Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-18-december-2026-gift-nifty-signals-positive-opening-as-wall-street-rallies-rbi-minutes-in-focus/"
-   }
-  }
- },
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-18T09:25:00+05:30",
  "mood": {
-  "label": "Positive open likely",
-  "score": 0.45,
-  "summary": "Indian equities are set for a firmer Friday open, with futures pointing higher after a sweeping tech rally on Wall Street and fresh buying by both foreign and domestic funds.",
+  "label": "Early gains fade",
+  "score": -0.15,
+  "summary": "Indian shares gave up a firm start within minutes and slipped into the red, despite strong overnight cues from Wall Street and steady buying by funds.",
   "detail": {
-   "leaders": "IT and tech-linked stocks may track the US chip rally",
-   "laggards": "Oil-sensitive names stay exposed if crude stays firm",
-   "tone": "A forward-looking read: a little firmer than the previous note, as GIFT Nifty confirms a higher start and Thursday's flows came in positive.",
+   "leaders": "IT and metals were firm at the open",
+   "laggards": "Broad selling pulled the benchmarks below the flat line",
+   "tone": "A live read on market behaviour rather than a fresh print: weaker than the pre-open note expected, as the opening gain quickly gave way to selling.",
    "watch": [
-    "RBI policy minutes due today",
-    "Bank of Japan decision",
-    "PRISM (OYO) listing"
+    "Whether the market can recover the opening gain",
+    "PRISM (OYO) debut",
+    "RBI policy minutes later today"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-18-december-2026-gift-nifty-signals-positive-opening-as-wall-street-rallies-rbi-minutes-in-focus/"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls nearly 200 pts, Nifty below 25,600; BSE shares jump over 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "IT and metals led the opening gains",
+     "why": "IT took its cue from the overnight chip-led rally on Wall Street.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "up",
+       "line": "Tracked the overnight surge in US chip and tech stocks at the open"
+      }
+     ],
+     "src": {
+      "title": "Business Upturn: Stock market opening today, December 18: Sensex rises over 100 points, Nifty above 25,700; metal and IT stocks gain",
+      "url": "https://businessupturn.com/finance/stock-market/stock-market-opening-today-december-18-sensex-rises-over-100-points-nifty-above-25-700-metal-and-it-stocks-gain/"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "open-1218",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Firm start fades quickly",
+   "line": "Benchmarks opened higher, then slipped into the red within minutes",
+   "more": [
+    "Metal and IT stocks led the gains at 9:15 am",
+    "The opening gain came after a chip-led rally on Wall Street"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex falls nearly 200 pts, Nifty below 25,600; BSE shares jump over 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "bse-shares-1218",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "BSE shares jump over 5%",
+   "line": "The exchange operator is among the early standout gainers",
+   "more": [
+    "No trigger for the move had been reported by 9:25 am",
+    "The jump comes even as the wider market slips"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex falls nearly 200 pts, Nifty below 25,600; BSE shares jump over 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   },
+   "date": "2026-12-18",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "oyo-ipo",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "PRISM makes its market debut today",
+   "line": "OYO parent's Rs 3,350 crore IPO lists on BSE and NSE",
+   "more": [
+    "The price band was Rs 12-13 a share",
+    "Reports differ on final subscription: 1.07 times per Inc42, 1.74 times per Upstox"
+   ],
+   "src": {
+    "title": "Inc42: OYO Parent PRISM's IPO Crosses Full Subscription On Final Day",
+    "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-18",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-12",
+    "slot": "0800"
+   }
+  },
   {
    "key": "gift-nifty-1218",
    "tag": "Opening",
@@ -69,7 +134,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0845"
@@ -94,7 +159,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
@@ -119,7 +184,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0700"
@@ -144,35 +209,10 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "PRISM shares list today",
-   "line": "OYO parent's Rs 3,350 crore IPO was subscribed 1.74 times",
-   "more": [
-    "Grey-market premium was near zero ahead of listing",
-    "Listing is the first test of demand after a muted subscription"
-   ],
-   "src": {
-    "title": "Upstox: OYO IPO fully subscribed on Day 3; check allotment date and steps",
-    "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-18",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   },
   {
