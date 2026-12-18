@@ -1,65 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T16:36:07+05:30",
+ "generated_at": "2026-12-18T18:00:15+05:30",
  "date": "2026-12-18",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-18T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-18T18:00:00+05:30",
  "nifty": {
   "value": 25728.55,
   "pct": 0.27,
-  "chg": 68.3,
-  "approx": false
+  "chg": 68.3
  },
  "mood": {
-  "label": "Higher close",
-  "score": 0.25,
-  "summary": "Indian shares ended Friday higher after a weak start, with PSU banks, pharma, healthcare and IT outperforming while realty stocks fell the most.",
+  "label": "Steady into Monday",
+  "score": 0.15,
+  "summary": "Indian equities head into the weekend on a steadier note after two days of recovery, though high oil prices and above-target inflation keep caution in place.",
   "detail": {
-   "leaders": "IT among the sectors that outperformed",
-   "laggards": "IndiGo hit by firmer crude",
-   "tone": "A read on the finished session: broadly the same as the previous note, with the close now confirmed and the Nifty's three-day losing run snapped.",
+   "leaders": "PSU banks, pharma and IT led Friday's recovery",
+   "laggards": "Realty and oil-sensitive names lagged",
+   "tone": "A forward-looking read: about as steady as the previous note, with no major post-close news found so far.",
    "watch": [
     "Friday's FII/DII provisional figures",
     "RBI policy minutes",
-    "Oil prices over the weekend"
+    "Oil prices and US markets over the weekend"
    ],
    "src": {
     "title": "Business Standard: Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "movers": {
-    "up": {
-     "summary": "IT among the day's outperformers",
-     "why": "IT took its cue from the overnight chip-led rally on Wall Street.",
-     "names": [
-      {
-       "name": "Nifty IT",
-       "dir": "up",
-       "line": "Tracked the overnight surge in US chip and tech stocks"
-      }
-     ],
-     "src": {
-      "title": "Business Standard: Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-     }
-    },
-    "down": {
-     "summary": "Oil-sensitive names were under pressure as crude climbed",
-     "why": "Brent crude neared $90 a barrel, raising cost worries for fuel-heavy businesses.",
-     "names": [
-      {
-       "name": "IndiGo",
-       "dir": "down",
-       "line": "Worst Sensex loser in the morning as Brent neared $90"
-      }
-     ],
-     "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-     }
-    }
    }
   }
  },
@@ -68,20 +35,19 @@
    "key": "close-1218",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Nifty snaps a 3-day losing streak",
-   "line": "PSU banks, pharma and capital-market stocks supported the market",
+   "title": "Nifty snapped a 3-day losing streak",
+   "line": "PSU banks, pharma and capital-market stocks led Friday's recovery",
    "more": [
     "BSE and Cipla led the gainers, per Upstox",
-    "Nifty PSU Bank was the top sectoral gainer; Nifty Realty fell the most",
-    "The Sensex added 67.85 points to 83,654.40"
+    "Nifty Realty fell the most among sectors"
    ],
    "src": {
     "title": "Upstox: Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers",
     "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-18-nifty-50-snaps-3-day-losing-streak-sensex-ends-higher-bse-cipla-lead-pack-of-gainers/article-205296/"
    },
    "date": "2026-12-18",
-   "slot": "1635",
-   "when": "16:35",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -90,14 +56,39 @@
    }
   },
   {
+   "key": "rbi-minutes-1218",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "RBI minutes yet to surface",
+   "line": "Minutes of the December meeting that hiked the repo rate to 6% are awaited",
+   "more": [
+    "October CPI inflation of 6.1% breached the 6% upper tolerance limit",
+    "The RBI raised its FY27 inflation forecast to 5.3% and sees growth at 7.5%"
+   ],
+   "src": {
+    "title": "Business Standard: RBI MPC raises FY27 inflation forecast to 5.3%, projects GDP growth at 7.5%",
+    "url": "https://www.business-standard.com/economy/news/rbi-mpc-raises-fy27-inflation-forecast-to-5-3-projects-gdp-growth-at-7-5-126120400215_1.html"
+   },
+   "thread": "rbi-policy",
+   "date": "2026-12-18",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "fii-flows",
    "tag": "Flows",
    "impact": "watch",
-   "title": "Friday flow data not yet out",
-   "line": "Provisional FII/DII figures for Friday had not been published by 4:30 pm",
+   "title": "Friday flow data still awaited",
+   "line": "Provisional FII/DII figures for Friday had not surfaced by 6 pm",
    "more": [
     "FIIs and DIIs were both net buyers on Thursday",
-    "Exchanges usually release the numbers by about 6 pm"
+    "The numbers will show whether foreign buying continued into the week's end"
    ],
    "src": {
     "title": "INDmoney: FII DII Data Today",
@@ -105,38 +96,13 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-18",
-   "slot": "1635",
-   "when": "16:35",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-12",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "rbi-minutes-1218",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI minutes due today",
-   "line": "Minutes of the meeting that raised the repo rate 50 bp to 6.00% are due",
-   "more": [
-    "The RBI sees inflation above or near 6% for the next three quarters",
-    "Oil near $90 adds to price pressures"
-   ],
-   "src": {
-    "title": "RBI: Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
-    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-18",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
    }
   },
   {
