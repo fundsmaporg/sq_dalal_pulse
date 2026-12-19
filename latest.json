@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-19T08:00:25+05:30",
+ "generated_at": "2026-12-19T14:00:49+05:30",
  "date": "2026-12-19",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-19T08:00:00+05:30",
+ "asof": "2026-12-19T14:00:00+05:30",
  "nifty": {
   "value": 25728.55,
   "pct": 0.27,
@@ -15,24 +15,51 @@
  },
  "mood": {
   "label": "Firm start likely",
-  "score": 0.35,
-  "summary": "Indian equities look set for a firmer start on Monday after a broad Friday rally on Wall Street, though oil, sticky inflation and a holiday-shortened week temper the upside.",
+  "score": 0.4,
+  "summary": "Foreign investors bought Indian shares for a fifth straight session on Friday, adding to a firm setup for Monday after Wall Street's rally, while local funds turned small sellers.",
   "detail": {
-   "leaders": "IT and tech-linked names may track Wall Street's broad Friday rally",
-   "laggards": "Oil-sensitive sectors stay exposed while crude remains elevated",
-   "tone": "A forward-looking read for Monday, December 21: firmer than Friday evening's note, as Wall Street shrugged off Micron's slide to close the week strongly. The Nifty snapped a three-day losing run on Friday but still ended the week lower.",
+   "leaders": "Large caps favoured by foreign buyers, plus tech names tracking Wall Street",
+   "laggards": "Oil-sensitive sectors while crude stays elevated",
+   "tone": "A quiet Saturday with little fresh India news. The main update since the morning note is Friday's flow data: the largest foreign inflow since December 10, which slightly firms the read for Monday.",
    "watch": [
-    "Whether US tech strength carries into Asian trade on Monday",
-    "Oil prices at the start of the week",
-    "FII flows into a holiday-shortened week"
+    "Whether foreign buying extends into a sixth session",
+    "Oil prices when futures reopen",
+    "Thin holiday-week volumes"
    ],
    "src": {
-    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    "title": "The Reader: Five straight sessions of FII buying: Foreign investors add ₹4,126 crore on Friday",
+    "url": "https://thereader.ai/news/market/five-straight-sessions-of-fii-buying-foreign-investors-add-4126-crore-on-friday-6b255a3327a2652e9753b12b"
    }
   }
  },
  "insights": [
+  {
+   "key": "fii-streak-1218",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs buy for a fifth straight session",
+   "line": "Provisional data show a net ₹4,126 crore of foreign buying on Friday",
+   "more": [
+    "Biggest single-day foreign inflow since December 10",
+    "Domestic institutions were net sellers of ₹151 crore",
+    "Foreign buyers added about ₹10,390 crore over the week",
+    "Figures are provisional and may be revised"
+   ],
+   "src": {
+    "title": "The Reader: Five straight sessions of FII buying: Foreign investors add ₹4,126 crore on Friday",
+    "url": "https://thereader.ai/news/market/five-straight-sessions-of-fii-buying-foreign-investors-add-4126-crore-on-friday-6b255a3327a2652e9753b12b"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-19",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1400"
+   }
+  },
   {
    "key": "us-close-1218",
    "tag": "Global",
@@ -41,8 +68,7 @@
    "line": "S&P 500 rose 1.46% and Nasdaq 1.92% on Friday; Dow added 601 points",
    "more": [
     "S&P 500 gained 3.33% and Nasdaq 5.51% for the week",
-    "All 11 S&P 500 sectors closed higher on quadruple-witching day",
-    "Reports differ slightly on the exact Dow and Nasdaq closes"
+    "Micron fell 6.2% after disappointing guidance"
    ],
    "src": {
     "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
@@ -50,9 +76,33 @@
    },
    "thread": "global-markets",
    "date": "2026-12-19",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": false,
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "christmas-week-2026",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Four-session week as markets shut for Christmas",
+   "line": "NSE and BSE are closed on Friday, December 25; Monday trades as normal",
+   "more": [
+    "No special weekend trading session is scheduled",
+    "Thin holiday-week volumes can amplify moves"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+   },
+   "date": "2026-12-19",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-19",
@@ -78,34 +128,10 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "christmas-week-2026",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Four-session week as markets shut for Christmas",
-   "line": "NSE and BSE are closed on Friday, December 25; Monday trades as normal",
-   "more": [
-    "No special weekend trading session is scheduled",
-    "Thin holiday-week volumes can amplify moves"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
-   },
-   "date": "2026-12-19",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "0800"
    }
   },
   {
