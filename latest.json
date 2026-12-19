@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-19T14:00:49+05:30",
+ "generated_at": "2026-12-19T18:00:17+05:30",
  "date": "2026-12-19",
- "slot": "1400",
- "slot_label": "14:00",
+ "slot": "1800",
+ "slot_label": "18:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-19T14:00:00+05:30",
+ "asof": "2026-12-19T18:00:00+05:30",
  "nifty": {
   "value": 25728.55,
   "pct": 0.27,
@@ -13,18 +13,38 @@
   "approx": false,
   "asof_quote": "Fri 18 Dec close"
  },
+ "metrics": {
+  "fii_net_cr": {
+   "value": 4126,
+   "asof": "Fri 18 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (18 Dec): FII +4,126 Cr, DII −151 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": -151,
+   "asof": "Fri 18 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (18 Dec): FII +4,126 Cr, DII −151 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  }
+ },
  "mood": {
   "label": "Firm start likely",
   "score": 0.4,
-  "summary": "Foreign investors bought Indian shares for a fifth straight session on Friday, adding to a firm setup for Monday after Wall Street's rally, while local funds turned small sellers.",
+  "summary": "Monday's session looks set for a firm start, backed by steady foreign buying and a strong Wall Street finish, though oil and a thin, holiday-shortened week may cap follow-through.",
   "detail": {
-   "leaders": "Large caps favoured by foreign buyers, plus tech names tracking Wall Street",
+   "leaders": "Large caps favoured by foreign buyers, and tech names tracking Wall Street's Friday rally",
    "laggards": "Oil-sensitive sectors while crude stays elevated",
-   "tone": "A quiet Saturday with little fresh India news. The main update since the morning note is Friday's flow data: the largest foreign inflow since December 10, which slightly firms the read for Monday.",
+   "tone": "A quiet Saturday: no policy or regulatory news surfaced since the afternoon note. The one new item for Monday is the last day of bidding for Carlsberg India's IPO.",
    "watch": [
     "Whether foreign buying extends into a sixth session",
-    "Oil prices when futures reopen",
-    "Thin holiday-week volumes"
+    "Final-day demand for the Carlsberg India IPO",
+    "Oil prices when trading resumes"
    ],
    "src": {
     "title": "The Reader: Five straight sessions of FII buying: Foreign investors add ₹4,126 crore on Friday",
@@ -42,8 +62,7 @@
    "more": [
     "Biggest single-day foreign inflow since December 10",
     "Domestic institutions were net sellers of ₹151 crore",
-    "Foreign buyers added about ₹10,390 crore over the week",
-    "Figures are provisional and may be revised"
+    "Foreign buyers added about ₹10,390 crore over the week"
    ],
    "src": {
     "title": "The Reader: Five straight sessions of FII buying: Foreign investors add ₹4,126 crore on Friday",
@@ -51,9 +70,9 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-19",
-   "slot": "1400",
-   "when": "14:00",
-   "updated": false,
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-19",
@@ -61,10 +80,35 @@
    }
   },
   {
+   "key": "carlsberg-ipo-1217",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Carlsberg India IPO closes on Monday",
+   "line": "Bidding ends December 21; price band is ₹404–425 a share",
+   "more": [
+    "Allotment is expected on December 22 and listing on December 24",
+    "Day 1 reports differ: 0.42 times per one source, 0.80 times per another",
+    "Both put non-institutional demand near 1.46 times"
+   ],
+   "src": {
+    "title": "Groww: Carlsberg India IPO Day 1: Subscription Status, Timeline & Key Issue Details",
+    "url": "https://groww.in/blog/carlsberg-india-ipo-day-1-subscription-status-timeline-and-key-issue-details"
+   },
+   "date": "2026-12-19",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1800"
+   }
+  },
+  {
    "key": "us-close-1218",
    "tag": "Global",
    "impact": "pos",
-   "title": "Wall Street ends the week with a broad rally",
+   "title": "Wall Street ended the week with a broad rally",
    "line": "S&P 500 rose 1.46% and Nasdaq 1.92% on Friday; Dow added 601 points",
    "more": [
     "S&P 500 gained 3.33% and Nasdaq 5.51% for the week",
@@ -76,8 +120,8 @@
    },
    "thread": "global-markets",
    "date": "2026-12-19",
-   "slot": "1400",
-   "when": "14:00",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -100,8 +144,8 @@
     "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
    },
    "date": "2026-12-19",
-   "slot": "1400",
-   "when": "14:00",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
