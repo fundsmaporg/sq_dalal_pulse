@@ -1,36 +1,113 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-18T21:00:09+05:30",
- "date": "2026-12-18",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-18T21:00:00+05:30",
+ "generated_at": "2026-12-19T08:00:25+05:30",
+ "date": "2026-12-19",
+ "slot": "0800",
+ "slot_label": "8:00",
+ "stage": "Weekend outlook",
+ "asof": "2026-12-19T08:00:00+05:30",
  "nifty": {
   "value": 25728.55,
   "pct": 0.27,
-  "chg": 68.3
+  "chg": 68.3,
+  "approx": false,
+  "asof_quote": "Fri 18 Dec close"
  },
  "mood": {
-  "label": "Cautious into Monday",
-  "score": 0.05,
-  "summary": "Indian equities head into the weekend after a recovery week's close, but a cooling of the US chip rally and oil near $90 point to a cautious start next week.",
+  "label": "Firm start likely",
+  "score": 0.35,
+  "summary": "Indian equities look set for a firmer start on Monday after a broad Friday rally on Wall Street, though oil, sticky inflation and a holiday-shortened week temper the upside.",
   "detail": {
-   "leaders": "PSU banks and pharma led Friday's recovery",
-   "laggards": "IT may feel the cooling of the US chip rally",
-   "tone": "A forward-looking read: more cautious than the previous note, as the tech rally that lifted global markets this week has stalled in US trade.",
+   "leaders": "IT and tech-linked names may track Wall Street's broad Friday rally",
+   "laggards": "Oil-sensitive sectors stay exposed while crude remains elevated",
+   "tone": "A forward-looking read for Monday, December 21: firmer than Friday evening's note, as Wall Street shrugged off Micron's slide to close the week strongly. The Nifty snapped a three-day losing run on Friday but still ended the week lower.",
    "watch": [
-    "How Wall Street closes after Micron's slide",
-    "Friday's FII/DII provisional figures",
-    "Oil prices over the weekend"
+    "Whether US tech strength carries into Asian trade on Monday",
+    "Oil prices at the start of the week",
+    "FII flows into a holiday-shortened week"
    ],
    "src": {
-    "title": "Investing.com (Reuters): S&P 500, Nasdaq open subdued as Micron results halt AI rally",
-    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
+    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1218",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street ends the week with a broad rally",
+   "line": "S&P 500 rose 1.46% and Nasdaq 1.92% on Friday; Dow added 601 points",
+   "more": [
+    "S&P 500 gained 3.33% and Nasdaq 5.51% for the week",
+    "All 11 S&P 500 sectors closed higher on quadruple-witching day",
+    "Reports differ slightly on the exact Dow and Nasdaq closes"
+   ],
+   "src": {
+    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-19",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "micron-results-1217",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Micron fell 6.2% despite the rally",
+   "line": "The chipmaker led tech decliners after its guidance disappointed",
+   "more": [
+    "The wider tech sector still finished the day higher",
+    "Watch whether chip weakness spills into Asia on Monday"
+   ],
+   "src": {
+    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-19",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-18",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "christmas-week-2026",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Four-session week as markets shut for Christmas",
+   "line": "NSE and BSE are closed on Friday, December 25; Monday trades as normal",
+   "more": [
+    "No special weekend trading session is scheduled",
+    "Thin holiday-week volumes can amplify moves"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+   },
+   "date": "2026-12-19",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "0800"
+   }
+  },
   {
    "key": "us-live-1218",
    "tag": "Global",
@@ -49,37 +126,12 @@
    "thread": "global-markets",
    "date": "2026-12-18",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Fri · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "micron-results-1217",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Micron slides on guidance worries",
-   "line": "Guidance missed the most bullish estimates and margin worries grew",
-   "more": [
-    "The stock fell to roughly $788",
-    "The slide reverses part of Thursday's chip-led surge"
-   ],
-   "src": {
-    "title": "Investing.com (Reuters): S&P 500, Nasdaq open subdued as Micron results halt AI rally",
-    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-18",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0700"
    }
   },
   {
@@ -99,11 +151,11 @@
    "thread": "fii-flows",
    "date": "2026-12-18",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Fri · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "slot": "0800"
    }
   },
@@ -123,7 +175,7 @@
    },
    "date": "2026-12-18",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Fri · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -148,7 +200,7 @@
    "thread": "rbi-policy",
    "date": "2026-12-18",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Fri · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -173,11 +225,11 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-18",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Fri · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "slot": "0800"
    }
   },
@@ -197,7 +249,7 @@
    },
    "date": "2026-12-18",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Fri · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -221,7 +273,7 @@
    },
    "date": "2026-12-18",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Fri · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -245,7 +297,7 @@
    },
    "date": "2026-12-18",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Fri · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -269,7 +321,7 @@
    },
    "date": "2026-12-18",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Fri · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -294,7 +346,7 @@
    "thread": "volatility",
    "date": "2026-12-18",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Fri · 13:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -319,7 +371,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-18",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Fri · 13:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -343,7 +395,7 @@
    },
    "date": "2026-12-18",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Fri · 11:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -368,7 +420,7 @@
    "thread": "global-markets",
    "date": "2026-12-18",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Fri · 11:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -392,7 +444,7 @@
    },
    "date": "2026-12-18",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Fri · 11:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -416,7 +468,7 @@
    },
    "date": "2026-12-18",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Fri · 10:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -440,7 +492,7 @@
    },
    "date": "2026-12-18",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Fri · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -464,7 +516,7 @@
    },
    "date": "2026-12-18",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Fri · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -488,7 +540,7 @@
    },
    "date": "2026-12-18",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Fri · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -513,7 +565,7 @@
    "thread": "global-markets",
    "date": "2026-12-18",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Fri · 8:45",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -2091,8 +2143,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-12",
-    "slot": "1400"
+    "date": "2026-12-13",
+    "slot": "0800"
    }
   },
   {
@@ -2290,56 +2342,6 @@
    "first_seen": {
     "date": "2026-12-13",
     "slot": "outlook"
-   }
-  },
-  {
-   "key": "nifty-levels-1214",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Analysts eye 25,800 support for the week",
-   "line": "Kotak Neo's Chouhan sees momentum intact while Nifty holds above 25,800",
-   "more": [
-    "Upside targets cited near 26,000, then 26,150-26,200",
-    "Another analyst puts support at 25,700-25,600",
-    "Bank Nifty support cited at 63,500"
-   ],
-   "src": {
-    "title": "Wellstrack: Nifty prediction for Monday: breakout above 26,000 or consolidation?",
-    "url": "https://wellstrack.com/news/article/172587/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-sup"
-   },
-   "date": "2026-12-12",
-   "slot": "2100",
-   "when": "Sat · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "us-futures-1211",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Wall Street ended the week down about 3%",
-   "line": "Friday close: Nasdaq +1.09% on chips; S&P 500 +0.28%; Dow -0.32%",
-   "more": [
-    "S&P 500 lost 3.16% on the week, Dow 3.47%, Nasdaq 2.48%",
-    "AI-spending doubts and sticky inflation weighed after the Fed's hike"
-   ],
-   "src": {
-    "title": "CEO Economy: S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-12",
-   "slot": "1800",
-   "when": "Sat · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-12",
-    "slot": "0800"
    }
   }
  ]
