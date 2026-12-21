@@ -1,51 +1,55 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T10:06:41+05:30",
+ "generated_at": "2026-12-21T10:36:46+05:30",
  "date": "2026-12-21",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-21T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-21T10:35:00+05:30",
  "nifty": {
-  "value": 25628.8,
-  "pct": -0.39,
-  "chg": -99.75,
+  "value": 25619.4,
+  "pct": -0.42,
+  "chg": -109.15,
   "approx": false,
-  "asof_quote": "09:19"
+  "asof_quote": "09:30"
+ },
+ "metrics": {
+  "india_vix": {
+   "value": 14.08,
+   "asof": "21 Dec early trade",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: Stock Market Update 21 December 2026: Sensex Fell Over 300 Pts, Nifty 50 Below 25,650 in Early Trading",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-21-december-2026-sensex-fell-over-300-pts-nifty-50-below-25650-in-early-trading/"
+   }
+  }
  },
  "mood": {
-  "label": "Early slip",
-  "score": -0.2,
-  "summary": "Indian shares slipped soon after a flat open and stayed in the red, with selling across PSU banks and Adani Group stocks; only auto and media sectors held gains early on.",
+  "label": "Broad, mild selling",
+  "score": -0.3,
+  "summary": "Indian shares are trading lower in a narrow range with selling across every sector, PSU banks weakest, and midcaps and smallcaps also in the red as volatility ticks up.",
   "detail": {
-   "leaders": "Nifty Auto and Nifty Media were the only sector gainers early; BEL led Sensex gainers",
-   "laggards": "Adani Group stocks after a large block deal; Dr Reddy's after a US FDA setback",
-   "tone": "A live read: the market gave up a flat-to-firm start within minutes of the open and turned lower, softer than the pre-open cues suggested. The latest index print found is from shortly after the open.",
+   "leaders": "No sector index was in the green in early trade",
+   "laggards": "Adani Enterprises after a large discounted block deal; Dr Reddy's after a US FDA setback",
+   "tone": "A live read: the market has stayed in the red since slipping after the open, weaker than the previous note as selling spread across all sectors. Midcap losers include Kalyan Jewellers and LG Electronics.",
    "watch": [
-    "Whether PSU banks and Adani stocks find buyers",
-    "Whether the block deal's buyers and sellers are disclosed",
+    "Whether PSU banks, the weakest sector, stabilise",
+    "Whether volatility keeps rising into Tuesday's weekly expiry",
     "Foreign flows on the first session of the week"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; Adani Enterprises drops nearly 6%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "Kotak Neo: Stock Market Update 21 December 2026: Sensex Fell Over 300 Pts, Nifty 50 Below 25,650 in Early Trading",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-21-december-2026-sensex-fell-over-300-pts-nifty-50-below-25650-in-early-trading/"
    },
    "movers": {
     "down": {
-     "summary": "Adani Group stocks and Dr Reddy's led early losses",
-     "why": "A block deal in Adani Enterprises at a discount dragged the whole group, while Dr Reddy's fell on a US regulatory setback.",
+     "summary": "Adani Enterprises and Dr Reddy's lead stock-specific losses",
+     "why": "Selling is broad, but the sharpest stock moves have clear triggers: a discounted block deal and a US regulatory setback.",
      "names": [
       {
        "name": "Adani Enterprises",
        "dir": "down",
-       "move": "-5.32%",
-       "line": "About 3.5% of equity changed hands in block deals near ₹2,250, a 5.7% discount"
-      },
-      {
-       "name": "Ambuja Cements",
-       "dir": "down",
-       "move": "-2.24%",
-       "line": "Fell with all eight tracked Adani Group stocks after the block deal"
+       "line": "About 3.5% of equity changed hands in block deals at a discount to Friday's close"
       },
       {
        "name": "Dr Reddy's",
@@ -63,28 +67,75 @@
  },
  "insights": [
   {
+   "key": "sector-selloff-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Every sector index in the red; PSU banks weakest",
+   "line": "Selling is broad in a narrow range, with midcaps and smallcaps also lower",
+   "more": [
+    "India VIX rose 5.15% to 14.08 in early trade",
+    "Kalyan Jewellers and LG Electronics were among top midcap losers"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stock Market Update 21 December 2026: Sensex Fell Over 300 Pts, Nifty 50 Below 25,650 in Early Trading",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-update-21-december-2026-sensex-fell-over-300-pts-nifty-50-below-25650-in-early-trading/"
+   },
+   "date": "2026-12-21",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1035"
+   }
+  },
+  {
    "key": "adani-block-deal-1221",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Block deal hits Adani Enterprises",
-   "line": "About 4.94 crore shares, roughly 3.5% of equity, traded near ₹2,250",
+   "title": "Block deal weighs on Adani Group stocks",
+   "line": "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
    "more": [
-    "The deal price was about 5.7% below Friday's close of ₹2,385.80",
-    "Buyers and sellers are not yet confirmed; exchange disclosure awaited",
-    "All eight tracked Adani Group stocks were in the red in the morning"
+    "The deal price was about 5.7% below Friday's close",
+    "Buyers and sellers are not yet confirmed; exchange disclosure awaited"
    ],
    "src": {
     "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
     "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
    },
    "date": "2026-12-21",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": false,
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1005"
+   }
+  },
+  {
+   "key": "carlsberg-ipo-1217",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Carlsberg India IPO closes today",
+   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
+   "more": [
+    "Non-institutional demand led at 5.44x by day two; institutions at 0.28x",
+    "Allotment is expected on December 22 and listing on December 24"
+   ],
+   "src": {
+    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
+    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
+   },
+   "date": "2026-12-21",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1800"
    }
   },
   {
@@ -105,34 +156,10 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "carlsberg-ipo-1217",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Carlsberg India IPO closes today",
-   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
-   "more": [
-    "Non-institutional demand led at 5.44x; institutions at 0.28x by day two",
-    "Allotment is expected on December 22 and listing on December 24"
-   ],
-   "src": {
-    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
-    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
-   },
-   "date": "2026-12-21",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1800"
    }
   },
   {
