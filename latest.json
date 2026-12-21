@@ -1,29 +1,40 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T16:06:04+05:30",
+ "generated_at": "2026-12-21T16:36:24+05:30",
  "date": "2026-12-21",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-21T16:05:00+05:30",
+ "asof": "2026-12-21T16:35:00+05:30",
  "nifty": {
-  "value": 25563,
-  "pct": -0.64,
-  "chg": -165.55,
-  "approx": true
+  "value": 25562.55,
+  "pct": -0.65,
+  "chg": -166.0,
+  "approx": false
+ },
+ "metrics": {
+  "brent_usd": {
+   "value": 90,
+   "asof": "21 Dec",
+   "approx": true,
+   "src": {
+    "title": "NewsOrbiter: Sensex and Nifty Close Lower",
+    "url": "https://www.newsorbiter.com/sensex-drops-483-points-nifty-25554-oil-psu-banks-december-21-2026/"
+   }
+  }
  },
  "mood": {
-  "label": "Lower close",
+  "label": "Banks drag close",
   "score": -0.4,
   "summary": "Indian shares ended the first session of Christmas week lower, with state-run banks, pharma and healthcare dragging and IT the only sector that held up relatively well.",
   "detail": {
    "leaders": "Nifty IT, the most resilient sector as global tech shares rallied on AI optimism",
    "laggards": "Nifty PSU Bank, the day's biggest loser; Dr Reddy's after a US FDA setback; Adani Enterprises after a discounted block deal",
-   "tone": "A read on the finished session: the market slipped soon after a flat open and never recovered, spending the afternoon in a narrow range near its lows before closing lower.",
+   "tone": "A read on the finished session, now with confirmed closing figures: the market slipped soon after a flat open and never recovered, with midcaps and smallcaps falling more than the benchmarks.",
    "watch": [
-    "Provisional FII/DII flows for the day, due this evening",
-    "Final Carlsberg India IPO subscription",
-    "Tuesday's Nifty weekly expiry"
+    "Provisional FII/DII flows for the day, not yet published",
+    "Tuesday's Nifty weekly expiry",
+    "Oil prices and bond yields, both cited as weighing on sentiment"
    ],
    "src": {
     "title": "Business Standard: Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%",
@@ -79,20 +90,20 @@
    "key": "bank-drag-1221",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "PSU bank index plunges 4%",
-   "line": "State-run lenders were the day's biggest losers as the market closed lower",
+   "title": "PSU banks lead a lower close",
+   "line": "The PSU bank index was the worst performer; the Sensex fell about 377 points",
    "more": [
-    "SBI and PNB were among the main drags through the day",
-    "Pharma and healthcare shares also weighed on the benchmarks",
-    "The Sensex closed about 377 points lower"
+    "Reports differ on the PSU bank fall: about 4% per Business Standard, about 3% per NewsOrbiter",
+    "Midcaps fell about 1.1–1.3%, more than the benchmarks",
+    "One report cites oil near $90 and higher bond yields as weighing on sentiment"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "The Hawk (IANS): Sensex falls 377 points, Nifty ends below 25,600",
+    "url": "https://www.thehawk.in/news/economy-and-business/market/sensex-falls-377-points-nifty-ends-below-25600"
    },
    "date": "2026-12-21",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -115,8 +126,8 @@
     "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
    },
    "date": "2026-12-21",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -139,8 +150,8 @@
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "date": "2026-12-21",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
