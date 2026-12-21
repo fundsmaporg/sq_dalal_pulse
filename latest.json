@@ -1,29 +1,50 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T12:36:36+05:30",
+ "generated_at": "2026-12-21T13:06:00+05:30",
  "date": "2026-12-21",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-21T12:35:00+05:30",
+ "asof": "2026-12-21T13:05:00+05:30",
+ "nifty": {
+  "value": 25549,
+  "pct": -0.7,
+  "approx": true,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Selling persists",
-  "score": -0.4,
-  "summary": "Indian shares are holding near the day's lows into the afternoon, with banks now adding to the pressure and the broader market still weaker than the benchmarks.",
+  "label": "At day's lows",
+  "score": -0.45,
+  "summary": "Indian shares have sunk to the day's lows in early afternoon, with banks and midcaps leading the decline and IT the only sector holding up relatively well.",
   "detail": {
-   "leaders": "No sector index was holding gains; the market is lower across the board",
+   "leaders": "Nifty IT, falling least as global tech shares rally on AI optimism",
    "laggards": "Nifty Bank, dragged by SBI and PNB; midcaps; Adani Enterprises after a discounted block deal",
-   "tone": "A read on market behaviour rather than a fresh print: no index update newer than the midday reading was found. Selling has not eased since the previous note, and banks have joined the drag.",
+   "tone": "A live read: weaker than the previous note, with the benchmarks slipping to fresh intraday lows in early afternoon. The range has stayed narrow, but the drift is steadily lower.",
    "watch": [
-    "Whether banks keep sliding or stabilise",
-    "Whether midcap selling deepens into the close",
-    "Final subscription figures for the Carlsberg India IPO after bidding closes"
+    "Whether the day's lows hold into the close",
+    "Whether IT's relative strength turns into outright gains",
+    "Volatility ahead of Tuesday's weekly expiry"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; SBI, PNB drag Nifty Bank 1% down",
-    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,600",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "movers": {
+    "up": {
+     "summary": "IT shares are the market's most resilient pocket",
+     "why": "Global technology stocks are advancing on renewed AI optimism, cushioning Indian IT against the broader sell-off.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "Outperforming with the smallest losses as global tech shares rise on AI optimism"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,600",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+     }
+    },
     "down": {
      "summary": "Banks, midcaps and Adani Enterprises lead the losses",
      "why": "State-run lenders are pulling the banking index lower while midcaps keep underperforming, on top of a discounted Adani block deal.",
@@ -31,8 +52,7 @@
       {
        "name": "Nifty Bank",
        "dir": "down",
-       "move": "-1%",
-       "line": "SBI and PNB are the main drags on the banking index"
+       "line": "SBI and PNB have been the main drags on the banking index"
       },
       {
        "name": "Nifty Midcap 100",
@@ -55,27 +75,52 @@
  },
  "insights": [
   {
-   "key": "bank-drag-1221",
+   "key": "sector-selloff-1221",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "SBI and PNB drag Nifty Bank lower",
-   "line": "The banking index was down about 1%, led by state-run lenders",
+   "title": "Benchmarks slide to the day's lows",
+   "line": "Sensex hit its intraday low in early afternoon as selling persisted",
    "more": [
-    "PSU banks were the weakest sector from the open",
-    "Midcaps and smallcaps are also underperforming the benchmarks"
+    "Nifty IT outperformed with the least losses",
+    "Banks and midcaps remain the main drags"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; SBI, PNB drag Nifty Bank 1% down",
-    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,600",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "date": "2026-12-21",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
-    "slot": "1235"
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "global-tech-1221",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "AI optimism lifts global tech; Indian IT holds up",
+   "line": "Global technology shares advanced on renewed optimism over the AI trade",
+   "more": [
+    "Nifty IT is the best-performing sector, though still lower",
+    "The wider Indian market has not followed the global tech move"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,600",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-21",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1105"
    }
   },
   {
@@ -93,13 +138,37 @@
     "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
    },
    "date": "2026-12-21",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1005"
+   }
+  },
+  {
+   "key": "bank-drag-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "SBI and PNB drag Nifty Bank lower",
+   "line": "The banking index was down about 1%, led by state-run lenders",
+   "more": [
+    "PSU banks were the weakest sector from the open",
+    "Midcaps and smallcaps are also underperforming the benchmarks"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; SBI, PNB drag Nifty Bank 1% down",
+    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+   },
+   "date": "2026-12-21",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": false,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1235"
    }
   },
   {
@@ -120,60 +189,10 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "sector-selloff-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Midcaps fall harder as selling broadens",
-   "line": "Nifty Midcap 100 fell about 1% by midday, lagging the benchmarks",
-   "more": [
-    "Smallcaps also underperformed",
-    "No sector index was in the green",
-    "Belrise Industries bucked the trend with a 14% jump"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; Nifty MidCap 100 falls 1%; Belrise Ind shares jump 14%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
-   },
-   "date": "2026-12-21",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "global-tech-1221",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Global tech shares firm on AI optimism",
-   "line": "Live coverage notes global technology shares advancing even as India trades lower",
-   "more": [
-    "Indian indices have not followed the global tech move so far",
-    "Wall Street ended last week with a broad rally"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-21",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1105"
    }
   },
   {
