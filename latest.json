@@ -1,27 +1,27 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T11:06:09+05:30",
+ "generated_at": "2026-12-21T11:36:32+05:30",
  "date": "2026-12-21",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-21T11:05:00+05:30",
+ "asof": "2026-12-21T11:35:00+05:30",
  "mood": {
   "label": "Heavy, rangebound",
   "score": -0.3,
-  "summary": "Indian shares are holding in the red in a narrow, negative-biased range, with selling spread across sectors even as global technology stocks firm on AI optimism.",
+  "summary": "Indian shares remain under mild pressure through the morning, trading in a tight range with no sector offering support and large caps such as Dr Reddy's and IndiGo leading the losses.",
   "detail": {
    "leaders": "No sector index was holding gains; the market is lower across the board",
    "laggards": "Adani Enterprises after a large discounted block deal; Dr Reddy's after a US FDA setback",
-   "tone": "A read on market behaviour rather than a fresh print: no index update newer than the previous note was found. Live coverage still describes a narrow range with a negative bias, much as in the previous note.",
+   "tone": "A read on market behaviour rather than a fresh print: no index update newer than the earlier morning readings was found. The picture is unchanged from the previous note, with the market stuck in a narrow, negative range.",
    "watch": [
     "Whether the market breaks out of its narrow range either way",
-    "Whether firmer global tech shares lift Indian IT",
+    "Disclosure of the Adani Enterprises block deal's buyers and sellers, usually after hours",
     "Volatility ahead of Tuesday's weekly expiry"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "10bmnews: Stock Market Today Live: Sensex Falls Over 400 Points, Nifty 50 Slips Below 25,600; Dr. Reddy's, IndiGo Top Losers",
+    "url": "https://10bmnews.com/stock-market-today-live-sensex-falls-over-400-points-nifty-50-slips-below-25600-dr-reddys-indigo-top-losers/"
    },
    "movers": {
     "down": {
@@ -36,12 +36,12 @@
       {
        "name": "Dr Reddy's",
        "dir": "down",
-       "line": "US FDA issued a Complete Response Letter on its Abatacept biosimilar"
+       "line": "Among top Nifty losers after a US FDA Complete Response Letter on its Abatacept biosimilar"
       }
      ],
      "src": {
-      "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
-      "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
+      "title": "10bmnews: Stock Market Today Live: Sensex Falls Over 400 Points, Nifty 50 Slips Below 25,600; Dr. Reddy's, IndiGo Top Losers",
+      "url": "https://10bmnews.com/stock-market-today-live-sensex-falls-over-400-points-nifty-50-slips-below-25600-dr-reddys-indigo-top-losers/"
      }
     }
    }
@@ -52,24 +52,72 @@
    "key": "sector-selloff-1221",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Selling broad; IndiGo led Sensex losers early",
-   "line": "IndiGo, UltraTech, NTPC and Eternal were the top Sensex losers at the open",
+   "title": "Dr Reddy's and IndiGo among top losers",
+   "line": "Live coverage names Dr Reddy's and IndiGo as the morning's top losers",
    "more": [
     "All sectoral indices were in the red early, PSU banks the weakest",
     "India VIX rose over 5% in early trade"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "10bmnews: Stock Market Today Live: Sensex Falls Over 400 Points, Nifty 50 Slips Below 25,600; Dr. Reddy's, IndiGo Top Losers",
+    "url": "https://10bmnews.com/stock-market-today-live-sensex-falls-over-400-points-nifty-50-slips-below-25600-dr-reddys-indigo-top-losers/"
    },
    "date": "2026-12-21",
-   "slot": "1105",
-   "when": "11:05",
+   "slot": "1135",
+   "when": "11:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1035"
+   }
+  },
+  {
+   "key": "adani-block-deal-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Adani block deal parties not yet disclosed",
+   "line": "Buyer and seller names in block deals usually emerge after market hours",
+   "more": [
+    "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
+    "The deal price was about 5.7% below Friday's close"
+   ],
+   "src": {
+    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
+    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
+   },
+   "date": "2026-12-21",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "carlsberg-ipo-1217",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Carlsberg India IPO closes today",
+   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
+   "more": [
+    "Non-institutional demand led at 5.44x by day two; institutions at 0.28x",
+    "Allotment is expected on December 22 and listing on December 24"
+   ],
+   "src": {
+    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
+    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
+   },
+   "date": "2026-12-21",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1800"
    }
   },
   {
@@ -91,58 +139,10 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "carlsberg-ipo-1217",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Carlsberg India IPO closes today",
-   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
-   "more": [
-    "Non-institutional demand led at 5.44x by day two; institutions at 0.28x",
-    "Allotment is expected on December 22 and listing on December 24"
-   ],
-   "src": {
-    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
-    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
-   },
-   "date": "2026-12-21",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "adani-block-deal-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Block deal weighs on Adani Group stocks",
-   "line": "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
-   "more": [
-    "The deal price was about 5.7% below Friday's close",
-    "Buyers and sellers are not yet confirmed; exchange disclosure awaited"
-   ],
-   "src": {
-    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
-    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
-   },
-   "date": "2026-12-21",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-21",
-    "slot": "1005"
+    "slot": "1105"
    }
   },
   {
