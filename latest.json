@@ -1,37 +1,43 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T15:36:19+05:30",
+ "generated_at": "2026-12-21T16:06:04+05:30",
  "date": "2026-12-21",
- "slot": "1535",
- "slot_label": "15:35",
- "stage": "Closing mood",
- "asof": "2026-12-21T15:35:00+05:30",
+ "slot": "1605",
+ "slot_label": "16:05",
+ "stage": "Post-market mood",
+ "asof": "2026-12-21T16:05:00+05:30",
+ "nifty": {
+  "value": 25563,
+  "pct": -0.64,
+  "chg": -165.55,
+  "approx": true
+ },
  "mood": {
-  "label": "Weak into close",
+  "label": "Lower close",
   "score": -0.4,
-  "summary": "Indian shares traded in a tight, negative range through the session into the final bell, with PSU banks, metals and smaller stocks the weakest and IT holding up best.",
+  "summary": "Indian shares ended the first session of Christmas week lower, with state-run banks, pharma and healthcare dragging and IT the only sector that held up relatively well.",
   "detail": {
-   "leaders": "Nifty IT, falling least as global tech shares rally on AI optimism",
-   "laggards": "Nifty PSU Bank, led by SBI and PNB; midcaps and smallcaps; Adani Enterprises after a discounted block deal",
-   "tone": "A read on the session just ended rather than a fresh print: no closing figures had been published when this note was written. Nothing in the afternoon coverage suggested a late change in direction.",
+   "leaders": "Nifty IT, the most resilient sector as global tech shares rallied on AI optimism",
+   "laggards": "Nifty PSU Bank, the day's biggest loser; Dr Reddy's after a US FDA setback; Adani Enterprises after a discounted block deal",
+   "tone": "A read on the finished session: the market slipped soon after a flat open and never recovered, spending the afternoon in a narrow range near its lows before closing lower.",
    "watch": [
-    "Official closing figures and the day's FII/DII flows",
-    "Final Carlsberg India IPO subscription after bidding closed",
+    "Provisional FII/DII flows for the day, due this evening",
+    "Final Carlsberg India IPO subscription",
     "Tuesday's Nifty weekly expiry"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 400 pts, Nifty around 25,600; SMIDs down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "Business Standard: Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT shares are the market's most resilient pocket",
-     "why": "Global technology stocks are advancing on renewed AI optimism, cushioning Indian IT against the broader sell-off.",
+     "summary": "IT was the market's most resilient pocket",
+     "why": "Global technology stocks advanced on renewed AI optimism, cushioning Indian IT against the broader sell-off.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "Outperforming with the smallest losses as global tech shares rise on AI optimism"
+       "line": "Held up best through the session as global tech shares rose on AI optimism"
       }
      ],
      "src": {
@@ -40,18 +46,19 @@
      }
     },
     "down": {
-     "summary": "PSU banks, midcaps and smallcaps, and Adani Enterprises lead the losses",
-     "why": "State-run lenders have been the weakest pocket all day, and smaller stocks are falling harder than the benchmarks.",
+     "summary": "PSU banks, pharma names and Adani Enterprises led the losses",
+     "why": "State-run lenders slid hardest, pharma and healthcare weighed, and a discounted Adani block deal hit the group.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "line": "SBI and PNB lead the slide in the weakest sector of the day"
+       "move": "-4%",
+       "line": "Biggest sectoral loser, with SBI and PNB among the main drags"
       },
       {
-       "name": "Nifty Midcap 100",
+       "name": "Dr Reddy's",
        "dir": "down",
-       "line": "Midcaps and smallcaps are down about 1%, lagging the benchmarks"
+       "line": "US FDA issued a Complete Response Letter on its Abatacept biosimilar"
       },
       {
        "name": "Adani Enterprises",
@@ -60,8 +67,8 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 400 pts, Nifty around 25,600; SMIDs down 1%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+      "title": "Business Standard: Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
      }
     }
    }
@@ -69,46 +76,23 @@
  },
  "insights": [
   {
-   "key": "sector-selloff-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU banks and metals among worst hit",
-   "line": "Zee Business names PSU banks and metals among the day's worst-hit sectors",
-   "more": [
-    "Midcaps and smallcaps were each down about 1% at 2 pm",
-    "Nifty IT is the most resilient sector"
-   ],
-   "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls 398 points, Nifty slips below 25,600; PSU banks drag",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-398-points-nifty-slips-below-25600-psu-banks-drag-407408"
-   },
-   "date": "2026-12-21",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1035"
-   }
-  },
-  {
    "key": "bank-drag-1221",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "PSU banks drag the market lower",
-   "line": "State-run lenders are among the weakest sectors through the afternoon",
+   "title": "PSU bank index plunges 4%",
+   "line": "State-run lenders were the day's biggest losers as the market closed lower",
    "more": [
-    "SBI and PNB have been the main drags on banking indices",
-    "The PSU bank index was down about 3% earlier in the afternoon"
+    "SBI and PNB were among the main drags through the day",
+    "Pharma and healthcare shares also weighed on the benchmarks",
+    "The Sensex closed about 377 points lower"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls 398 points, Nifty slips below 25,600; PSU banks drag",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-398-points-nifty-slips-below-25600-psu-banks-drag-407408"
+    "title": "Business Standard: Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "date": "2026-12-21",
-   "slot": "1535",
-   "when": "15:35",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -131,8 +115,8 @@
     "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
    },
    "date": "2026-12-21",
-   "slot": "1535",
-   "when": "15:35",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -144,24 +128,48 @@
    "key": "carlsberg-ipo-1217",
    "tag": "Listing",
    "impact": "pos",
-   "title": "Carlsberg India IPO 7.51x booked on last day",
-   "line": "Bids jumped on the final day of the ₹3,673 crore offer, which closes today",
+   "title": "Carlsberg India IPO bidding has closed",
+   "line": "The ₹3,673 crore issue drew 7.51x bids by early afternoon on its final day",
    "more": [
-    "Subscription was 2.32x at the end of day two",
-    "Allotment is expected on December 22 and listing on December 24"
+    "Allotment is expected on December 22",
+    "Shares are due to list on December 24"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty around 25,600; Nifty PSU Bank falls 3%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "date": "2026-12-21",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1605",
+   "when": "16:05",
    "updated": true,
-   "is_new": false,
+   "is_new": true,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "sector-selloff-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "PSU banks and metals among worst hit",
+   "line": "Zee Business names PSU banks and metals among the day's worst-hit sectors",
+   "more": [
+    "Midcaps and smallcaps were each down about 1% at 2 pm",
+    "Nifty IT is the most resilient sector"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex falls 398 points, Nifty slips below 25,600; PSU banks drag",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-398-points-nifty-slips-below-25600-psu-banks-drag-407408"
+   },
+   "date": "2026-12-21",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": false,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1035"
    }
   },
   {
