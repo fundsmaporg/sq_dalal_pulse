@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-20T21:00:15+05:30",
- "date": "2026-12-20",
- "slot": "outlook",
- "slot_label": "Outlook",
- "stage": "Weekend outlook",
- "asof": "2026-12-20T21:00:00+05:30",
+ "generated_at": "2026-12-21T07:00:09+05:30",
+ "date": "2026-12-21",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-21T07:00:00+05:30",
  "nifty": {
   "value": 25728.55,
   "pct": 0.27,
@@ -16,23 +16,49 @@
  "mood": {
   "label": "Firm start likely",
   "score": 0.35,
-  "summary": "Christmas week opens on Monday with foreign buying and a firm Wall Street in support, while high US yields, oil and Wednesday's US inflation data keep the upside in check over four thin sessions.",
+  "summary": "Indian shares look set for a firm start to Christmas week, helped by steady foreign buying and Wall Street's strong Friday, though high oil and US yields may limit how far gains run.",
   "detail": {
-   "leaders": "Large caps that foreign investors have bought every day for a week, and tech names tracking Wall Street",
+   "leaders": "Large caps that foreign investors bought all last week, and IT and tech names tracking Wall Street",
    "laggards": "Oil-sensitive sectors while crude stays high; rate-sensitive names if US yields keep rising",
-   "tone": "The week ahead after a week that ended on a firmer note but lower overall. Monday 21 December is a normal session; the week has four sessions, ending Thursday, with the US PCE data on Wednesday the main global event.",
+   "tone": "A forward-looking read before the open on Monday: the weekend added no major policy or geopolitical shock, so the setup rests on last week's foreign buying and Friday's broad US rally.",
    "watch": [
-    "Whether foreign buying holds into a sixth session and beyond",
-    "Wednesday's US PCE inflation and GDP data and their effect on US yields",
-    "Whether the index can clear the level that has capped it all December"
+    "Whether foreign buying extends into a sixth session",
+    "Oil and the rupee as Asian trade gets under way",
+    "Final-day demand for the Carlsberg India IPO"
    ],
    "src": {
-    "title": "Newsquawk: Week in Focus – 21st-24th December 2026: Highlights include US PCE, Chinese LPR, Tokyo CPI",
-    "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    "title": "IANS: FPI inflows into India to continue amid strong fundamentals, weakening AI trade",
+    "url": "https://ianslive.in/fpi-inflows-into-india-to-continue-amid-strong-fundamentals-weakening-ai-trade--20261220090935"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1218",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street ended last week with a broad rally",
+   "line": "S&P 500 rose 1.46% and Nasdaq 1.92% at Friday's close; Dow added 601 points",
+   "more": [
+    "S&P 500 gained 3.33% and Nasdaq 5.51% for the week",
+    "Micron fell 6.2% after disappointing guidance",
+    "US markets have been shut since Friday's close"
+   ],
+   "src": {
+    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-21",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "0800"
+   }
+  },
   {
    "key": "fii-streak-1218",
    "tag": "Flows",
@@ -41,7 +67,6 @@
    "line": "Foreign investors bought in every session last week, led by ₹4,126 crore on Friday",
    "more": [
     "About ₹20,457 crore came through the exchanges to 18 December",
-    "Primary-market investments added ₹10,226 crore",
     "Domestic institutions were net sellers of about ₹890 crore last week"
    ],
    "src": {
@@ -49,14 +74,38 @@
     "url": "https://ianslive.in/fpi-inflows-into-india-to-continue-amid-strong-fundamentals-weakening-ai-trade--20261220090935"
    },
    "thread": "fii-flows",
-   "date": "2026-12-20",
-   "slot": "outlook",
-   "when": "Outlook",
+   "date": "2026-12-21",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1400"
+   }
+  },
+  {
+   "key": "carlsberg-ipo-1217",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Carlsberg India IPO closes today",
+   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
+   "more": [
+    "Day 2 close per PTI: non-institutional 5.44x, retail 2.15x, institutions 0.28x",
+    "Allotment is expected on December 22 and listing on December 24"
+   ],
+   "src": {
+    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
+    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
+   },
+   "date": "2026-12-21",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1800"
    }
   },
   {
@@ -67,22 +116,45 @@
    "line": "November PCE, personal spending and the final Q3 GDP estimate land on December 23",
    "more": [
     "Money markets priced a 17% chance of a January Fed hike, per Newsquawk",
-    "US stocks close early on Thursday and shut on Friday for Christmas",
-    "Durable goods and new home sales are also due Wednesday"
+    "US 10-year yield above 4.9% is already a headwind for flows"
    ],
    "src": {
     "title": "Newsquawk: Week in Focus – 21st-24th December 2026: Highlights include US PCE, Chinese LPR, Tokyo CPI",
     "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
    },
    "thread": "us-rates",
-   "date": "2026-12-20",
-   "slot": "outlook",
-   "when": "Outlook",
-   "updated": false,
+   "date": "2026-12-21",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-20",
     "slot": "outlook"
+   }
+  },
+  {
+   "key": "christmas-week-2026",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Four sessions; Nifty weekly expiry on Tuesday",
+   "line": "NSE and BSE trade Monday to Thursday and are closed on Friday, December 25",
+   "more": [
+    "Nifty weekly options expire on Tuesday, December 22",
+    "Thin holiday volumes can amplify moves"
+   ],
+   "src": {
+    "title": "Kotak Neo: Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+   },
+   "date": "2026-12-21",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "0800"
    }
   },
   {
@@ -102,86 +174,12 @@
    "thread": "us-rates",
    "date": "2026-12-20",
    "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-20",
-    "slot": "1400"
-   }
-  },
-  {
-   "key": "christmas-week-2026",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Four sessions; Nifty weekly expiry on Tuesday",
-   "line": "NSE and BSE trade Monday to Thursday and are closed on Friday, December 25",
-   "more": [
-    "Nifty weekly options expire on Tuesday, December 22",
-    "December's monthly expiry falls on Tuesday, December 29",
-    "No special trading session is scheduled this weekend"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
-   },
-   "date": "2026-12-20",
-   "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "carlsberg-ipo-1217",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Carlsberg India IPO closes on Monday",
-   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
-   "more": [
-    "Day 2 close per PTI: non-institutional 5.44x, retail 2.15x, institutions 0.28x",
-    "Allotment is expected on December 22 and listing on December 24"
-   ],
-   "src": {
-    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
-    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
-   },
-   "date": "2026-12-20",
-   "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "us-close-1218",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street ended the week with a broad rally",
-   "line": "S&P 500 rose 1.46% and Nasdaq 1.92% at Friday's close; Dow added 601 points",
-   "more": [
-    "S&P 500 gained 3.33% and Nasdaq 5.51% for the week",
-    "Micron fell 6.2% after disappointing guidance"
-   ],
-   "src": {
-    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-20",
-   "slot": "0800",
-   "when": "8:00",
+   "when": "Sun · Outlook",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-19",
-    "slot": "0800"
+    "date": "2026-12-20",
+    "slot": "1400"
    }
   },
   {
@@ -256,8 +254,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-14",
-    "slot": "0845"
+    "date": "2026-12-15",
+    "slot": "1605"
    }
   },
   {
@@ -330,8 +328,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-14",
-    "slot": "1800"
+    "date": "2026-12-15",
+    "slot": "1105"
    }
   },
   {
@@ -1137,7 +1135,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "slot": "0700"
    }
   },
@@ -1803,7 +1801,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "slot": "0700"
    }
   },
@@ -2195,228 +2193,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-15",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Trump hints at renewed action against Iran",
-   "line": "Remarks reported as US futures rose; details not yet confirmed",
-   "more": [
-    "Brent had settled at $84.77 on Friday, lowest since August",
-    "A renewed offensive would threaten the recent oil slide"
-   ],
-   "src": {
-    "title": "Benzinga: Stock Market Today: Dow Jones, S&P 500 futures rise as Trump hints at renewed US offensive against Iran",
-    "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-14",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "india-cpi",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "CPI at 6.17% undershoots 6.30% forecast",
-   "line": "November retail inflation rose from 6.09% but less than expected",
-   "more": [
-    "Food inflation rose to 9.04%",
-    "Still above the RBI's 6% upper band"
-   ],
-   "src": {
-    "title": "Business Standard: Retail inflation rises to 6.17% in November as food inflation hits 9.04%",
-    "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-14",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "wpi-inflation",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "WPI inflation eases to 11.92%",
-   "line": "Wholesale inflation cooled from 12.29% in October as fuel and power eased",
-   "more": [
-    "Primary articles inflation edged up",
-    "Fuel and power remain a concern"
-   ],
-   "src": {
-    "title": "Business Today: India's wholesale inflation eases to 11.92% in November",
-    "url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-14",
-   "slot": "1635",
-   "when": "Mon · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "abs-draft-1214",
-   "tag": "Regulation",
-   "impact": "neg",
-   "title": "ABS draft hits two-wheeler stocks",
-   "line": "Govt proposes dual-channel ABS on most two-wheelers from April 2028",
-   "more": [
-    "TVS Motor fell over 4% intraday",
-    "Autos were among the sectors weighing on the close"
-   ],
-   "src": {
-    "title": "Business Today: Hero MotoCorp, TVS, Bajaj Auto: Why two wheeler stocks are falling; ABS draft impact",
-    "url": "https://businesstoday.in/markets/stocks/story/hero-motocorp-tvs-bajaj-auto-why-two-wheeler-stocks-are-falling-abs-draft-impact-573005-2026-12-14"
-   },
-   "date": "2026-12-14",
-   "slot": "1635",
-   "when": "Mon · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "capmkt-1214",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU banks lead sectoral losses",
-   "line": "Nifty PSU Bank fell over 2%; FMCG down 1%, IT down 0.9%",
-   "more": [
-    "Angel One and BSE fell up to 6% intraday",
-    "No specific trigger was reported for the PSU bank fall"
-   ],
-   "src": {
-    "title": "ChiniMandi: Sensex, Nifty close nearly flat as investors book profits after recent rally",
-    "url": "https://www.chinimandi.com/sensex-nifty-close-nearly-flat-as-investors-book-profits-after-recent-rally/"
-   },
-   "date": "2026-12-14",
-   "slot": "1635",
-   "when": "Mon · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "pharma-1214",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Sun Pharma rallies after Organon deal closes",
-   "line": "Sun Pharma up 2.5-3.3%; it completed the Organon acquisition on Friday",
-   "more": [
-    "Cipla also among the top gainers",
-    "Reports note the deal alongside the gains without a direct link"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex, Nifty flat as oil prices rise; Sun Pharma gains",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-14-2026-open-report-sensex-nifty-trade-flat-as-oil-climbs-all-eyes-on-inflation-data"
-   },
-   "date": "2026-12-14",
-   "slot": "1405",
-   "when": "Mon · 14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "gift-nifty-1214",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Opening gains erased in early trade",
-   "line": "Benchmarks slipped toward the red after a positive start",
-   "more": [
-    "Nifty PSU Bank fell 0.90% at the opening",
-    "Nifty IT was down 0.37% early; Nifty 100 up 0.25%",
-    "Reports differ on opening levels: Sensex +0.02% in one, about +0.3% in another"
-   ],
-   "src": {
-    "title": "Punjab Kesari: Sensex, Nifty erase opening gains, slip into red in early trade",
-    "url": "https://english.punjabkesari.com/business/sensex-nifty-erase-opening-gains-slip-into-red-in-early-trade-as-ai-markets-turn-positive"
-   },
-   "date": "2026-12-14",
-   "slot": "1005",
-   "when": "Mon · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "india-canada-cepa",
-   "tag": "Policy",
-   "impact": "pos",
-   "title": "Canada trade pact lifts early sentiment",
-   "line": "The deal concluded over the weekend was cited as a support at the open",
-   "more": [
-    "Goyal says 97.7% of India's exports to Canada get duty-free access",
-    "Signing is planned for 2027"
-   ],
-   "src": {
-    "title": "HDFC Sky: Stock market today, Dec 14: Sensex, Nifty signal higher start on softer oil, Canada trade deal",
-    "url": "https://hdfcsky.com/news/pre-open-points-to-higher-start-on-softer-oil-canada-trade-deal-dec-14-2026"
-   },
-   "date": "2026-12-14",
-   "slot": "0925",
-   "when": "Mon · 9:25",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "asia-rout-1211",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Asia rebounds as chip stocks recover",
-   "line": "Kospi up about 2% and Nikkei 1.5-2% early, after Friday's sharp falls",
-   "more": [
-    "Kospi had closed down 5.36% on Friday",
-    "Gains follow a stabilisation in US chip stocks",
-    "Japan's Tankan factory index rose to +27 from +24"
-   ],
-   "src": {
-    "title": "MLQ: Nikkei rises 1.5% and Kospi 2% as Tankan shows factory mood at +27",
-    "url": "https://mlq.ai/news/nikkei-rises-15-and-kospi-2-as-tankan-shows-factory-mood-at-27/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-14",
-   "slot": "0700",
-   "when": "Mon · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-14",
     "slot": "0700"
    }
   }
