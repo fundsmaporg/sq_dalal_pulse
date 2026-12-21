@@ -1,26 +1,33 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T14:06:02+05:30",
+ "generated_at": "2026-12-21T14:36:18+05:30",
  "date": "2026-12-21",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-21T14:05:00+05:30",
+ "asof": "2026-12-21T14:35:00+05:30",
+ "nifty": {
+  "value": 25562.5,
+  "pct": -0.65,
+  "chg": -166.05,
+  "approx": false,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "Stuck near lows",
-  "score": -0.45,
-  "summary": "Indian shares are stuck near the day's lows in the afternoon, weighed down by state-run banks and a weak broader market, with IT the only sector holding up.",
+  "label": "Rangebound, weak",
+  "score": -0.4,
+  "summary": "Indian shares are stuck in a narrow range below Friday's close, slightly off the day's lows, with PSU banks and the broader market weakest and IT holding up best.",
   "detail": {
    "leaders": "Nifty IT, falling least as global tech shares rally on AI optimism",
-   "laggards": "Nifty PSU Bank, led by SBI and PNB; Nifty Midcap 100; Adani Enterprises after a discounted block deal",
-   "tone": "A read on market behaviour rather than a fresh print: no index update newer than early afternoon was found. A quiet stretch, with no change in tone or leadership since the previous note.",
+   "laggards": "Nifty PSU Bank, led by SBI and PNB; midcaps and smallcaps; Adani Enterprises after a discounted block deal",
+   "tone": "A live read: a touch firmer than the previous note, with the benchmarks recovering slightly from their lows but still stuck in a narrow, negative range.",
    "watch": [
-    "Whether PSU bank selling eases into the close",
-    "Whether the day's lows hold",
-    "Volatility ahead of Tuesday's weekly expiry"
+    "Whether the market can recover more ground into the close",
+    "Whether PSU bank selling eases",
+    "Final Carlsberg India IPO subscription after bidding closes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty around 25,600; Nifty PSU Bank falls 3%",
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 400 pts, Nifty around 25,600; SMIDs down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "movers": {
@@ -40,20 +47,18 @@
      }
     },
     "down": {
-     "summary": "PSU banks, midcaps and Adani Enterprises lead the losses",
-     "why": "State-run lenders have been the weakest pocket all day, and the broader market is falling harder than the benchmarks.",
+     "summary": "PSU banks, midcaps and smallcaps, and Adani Enterprises lead the losses",
+     "why": "State-run lenders have been the weakest pocket all day, and smaller stocks are falling harder than the benchmarks.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "move": "-3%",
        "line": "SBI and PNB lead the slide in the weakest sector of the day"
       },
       {
        "name": "Nifty Midcap 100",
        "dir": "down",
-       "move": "-1.13%",
-       "line": "Underperforming the benchmarks as selling broadens beyond large caps"
+       "line": "Midcaps and smallcaps are down about 1%, lagging the benchmarks"
       },
       {
        "name": "Adani Enterprises",
@@ -62,7 +67,7 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty around 25,600; Nifty PSU Bank falls 3%",
+      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 400 pts, Nifty around 25,600; SMIDs down 1%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
      }
     }
@@ -71,27 +76,75 @@
  },
  "insights": [
   {
-   "key": "bank-drag-1221",
+   "key": "sector-selloff-1221",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "PSU bank index falls about 3%",
-   "line": "State-run lenders including SBI and PNB are the day's weakest sector",
+   "title": "Market stuck in range; small stocks down 1%",
+   "line": "Midcaps and smallcaps were each down about 1% as the benchmarks held a narrow range",
    "more": [
-    "Nifty Midcap 100 was down 1.13% and Smallcap 100 down 0.75% at 1 pm",
-    "Nifty Bank had earlier fallen about 1%"
+    "PSU banks remain the weakest sector",
+    "The Sensex was down 439 points at 2 pm, slightly off its low"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty around 25,600; Nifty PSU Bank falls 3%",
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 400 pts, Nifty around 25,600; SMIDs down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "date": "2026-12-21",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "bank-drag-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "PSU banks drag the market lower",
+   "line": "State-run lenders are among the weakest sectors through the afternoon",
+   "more": [
+    "SBI and PNB have been the main drags on banking indices",
+    "The PSU bank index was down about 3% earlier in the afternoon"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex falls 398 points, Nifty slips below 25,600; PSU banks drag",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-398-points-nifty-slips-below-25600-psu-banks-drag-407408"
+   },
+   "date": "2026-12-21",
+   "slot": "1435",
+   "when": "14:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1235"
+   }
+  },
+  {
+   "key": "adani-block-deal-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Adani block deal parties not yet disclosed",
+   "line": "Buyer and seller names in block deals usually emerge after market hours",
+   "more": [
+    "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
+    "The deal price was about 5.7% below Friday's close"
+   ],
+   "src": {
+    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
+    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
+   },
+   "date": "2026-12-21",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1005"
    }
   },
   {
@@ -112,58 +165,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "adani-block-deal-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Adani block deal parties not yet disclosed",
-   "line": "Buyer and seller names in block deals usually emerge after market hours",
-   "more": [
-    "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
-    "The deal price was about 5.7% below Friday's close"
-   ],
-   "src": {
-    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
-    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
-   },
-   "date": "2026-12-21",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "sector-selloff-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Benchmarks slide to the day's lows",
-   "line": "Sensex hit its intraday low in early afternoon as selling persisted",
-   "more": [
-    "Nifty IT outperformed with the least losses",
-    "Banks and midcaps remain the main drags"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,600",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
-   },
-   "date": "2026-12-21",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1035"
    }
   },
   {
