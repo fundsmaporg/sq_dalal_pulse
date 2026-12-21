@@ -1,66 +1,131 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T12:06:17+05:30",
+ "generated_at": "2026-12-21T12:36:36+05:30",
  "date": "2026-12-21",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-21T12:05:00+05:30",
- "nifty": {
-  "value": 25579.55,
-  "pct": -0.58,
-  "chg": -149,
-  "approx": true,
-  "asof_quote": "12:00"
- },
+ "asof": "2026-12-21T12:35:00+05:30",
  "mood": {
-  "label": "Selling deepens",
+  "label": "Selling persists",
   "score": -0.4,
-  "summary": "Indian shares have slipped further into the red by midday, with midcaps and smallcaps falling harder than the benchmarks and no sector offering support.",
+  "summary": "Indian shares are holding near the day's lows into the afternoon, with banks now adding to the pressure and the broader market still weaker than the benchmarks.",
   "detail": {
    "leaders": "No sector index was holding gains; the market is lower across the board",
-   "laggards": "Midcaps falling harder than large caps; Adani Enterprises after a discounted block deal; Dr Reddy's",
-   "tone": "A live read: weaker than the previous note, with the market extending its losses into midday after a morning stuck in a narrow range. The broader market is now falling harder than the benchmarks.",
+   "laggards": "Nifty Bank, dragged by SBI and PNB; midcaps; Adani Enterprises after a discounted block deal",
+   "tone": "A read on market behaviour rather than a fresh print: no index update newer than the midday reading was found. Selling has not eased since the previous note, and banks have joined the drag.",
    "watch": [
-    "Whether midcap and smallcap selling deepens into the afternoon",
-    "Disclosure of the Adani Enterprises block deal's buyers and sellers",
-    "Volatility ahead of Tuesday's weekly expiry"
+    "Whether banks keep sliding or stabilise",
+    "Whether midcap selling deepens into the close",
+    "Final subscription figures for the Carlsberg India IPO after bidding closes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; Nifty MidCap 100 falls 1%; Belrise Ind shares jump 14%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; SBI, PNB drag Nifty Bank 1% down",
+    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "movers": {
     "down": {
-     "summary": "Midcaps, Adani Enterprises and Dr Reddy's lead the losses",
-     "why": "Selling has spread from large caps into the broader market, on top of a discounted Adani block deal and a US regulatory setback for Dr Reddy's.",
+     "summary": "Banks, midcaps and Adani Enterprises lead the losses",
+     "why": "State-run lenders are pulling the banking index lower while midcaps keep underperforming, on top of a discounted Adani block deal.",
      "names": [
+      {
+       "name": "Nifty Bank",
+       "dir": "down",
+       "move": "-1%",
+       "line": "SBI and PNB are the main drags on the banking index"
+      },
       {
        "name": "Nifty Midcap 100",
        "dir": "down",
-       "move": "-1%",
        "line": "Underperforming the benchmarks as selling broadens beyond large caps"
       },
       {
        "name": "Adani Enterprises",
        "dir": "down",
        "line": "About 3.5% of equity changed hands in block deals at a discount to Friday's close"
-      },
-      {
-       "name": "Dr Reddy's",
-       "dir": "down",
-       "line": "US FDA issued a Complete Response Letter on its Abatacept biosimilar"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; Nifty MidCap 100 falls 1%; Belrise Ind shares jump 14%",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; SBI, PNB drag Nifty Bank 1% down",
+      "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "bank-drag-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "SBI and PNB drag Nifty Bank lower",
+   "line": "The banking index was down about 1%, led by state-run lenders",
+   "more": [
+    "PSU banks were the weakest sector from the open",
+    "Midcaps and smallcaps are also underperforming the benchmarks"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts; SBI, PNB drag Nifty Bank 1% down",
+    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+   },
+   "date": "2026-12-21",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "adani-block-deal-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Adani block deal parties not yet disclosed",
+   "line": "Buyer and seller names in block deals usually emerge after market hours",
+   "more": [
+    "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
+    "The deal price was about 5.7% below Friday's close"
+   ],
+   "src": {
+    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
+    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
+   },
+   "date": "2026-12-21",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "carlsberg-ipo-1217",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Carlsberg India IPO bidding ends today",
+   "line": "Final subscription figures are due after bidding closes; day two ended at 2.32x",
+   "more": [
+    "Day one drew bids for 4.86 crore shares against 6.05 crore on offer",
+    "Allotment is expected on December 22 and listing on December 24"
+   ],
+   "src": {
+    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
+    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
+   },
+   "date": "2026-12-21",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1800"
+   }
+  },
   {
    "key": "sector-selloff-1221",
    "tag": "Stocks",
@@ -80,58 +145,10 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "adani-block-deal-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Adani block deal parties not yet disclosed",
-   "line": "Buyer and seller names in block deals usually emerge after market hours",
-   "more": [
-    "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
-    "The deal price was about 5.7% below Friday's close"
-   ],
-   "src": {
-    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
-    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
-   },
-   "date": "2026-12-21",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "carlsberg-ipo-1217",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Carlsberg India IPO closes today",
-   "line": "₹3,673 crore issue at ₹404–425 a share was 2.32x subscribed by day two",
-   "more": [
-    "Non-institutional demand led at 5.44x by day two; institutions at 0.28x",
-    "Allotment is expected on December 22 and listing on December 24"
-   ],
-   "src": {
-    "title": "The Week (PTI): Carlsberg India IPO fully subscribed on Day 2",
-    "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
-   },
-   "date": "2026-12-21",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1800"
    }
   },
   {
