@@ -1,74 +1,109 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-21T09:26:11+05:30",
+ "generated_at": "2026-12-21T10:06:30+05:30",
  "date": "2026-12-21",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-21T09:25:00+05:30",
+ "asof": "2026-12-21T10:05:00+05:30",
+ "nifty": {
+  "value": 25628.8,
+  "pct": -0.39,
+  "chg": -99.75,
+  "approx": false,
+  "asof_quote": "09:19"
+ },
  "mood": {
-  "label": "Steady start",
-  "score": 0.2,
-  "summary": "Indian shares begin Christmas week with pre-open cues pointing to a flat to slightly firmer start, as foreign buying offsets caution over oil and US yields.",
+  "label": "Early slip",
+  "score": -0.2,
+  "summary": "Indian shares slipped soon after a flat open and stayed in the red, with selling across PSU banks and Adani Group stocks; only auto and media sectors held gains early on.",
   "detail": {
-   "leaders": "Pharma names with fresh US approvals and deals, such as Alembic and Aurobindo",
-   "laggards": "Dr Reddy's after a US FDA setback on its Abatacept biosimilar",
-   "tone": "A read on the open, not a fresh print: no opening-trade report had been published when this note was written. Pre-open cues were split between a flat and a modestly higher start, slightly softer than the early-morning signal.",
+   "leaders": "Nifty Auto and Nifty Media were the only sector gainers early; BEL led Sensex gainers",
+   "laggards": "Adani Group stocks after a large block deal; Dr Reddy's after a US FDA setback; PSU banks",
+   "tone": "A live read: the market gave up a flat-to-firm start within minutes of the open and turned lower, softer than the pre-open cues suggested. The latest index print found is from shortly after the open.",
    "watch": [
-    "Whether early buying broadens beyond large caps",
-    "Foreign flows on the first session of the week",
-    "Final-day bids for the Carlsberg India IPO"
+    "Whether PSU banks and Adani stocks find buyers",
+    "Whether the block deal's buyers and sellers are disclosed",
+    "Foreign flows on the first session of the week"
    ],
    "src": {
-    "title": "Sunday Guardian: Sensex, Nifty Today: Markets Look Set For A Flat Start As GIFT Nifty Hovers Near 25,805",
-    "url": "https://sundayguardianlive.com/business/sensex-nifty-today-markets-look-set-for-a-flat-start-as-gift-nifty-hovers-near-25805-11-stocks-to-watch-and-key-levels-to-track-338970/"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; Adani Enterprises drops nearly 6%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+   },
+   "movers": {
+    "down": {
+     "summary": "Adani Group stocks and Dr Reddy's led early losses",
+     "why": "A block deal in Adani Enterprises at a discount dragged the whole group, while Dr Reddy's fell on a US regulatory setback.",
+     "names": [
+      {
+       "name": "Adani Enterprises",
+       "dir": "down",
+       "move": "-5.32%",
+       "line": "About 3.5% of equity changed hands in block deals near ₹2,250, a 5.7% discount"
+      },
+      {
+       "name": "Ambuja Cements",
+       "dir": "down",
+       "move": "-2.24%",
+       "line": "Fell with all eight tracked Adani Group stocks after the block deal"
+      },
+      {
+       "name": "Dr Reddy's",
+       "dir": "down",
+       "line": "US FDA issued a Complete Response Letter on its Abatacept biosimilar"
+      }
+     ],
+     "src": {
+      "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
+      "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
+     }
+    }
    }
   }
  },
  "insights": [
   {
-   "key": "gift-nifty-1221",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Pre-open cues point flat to slightly higher",
-   "line": "GIFT Nifty was only modestly above Friday's futures close by 6:40 am",
+   "key": "adani-block-deal-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Block deal hits Adani Enterprises",
+   "line": "About 4.94 crore shares, roughly 3.5% of equity, traded near ₹2,250",
    "more": [
-    "Sunday Guardian expected a flat to slightly positive start",
-    "Upstox earlier read the futures as signalling a positive open",
-    "No opening-trade report was available at the time of writing"
+    "The deal price was about 5.7% below Friday's close of ₹2,385.80",
+    "Buyers and sellers are not yet confirmed; exchange disclosure awaited",
+    "All eight tracked Adani Group stocks were in the red in the morning"
    ],
    "src": {
-    "title": "Sunday Guardian: Sensex, Nifty Today: Markets Look Set For A Flat Start As GIFT Nifty Hovers Near 25,805",
-    "url": "https://sundayguardianlive.com/business/sensex-nifty-today-markets-look-set-for-a-flat-start-as-gift-nifty-hovers-near-25805-11-stocks-to-watch-and-key-levels-to-track-338970/"
+    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
+    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
    },
    "date": "2026-12-21",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
-    "slot": "0845"
+    "slot": "1005"
    }
   },
   {
    "key": "pharma-news-1221",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Pharma deals and US FDA decisions in focus",
-   "line": "Alembic wins a US approval and Aurobindo buys a US firm; Dr Reddy's gets a CRL",
+   "title": "Dr Reddy's falls after a US FDA setback",
+   "line": "Dr Reddy's was among top Nifty losers after a CRL on its Abatacept biosimilar",
    "more": [
-    "Alembic got final USFDA nod for Vortioxetine tablets, a $1.395 billion US market",
-    "Aurobindo Pharma is buying a 70% stake in a US firm for $115.5 million",
-    "US FDA issued a Complete Response Letter on Dr Reddy's Abatacept biosimilar"
+    "Alembic got final USFDA nod for Vortioxetine tablets",
+    "Aurobindo Pharma is buying a 70% stake in a US firm for $115.5 million"
    ],
    "src": {
-    "title": "ScanX: Stocks to Watch Today, December 21, 2026: Cohance Lifesciences, Diamond Power, Alembic Pharmaceuticals, Orchid Pharma",
-    "url": "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-21-2026-cohance-lifesciences-diamond/59362221"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; Adani Enterprises drops nearly 6%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
    },
    "date": "2026-12-21",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -91,13 +126,38 @@
     "url": "https://www.theweek.in/wire-updates/business/2026/12/18/carlsberg-india-ipo-fully-subscribed-on-day-2.html"
    },
    "date": "2026-12-21",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "gift-nifty-1221",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "Pre-open cues point flat to slightly higher",
+   "line": "GIFT Nifty was only modestly above Friday's futures close by 6:40 am",
+   "more": [
+    "Sunday Guardian expected a flat to slightly positive start",
+    "Upstox earlier read the futures as signalling a positive open",
+    "No opening-trade report was available at the time of writing"
+   ],
+   "src": {
+    "title": "Sunday Guardian: Sensex, Nifty Today: Markets Look Set For A Flat Start As GIFT Nifty Hovers Near 25,805",
+    "url": "https://sundayguardianlive.com/business/sensex-nifty-today-markets-look-set-for-a-flat-start-as-gift-nifty-hovers-near-25805-11-stocks-to-watch-and-key-levels-to-track-338970/"
+   },
+   "date": "2026-12-21",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": false,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "0845"
    }
   },
   {
