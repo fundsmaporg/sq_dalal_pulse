@@ -1,37 +1,113 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-22T08:46:19+05:30",
+ "generated_at": "2026-12-22T09:25:58+05:30",
  "date": "2026-12-22",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-22T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-22T09:25:00+05:30",
  "nifty": {
-  "value": 25562.55,
-  "pct": -0.65,
-  "chg": -166.0,
-  "approx": false
+  "value": 25570.9,
+  "pct": 0.03,
+  "chg": 8.35,
+  "approx": true,
+  "asof_quote": "09:08"
  },
  "mood": {
-  "label": "Mild bounce likely",
-  "score": 0.1,
-  "summary": "Indian shares look set for a mildly positive start on weekly expiry day, helped by firm global markets, though Monday's heavy foreign selling and oil shipping risks keep gains in check.",
+  "label": "Flat, choppy open",
+  "score": 0.0,
+  "summary": "Indian shares opened flat and are trading choppily on weekly expiry day, with midcaps and smallcaps mixed as traders weigh mixed global cues.",
   "detail": {
-   "leaders": "IT and tech-linked names, after a fourth straight gain on Wall Street",
-   "laggards": "PSU banks after Monday's steep fall; oil-sensitive sectors on Middle East shipping risks",
-   "tone": "A forward-looking read before the bell: slightly firmer than the early-morning note, as GIFT Nifty futures point to a higher open alongside firm European and Asian markets.",
+   "leaders": "No clear sector leadership in the first minutes of trade",
+   "laggards": "No clear sector laggard yet; PSU banks were Monday's weakest pocket",
+   "tone": "A live read on the open: softer than the pre-open cues, which pointed to a mildly higher start. The benchmarks opened flat and have swung in a narrow band since.",
    "watch": [
-    "Whether foreign selling continues after Monday's outflow",
-    "Nifty weekly expiry today",
-    "Oil prices and Middle East shipping routes"
+    "Whether the market picks a direction after the flat start",
+    "Expiry-day swings in the benchmarks",
+    "Whether foreign selling resumes after Monday's large outflow"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 22 December 2026: GIFT Nifty Hints at a Positive Opening as Crude Oil and Global Cues Remain in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-22-december-2026-gift-nifty-hints-at-a-positive-opening-as-crude-oil-and-global-cues-remain-in-focus/"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,550; SMIDs trade mixed",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "opening-1222",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "Market opens flat despite positive cues",
+   "line": "Sensex opened nearly unchanged as traders assessed mixed global cues",
+   "more": [
+    "GIFT Nifty had pointed to a mildly higher start",
+    "Midcaps and smallcaps are trading mixed",
+    "Nifty weekly options expire today"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,550; SMIDs trade mixed",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+   },
+   "date": "2026-12-22",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "fii-selling-1221",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs sold ₹9,430 crore on Monday",
+   "line": "Foreign investors turned heavy net sellers after five sessions of buying",
+   "more": [
+    "Domestic institutions bought ₹7,655 crore",
+    "Data is provisional and may be revised"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (21 Dec): FII −9,430 Cr, DII +7,655 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-22",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "oil-shipping-risk-1222",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Oil and Middle East shipping risks in focus",
+   "line": "Pre-market coverage flagged crude and shipping routes as the main concerns",
+   "more": [
+    "Higher oil raises India's import bill and inflation pressure",
+    "US PCE inflation and GDP data are due on Wednesday"
+   ],
+   "src": {
+    "title": "DSIJ: Pre-Market Update: GIFT Nifty Signals Positive Start; Oil Shipping Risks and Global Market Strength in Focus",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-oil-shipping-risks-and-global-market-strength-in-focus-61114"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-22",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0845"
+   }
+  },
   {
    "key": "gift-nifty-1222",
    "tag": "Opening",
@@ -50,57 +126,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-selling-1221",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs sold ₹9,430 crore on Monday",
-   "line": "Foreign investors turned heavy net sellers after five sessions of buying",
-   "more": [
-    "Domestic institutions bought ₹7,655 crore, cushioning the fall",
-    "Data is provisional and may be revised"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII Data Today (21 Dec): FII −9,430 Cr, DII +7,655 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-22",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "oil-shipping-risk-1222",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Oil and Middle East shipping risks in focus",
-   "line": "Pre-market coverage flags crude and shipping routes as the main concerns",
-   "more": [
-    "Higher oil raises India's import bill and inflation pressure",
-    "Brent was near $90 on Monday per one report"
-   ],
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty Signals Positive Start; Oil Shipping Risks and Global Market Strength in Focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-oil-shipping-risks-and-global-market-strength-in-focus-61114"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-22",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0845"
@@ -125,7 +151,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0700"
