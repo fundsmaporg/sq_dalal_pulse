@@ -1,57 +1,74 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-22T09:25:58+05:30",
+ "generated_at": "2026-12-22T10:06:20+05:30",
  "date": "2026-12-22",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-22T09:25:00+05:30",
+ "asof": "2026-12-22T10:05:00+05:30",
  "nifty": {
-  "value": 25570.9,
-  "pct": 0.03,
-  "chg": 8.35,
-  "approx": true,
-  "asof_quote": "09:08"
+  "value": 25431.35,
+  "pct": -0.51,
+  "chg": -131.2,
+  "approx": false,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Flat, choppy open",
-  "score": 0.0,
-  "summary": "Indian shares opened flat and are trading choppily on weekly expiry day, with midcaps and smallcaps mixed as traders weigh mixed global cues.",
+  "label": "Selling resumes",
+  "score": -0.35,
+  "summary": "Indian shares have turned lower after a flat start, with most Sensex stocks in the red and selling spreading on weekly expiry day, while IT holds up.",
   "detail": {
-   "leaders": "No clear sector leadership in the first minutes of trade",
-   "laggards": "No clear sector laggard yet; PSU banks were Monday's weakest pocket",
-   "tone": "A live read on the open: softer than the pre-open cues, which pointed to a mildly higher start. The benchmarks opened flat and have swung in a narrow band since.",
+   "leaders": "Infosys, as IT tracks another tech-led gain on Wall Street",
+   "laggards": "Broad selling, with two-thirds of Sensex stocks lower and no single trigger reported",
+   "tone": "A live read: weaker than the previous note, as the flat, choppy open gave way to steady selling. The decline looks broad rather than driven by one sector.",
    "watch": [
-    "Whether the market picks a direction after the flat start",
-    "Expiry-day swings in the benchmarks",
-    "Whether foreign selling resumes after Monday's large outflow"
+    "Whether selling deepens into expiry",
+    "Whether foreign selling continues after Monday's large outflow",
+    "Oil and Middle East shipping risks"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,550; SMIDs trade mixed",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Quick Health Tech hits 5% lower circuit",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "IT holds up as US tech extends its rally",
+     "why": "Wall Street rose for a fourth day on Monday, led by technology shares, which is supporting Indian IT.",
+     "names": [
+      {
+       "name": "Infosys",
+       "dir": "up",
+       "line": "Among top Sensex gainers as IT tracks Wall Street's tech-led rally"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Quick Health Tech hits 5% lower circuit",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+     }
+    }
    }
   }
  },
  "insights": [
   {
    "key": "opening-1222",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Market opens flat despite positive cues",
-   "line": "Sensex opened nearly unchanged as traders assessed mixed global cues",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Market slips after a flat open",
+   "line": "20 of 30 Sensex stocks were lower in morning trade",
    "more": [
-    "GIFT Nifty had pointed to a mildly higher start",
-    "Midcaps and smallcaps are trading mixed",
-    "Nifty weekly options expire today"
+    "UltraTech, HUL, Bajaj Finserv and Kotak Bank led Sensex losers",
+    "M&M, Infosys, Axis Bank and ICICI Bank were among the gainers",
+    "Quick Heal Technologies hit its 5% lower circuit"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,550; SMIDs trade mixed",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Quick Health Tech hits 5% lower circuit",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
    },
    "date": "2026-12-22",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": false,
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-22",
@@ -74,8 +91,8 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-22",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -99,8 +116,8 @@
    },
    "thread": "crude-iran-war",
    "date": "2026-12-22",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
