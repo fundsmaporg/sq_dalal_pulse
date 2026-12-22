@@ -1,58 +1,60 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-22T18:00:06+05:30",
+ "generated_at": "2026-12-22T20:59:56+05:30",
  "date": "2026-12-22",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-22T18:00:00+05:30",
+ "asof": "2026-12-22T21:00:00+05:30",
  "nifty": {
   "value": 25465.2,
   "pct": -0.38,
   "chg": -97.35
  },
  "mood": {
-  "label": "Cautious into Wednesday",
-  "score": -0.3,
-  "summary": "Indian equities head into Wednesday on a cautious footing after two losing sessions, with crude near $90 and global chip-stock worries still hanging over sentiment.",
+  "label": "Wary into Wednesday",
+  "score": -0.35,
+  "summary": "Indian equities look set for a wary Wednesday after two losing sessions, with Wall Street's chip stocks under pressure tonight and crude still close to $90 a barrel.",
   "detail": {
-   "leaders": "Pharma and healthcare, the day's outperformers, are the defensive pocket to watch",
-   "laggards": "Banks and telecom, the biggest drags on Tuesday, remain the pressure points",
-   "tone": "A forward-looking read for the next session: little fresh news since the close, and Tuesday's provisional institutional flows had not been found by this note.",
+   "leaders": "Pharma and healthcare, Tuesday's outperformers, remain the defensive pocket",
+   "laggards": "Banks and telecom led Tuesday's fall; IT may feel the US chip-stock slide",
+   "tone": "A forward-looking read for the next session, a shade more cautious than the previous note as US tech trades lower tonight. Tuesday's provisional institutional flows were still not found.",
    "watch": [
-    "Tuesday's provisional FII/DII flows",
     "US PCE inflation and GDP data on Wednesday",
+    "How far the US chip-stock slide runs",
     "Crude near $90"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls for 2nd day, down 446 pts; Nifty at 25,465; Airtel, banks top drags",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, and Nasdaq slip as chip stock rally pauses",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
    }
   }
  },
  "insights": [
   {
-   "key": "syrma-block-1222",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "₹710 crore Syrma SGS block deal",
-   "line": "About 44 lakh Syrma SGS Technology shares changed hands in Tuesday's morning window",
+   "key": "us-chips-1222",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US chip stocks slip, Nasdaq leads losses",
+   "line": "Early in the US session the Nasdaq was down about 1% and the S&P 500 about 0.5%",
    "more": [
-    "Buyers and sellers were not named",
-    "The trade was reported at about ₹1,614 a share, roughly 3% below the prior close"
+    "The Dow was hovering just below flat",
+    "The chip-stock rally paused after four straight days of US gains",
+    "US November PCE inflation and GDP data are due Wednesday"
    ],
    "src": {
-    "title": "Upstox: Syrma SGS Tech block deal: Shares worth ₹710 crore change hands in morning window",
-    "url": "https://upstox.com/news/market-news/stocks/syrma-sgs-tech-block-deal-shares-worth-710-crore-change-hands-in-morning-window-what-investors-should-know/article-205423/"
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, and Nasdaq slip as chip stock rally pauses",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
    },
+   "thread": "global-markets",
    "date": "2026-12-22",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": false,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-22",
-    "slot": "1800"
+    "slot": "2100"
    }
   },
   {
@@ -60,7 +62,7 @@
    "tag": "Global",
    "impact": "neg",
    "title": "Crude near $90 stays the key overhang",
-   "line": "Brent nearing $90 a barrel was cited for a second day of losses",
+   "line": "Brent nearing $90 a barrel was cited for India's second day of losses",
    "more": [
     "Monday's fall was also linked to higher crude and Middle East tensions",
     "Higher oil is a cost risk for India as a large importer"
@@ -71,8 +73,8 @@
    },
    "thread": "crude-iran-war",
    "date": "2026-12-22",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -95,13 +97,37 @@
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
    },
    "date": "2026-12-22",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1235"
+   }
+  },
+  {
+   "key": "syrma-block-1222",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "₹710 crore Syrma SGS block deal",
+   "line": "About 44 lakh Syrma SGS Technology shares changed hands in Tuesday's morning window",
+   "more": [
+    "Buyers and sellers were not named",
+    "The trade was reported at about ₹1,614 a share, roughly 3% below the prior close"
+   ],
+   "src": {
+    "title": "Upstox: Syrma SGS Tech block deal: Shares worth ₹710 crore change hands in morning window",
+    "url": "https://upstox.com/news/market-news/stocks/syrma-sgs-tech-block-deal-shares-worth-710-crore-change-hands-in-morning-window-what-investors-should-know/article-205423/"
+   },
+   "date": "2026-12-22",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": false,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "1800"
    }
   },
   {
