@@ -1,57 +1,74 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-22T12:06:15+05:30",
+ "generated_at": "2026-12-22T12:36:25+05:30",
  "date": "2026-12-22",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-22T12:05:00+05:30",
+ "asof": "2026-12-22T12:35:00+05:30",
+ "nifty": {
+  "value": 25371.75,
+  "pct": -0.75,
+  "chg": -190.8,
+  "approx": false,
+  "asof_quote": "12:00"
+ },
  "mood": {
-  "label": "Holding lower",
-  "score": -0.35,
-  "summary": "Indian shares are holding lower at midday on expiry day, with state-run banks and realty under pressure and IT stocks providing the main support.",
+  "label": "Selling deepens",
+  "score": -0.5,
+  "summary": "Indian shares are sliding to fresh lows by midday on expiry day, with banks and realty leading the decline while pharma and healthcare hold up.",
   "detail": {
-   "leaders": "Infosys and IT stocks, tracking another tech-led gain on Wall Street",
-   "laggards": "Nifty PSU Bank, extending Monday's steep fall",
-   "tone": "A read on market behaviour rather than a fresh print: no index update newer than the late-morning reading was found. A quiet stretch, with no change in leadership since the previous note.",
+   "leaders": "Nifty Pharma and Nifty Healthcare, outperforming the falling market",
+   "laggards": "Nifty Bank, with both private and PSU lenders lower; realty",
+   "tone": "A live read: weaker than the previous note, as the steady morning decline has deepened into midday with banks taking the lead.",
    "watch": [
-    "Whether PSU bank selling deepens for a second day",
-    "Crude above $90 and AI-trade jitters abroad",
-    "Expiry-day swings into the close"
+    "Whether bank selling eases before the close",
+    "Expiry-day swings in the final hours",
+    "Crude above $90 and foreign outflows"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Nifty PSU Bank extends loss, down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty near 25,300; Nifty Bank falls 1%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT stocks rally as US tech extends its gains",
-     "why": "Wall Street rose for a fourth day on Monday, led by technology shares, which is supporting Indian IT.",
+     "summary": "Pharma and healthcare are the market's defensive pockets",
+     "why": "Defensive sectors are outperforming as selling deepens elsewhere.",
      "names": [
       {
-       "name": "Infosys",
-       "dir": "up",
-       "line": "Among top Sensex gainers as IT tracks Wall Street's tech-led rally"
+       "name": "Nifty Pharma",
+       "dir": "flat",
+       "line": "Among the few outperforming sectors as the broader market slides"
+      },
+      {
+       "name": "Nifty Healthcare",
+       "dir": "flat",
+       "line": "Outperforming alongside pharma in a falling market"
       }
      ],
      "src": {
-      "title": "India TV: 22 December 2026 Stock Market Updates: Sensex drops 86 points, Nifty holds 25,550, IT stocks rally",
-      "url": "https://www.indiatvnews.com/business/markets/22-december-2026-stock-market-updates-sensex-drops-86-points-nifty-holds-25-550-it-stocks-rally-2026-12-22-1062508"
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty near 25,300; Nifty Bank falls 1%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
      }
     },
     "down": {
-     "summary": "PSU banks extend their slide",
-     "why": "State-run lenders are falling for a second day after leading Monday's decline.",
+     "summary": "Banks lead the decline, with realty also weak",
+     "why": "Private and state-run lenders are both falling, extending Monday's bank-led sell-off.",
      "names": [
+      {
+       "name": "Nifty Bank",
+       "dir": "down",
+       "move": "-1%",
+       "line": "Private and PSU bank indices are both among the underperformers"
+      },
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "move": "-1%",
-       "line": "Extending Monday's fall, when it was the worst-performing sector"
+       "line": "Falling for a second day after leading Monday's decline"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Nifty PSU Bank extends loss, down 1%",
+      "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty near 25,300; Nifty Bank falls 1%",
       "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
      }
     }
@@ -60,6 +77,31 @@
  },
  "insights": [
   {
+   "key": "bank-drag-1221",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Banks lead deepening losses",
+   "line": "Nifty Bank fell about 1% as private and state-run lenders both slid",
+   "more": [
+    "Realty shares are also among the biggest losers",
+    "Pharma and healthcare are outperforming",
+    "The Sensex was down about 725 points at noon"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex slumps 800 pts, Nifty near 25,300; Nifty Bank falls 1%",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
+   },
+   "date": "2026-12-22",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-21",
+    "slot": "1235"
+   }
+  },
+  {
    "key": "opening-1222",
    "tag": "Stocks",
    "impact": "neg",
@@ -67,44 +109,20 @@
    "line": "Reports cite crude above $90, FII selling and AI-trade worries for the fall",
    "more": [
     "AI worries follow US legislation on chip export controls",
-    "Weak Asian markets and realty shares also weighed"
+    "Weak Asian markets also weighed"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Nifty PSU Bank extends loss, down 1%",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
    },
    "date": "2026-12-22",
-   "slot": "1205",
-   "when": "12:05",
+   "slot": "1235",
+   "when": "12:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0925"
-   }
-  },
-  {
-   "key": "bank-drag-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU bank index extends its losses",
-   "line": "The PSU bank index was down about 1% after leading Monday's decline",
-   "more": [
-    "State-run lenders were the worst performers on Monday",
-    "Realty shares are also among the laggards"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts; Nifty near 25,400; Nifty PSU Bank extends loss, down 1%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
-   },
-   "date": "2026-12-22",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1235"
    }
   },
   {
@@ -123,8 +141,8 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-22",
-   "slot": "1205",
-   "when": "12:05",
+   "slot": "1235",
+   "when": "12:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
