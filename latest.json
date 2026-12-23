@@ -1,32 +1,52 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-22T20:59:56+05:30",
- "date": "2026-12-22",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-22T21:00:00+05:30",
+ "generated_at": "2026-12-23T07:00:04+05:30",
+ "date": "2026-12-23",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-23T07:00:00+05:30",
  "nifty": {
   "value": 25465.2,
   "pct": -0.38,
   "chg": -97.35
  },
+ "metrics": {
+  "fii_net_cr": {
+   "value": -2534,
+   "asof": "2026-12-22 provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (22 Dec): FII −2,534 Cr, DII +3,331 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": 3331,
+   "asof": "2026-12-22 provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (22 Dec): FII −2,534 Cr, DII +3,331 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  }
+ },
  "mood": {
-  "label": "Wary into Wednesday",
-  "score": -0.35,
-  "summary": "Indian equities look set for a wary Wednesday after two losing sessions, with Wall Street's chip stocks under pressure tonight and crude still close to $90 a barrel.",
+  "label": "Soft start likely",
+  "score": -0.4,
+  "summary": "Indian equities face a soft start after two losing sessions, with an overnight chip-stock sell-off on Wall Street and continued foreign selling weighing on sentiment.",
   "detail": {
-   "leaders": "Pharma and healthcare, Tuesday's outperformers, remain the defensive pocket",
-   "laggards": "Banks and telecom led Tuesday's fall; IT may feel the US chip-stock slide",
-   "tone": "A forward-looking read for the next session, a shade more cautious than the previous note as US tech trades lower tonight. Tuesday's provisional institutional flows were still not found.",
+   "leaders": "Domestic institutions kept buying, cushioning foreign outflows",
+   "laggards": "Tech-linked names may track the overnight US chip-stock slide",
+   "tone": "A forward-looking read for Wednesday's session, a little softer than the previous note now that the US chip slide has played out into the close.",
    "watch": [
-    "US PCE inflation and GDP data on Wednesday",
-    "How far the US chip-stock slide runs",
-    "Crude near $90"
+    "US PCE inflation and GDP data due Wednesday",
+    "Whether foreign selling continues",
+    "Crude prices"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, and Nasdaq slip as chip stock rally pauses",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+    "title": "CNBC: Stock market news for Dec. 22, 2026",
+    "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
    }
   }
  },
@@ -35,26 +55,75 @@
    "key": "us-chips-1222",
    "tag": "Global",
    "impact": "neg",
-   "title": "US chip stocks slip, Nasdaq leads losses",
-   "line": "Early in the US session the Nasdaq was down about 1% and the S&P 500 about 0.5%",
+   "title": "Chip sell-off ends Wall Street's winning run",
+   "line": "The Nasdaq fell about 1.1% and the S&P 500 0.42% on Tuesday; the Dow was nearly flat",
    "more": [
-    "The Dow was hovering just below flat",
-    "The chip-stock rally paused after four straight days of US gains",
-    "US November PCE inflation and GDP data are due Wednesday"
+    "The PHLX Semiconductor Index dropped about 4.6%",
+    "Nvidia fell 4.6% after S&P Global Ratings cut its credit rating to AA-",
+    "It ended a four-day US winning streak"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, and Nasdaq slip as chip stock rally pauses",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+    "title": "CNBC: Stock market news for Dec. 22, 2026",
+    "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
    },
    "thread": "global-markets",
-   "date": "2026-12-22",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": false,
+   "date": "2026-12-23",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "2100"
+   }
+  },
+  {
+   "key": "opening-1222",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Congress passes AI chip export curbs",
+   "line": "A bill tightening limits on AI chip sales to China cleared Congress",
+   "more": [
+    "Reports tied the US chip-stock slide to the bill",
+    "It had already weighed on AI-linked sentiment in Asia on Tuesday"
+   ],
+   "src": {
+    "title": "StockTitan: Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+   },
+   "date": "2026-12-23",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "fii-selling-1221",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs sold about ₹2,534 crore on Tuesday",
+   "line": "Foreign investors were net sellers for a second day; DIIs bought about ₹3,331 crore",
+   "more": [
+    "FIIs net sold about ₹4,381 crore over the last five sessions",
+    "December to date: FII about −₹2,824 crore, DII about +₹35,792 crore"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (22 Dec): FII −2,534 Cr, DII +3,331 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-23",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0700"
    }
   },
   {
@@ -74,9 +143,9 @@
    "thread": "crude-iran-war",
    "date": "2026-12-22",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0845"
@@ -98,9 +167,9 @@
    },
    "date": "2026-12-22",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-21",
     "slot": "1235"
@@ -122,61 +191,12 @@
    },
    "date": "2026-12-22",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Tue · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "opening-1222",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US chip export bill adds to AI-trade worries",
-   "line": "Reports link AI-stock worries to US House approval of chip export-control legislation",
-   "more": [
-    "Weak Asian markets also weighed",
-    "Sticky global yields and rate-hike anxiety were flagged too"
-   ],
-   "src": {
-    "title": "UNP: Indian Stock Market Today: Nifty, Sensex - 22 Dec 2026",
-    "url": "https://unp.me/threads/indian-stock-market-today-nifty-sensex-22-dec-2026.383878/"
-   },
-   "date": "2026-12-22",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "fii-selling-1221",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs sold ₹9,430 crore on Monday",
-   "line": "Foreign investors turned heavy net sellers after five sessions of buying",
-   "more": [
-    "Domestic institutions bought ₹7,655 crore",
-    "Tuesday's provisional figures were not yet found at 16:05"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII Data Today (21 Dec): FII −9,430 Cr, DII +7,655 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-22",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
    }
   },
   {
@@ -195,7 +215,7 @@
    },
    "date": "2026-12-22",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Tue · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -220,7 +240,7 @@
    "thread": "global-markets",
    "date": "2026-12-22",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Tue · 8:45",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -245,7 +265,7 @@
    "thread": "us-rates",
    "date": "2026-12-22",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Tue · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -269,7 +289,7 @@
    },
    "date": "2026-12-22",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Tue · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -645,7 +665,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "slot": "0845"
    }
   },
@@ -719,8 +739,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1505"
+    "date": "2026-12-17",
+    "slot": "0845"
    }
   },
   {
@@ -889,7 +909,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "slot": "1105"
    }
   },
@@ -1473,11 +1493,11 @@
    "date": "2026-12-17",
    "slot": "0700",
    "when": "Thu · 7:00",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
+    "date": "2026-12-17",
+    "slot": "0700"
    }
   },
   {
@@ -1523,10 +1543,10 @@
    "date": "2026-12-17",
    "slot": "0700",
    "when": "Thu · 7:00",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "slot": "0700"
    }
   },
@@ -1548,575 +1568,10 @@
    "date": "2026-12-17",
    "slot": "0700",
    "when": "Thu · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "us-live-1216",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "US tech rebounds in live trade",
-   "line": "Nasdaq 100 up about 1.5% and S&P 500 about 0.5% in Wednesday trade",
-   "more": [
-    "Nvidia rebounded after hitting a 2026 low earlier in the week",
-    "Investors still expect further Fed rate hikes next year"
-   ],
-   "src": {
-    "title": "Bloomberg: Stock market today: Dow, S&P live updates for December 16",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-16",
-   "slot": "2100",
-   "when": "Wed · 21:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-16",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "us-retail-1216",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US retail sales flat in November",
-   "line": "Sales were unchanged at $748.7bn as gas station receipts fell 5.3%",
-   "more": [
-    "Excluding gas stations, sales rose 0.5%",
-    "October was revised to a 0.3% gain"
-   ],
-   "src": {
-    "title": "AP via Fox16: Retail sales flatten in November from October as shoppers spent less on gas",
-    "url": "https://www.fox16.com/news/business/ap-retail-sales-flatten-in-november-from-october-as-shoppers-spent-less-on-gas/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-16",
-   "slot": "2100",
-   "when": "Wed · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "us-futures-1216",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "US tech futures rebound",
-   "line": "Nasdaq-100 futures rose about 1% pre-market after Tuesday's sell-off",
-   "more": [
-    "S&P 500 futures up about 0.7%, Dow about 0.3% at 5:30 am ET",
-    "Chip stocks led; Nvidia gained"
-   ],
-   "src": {
-    "title": "TipRanks: Stock market today, Dec. 16: futures rise as chip stocks rally ahead of retail sales",
-    "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-16",
-   "slot": "1800",
-   "when": "Wed · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "sector-wrap-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "FMCG the only sector in the green",
-   "line": "Nifty IT fell 2.71% and Nifty PSU Bank 3.75% at the close",
-   "more": [
-    "Nestle India rose 2.03% and Tata Steel 1.41%",
-    "Bajaj Auto and TCS were also among the biggest losers"
-   ],
-   "src": {
-    "title": "Angel One: Top gainers and losers on December 16, 2026: Sun Pharma and Nestle gain, while HCLTech drops over 4%",
-    "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-16-2026-sun-pharma-and-nestle-gain-while-hcltech-drops-over-4"
-   },
-   "date": "2026-12-16",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1635"
-   }
-  },
-  {
-   "key": "it-slide-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "HCL Tech drops over 4%",
-   "line": "Leads Nifty losers as IT tracks the US tech sell-off",
-   "more": [
-    "Infosys also among the leading losers",
-    "Hot US core inflation revived January Fed hike bets"
-   ],
-   "src": {
-    "title": "Angel One: Top gainers and losers on December 16, 2026: Sun Pharma and Nestle gain, while HCLTech drops over 4%",
-    "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-16-2026-sun-pharma-and-nestle-gain-while-hcltech-drops-over-4"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-16",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "sun-pharma-organon",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Sun Pharma tops gainers again",
-   "line": "Rose 2.04% on a weak day as the Organon deal rally continued",
-   "more": [
-    "Stock had gained about 5% in the prior three sessions",
-    "Organon is now a wholly owned subsidiary"
-   ],
-   "src": {
-    "title": "Angel One: Top gainers and losers on December 16, 2026: Sun Pharma and Nestle gain, while HCLTech drops over 4%",
-    "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-16-2026-sun-pharma-and-nestle-gain-while-hcltech-drops-over-4"
-   },
-   "date": "2026-12-16",
-   "slot": "1635",
-   "when": "Wed · 16:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1635"
-   }
-  },
-  {
-   "key": "close-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Sensex falls 923 points",
-   "line": "Benchmarks end lower for a third straight day as PSU banks and IT slump",
-   "more": [
-    "Nifty MidCap 100 fell 0.78% and SmallCap 100 0.84%",
-    "FMCG and metal sectors defied the slump"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
-   },
-   "date": "2026-12-16",
-   "slot": "1605",
-   "when": "Wed · 16:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "closing-auction",
-   "tag": "Regulation",
-   "impact": "watch",
-   "title": "Closing auction can swing the final print",
-   "line": "The 3:30 to 3:40 pm auction session has caused sharp late moves since its launch",
-   "more": [
-    "One report cites a Nifty swing of over 300 points in under a minute",
-    "The revised mechanism began on 7 December"
-   ],
-   "src": {
-    "title": "Multibagg: Closing auction session raises late Nifty and Sensex volatility",
-    "url": "https://www.multibagg.ai/market-pulse/articles/closing-auction-volatility-nifty-sensex-cmx3p1ahd00362hph1dk51rtf"
-   },
-   "date": "2026-12-16",
-   "slot": "1535",
-   "when": "Wed · 15:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1535"
-   }
-  },
-  {
-   "key": "india-us-trade",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "Investors still await final US tariff rates",
-   "line": "Few details beyond the 17% headline rate have damped the deal's market impact",
-   "more": [
-    "Textile stocks pared early gains on Tuesday",
-    "The deal needs a final text and legal steps to take effect"
-   ],
-   "src": {
-    "title": "Business Recorder: Indian shares end muted as investors assess US trade deal",
-    "url": "https://www.brecorder.com/news/40453816/indian-shares-end-muted-as-investors-assess-us-trade-deal"
-   },
-   "thread": "india-us-trade",
-   "date": "2026-12-16",
-   "slot": "1435",
-   "when": "Wed · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "motherson-deals-1216",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Motherson signs two overseas deals",
-   "line": "To buy 52.7% of Philippines' IMI and launch a tender for Japan's Akebono Brake",
-   "more": [
-    "Shares traded higher against a falling market",
-    "The stock hit a 52-week high on Tuesday"
-   ],
-   "src": {
-    "title": "Upstox: Samvardhana Motherson to acquire IMI in Philippines, Akebono Brake in Japan; shares in focus",
-    "url": "https://upstox.com/news/market-news/stocks/samvardhana-motherson-to-acquire-imi-in-philippines-akebono-brake-in-japan-shares-in-focus/article-205133/"
-   },
-   "date": "2026-12-16",
-   "slot": "1335",
-   "when": "Wed · 13:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "fed-jan-hike",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US rate-hike fears keep pressure on",
-   "line": "Hot US core producer prices revived bets on a January Fed hike",
-   "more": [
-    "IT exporters and rate-sensitive lenders are hit hardest",
-    "Wall Street fell sharply overnight"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex falls 689 points, Nifty slips 173; IT stocks drag",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-16",
-   "slot": "1305",
-   "when": "Wed · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "mahabank-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU bank rout tied to pension ruling",
-   "line": "Supreme Court order to revise retiree pensions adds to PSU lenders' costs",
-   "more": [
-    "Bank of Maharashtra down 10.61%, Bank of India 4.22%",
-    "Nifty PSU Bank down over 3%, per Kotak Neo",
-    "Earlier reports also cited Bank of Maharashtra's farm-loan exposure"
-   ],
-   "src": {
-    "title": "DSIJ: Why are PSU banking stocks falling? Key reasons; Bank of Maharashtra down 11%",
-    "url": "https://insights.dsij.in/dsijarticledetail/why-are-psu-banking-stocks-falling-on-tuesday-here-are-the-key-reasons-bank-of-maharashtra-down-11-61021"
-   },
-   "date": "2026-12-16",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "psu-gainers-1216",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "CONCOR, BHEL buck the PSU slide",
-   "line": "Both rise over 2% while state-run banks fall sharply",
-   "more": [
-    "Business Upturn PSU wrap at midday",
-    "No specific trigger reported for either"
-   ],
-   "src": {
-    "title": "Business Upturn: PSU stocks today, December 16: Bank of Maharashtra plunges 10.61%, Bank of India falls 4.22%",
-    "url": "https://businessupturn.com/finance/stock-market/psu-stocks-today-december-16-bank-of-maharashtra-plunges-10-61-bank-of-india-falls-4-22-concor-bhel-gain-over-2/"
-   },
-   "date": "2026-12-16",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "smid-hold-1216",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Midcaps, smallcaps hold steady",
-   "line": "Broader indices barely move while the benchmarks fall sharply",
-   "more": [
-    "Nifty MidCap 100 down 0.05%; SmallCap 100 up 0.03%",
-    "Media, metal and realty indices among early gainers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,750; Nifty Bank down 1%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
-   },
-   "date": "2026-12-16",
-   "slot": "1105",
-   "when": "Wed · 11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "sansera-block-1216",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Sansera falls after Rs 1,085 crore block",
-   "line": "About 3.2% of equity changed hands at Rs 5,400; stock fell over 3%",
-   "more": [
-    "Promoters had planned to sell up to 5.57% via Nomura",
-    "Shares are up about 207% in 2026"
-   ],
-   "src": {
-    "title": "Business Today: Block deal effect: Sansera Engineering shares fall over 3% in early deals",
-    "url": "https://www.businesstoday.in/markets/stocks/story/block-deal-effect-sansera-engineering-shares-fall-over-3-in-early-deals-573604-2026-12-16"
-   },
-   "date": "2026-12-16",
-   "slot": "1035",
-   "when": "Wed · 10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "nbfc-listings-1216",
-   "tag": "Listing",
-   "impact": "neg",
-   "title": "Veritas lists 7% below issue price",
-   "line": "Veritas Finance debuted at Rs 325 vs Rs 351; InCred slipped below its Rs 130 price",
-   "more": [
-    "InCred opened at Rs 129.80 on the NSE, a 0.15% discount",
-    "Veritas was subscribed only 1.06 times; InCred 4.41 times"
-   ],
-   "src": {
-    "title": "Business Today: Veritas Finance shares list at 7% discount on BSE, NSE; InCred Holdings disappoints on debut",
-    "url": "https://www.businesstoday.in/markets/trending-stocks/story/veritas-finance-shares-lists-at-7-discount-on-bse-nse-incred-holdings-disappoints-on-debut-573603-2026-12-16"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-16",
-   "slot": "1005",
-   "when": "Wed · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "stocks-1216",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Maruti hike, Nykaa's 82°E stake",
-   "line": "Maruti caps its January price rise at Rs 30,000; Nykaa buys 55% of 82°E",
-   "more": [
-    "Maruti has not said which models are affected",
-    "Nykaa's deal is worth up to Rs 40.4 crore, due by January 31"
-   ],
-   "src": {
-    "title": "Business Today: Maruti Suzuki shares in focus as company announces price hike from January",
-    "url": "https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-shares-in-focus-as-company-announces-price-hike-from-january-check-details-573588-2026-12-16"
-   },
-   "date": "2026-12-16",
-   "slot": "1005",
-   "when": "Wed · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "open-1216",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Benchmarks open lower; IT weighs",
-   "line": "Weak global cues pull the market down at the start of trade",
-   "more": [
-    "Business Standard: IT shares are the main drag in early trade",
-    "GIFT Nifty had pointed to a weak start before the bell"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty around 25,800; IT shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
-   },
-   "date": "2026-12-16",
-   "slot": "0925",
-   "when": "Wed · 9:25",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "nvidia-1216",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Nvidia slips further after hours",
-   "line": "Stock fell as much as 1.5% after hours, extending a steep slide since October",
-   "more": [
-    "About $2.9 trillion of market value lost since its October 6 high",
-    "US lawmakers urged suspending Nvidia's China export licences"
-   ],
-   "src": {
-    "title": "Investing.com: Why is NVIDIA stock falling after-hours today?",
-    "url": "https://ph.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-2755169"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-16",
-   "slot": "0925",
-   "when": "Wed · 9:25",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "gift-nifty-1216",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "GIFT Nifty signals a lower start",
-   "line": "Futures point to a weak open after Wall Street's steep reversal",
-   "more": [
-    "Kotak Neo: GIFT Nifty down about 0.71% at 7:35 am",
-    "Fed hike worries and AI-return doubts drove the US slide"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 16 December 2026: GIFT Nifty points to weak start; India-EU FTA, crude oil and global cues in focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-16-december-2026-gift-nifty-points-to-weak-start-india-eu-fta-crude-oil-and-global-cues-remain-in-focus/"
-   },
-   "date": "2026-12-16",
-   "slot": "0845",
-   "when": "Wed · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-close-1215",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Dow drops 786 points",
-   "line": "S&P 500 fell 1.30% and the Nasdaq 0.87% as early gains reversed",
-   "more": [
-    "Dow and Nasdaq are now down for 2026",
-    "Fifth straight loss for the Dow",
-    "Oracle bucked the slide, rising 9.86%"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Dow plunges nearly 800 points, erasing gains for 2026",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-16",
-   "slot": "0700",
-   "when": "Wed · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "asia-open-1216",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Asian chip stocks slide",
-   "line": "Nikkei down about 1.9% and Kospi 2.4% in early trade",
-   "more": [
-    "Nvidia fell more than 3% on a report it is halting shipments to China",
-    "SK Hynix and Samsung Electronics led the Korean decline"
-   ],
-   "src": {
-    "title": "MLQ: Nikkei falls 1.9% and Kospi 2.4% as Nvidia's slide hits Asian chip stocks",
-    "url": "https://mlq.ai/news/nikkei-falls-19-and-kospi-24-as-nvidias-slide-hits-asian-chip-stocks/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-16",
-   "slot": "0700",
-   "when": "Wed · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "rupee-deal-1215",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "Rupee at strongest close since March",
-   "line": "Rupee settled near 92 per dollar on the India-US interim trade deal",
-   "more": [
-    "Previous close was about 92.19",
-    "The RBI reportedly stepped in to cap gains"
-   ],
-   "src": {
-    "title": "Business Standard: Rupee settles at 92/$, highest since March 10, on India-US interim deal",
-    "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
-   },
-   "thread": "rupee",
-   "date": "2026-12-16",
-   "slot": "0700",
-   "when": "Wed · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "slot": "0700"
    }
   }
