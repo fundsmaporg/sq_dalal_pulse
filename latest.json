@@ -1,29 +1,23 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T13:06:31+05:30",
+ "generated_at": "2026-12-23T13:36:23+05:30",
  "date": "2026-12-23",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-23T13:05:00+05:30",
- "nifty": {
-  "value": 25454.75,
-  "pct": -0.04,
-  "chg": -11.35,
-  "asof_quote": "13:00"
- },
+ "asof": "2026-12-23T13:35:00+05:30",
  "mood": {
-  "label": "Recovery to flat",
+  "label": "Volatile, near flat",
   "score": -0.05,
-  "summary": "Indian shares have clawed back most of the morning's losses and are hovering near the flat line in volatile trade, with mid and smallcaps outperforming and PSU banks firmer.",
+  "summary": "Indian benchmarks are swinging around the flat line in volatile afternoon trade, while smaller stocks hold firmer than the headline indices and PSU banks stay in the green.",
   "detail": {
-   "leaders": "Nifty PSU Bank, snapping a two-day slide, with mid and smallcaps outperforming",
-   "laggards": "Maruti Suzuki, still weighed by its output warning, and IT names",
-   "tone": "A live read on the session: clearly firmer than the previous note, as the benchmarks rallied off the lows to trade around flat amid volatile swings.",
+   "leaders": "Nifty Smallcap 100 and Nifty PSU Bank outperforming",
+   "laggards": "Maruti Suzuki, weighed by its output warning, and IT names",
+   "tone": "A read on market behaviour rather than a fresh timed print: broadly in line with the previous note, with the benchmarks choppy around flat after their midday recovery.",
    "watch": [
-    "Whether the market can turn positive into the close",
-    "US PCE inflation and GDP data due tonight",
-    "Crude prices"
+    "Whether the benchmarks can hold the recovery into the close",
+    "High oil prices and FII selling",
+    "US PCE inflation and GDP data due tonight"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,450; SMIDs outperform",
@@ -31,9 +25,15 @@
    },
    "movers": {
     "up": {
-     "summary": "PSU banks rebound as broader stocks outperform",
-     "why": "State-run lenders are recovering after two losing sessions, and buying has spread into mid and smallcaps.",
+     "summary": "Smallcaps and PSU banks outperform the benchmarks",
+     "why": "Buying in smaller stocks and state-run lenders is offsetting pressure on index heavyweights.",
      "names": [
+      {
+       "name": "Nifty Smallcap 100",
+       "dir": "up",
+       "move": "+0.71%",
+       "line": "Outperformed the benchmarks around midday despite broader caution"
+      },
       {
        "name": "Nifty PSU Bank",
        "dir": "up",
@@ -41,12 +41,12 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,450; SMIDs outperform",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+      "title": "Kotak Neo: Market Midday, 23 December 2026: Sensex and Nifty Fall; High Oil Price and FII Selling Hurt Sentiment",
+      "url": "https://www.kotakneo.com/news/market-news/market-midday-23-december-2026-sensex-and-nifty-fall-high-oil-price-and-fii-selling-hurt-sentiment/"
      }
     },
     "down": {
-     "summary": "Maruti and IT still lag the recovery",
+     "summary": "Maruti and IT stay under pressure",
      "why": "Maruti is weighed by a supplier-fire output warning, and IT was the weakest sector through the morning.",
      "names": [
       {
@@ -70,22 +70,47 @@
  },
  "insights": [
   {
+   "key": "fii-selling-1221",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "High oil and FII selling cap sentiment",
+   "line": "Midday weakness was linked to high crude prices and foreign investor selling",
+   "more": [
+    "The benchmarks recovered to around flat by 1 pm",
+    "Smallcaps outperformed through midday"
+   ],
+   "src": {
+    "title": "Kotak Neo: Market Midday, 23 December 2026: Sensex and Nifty Fall; High Oil Price and FII Selling Hurt Sentiment",
+    "url": "https://www.kotakneo.com/news/market-news/market-midday-23-december-2026-sensex-and-nifty-fall-high-oil-price-and-fii-selling-hurt-sentiment/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-23",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0700"
+   }
+  },
+  {
    "key": "psu-bank-rebound-1223",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Market recovers to flat as SMIDs lead",
-   "line": "The Sensex was flat at 82,840.97 at 1 pm after being down over 250 points at noon",
+   "title": "SMIDs outperform in volatile trade",
+   "line": "Mid and smallcap indices are holding firmer than the benchmarks",
    "more": [
-    "Mid and smallcap indices outperformed",
-    "Nifty PSU Bank reversed a two-day losing streak"
+    "Nifty PSU Bank reversed a two-day losing streak",
+    "The Nifty Smallcap 100 was up 0.71% around midday"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,450; SMIDs outperform",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "date": "2026-12-23",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -108,8 +133,8 @@
     "url": "https://business-standard.com/markets/news/maruti-suzuki-shares-dip-as-fire-incident-may-hurt-production-by-35k-units-126122300222_1.html"
    },
    "date": "2026-12-23",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -135,7 +160,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-23",
     "slot": "1235"
@@ -212,31 +237,6 @@
    "first_seen": {
     "date": "2026-12-22",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "fii-selling-1221",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "Foreign outflows and weak rupee weigh",
-   "line": "Ongoing foreign fund outflows and rupee depreciation are among cited drags",
-   "more": [
-    "FIIs sold about ₹2,534 crore on Tuesday, provisional data showed",
-    "Smallcaps fell more than the benchmarks early on"
-   ],
-   "src": {
-    "title": "Trade Brains: Sensex & Nifty 50 live updates, 23 December",
-    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-23-december-gift-nifty-signals-flat-opening-amid-rising-crude-oil-prices-12938501"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-23",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
    }
   },
   {
