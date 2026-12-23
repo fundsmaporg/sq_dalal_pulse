@@ -1,59 +1,68 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T11:06:18+05:30",
+ "generated_at": "2026-12-23T11:36:23+05:30",
  "date": "2026-12-23",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-23T11:05:00+05:30",
- "nifty": {
-  "value": 25359.85,
-  "pct": -0.41,
-  "chg": -105.35,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-23T11:35:00+05:30",
  "mood": {
-  "label": "Steady selling",
+  "label": "Heavy midday tone",
   "score": -0.4,
-  "summary": "Indian shares are holding in the red through the morning, with IT the weakest sector and smaller stocks lagging as crude, a softer rupee and foreign outflows weigh.",
+  "summary": "Indian benchmarks remain lower into midday, weighed by IT heavyweights and Maruti Suzuki, while broader stocks are mixed and a few stock-specific gainers such as Bosch buck the trend.",
   "detail": {
-   "leaders": "No clear leaders sourced; defensives not yet stepping up",
-   "laggards": "Nifty IT, led by Tech Mahindra, plus smallcaps and Maruti Suzuki",
-   "tone": "A live read on the session: little changed from the previous note, with the market stuck near the morning's lows and no sector offering real support.",
+   "leaders": "Bosch, rallying after its stock split and bonus adjustment",
+   "laggards": "Nifty IT and Tech Mahindra, plus Maruti Suzuki",
+   "tone": "A read on market behaviour rather than a fresh print: much as in the previous note, the market is holding lower with no broad bid emerging.",
    "watch": [
     "Crude above $93 a barrel",
-    "Whether smallcap selling deepens",
+    "Whether IT selling eases",
     "US PCE inflation and GDP data due tonight"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty below 25,400; Jubilant Pharma hits 52-week high",
+    "title": "Business Standard: Stock Market LIVE: Tech Mahindra, IndiGo lead 300-pts losses in Sensex, Nifty below 25,400",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "movers": {
+    "up": {
+     "summary": "Bosch gains on corporate-action adjustment",
+     "why": "Gains are stock-specific rather than sector-wide, with Bosch the standout.",
+     "names": [
+      {
+       "name": "Bosch",
+       "dir": "up",
+       "move": "+5%",
+       "line": "Jumped after its 1:5 stock split and 3:1 bonus issue took effect"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Bosch shares jump 5% after 1:5 stock split, 3:1 bonus issue adjustment",
+      "url": "https://business-standard.com/markets/news/bosch-shares-jump-5-after-1-5-stock-split-3-1-bonus-issue-adjustment-126122300137_1.html"
+     }
+    },
     "down": {
-     "summary": "IT and smallcaps lead the decline",
-     "why": "Weak IT stocks, high crude, a depreciating rupee and continued foreign outflows are weighing on the market.",
+     "summary": "IT heavyweights and Maruti drag the benchmarks",
+     "why": "IT remains the weakest sector amid weak global cues, and Maruti is down on a supplier-fire output warning.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "move": "-1.01%",
-       "line": "The weakest sector, dragged by Tech Mahindra and Infosys"
+       "line": "Still the weakest sector, with Tech Mahindra the biggest drag"
       },
       {
-       "name": "Nifty Smallcap 100",
+       "name": "Tech Mahindra",
        "dir": "down",
-       "move": "-1.15%",
-       "line": "Underperformed the benchmarks in an early-session snapshot"
+       "line": "Leads Sensex losers and is the top drag on the IT index"
       },
       {
        "name": "Maruti Suzuki",
        "dir": "down",
-       "line": "Flagged a supplier-fire hit of up to about 35,000 units to FY27 output"
+       "move": "down over 1%",
+       "line": "Warned a supplier fire may cut production by about 35,000 units"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty below 25,400; Jubilant Pharma hits 52-week high",
+      "title": "Business Standard: Stock Market LIVE: Tech Mahindra, IndiGo lead 300-pts losses in Sensex, Nifty below 25,400",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
      }
     }
@@ -62,23 +71,71 @@
  },
  "insights": [
   {
+   "key": "bosch-split-bonus-1223",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Bosch jumps 5% after split and bonus",
+   "line": "The shares rose after adjusting for a 1:5 stock split and a 3:1 bonus issue",
+   "more": [
+    "Bosch was among stocks in focus before the open",
+    "It is one of the few large gainers on a weak day"
+   ],
+   "src": {
+    "title": "Business Standard: Bosch shares jump 5% after 1:5 stock split, 3:1 bonus issue adjustment",
+    "url": "https://business-standard.com/markets/news/bosch-shares-jump-5-after-1-5-stock-split-3-1-bonus-issue-adjustment-126122300137_1.html"
+   },
+   "date": "2026-12-23",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "maruti-supplier-fire-1223",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Maruti dips over 1% on supplier fire",
+   "line": "The fire may hurt production by about 35,000 units, the carmaker warned",
+   "more": [
+    "Maruti disclosed the estimate in a filing on 22 Dec",
+    "It is among the top Nifty losers this morning"
+   ],
+   "src": {
+    "title": "Business Standard: Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
+    "url": "https://business-standard.com/markets/news/maruti-suzuki-shares-dip-as-fire-incident-may-hurt-production-by-35k-units-126122300222_1.html"
+   },
+   "date": "2026-12-23",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "us-chips-1222",
    "tag": "Global",
    "impact": "neg",
-   "title": "IT stays the weakest sector",
-   "line": "Nifty IT was down 1.01% at 32,441.40, with Tech Mahindra the biggest drag",
+   "title": "Tech Mahindra, IndiGo lead Sensex losses",
+   "line": "IT heavyweights remain the main drag as the Nifty holds below 25,400",
    "more": [
-    "Weak IT stocks were cited for the Nifty slipping below 25,400",
-    "Mixed global cues add to the pressure"
+    "Mid and smallcap indices were mixed at 11 am",
+    "Weak global cues and high crude weighed on IT"
    ],
    "src": {
-    "title": "Trade Brains: Sensex & Nifty 50 live updates, 23 December",
-    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-23-december-gift-nifty-signals-flat-opening-amid-rising-crude-oil-prices-12938501"
+    "title": "Business Standard: Stock Market LIVE: Tech Mahindra, IndiGo lead 300-pts losses in Sensex, Nifty below 25,400",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "thread": "global-markets",
    "date": "2026-12-23",
-   "slot": "1105",
-   "when": "11:05",
+   "slot": "1135",
+   "when": "11:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -105,7 +162,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0700"
@@ -130,33 +187,9 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "maruti-supplier-fire-1223",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Maruti stays among Nifty losers",
-   "line": "A supplier fire could cut FY27 output by up to about 35,000 units",
-   "more": [
-    "Maruti disclosed the estimate in a filing on 22 Dec",
-    "Auto shares were among the early drags"
-   ],
-   "src": {
-    "title": "Upstox: Maruti Suzuki sees production impact in FY27 following fire incident at Haryana plant",
-    "url": "https://upstox.com/news/market-news/stocks/maruti-suzuki-shares-in-focus-as-carmaker-sees-production-impact-in-fy-27-following-fire-incident-haryana-plant/article-205477/"
-   },
-   "date": "2026-12-23",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "slot": "0845"
    }
   },
