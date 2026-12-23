@@ -1,38 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T14:05:45+05:30",
+ "generated_at": "2026-12-23T14:36:09+05:30",
  "date": "2026-12-23",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-23T14:05:00+05:30",
- "nifty": {
-  "value": 25427.05,
-  "pct": -0.15,
-  "chg": -39.25,
-  "asof_quote": "14:00"
- },
+ "asof": "2026-12-23T14:35:00+05:30",
  "mood": {
-  "label": "Choppy, slightly lower",
-  "score": -0.15,
-  "summary": "Indian shares are slightly lower in choppy afternoon trade, slipping back from the flat line as IT stays the weakest sector while PSU banks, metals and media hold up better.",
+  "label": "Choppy around flat",
+  "score": -0.05,
+  "summary": "Indian benchmarks are swinging either side of the flat line in choppy afternoon trade, with PSU banks firm and IT still lagging as the market looks for direction.",
   "detail": {
-   "leaders": "Nifty PSU Bank, outperforming alongside media and metal",
-   "laggards": "Nifty IT, the weakest sector, with Tech Mahindra among top losers",
-   "tone": "A live read on the session: a little weaker than the previous note, as the benchmarks slipped back from around flat but stayed well above the morning lows.",
+   "leaders": "Nifty PSU Bank, rebounding after two losing sessions",
+   "laggards": "Nifty IT and Tech Mahindra, the session's weakest pocket",
+   "tone": "A read on market behaviour rather than a fresh timed print: a little firmer than the previous note, with the Sensex swinging between gains and losses.",
    "watch": [
-    "Whether the market holds above the morning lows into the close",
+    "Whether the benchmarks can close in the green",
     "US PCE inflation and GDP data due tonight",
     "Crude prices"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty near 25,400; Tech Mahindra, IndiGo top losers",
+    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss; Nifty edges near 25,500 in choppy trade",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "movers": {
     "up": {
-     "summary": "PSU banks lead the outperforming sectors",
-     "why": "State-run lenders are rebounding after two losing sessions, with media and metal also outperforming.",
+     "summary": "PSU banks hold their rebound",
+     "why": "State-run lenders are recovering after two losing sessions, helping steady the benchmarks.",
      "names": [
       {
        "name": "Nifty PSU Bank",
@@ -46,7 +40,7 @@
      }
     },
     "down": {
-     "summary": "IT remains the weakest sector",
+     "summary": "IT stays the weakest sector",
      "why": "IT has been the biggest sectoral drag all day, with Tech Mahindra among the top Nifty losers.",
      "names": [
       {
@@ -70,6 +64,79 @@
  },
  "insights": [
   {
+   "key": "sebi-fpi-sme-1222",
+   "tag": "Regulation",
+   "impact": "pos",
+   "title": "Sebi scraps extra FPI disclosures",
+   "line": "The board also approved reforms for SME listings",
+   "more": [
+    "The minimum SME IPO application size is cut to ₹1 lakh from ₹2 lakh",
+    "Removing extra disclosure rules eases compliance for foreign investors"
+   ],
+   "src": {
+    "title": "Business Standard: Sebi approves scrapping additional FPI disclosures, reforms for SME listing",
+    "url": "https://business-standard.com/markets/news/sebi-cuts-minimum-sme-ipo-application-size-to-1-lakh-from-2-lakh-126122201034_1.html"
+   },
+   "date": "2026-12-23",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "ipo-subscriptions-1223",
+   "tag": "Listing",
+   "impact": "watch",
+   "title": "Four IPOs enter day two of bidding",
+   "line": "Supreet Chemicals, Krishna Buildspace, Sagar Defence and Maharaja Polyfab",
+   "more": [
+    "Subscription figures were not yet reported in the sources read",
+    "The offers opened on Tuesday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss; Nifty edges near 25,500 in choppy trade",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-23",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "psu-bank-rebound-1223",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Market swings near flat in choppy trade",
+   "line": "The Sensex is swinging between gains and losses as the Nifty edges near 25,500",
+   "more": [
+    "PSU banks are outperforming",
+    "IT remains the weakest sector"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss; Nifty edges near 25,500 in choppy trade",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+   },
+   "date": "2026-12-23",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "1235"
+   }
+  },
+  {
    "key": "us-chips-1222",
    "tag": "Global",
    "impact": "neg",
@@ -88,34 +155,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "psu-bank-rebound-1223",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks, metals and media outperform",
-   "line": "Nifty Media, Nifty Metal and Nifty PSU Bank are holding up best",
-   "more": [
-    "Nifty PSU Bank has reversed a two-day losing streak",
-    "The benchmarks are trading volatile near the flat line"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty near 25,400; Tech Mahindra, IndiGo top losers",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1235"
    }
   },
   {
@@ -137,7 +180,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0700"
