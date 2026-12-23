@@ -1,49 +1,47 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T09:26:18+05:30",
+ "generated_at": "2026-12-23T10:06:10+05:30",
  "date": "2026-12-23",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-23T09:25:00+05:30",
- "nifty": {
-  "value": 25376.15,
-  "pct": -0.37,
-  "chg": -93.9,
-  "asof_quote": "09:15",
-  "approx": true
- },
+ "asof": "2026-12-23T10:05:00+05:30",
  "mood": {
-  "label": "Weak open",
-  "score": -0.35,
-  "summary": "Indian shares opened lower for a third straight session, slipping below the flat-to-firm pre-open cues as early selling hit heavyweights such as Maruti Suzuki and HDFC Bank.",
+  "label": "Losses narrowing",
+  "score": -0.15,
+  "summary": "Indian benchmarks are trimming their opening losses but remain in the red, with mid and smallcaps advancing even as IT and autos drag the headline indices.",
   "detail": {
-   "leaders": "No clear leaders sourced in the first trades",
-   "laggards": "Maruti Suzuki, weighed by a supplier-fire output risk",
-   "tone": "A live read on the first trades: weaker than the previous note expected, with the market opening lower instead of the flat-to-positive start GIFT Nifty had pointed to.",
+   "leaders": "Mid and smallcaps advancing; media, metal and PSU bank indices outperforming",
+   "laggards": "Nifty IT, the weakest sector, and Maruti Suzuki among auto drags",
+   "tone": "A live read on behaviour rather than a fresh timed print: firmer than the previous note, as the market pares its early dip and broader stocks turn higher.",
    "watch": [
-    "Whether the market recovers from the early dip",
+    "Whether the benchmarks turn positive as smallcaps advance",
     "Crude above $91 a barrel",
     "US PCE inflation and GDP data due tonight"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls 250 points; Nifty slips below 25,400; Maruti, HDFC top losers",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-250-points-nifty-slips-below-25400-maruti-hdfc-top-losers-407525"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,400; SMIDs advance",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "movers": {
     "down": {
-     "summary": "Maruti leads early losers on output-risk worries",
-     "why": "The carmaker flagged a production hit from a fire at a supplier, and it was among the top early losers.",
+     "summary": "IT and autos weigh on the benchmarks",
+     "why": "IT is the weakest sector as AI-linked shares globally fall on US chip export curbs, while Maruti is hit by an output warning.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "The worst-performing sector as global AI-linked stocks slide on US export curbs"
+      },
       {
        "name": "Maruti Suzuki",
        "dir": "down",
-       "line": "Said a supplier-plant fire could cut FY27 output by up to about 35,000 units"
+       "line": "Among top Nifty losers after flagging a supplier-fire hit to FY27 output"
       }
      ],
      "src": {
-      "title": "Zee Business: Stock Market Today: Sensex falls 250 points; Nifty slips below 25,400; Maruti, HDFC top losers",
-      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-250-points-nifty-slips-below-25400-maruti-hdfc-top-losers-407525"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,400; SMIDs advance",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
      }
     }
    }
@@ -51,47 +49,22 @@
  },
  "insights": [
   {
-   "key": "maruti-supplier-fire-1223",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Maruti among top losers on supplier fire",
-   "line": "The fire at a supplier on 12 Dec could cut FY27 output by up to about 35,000 units",
-   "more": [
-    "Maruti disclosed the estimate in a filing on 22 Dec",
-    "The stock had closed 0.1% lower on Tuesday",
-    "There was no loss of life or injury"
-   ],
-   "src": {
-    "title": "Upstox: Maruti Suzuki sees production impact in FY27 following fire incident at Haryana plant",
-    "url": "https://upstox.com/news/market-news/stocks/maruti-suzuki-shares-in-focus-as-carmaker-sees-production-impact-in-fy-27-following-fire-incident-haryana-plant/article-205477/"
-   },
-   "date": "2026-12-23",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "gift-nifty-1223",
    "tag": "Opening",
-   "impact": "neg",
-   "title": "Market opens below pre-open cues",
-   "line": "The Nifty opened at 25,409.60 and the Sensex fell about 256 points at the opening bell",
+   "impact": "watch",
+   "title": "Benchmarks pare losses as SMIDs advance",
+   "line": "The Sensex was down about 100 points after a deeper early dip",
    "more": [
-    "GIFT Nifty had pointed to a flat-to-positive start",
-    "HDFC Bank was also among the early losers"
+    "Media, metal and PSU bank indices outperformed",
+    "Tech Mahindra, IndiGo and Maruti were among the top Nifty losers"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls 250 points; Nifty slips below 25,400; Maruti, HDFC top losers",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-250-points-nifty-slips-below-25400-maruti-hdfc-top-losers-407525"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,400; SMIDs advance",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "date": "2026-12-23",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -103,25 +76,49 @@
    "key": "us-chips-1222",
    "tag": "Global",
    "impact": "neg",
-   "title": "AI chip curbs keep tech on the back foot",
-   "line": "Global AI-linked shares fell after the US passed an AI chip export-control bill",
+   "title": "IT leads losses after US chip curbs",
+   "line": "Nifty IT is the weakest sector as AI-linked shares fall globally",
    "more": [
-    "The Nasdaq fell about 1.1% on Tuesday as chip stocks slid",
+    "The US passed an AI chip export-control bill",
     "US PCE and GDP data are due later today"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: GIFT Nifty signals muted open; Asia mkts mixed as US to put curbs on AI exports",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,400; SMIDs advance",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "thread": "global-markets",
    "date": "2026-12-23",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "2100"
+   }
+  },
+  {
+   "key": "maruti-supplier-fire-1223",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Maruti among top Nifty losers",
+   "line": "A supplier fire could cut FY27 output by up to about 35,000 units",
+   "more": [
+    "Maruti disclosed the estimate in a filing on 22 Dec",
+    "Auto shares are among the drags on the benchmarks"
+   ],
+   "src": {
+    "title": "Upstox: Maruti Suzuki sees production impact in FY27 following fire incident at Haryana plant",
+    "url": "https://upstox.com/news/market-news/stocks/maruti-suzuki-shares-in-focus-as-carmaker-sees-production-impact-in-fy-27-following-fire-incident-haryana-plant/article-205477/"
+   },
+   "date": "2026-12-23",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "0845"
    }
   },
   {
