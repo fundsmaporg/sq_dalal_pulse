@@ -1,98 +1,109 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T16:36:02+05:30",
+ "generated_at": "2026-12-23T18:00:03+05:30",
  "date": "2026-12-23",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-23T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-23T18:00:00+05:30",
  "nifty": {
   "value": 25526.0,
   "pct": 0.24,
   "chg": 60.8
  },
  "mood": {
-  "label": "Modest recovery",
-  "score": 0.15,
-  "summary": "Indian equities closed modestly higher after a volatile day, with smallcaps and realty leading a broad late recovery while IT ended as the clear laggard.",
+  "label": "Steady into Thursday",
+  "score": 0.05,
+  "summary": "Indian equities head into Thursday with a slightly firmer tone after a late recovery, though IT remains weak and US inflation data tonight could swing global risk appetite.",
   "detail": {
-   "leaders": "Nifty Smallcap 100 and Nifty Realty, leading the rebound",
-   "laggards": "Nifty IT, the weakest sector at the close",
-   "tone": "A read on the finished session, much as in the previous note: a modest higher close after a weak morning, with breadth tilted towards smaller stocks.",
+   "leaders": "Smallcaps and realty, which led Wednesday's late recovery",
+   "laggards": "IT, the weakest sector, which may stay sensitive to US data and chip curbs",
+   "tone": "A forward-looking read for the next session: a little more cautious than the previous note's read of the close, as US inflation data tonight is a two-way risk.",
    "watch": [
+    "US November PCE inflation and final Q3 GDP tonight",
     "Wednesday's provisional FII/DII flows",
-    "US PCE inflation and GDP data due tonight",
     "Crude prices and the rupee"
    ],
    "src": {
-    "title": "DSIJ: Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28%",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
-   },
-   "movers": {
-    "up": {
-     "summary": "Smallcaps and realty lead the day's rebound",
-     "why": "Broad buying in smaller stocks and realty lifted the market from a weak start to a higher close.",
-     "names": [
-      {
-       "name": "Nifty Smallcap 100",
-       "dir": "up",
-       "move": "+1.22%",
-       "line": "Outpaced the benchmarks as the broader market led the recovery"
-      },
-      {
-       "name": "Nifty Realty",
-       "dir": "up",
-       "move": "+1.02%",
-       "line": "The top-performing sector at the close"
-      }
-     ],
-     "src": {
-      "title": "DSIJ: Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28%",
-      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
-     }
-    },
-    "down": {
-     "summary": "IT ends as the clear laggard",
-     "why": "IT stocks stayed under pressure all session as high crude and a weaker rupee weighed.",
-     "names": [
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "move": "-1.28%",
-       "line": "The worst-performing sector, falling while the market rose"
-      }
-     ],
-     "src": {
-      "title": "DSIJ: Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28%",
-      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
-     }
-    }
+    "title": "Investing.com/Reuters: US stock futures steady before inflation data; AI worries in focus",
+    "url": "https://investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071"
    }
   }
  },
  "insights": [
   {
+   "key": "us-pce-gdp-1223",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US PCE and GDP data due tonight",
+   "line": "Consensus sees headline PCE at 3.7% and core at 3.4%; Q3 GDP seen at 4.3%",
+   "more": [
+    "Markets largely price a 25 bp Fed rate hike in January, per CME FedWatch",
+    "Early US futures were steady to mixed, with Dow E-minis up about 0.32%",
+    "US markets close early on Thursday for Christmas Eve"
+   ],
+   "src": {
+    "title": "Investing.com/Reuters: US stock futures steady before inflation data; AI worries in focus",
+    "url": "https://investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-23",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "1800"
+   }
+  },
+  {
    "key": "psu-bank-rebound-1223",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Smallcaps lead as market closes higher",
-   "line": "The Nifty Smallcap 100 rose 1.22% to 19,832.50",
+   "title": "Market ended Wednesday modestly higher",
+   "line": "The Sensex closed 133.77 points higher at 82,965.33 after erasing early losses",
    "more": [
-    "The Sensex closed 133.77 points higher at 82,965.33",
-    "Realty gained 1.02%, the best sector"
+    "The Nifty Smallcap 100 rose 1.22% and realty gained 1.02%",
+    "Nifty IT fell 1.28%, the weakest sector"
    ],
    "src": {
     "title": "DSIJ: Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28%",
     "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
    },
    "date": "2026-12-23",
-   "slot": "1635",
-   "when": "16:35",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-23",
     "slot": "1235"
+   }
+  },
+  {
+   "key": "fii-selling-1221",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Wednesday's flow data not yet found",
+   "line": "Provisional FII/DII figures for the session had not been found by 18:00",
+   "more": [
+    "FIIs sold about ₹2,534 crore on Tuesday and DIIs bought about ₹3,331 crore",
+    "December to date, FIIs are net sellers and DIIs heavy buyers"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (22 Dec): FII −2,534 Cr, DII +3,331 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-23",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0700"
    }
   },
   {
@@ -114,35 +125,10 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "fii-selling-1221",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Wednesday's flow data still awaited",
-   "line": "Provisional FII/DII figures for the session were not yet out at 16:35",
-   "more": [
-    "FIIs sold about ₹2,534 crore on Tuesday and DIIs bought about ₹3,331 crore",
-    "December to date, FIIs are net sellers and DIIs heavy buyers"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII Data Today (22 Dec): FII −2,534 Cr, DII +3,331 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-23",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
    }
   },
   {
