@@ -1,70 +1,68 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T12:36:13+05:30",
+ "generated_at": "2026-12-23T13:06:31+05:30",
  "date": "2026-12-23",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-23T12:35:00+05:30",
+ "asof": "2026-12-23T13:05:00+05:30",
+ "nifty": {
+  "value": 25454.75,
+  "pct": -0.04,
+  "chg": -11.35,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Rangebound, soft",
-  "score": -0.25,
-  "summary": "Indian benchmarks are stuck in a narrow range below the flat line, with PSU banks recovering while a cluster of small caps remains locked in lower circuits.",
+  "label": "Recovery to flat",
+  "score": -0.05,
+  "summary": "Indian shares have clawed back most of the morning's losses and are hovering near the flat line in volatile trade, with mid and smallcaps outperforming and PSU banks firmer.",
   "detail": {
-   "leaders": "Nifty PSU Bank, rebounding after two losing sessions",
-   "laggards": "Small caps Ratnaveer and Hubtown at lower circuits, plus Maruti Suzuki",
-   "tone": "A read on market behaviour rather than a fresh timed print: a touch steadier than the previous note, with the benchmarks drifting sideways in a tight range.",
+   "leaders": "Nifty PSU Bank, snapping a two-day slide, with mid and smallcaps outperforming",
+   "laggards": "Maruti Suzuki, still weighed by its output warning, and IT names",
+   "tone": "A live read on the session: clearly firmer than the previous note, as the benchmarks rallied off the lows to trade around flat amid volatile swings.",
    "watch": [
-    "Whether PSU bank buying broadens",
-    "Pressure in small caps",
-    "US PCE inflation and GDP data due tonight"
+    "Whether the market can turn positive into the close",
+    "US PCE inflation and GDP data due tonight",
+    "Crude prices"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty PSU Bank reverses 2-day losing streak",
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,450; SMIDs outperform",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "movers": {
     "up": {
-     "summary": "PSU banks rebound after two days of losses",
-     "why": "State-run lenders are recovering some of the ground lost over the previous two sessions.",
+     "summary": "PSU banks rebound as broader stocks outperform",
+     "why": "State-run lenders are recovering after two losing sessions, and buying has spread into mid and smallcaps.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "up",
-       "line": "Reversed a two-day losing streak that began with a sharp fall on Monday"
+       "line": "Reversed a two-day losing streak after Monday's sharp fall"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty PSU Bank reverses 2-day losing streak",
+      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,450; SMIDs outperform",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
      }
     },
     "down": {
-     "summary": "Small caps hit lower circuits; Maruti stays weak",
-     "why": "Several small caps are locked at 20% lower circuits for a second day, and Maruti is down on an output warning.",
+     "summary": "Maruti and IT still lag the recovery",
+     "why": "Maruti is weighed by a supplier-fire output warning, and IT was the weakest sector through the morning.",
      "names": [
-      {
-       "name": "Ratnaveer Precision",
-       "dir": "down",
-       "move": "-20%",
-       "line": "Hit its lower circuit despite calling ED-raid rumours false and baseless"
-      },
-      {
-       "name": "Hubtown",
-       "dir": "down",
-       "move": "-20%",
-       "line": "Locked at its lower circuit for a second straight day"
-      },
       {
        "name": "Maruti Suzuki",
        "dir": "down",
-       "move": "down over 1%",
-       "line": "Slipped to ₹13,411 intraday on a supplier-fire output warning"
+       "line": "Warned a supplier fire may cut FY27 output by up to 35,000 vehicles"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "The weakest sector through the morning session"
       }
      ],
      "src": {
-      "title": "Business Standard: Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
-      "url": "https://www.business-standard.com/amp/markets/news/ratnaveer-hubtown-agi-infra-motisons-tank-20-for-second-straight-day-126122300151_1.html"
+      "title": "Business Standard: Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
+      "url": "https://business-standard.com/markets/news/maruti-suzuki-shares-dip-as-fire-incident-may-hurt-production-by-35k-units-126122300222_1.html"
      }
     }
    }
@@ -72,23 +70,23 @@
  },
  "insights": [
   {
-   "key": "smallcap-circuits-1223",
+   "key": "psu-bank-rebound-1223",
    "tag": "Stocks",
-   "impact": "neg",
-   "title": "Small caps locked at 20% lower circuits",
-   "line": "Hubtown, Ratnaveer, AGI Infra and Motisons fell 20% for a second day",
+   "impact": "pos",
+   "title": "Market recovers to flat as SMIDs lead",
+   "line": "The Sensex was flat at 82,840.97 at 1 pm after being down over 250 points at noon",
    "more": [
-    "Sunshine Pictures, Commercial Syn Bags and Manaksia Coated Metals were also locked",
-    "Ratnaveer called rumours of an ED raid false and baseless"
+    "Mid and smallcap indices outperformed",
+    "Nifty PSU Bank reversed a two-day losing streak"
    ],
    "src": {
-    "title": "Business Standard: Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
-    "url": "https://www.business-standard.com/amp/markets/news/ratnaveer-hubtown-agi-infra-motisons-tank-20-for-second-straight-day-126122300151_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,450; SMIDs outperform",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
    },
    "date": "2026-12-23",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-23",
@@ -99,19 +97,19 @@
    "key": "maruti-supplier-fire-1223",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Maruti slips over 1% on supplier fire",
-   "line": "Opened at ₹13,525 and fell to an intraday low of ₹13,411",
+   "title": "Maruti lags on supplier-fire warning",
+   "line": "The stock fell to an intraday low of ₹13,411 earlier in the session",
    "more": [
     "A supplier fire could hit FY27 output by up to 35,000 vehicles",
-    "Auto shares are among the drags on the benchmarks"
+    "Auto shares were among the morning's drags"
    ],
    "src": {
     "title": "Business Standard: Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
     "url": "https://business-standard.com/markets/news/maruti-suzuki-shares-dip-as-fire-incident-may-hurt-production-by-35k-units-126122300222_1.html"
    },
    "date": "2026-12-23",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -120,23 +118,23 @@
    }
   },
   {
-   "key": "psu-bank-rebound-1223",
+   "key": "smallcap-circuits-1223",
    "tag": "Stocks",
-   "impact": "pos",
-   "title": "PSU banks snap a two-day losing streak",
-   "line": "Nifty PSU Bank turned higher after Monday's sharp sell-off",
+   "impact": "neg",
+   "title": "Some small caps still at lower circuits",
+   "line": "Hubtown, Ratnaveer and AGI Infra were locked at 20% lower circuits for a second day",
    "more": [
-    "The benchmarks are stuck in a range in the latest update",
-    "JBM Auto and Capri Global led smallcap losses"
+    "Ratnaveer called rumours of an ED raid false and baseless",
+    "The broader smallcap index is outperforming despite them"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range, down 100 pts; Nifty PSU Bank reverses 2-day losing streak",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+    "title": "Business Standard: Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
+    "url": "https://www.business-standard.com/amp/markets/news/ratnaveer-hubtown-agi-infra-motisons-tank-20-for-second-straight-day-126122300151_1.html"
    },
    "date": "2026-12-23",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-23",
