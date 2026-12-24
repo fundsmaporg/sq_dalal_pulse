@@ -1,49 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-24T10:36:15+05:30",
+ "generated_at": "2026-12-24T11:05:54+05:30",
  "date": "2026-12-24",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-24T10:35:00+05:30",
- "nifty": {
-  "value": 25400.1,
-  "pct": -0.49,
-  "chg": -125.9,
-  "asof_quote": "10:00"
- },
- "metrics": {
-  "brent_usd": {
-   "value": 90.3,
-   "asof": "2026-12-24 morning",
-   "approx": true,
-   "src": {
-    "title": "News24: Stock market today: Sensex, Nifty slip ahead of Christmas holiday",
-    "url": "https://news24online.com/business/stock-market-today-sensex-nifty-trade-lower-in-cautious-christmas-eve-session-as-fiis-remain-subdued/965677"
-   }
-  }
- },
+ "asof": "2026-12-24T11:05:00+05:30",
  "mood": {
-  "label": "Selling deepens",
-  "score": -0.45,
-  "summary": "Selling has deepened in Indian shares on Christmas Eve, with the Sensex sliding to the day's low as FMCG, IT and auto names weigh while realty holds up.",
+  "label": "Heavy pre-holiday",
+  "score": -0.4,
+  "summary": "Indian shares remain under pressure in thin pre-holiday trade, with FMCG, IT and autos weighing as hot US inflation lifts rate-hike bets and foreign investors stay cautious.",
   "detail": {
-   "leaders": "Nifty Realty, the top sector, and Carlsberg India on its debut",
-   "laggards": "Nifty FMCG, the weakest sector, with HUL and Bharti Airtel among top losers",
-   "tone": "A live read on the session: weaker than the previous note, with the selling broadening and the Sensex hitting its session low.",
+   "leaders": "Nifty Realty, holding firm, and Carlsberg India on its debut",
+   "laggards": "Nifty FMCG and Bharti Airtel, among the morning's biggest drags",
+   "tone": "A read on market behaviour rather than a fresh timed print: much as in the previous note, the market is holding near the lower end of the morning's range.",
    "watch": [
-    "Whether the benchmarks find support near the day's low",
+    "Any short-covering before the Christmas break",
     "Crude near $90 a barrel",
-    "Thin pre-holiday volumes"
+    "Foreign flows"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+    "title": "HDFC Sky: Stock Market Today: Sensex Falls 195 Points, Nifty Slips",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-24-2026-open-report-sensex-nifty-decline-in-early-trade-as-hot-us-inflation-lifts-rate-hike-bets"
    },
    "movers": {
     "up": {
-     "summary": "Realty and a strong IPO debut buck the slide",
-     "why": "Realty is the only sector holding firm, while Carlsberg India rallies after heavy IPO demand.",
+     "summary": "Realty and Carlsberg India buck the slide",
+     "why": "Realty has held firm through the morning, and Carlsberg India is trading well above its IPO price.",
      "names": [
       {
        "name": "Nifty Realty",
@@ -63,8 +46,8 @@
      }
     },
     "down": {
-     "summary": "FMCG and heavyweights lead the decline",
-     "why": "FMCG is the weakest sector, and IT and autos are also weighing on the benchmarks.",
+     "summary": "FMCG and heavyweights keep the benchmarks lower",
+     "why": "FMCG is the weakest sector, while IT and autos also weigh amid rate worries.",
      "names": [
       {
        "name": "Nifty FMCG",
@@ -87,22 +70,71 @@
  },
  "insights": [
   {
+   "key": "us-pce-gdp-1223",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Hot US inflation lifts rate-hike bets",
+   "line": "Hotter US inflation data and rising rate expectations weighed from the open",
+   "more": [
+    "FII outflows added to the caution",
+    "US core PCE inflation hit a three-year high in November"
+   ],
+   "src": {
+    "title": "HDFC Sky: Stock Market Today: Sensex Falls 195 Points, Nifty Slips",
+    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-24-2026-open-report-sensex-nifty-decline-in-early-trade-as-hot-us-inflation-lifts-rate-hike-bets"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-24",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-23",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "nse-holiday-1225",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Markets shut for Christmas on Friday",
+   "line": "Indian exchanges are closed on 25 December after today's session",
+   "more": [
+    "Traders were cautious ahead of the holiday break",
+    "Volumes are thin on Christmas Eve"
+   ],
+   "src": {
+    "title": "News24: Stock market today: Sensex, Nifty slip ahead of Christmas holiday",
+    "url": "https://news24online.com/business/stock-market-today-sensex-nifty-trade-lower-in-cautious-christmas-eve-session-as-fiis-remain-subdued/965677"
+   },
+   "date": "2026-12-24",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-24",
+    "slot": "1105"
+   }
+  },
+  {
    "key": "gift-nifty-1224",
    "tag": "Opening",
    "impact": "neg",
-   "title": "Sensex slides to day's low",
-   "line": "The Sensex was down about 600 points at its low; IT, FMCG and autos weighed",
+   "title": "IT, FMCG and autos weigh on benchmarks",
+   "line": "HUL, Bharti Airtel and UltraTech Cement were the top Nifty losers at 10 am",
    "more": [
-    "At 10 am the Sensex was down 435.32 points at 82,530.01",
-    "HUL, Bharti Airtel and UltraTech Cement were the top Nifty losers"
+    "The Sensex was down 435.32 points at 82,530.01 at 10 am",
+    "Nifty Realty was the top-performing sector"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
    },
    "date": "2026-12-24",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -129,7 +161,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "0845"
@@ -154,7 +186,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1800"
@@ -232,31 +264,6 @@
    "first_seen": {
     "date": "2026-12-24",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "us-pce-gdp-1223",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Stocks shrug off hot US inflation",
-   "line": "US core PCE hit a three-year high of 3.4%, but equities rallied anyway",
-   "more": [
-    "Falling oil prices helped fuel the rebound",
-    "Markets still lean towards a Fed rate hike in January"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-24",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1800"
    }
   },
   {
