@@ -1,25 +1,44 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-24T16:06:00+05:30",
+ "generated_at": "2026-12-24T16:36:17+05:30",
  "date": "2026-12-24",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-24T16:05:00+05:30",
+ "asof": "2026-12-24T16:35:00+05:30",
  "nifty": {
-  "value": 25280.0,
+  "value": 25280.4,
   "pct": -0.96,
-  "chg": -246.0,
-  "approx": true
+  "chg": -245.6
+ },
+ "metrics": {
+  "fii_net_cr": {
+   "value": 14.3,
+   "asof": "2026-12-23 provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (23 Dec): FII +14.3 Cr, DII +161 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": 161,
+   "asof": "2026-12-23 provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (23 Dec): FII +14.3 Cr, DII +161 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  }
  },
  "mood": {
-  "label": "Heavy holiday close",
+  "label": "Rate fears bite",
   "score": -0.5,
-  "summary": "Indian shares closed sharply lower in thin pre-Christmas trade, with losses broad across IT, FMCG, autos and realty as fears of higher interest rates weighed.",
+  "summary": "Indian equities ended the holiday-shortened week's last session firmly in the red, with IT, FMCG and realty leading broad losses as US rate worries dominated.",
   "detail": {
    "leaders": "Nifty Bank, the most resilient index, plus Carlsberg India on its debut",
    "laggards": "Nifty IT and Nifty FMCG, both down about 2%, with autos and realty",
-   "tone": "A read on the finished session: little changed from the previous note's late-afternoon read, with the market ending near the day's lows before the Christmas break.",
+   "tone": "A read on the finished session, unchanged from the previous note: a broad, heavy close ahead of the Christmas break.",
    "watch": [
     "Global cues over the Christmas break",
     "Provisional FII/DII flows",
@@ -92,18 +111,19 @@
    "tag": "Stocks",
    "impact": "neg",
    "title": "Sensex tanks 786 points before Christmas",
-   "line": "The Nifty settled at 25,280 as IT and FMCG indices slumped about 2% each",
+   "line": "The Sensex closed at 82,179.20 and the Nifty at 25,280.40, down 0.96%",
    "more": [
-    "Fears of higher interest rates weighed in thin trade",
-    "Nifty Bank outperformed by declining the least"
+    "IT and FMCG indices slumped about 2% each",
+    "Nifty Bank outperformed by declining the least",
+    "One report put the Sensex close at 82,185.83"
    ],
    "src": {
     "title": "Business Standard: Stock Market Close: Sensex tanks 786 pts, Nifty at 25,280; IT, FMCG indices slump 2% each",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
    },
    "date": "2026-12-24",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -127,13 +147,38 @@
    },
    "thread": "us-rates",
    "date": "2026-12-24",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-23",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "fii-selling-1221",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "FIIs near-flat on Wednesday",
+   "line": "Provisional data: FIIs bought a net ₹14 crore and DIIs ₹161 crore on 23 Dec",
+   "more": [
+    "That followed heavy FII selling of about ₹9,430 crore on 21 Dec",
+    "Thursday's provisional figures were not yet out"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (23 Dec): FII +14.3 Cr, DII +161 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-24",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0700"
    }
   },
   {
@@ -151,8 +196,8 @@
     "url": "https://news24online.com/business/stock-market-today-sensex-nifty-trade-lower-in-cautious-christmas-eve-session-as-fiis-remain-subdued/965677"
    },
    "date": "2026-12-24",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -329,31 +374,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-selling-1221",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Wednesday's flow data unclear",
-   "line": "Some trackers show near-flat provisional FII and DII buying, but dates conflict",
-   "more": [
-    "Kotak Neo lists FIIs at +₹14.33 crore and DIIs at +₹160.50 crore for 23 Dec",
-    "Trendlyne shows the same figures under 22 Dec, so treat them with caution"
-   ],
-   "src": {
-    "title": "Kotak Neo: FII DII Data",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-24",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
     "slot": "0700"
    }
   },
