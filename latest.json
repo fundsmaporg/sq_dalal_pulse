@@ -1,60 +1,134 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-23T21:00:05+05:30",
- "date": "2026-12-23",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-23T21:00:00+05:30",
+ "generated_at": "2026-12-24T06:59:56+05:30",
+ "date": "2026-12-24",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-24T07:00:00+05:30",
  "nifty": {
   "value": 25526.0,
   "pct": 0.24,
   "chg": 60.8
  },
  "mood": {
-  "label": "Cautious into Thursday",
-  "score": -0.05,
-  "summary": "Indian equities look set for a cautious, range-bound Thursday as sticky US core inflation keeps Fed rate-hike bets alive, though Wall Street is taking the data calmly so far.",
+  "label": "Firmer start likely",
+  "score": 0.3,
+  "summary": "Indian equities look set for a firmer start after a broad rebound on Wall Street led by tech stocks and easing oil prices, though sticky US inflation keeps rate worries in play.",
   "detail": {
-   "leaders": "Smallcaps and realty, which led Wednesday's recovery",
-   "laggards": "IT, sensitive to US rate expectations and chip curbs",
-   "tone": "A forward-looking read for the next session: a shade more cautious than the previous note now that US core inflation has hit a three-year high, though US stocks are steady.",
+   "leaders": "IT and tech-linked names could take cues from the overnight Nasdaq and Nvidia rally",
+   "laggards": "Rate-sensitive sectors may stay wary after hot US core inflation",
+   "tone": "A forward-looking read for Thursday's session, firmer than the previous note now that US stocks closed strongly higher despite the inflation data.",
    "watch": [
-    "How US stocks close after the PCE data",
-    "Wednesday's provisional FII/DII flows",
-    "Crude prices and the rupee"
+    "Whether easing oil prices hold through Asian trade",
+    "Foreign flows after mixed provisional readings",
+    "Thin holiday-week volumes"
    ],
    "src": {
-    "title": "TipRanks: U.S. Stocks Edge Higher as Traders Digest 3.8% November PCE Inflation",
-    "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-traders-digest-3-8-november-pce-inflation"
+    "title": "Yahoo Finance: Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
    }
   }
  },
  "insights": [
   {
-   "key": "us-pce-gdp-1223",
+   "key": "us-close-1223",
    "tag": "Global",
-   "impact": "neg",
-   "title": "US core PCE hits three-year high of 3.4%",
-   "line": "Headline PCE eased to 3.8% in November from 3.9%, above the 3.7% expected",
+   "impact": "pos",
+   "title": "Dow closes above 50,000 for the first time",
+   "line": "The Dow rose about 0.7%, the S&P 500 0.8% and the Nasdaq 1.1% on Wednesday",
    "more": [
-    "Core PCE rose 3.4% year on year, the highest since November 2023",
-    "The data reinforced bets on a Fed rate hike in January",
-    "Consumer spending rose 0.4% in the month"
+    "The S&P 500 closed at 7,378.44 and the Nasdaq at 25,028.96",
+    "Nvidia rose 4.36% as tech recovered",
+    "The VIX fell about 9.6% to 15.68"
    ],
    "src": {
-    "title": "StockAnalysis: US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%, highest since 2023",
-    "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+    "title": "WTOP/AP: How major US stock indexes fared Wednesday 12/23/2026",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-24",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-24",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "us-pce-gdp-1223",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Stocks shrug off hot US inflation",
+   "line": "US core PCE hit a three-year high of 3.4%, but equities rallied anyway",
+   "more": [
+    "Falling oil prices helped fuel the rebound",
+    "Markets still lean towards a Fed rate hike in January"
+   ],
+   "src": {
+    "title": "Yahoo Finance: Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
    },
    "thread": "us-rates",
-   "date": "2026-12-23",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2026-12-24",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-23",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "us-china-truce-1223",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US-China trade truce extended to July",
+   "line": "The extension was cited among drivers of Wednesday's US rally",
+   "more": [
+    "It eases one source of global trade uncertainty",
+    "Chip export curbs remain a separate overhang for tech"
+   ],
+   "src": {
+    "title": "Vistap Global: Daily market summary December 23 2026",
+    "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+   },
+   "date": "2026-12-24",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-24",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-selling-1221",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Wednesday's flow data unclear",
+   "line": "Some trackers show near-flat provisional FII and DII buying, but dates conflict",
+   "more": [
+    "Kotak Neo lists FIIs at +₹14.33 crore and DIIs at +₹160.50 crore for 23 Dec",
+    "Trendlyne shows the same figures under 22 Dec, so treat them with caution"
+   ],
+   "src": {
+    "title": "Kotak Neo: FII DII Data",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-24",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0700"
    }
   },
   {
@@ -74,9 +148,9 @@
    "thread": "global-markets",
    "date": "2026-12-23",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Wed · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
     "slot": "2100"
@@ -98,37 +172,12 @@
    },
    "date": "2026-12-23",
    "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "fii-selling-1221",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Wednesday's flow data not yet found",
-   "line": "Provisional FII/DII figures for the session had not been found by 18:00",
-   "more": [
-    "FIIs sold about ₹2,534 crore on Tuesday and DIIs bought about ₹3,331 crore",
-    "December to date, FIIs are net sellers and DIIs heavy buyers"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII Data Today (22 Dec): FII −2,534 Cr, DII +3,331 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-23",
-   "slot": "1800",
-   "when": "18:00",
+   "when": "Wed · 21:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
+    "date": "2026-12-23",
+    "slot": "1235"
    }
   },
   {
@@ -148,7 +197,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-23",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Wed · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -172,7 +221,7 @@
    },
    "date": "2026-12-23",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Wed · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -196,7 +245,7 @@
    },
    "date": "2026-12-23",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Wed · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -220,7 +269,7 @@
    },
    "date": "2026-12-23",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Wed · 13:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -244,7 +293,7 @@
    },
    "date": "2026-12-23",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Wed · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -268,7 +317,7 @@
    },
    "date": "2026-12-23",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Wed · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -293,7 +342,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-23",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Wed · 11:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -317,7 +366,7 @@
    },
    "date": "2026-12-23",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Wed · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -341,7 +390,7 @@
    },
    "date": "2026-12-23",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Wed · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -863,7 +912,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "slot": "0845"
    }
   },
@@ -937,8 +986,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0845"
+    "date": "2026-12-18",
+    "slot": "0700"
    }
   },
   {
@@ -1083,7 +1132,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "slot": "1035"
    }
   },
@@ -1104,11 +1153,11 @@
    "date": "2026-12-18",
    "slot": "1135",
    "when": "Fri · 11:35",
-   "updated": true,
+   "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1105"
+    "date": "2026-12-18",
+    "slot": "1135"
    }
   },
   {
@@ -1278,498 +1327,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-18",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-live-1217",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street surges as chip stocks rally",
-   "line": "S&P 500 up about 2% and Nasdaq about 3% in live trade, per Yahoo Finance",
-   "more": [
-    "The Dow was up about 1.3%",
-    "Micron reports results after the US close",
-    "Futures rose earlier after Trump expanded a White House AI accord, per Benzinga"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-17",
-   "slot": "2100",
-   "when": "Thu · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "smid-recovery-1217",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Smaller stocks outshone the benchmarks",
-   "line": "Midcaps and smallcaps led Thursday's recovery from the morning lows",
-   "more": [
-    "Ircon International jumped about 10% in the afternoon",
-    "Nifty IT fell the most; pharma and healthcare rose the most"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1800",
-   "when": "Thu · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "close-1217",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Muted close after a volatile day",
-   "line": "Sensex edged higher and the Nifty ended little changed; SMIDs shone",
-   "more": [
-    "Nifty IT declined the most among sectors",
-    "Nifty Pharma and Nifty Healthcare rose the most",
-    "Business Standard's figures for the Nifty close differ slightly between headline and text"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1635",
-   "when": "Thu · 16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "recovery-1217",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Sector split held through the session",
-   "line": "Metals, pharma, healthcare and PSU banks gained; IT, autos and FMCG lagged",
-   "more": [
-    "Nifty IT, Nifty Auto and Nifty FMCG were the worst hit at 2 pm",
-    "Benchmarks swung between gains and losses through the afternoon"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1535",
-   "when": "Thu · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "asia-ai-rotation-1217",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Funds rotate to Asia's AI stocks",
-   "line": "HDFC Sky cites a shift of money into AI-heavy Asian tech as a drag on India",
-   "more": [
-    "IT stocks have been among the weakest all day",
-    "Infosys fell about 2% in the morning"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
-   },
-   "date": "2026-12-17",
-   "slot": "1505",
-   "when": "Thu · 15:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "vix-1217",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "India VIX dips about 3%",
-   "line": "Expected volatility is easing even as the benchmarks gyrate",
-   "more": [
-    "The fall comes after the VIX rose on Wednesday's sharp selloff",
-    "The benchmarks have recovered from a deep morning loss"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "thread": "volatility",
-   "date": "2026-12-17",
-   "slot": "1435",
-   "when": "Thu · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "ircon-1217",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Ircon International jumps about 10%",
-   "line": "The rail PSU is among the day's standout gainers, per Business Standard",
-   "more": [
-    "No trigger for the move had been reported by 2 pm",
-    "Midcaps and smallcaps have outpaced the benchmarks today"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1405",
-   "when": "Thu · 14:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "pharma-1217",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Pharma and healthcare still lead sectors",
-   "line": "Nifty Pharma and Nifty Healthcare were up about 1% each at midday",
-   "more": [
-    "Metals and PSU banks were also in the green",
-    "IT, autos and FMCG remained the weakest sectors"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; Nifty Pharma, Nifty Healthcare rise 1% each",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1335",
-   "when": "Thu · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "drought-inflation-1217",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Sticky inflation adds to the worries",
-   "line": "Analysts flag sticky inflation alongside oil as drags on Indian shares",
-   "more": [
-    "Upstox links the day's weakness to intensifying drought and rising inflation",
-    "Rate-sensitive stocks such as Eicher Motors were among the early losers"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
-   },
-   "date": "2026-12-17",
-   "slot": "1305",
-   "when": "Thu · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "infosys-it-1217",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Infosys drops about 2%, weighing on IT",
-   "line": "Infosys has been among the top Nifty losers through the morning",
-   "more": [
-    "Nifty IT was among the worst-hit sectors at 11 am",
-    "IT fell sharply on Wednesday too"
-   ],
-   "src": {
-    "title": "India TV: 17 December, 2026 Stock Market Updates: Sensex falls 129 points, Nifty below 25,600, Infosys drops 2%",
-    "url": "https://www.indiatvnews.com/business/markets/17-december-2026-stock-market-updates-sensex-falls-129-points-nifty-below-25-600-infosys-drops-2-pc-2026-12-17-1062094"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-17",
-   "slot": "1205",
-   "when": "Thu · 12:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1205"
-   }
-  },
-  {
-   "key": "honasa-block",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Honasa block deal follows a September sale",
-   "line": "Peak XV, Sequoia and Redwood reported to sell 9.9% for about Rs 1,600 crore",
-   "more": [
-    "In September, a Rs 643 crore block deal saw about 4.4% of equity change hands",
-    "The stock fell about 5% after that deal, per Kotak Neo"
-   ],
-   "src": {
-    "title": "Kotak Neo: Honasa Consumer Shares Fall 5% After Rs 643-Crore Block Deal",
-    "url": "https://www.kotakneo.com/news/stocks/honasa-consumer-share-price-block-deal-643-crore/"
-   },
-   "date": "2026-12-17",
-   "slot": "1105",
-   "when": "Thu · 11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "ai-chip-rebound",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "AI trade revives globally",
-   "line": "Renewed appetite for AI stocks is in focus, per Business Standard's live blog",
-   "more": [
-    "Comes after a chip-led rally on Wall Street on Wednesday",
-    "Infosys was still among the top Nifty losers this morning"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1035",
-   "when": "Thu · 10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "open-1217",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Only metals and PSU banks gaining",
-   "line": "Gains in the two sectors were modest, at up to about 0.3%",
-   "more": [
-    "Shriram Finance was also among the top Nifty losers",
-    "Autos and FMCG remain the weakest sectors"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty around 25,500; Nifty Auto, Nifty FMCG down 1% each",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
-   },
-   "date": "2026-12-17",
-   "slot": "1035",
-   "when": "Thu · 10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "stocks-1217",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Patanjali Foods sets Rs 965 crore buyback",
-   "line": "Open-market buyback of up to 2.41 crore shares at up to Rs 400 each",
-   "more": [
-    "Maximum price is a 21.21% premium to about Rs 330, per Zee Business",
-    "Buyback is via the open-market route"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch Today (Dec 17): L&T, Patanjali Foods, BPCL, Maruti Suzuki, Honasa Consumer and more",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-17-lt-patanjali-foods-bpcl-maruti-suzuki-honasa-consumer-and-more-407200"
-   },
-   "date": "2026-12-17",
-   "slot": "1005",
-   "when": "Thu · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "gift-nifty-1217",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "GIFT Nifty points to a soft start",
-   "line": "Futures slipped through the morning despite Wall Street's rebound",
-   "more": [
-    "DSIJ called the 7 am reading a muted start",
-    "Zee Business saw GIFT Nifty about 99 points below Nifty futures' close at 8:15 am"
-   ],
-   "src": {
-    "title": "Zee Business: India-EU FTA: what does the trade deal mean for Sensex, Nifty and key sectors?",
-    "url": "https://zeebiz.com/market-news/news-india-eu-fta-what-does-the-trade-deal-mean-for-sensex-nifty-and-key-sectors-407201"
-   },
-   "date": "2026-12-17",
-   "slot": "0845",
-   "when": "Thu · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-close-1216",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Chipmakers lead Wall Street rebound",
-   "line": "S&P 500 rose 1.17% and the Nasdaq 1.48%; the Dow added 0.43%",
-   "more": [
-    "Trump signalled willingness to sell more chips to China",
-    "Micron and Nvidia led AI stocks higher",
-    "VIX fell 6.4%"
-   ],
-   "src": {
-    "title": "CEO Economy: S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-17",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "india-eu-fta",
-   "tag": "Policy",
-   "impact": "pos",
-   "title": "India and EU sign landmark FTA",
-   "line": "Signed in Brussels in the presence of PM Modi, Costa and von der Leyen",
-   "more": [
-    "ANI: over 99% of Indian exports by value get preferential access",
-    "Business Standard headline cites 93% duty-free access",
-    "European Parliament consent still needed"
-   ],
-   "src": {
-    "title": "ANI: India, EU sign landmark FTA in presence of PM Modi, EU leaders Costa, von der Leyen",
-    "url": "https://www.aninews.in/news/world/europe/india-eu-sign-landmark-fta-in-presence-of-pm-modi-eu-leaders-costa-von-der-leyen20261216204729/"
-   },
-   "thread": "india-eu-fta",
-   "date": "2026-12-17",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "asia-open-1217",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Asian chip stocks rebound",
-   "line": "Kospi up about 1.7% and Nikkei 1.6% in early trade",
-   "more": [
-    "Kospi had jumped about 3% at the open",
-    "Gains follow Wall Street's chip rally"
-   ],
-   "src": {
-    "title": "JBizNews: South Korean and Japanese stocks rise after Wall Street chip rally",
-    "url": "https://jbiznews.com/south-korean-and-japanese-stocks-rise-after-wall-street-chip-rally/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-17",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "crude-pullback-1211",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Brent rebounds to about $85.5",
-   "line": "Oil jumped about 2.8% on Wednesday after a surprise drop in US crude stocks",
-   "more": [
-    "Brent had settled at $83.17 on Tuesday, its lowest since early August",
-    "Higher crude weighed on the rupee"
-   ],
-   "src": {
-    "title": "FinanceFeeds: Oil price today: Brent $85.54 after surprise US stock draw",
-    "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-17",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "rupee-1216",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee slips to 92.11 per dollar",
-   "line": "Fell 12 paise on Wednesday on higher crude and weak equities",
-   "more": [
-    "The US trade deal and foreign inflows limited the fall",
-    "One analyst sees a 91.85 to 92.50 range"
-   ],
-   "src": {
-    "title": "Metro Vaartha: Rupee sheds 12 paise to settle at 92.11 against US dollar",
-    "url": "https://english.metrovaartha.com/economy/market/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar"
-   },
-   "thread": "rupee",
-   "date": "2026-12-17",
-   "slot": "0700",
-   "when": "Thu · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-17",
     "slot": "0700"
    }
   }
