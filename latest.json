@@ -1,54 +1,105 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-24T08:46:13+05:30",
+ "generated_at": "2026-12-24T09:26:27+05:30",
  "date": "2026-12-24",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-24T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-24T09:25:00+05:30",
  "nifty": {
-  "value": 25526.0,
-  "pct": 0.24,
-  "chg": 60.8
+  "value": 25490.45,
+  "pct": -0.14,
+  "chg": -35.55,
+  "asof_quote": "09:15"
  },
  "mood": {
-  "label": "Muted start likely",
-  "score": 0.0,
-  "summary": "Indian equities are set for a muted to slightly soft open, with early overseas trade lagging despite Wall Street's rally, as traders weigh hot US inflation against easing crude.",
+  "label": "Soft open",
+  "score": -0.15,
+  "summary": "Indian shares opened modestly lower on Christmas Eve, in line with soft pre-open cues, as FMCG names lagged and US rate worries outweighed Wall Street's overnight rally.",
   "detail": {
-   "leaders": "BEL on new orders; tech names may draw support from the overnight US tech rally",
-   "laggards": "Rate-sensitive sectors after hot US inflation keeps Fed hike bets alive",
-   "tone": "A forward-looking read for the open: softer than the previous note expected, as early GIFT Nifty trade points to a flat-to-weak start rather than a firm one.",
+   "leaders": "No clear leaders sourced in the first trades",
+   "laggards": "FMCG shares, the early underperformers",
+   "tone": "A live read on the first trades: in line with the previous note's expectation of a muted to slightly weak start.",
    "watch": [
-    "Crude after reports that no immediate US action on Iran is planned",
-    "Whether domestic buying offsets foreign caution",
-    "Holiday-thinned volumes before Christmas"
+    "Carlsberg India's market debut",
+    "Whether the early dip deepens or fades",
+    "Crude after easing Iran tensions"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-24-december-2026-gift-nifty-signals-weak-start-global-cues-crude-oil-and-us-inflation-in-focus/"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty below 25,500; FMCG shares underperform",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
    }
   }
  },
  "insights": [
   {
-   "key": "gift-nifty-1224",
-   "tag": "Opening",
+   "key": "carlsberg-ipo-1217",
+   "tag": "Listing",
    "impact": "watch",
-   "title": "GIFT Nifty points to a muted open",
-   "line": "GIFT Nifty was at 25,482 at 7:01 am, about 44 points below Wednesday's Nifty close",
+   "title": "Carlsberg India makes its market debut",
+   "line": "Shares list on NSE and BSE today after a ₹3,672.80 crore IPO priced at ₹425",
    "more": [
-    "A later reading at 7:24 am put it at 25,472.50",
-    "Kotak sees resistance near 25,670–25,700"
+    "The issue drew about 64.75 times subscription",
+    "It was entirely an offer for sale by the parent",
+    "Grey-market premium estimates are unofficial and varied"
    ],
    "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty Signals Weak Start; U.S. Inflation, Crude Oil and Global Technology Rally in Focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-us-inflation-crude-oil-and-global-technology-rally-in-focus-61167"
+    "title": "MarketScreener: Carlsberg India IPO fully subscribed as investors back premium beer push",
+    "url": "https://www.marketscreener.com/news/carlsberg-india-ipo-fully-subscribed-as-investors-back-premium-beer-push-ce7850ddde88f222"
+   },
+   "thread": "mega-ipos-2026",
+   "date": "2026-12-24",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-19",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "gift-nifty-1224",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Market opens lower on rate worries",
+   "line": "The Sensex was down about 99 points at 9:15 am; the Nifty opened at 25,490.45",
+   "more": [
+    "Persistent US inflation and Fed rate-hike expectations weighed",
+    "FMCG shares underperformed early"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex slips 100 points, Nifty below 25,500; Bharti Airtel down over 1%",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-slips-100-points-nifty-below-25500-bharti-airtel-down-over-1-407605"
    },
    "date": "2026-12-24",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-24",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "bel-orders-1224",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "BEL in focus on ₹1,035 crore orders",
+   "line": "Orders since 10 Dec span electronic warfare, communications and tank subsystems",
+   "more": [
+    "EVMs, software, upgrades and services are also included",
+    "It is among the day's stocks in focus"
+   ],
+   "src": {
+    "title": "Zee Business: Stocks to Watch Today (Dec 24): BEL, Eicher Motors, CESC, Clean Max, Avenue Supermarts and more",
+    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-24-bel-eicher-motors-cesc-clean-max-avenue-supermarts-and-more-407602"
+   },
+   "date": "2026-12-24",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-24",
@@ -74,33 +125,9 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-22",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "bel-orders-1224",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "BEL wins ₹1,035 crore of new orders",
-   "line": "Orders since 10 Dec cover electronic warfare, communications and tank subsystems",
-   "more": [
-    "EVMs, software, upgrades and services are also included",
-    "BEL is among the stocks in focus today"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch Today (Dec 24): BEL, Eicher Motors, CESC, Clean Max, Avenue Supermarts and more",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-24-bel-eicher-motors-cesc-clean-max-avenue-supermarts-and-more-407602"
-   },
-   "date": "2026-12-24",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-24",
     "slot": "0845"
    }
   },
@@ -122,7 +149,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
     "slot": "0845"
@@ -664,30 +691,6 @@
    "first_seen": {
     "date": "2026-12-21",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "carlsberg-ipo-1217",
-   "tag": "Listing",
-   "impact": "pos",
-   "title": "Carlsberg India IPO ends heavily oversubscribed",
-   "line": "One tracker puts final subscription at 64.75x for the ₹3,673 crore offer",
-   "more": [
-    "The figure is from a single source; its QIB number is unconfirmed",
-    "Allotment is expected on December 22 and listing on December 24"
-   ],
-   "src": {
-    "title": "IPOGuru: Carlsberg India IPO Subscribed 64.75x, Retail 7.84x",
-    "url": "https://www.ipoguru.in/news/carlsberg-india-ipo-final-subscription"
-   },
-   "date": "2026-12-21",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1800"
    }
   },
   {
