@@ -1,43 +1,85 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-24T10:06:16+05:30",
+ "generated_at": "2026-12-24T10:36:15+05:30",
  "date": "2026-12-24",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-24T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-24T10:35:00+05:30",
+ "nifty": {
+  "value": 25400.1,
+  "pct": -0.49,
+  "chg": -125.9,
+  "asof_quote": "10:00"
+ },
+ "metrics": {
+  "brent_usd": {
+   "value": 90.3,
+   "asof": "2026-12-24 morning",
+   "approx": true,
+   "src": {
+    "title": "News24: Stock market today: Sensex, Nifty slip ahead of Christmas holiday",
+    "url": "https://news24online.com/business/stock-market-today-sensex-nifty-trade-lower-in-cautious-christmas-eve-session-as-fiis-remain-subdued/965677"
+   }
+  }
+ },
  "mood": {
-  "label": "Mildly lower",
-  "score": -0.2,
-  "summary": "Indian shares are trading lower in thin Christmas Eve trade, with FMCG names lagging, while Carlsberg India's strong debut draws attention to the primary market.",
+  "label": "Selling deepens",
+  "score": -0.45,
+  "summary": "Selling has deepened in Indian shares on Christmas Eve, with the Sensex sliding to the day's low as FMCG, IT and auto names weigh while realty holds up.",
   "detail": {
-   "leaders": "Carlsberg India, up sharply on its market debut",
-   "laggards": "FMCG shares, underperforming the benchmarks",
-   "tone": "A read on market behaviour rather than a fresh timed print: a little weaker than the previous note, with the Sensex slipping further after the soft open.",
+   "leaders": "Nifty Realty, the top sector, and Carlsberg India on its debut",
+   "laggards": "Nifty FMCG, the weakest sector, with HUL and Bharti Airtel among top losers",
+   "tone": "A live read on the session: weaker than the previous note, with the selling broadening and the Sensex hitting its session low.",
    "watch": [
-    "Whether Carlsberg India holds its listing gains",
-    "FMCG pressure on the benchmarks",
-    "Crude after easing Iran tensions"
+    "Whether the benchmarks find support near the day's low",
+    "Crude near $90 a barrel",
+    "Thin pre-holiday volumes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty below 25,500; FMCG shares underperform",
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Carlsberg India lists at a strong premium",
-     "why": "Heavy IPO demand carried over into a strong first trade on the exchanges.",
+     "summary": "Realty and a strong IPO debut buck the slide",
+     "why": "Realty is the only sector holding firm, while Carlsberg India rallies after heavy IPO demand.",
      "names": [
+      {
+       "name": "Nifty Realty",
+       "dir": "up",
+       "line": "The top-performing sector this morning"
+      },
       {
        "name": "Carlsberg India",
        "dir": "up",
        "move": "+19.76% vs issue",
-       "line": "Listed at ₹509 on NSE against a ₹425 issue price after 64.76x subscription"
+       "line": "Listed at ₹509 against ₹425 after 64.76x IPO subscription"
       }
      ],
      "src": {
-      "title": "Upstox: Carlsberg India shares list at 20% premium on NSE; here's how much investors made per lot",
-      "url": "https://upstox.com/news/market-news/ipo/carlsberg-india-shares-list-at-20-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205572/"
+      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+     }
+    },
+    "down": {
+     "summary": "FMCG and heavyweights lead the decline",
+     "why": "FMCG is the weakest sector, and IT and autos are also weighing on the benchmarks.",
+     "names": [
+      {
+       "name": "Nifty FMCG",
+       "dir": "down",
+       "line": "The worst-performing sector, with HUL among the top Nifty losers"
+      },
+      {
+       "name": "Bharti Airtel",
+       "dir": "down",
+       "line": "Among the top Nifty losers this morning"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
      }
     }
    }
@@ -45,15 +87,63 @@
  },
  "insights": [
   {
+   "key": "gift-nifty-1224",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Sensex slides to day's low",
+   "line": "The Sensex was down about 600 points at its low; IT, FMCG and autos weighed",
+   "more": [
+    "At 10 am the Sensex was down 435.32 points at 82,530.01",
+    "HUL, Bharti Airtel and UltraTech Cement were the top Nifty losers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+   },
+   "date": "2026-12-24",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-24",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "oil-shipping-risk-1222",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Brent near $90 after a 3.5% drop",
+   "line": "Brent traded near $90.30 a barrel on Thursday morning after falling 3.5%",
+   "more": [
+    "The fall followed reports that no immediate US action on Iran was planned",
+    "Lower oil eases cost pressure for India"
+   ],
+   "src": {
+    "title": "News24: Stock market today: Sensex, Nifty slip ahead of Christmas holiday",
+    "url": "https://news24online.com/business/stock-market-today-sensex-nifty-trade-lower-in-cautious-christmas-eve-session-as-fiis-remain-subdued/965677"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-24",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-22",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "carlsberg-ipo-1217",
    "tag": "Listing",
    "impact": "pos",
-   "title": "Carlsberg India lists at ~20% premium",
-   "line": "Shares opened at ₹509 on NSE against the ₹425 issue price",
+   "title": "Carlsberg India holds debut gains",
+   "line": "The stock listed at ₹509 on NSE, about 20% above its ₹425 issue price",
    "more": [
-    "Allottees gained about ₹2,940 per 35-share lot at the listing price",
-    "The ₹3,672.80 crore IPO was a pure offer for sale by South Asian Breweries",
-    "Subscription was 64.76 times"
+    "The IPO was subscribed 64.76 times",
+    "It was a pure offer for sale by the promoter"
    ],
    "src": {
     "title": "Upstox: Carlsberg India shares list at 20% premium on NSE; here's how much investors made per lot",
@@ -61,37 +151,13 @@
    },
    "thread": "mega-ipos-2026",
    "date": "2026-12-24",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-19",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "gift-nifty-1224",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Sensex slips about 200 points",
-   "line": "FMCG shares are underperforming as the benchmarks trade lower",
-   "more": [
-    "The Nifty was below 25,500 in the latest update",
-    "US rate-hike worries weighed at the open"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty below 25,500; FMCG shares underperform",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
-   },
-   "date": "2026-12-24",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-24",
-    "slot": "0845"
    }
   },
   {
@@ -112,34 +178,9 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-24",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "oil-shipping-risk-1222",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Crude eases as Iran tensions cool",
-   "line": "Crude pulled back after Donald Trump said no immediate action on Iran was planned",
-   "more": [
-    "Falling oil prices also helped Wall Street's rally on Wednesday",
-    "Lower oil eases cost pressure for India as a large importer"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-24-december-2026-gift-nifty-signals-weak-start-global-cues-crude-oil-and-us-inflation-in-focus/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-24",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "slot": "0845"
    }
   },
