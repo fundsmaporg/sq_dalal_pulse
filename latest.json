@@ -1,36 +1,134 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-24T21:00:08+05:30",
- "date": "2026-12-24",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-24T21:00:00+05:30",
+ "generated_at": "2026-12-25T08:46:44+05:30",
+ "date": "2026-12-25",
+ "slot": "0845",
+ "slot_label": "8:45",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-25T08:45:00+05:30",
  "nifty": {
   "value": 25280.4,
   "pct": -0.96,
   "chg": -245.6
  },
+ "metrics": {
+  "fii_net_cr": {
+   "value": -1855.15,
+   "asof": "2026-12-24 provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII Data Today",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   }
+  },
+  "dii_net_cr": {
+   "value": 2211.2,
+   "asof": "2026-12-24 provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII Data Today",
+    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+   }
+  }
+ },
  "mood": {
-  "label": "Steadier into break",
-  "score": -0.2,
-  "summary": "Indian equities go into the Christmas break after a broad sell-off, though firmer US stocks in a holiday-shortened session offer some support for sentiment when trading resumes Monday.",
+  "label": "Market closed",
+  "score": -0.1,
+  "summary": "Indian markets are shut for Christmas; Monday's session opens with Thursday's broad sell-off and foreign selling to digest, against firmer global cues after a Wall Street rally.",
   "detail": {
-   "leaders": "Banks held up best on Thursday; Yes Bank and Sudarshan Chemical have fresh triggers",
-   "laggards": "IT and FMCG, the heaviest losers, remain sensitive to US rate expectations",
-   "tone": "A forward-looking read for Monday's session: a shade less cautious than the previous note, as US stocks are trading higher in a shortened Christmas Eve session.",
+   "leaders": "Banks held up best on Thursday; global cues are firmer after US gains",
+   "laggards": "IT and FMCG fell hardest on Thursday, with foreign funds net sellers",
+   "tone": "A forward-looking read for Monday with no trading today: slightly less cautious than the previous note, as US stocks finished their shortened session higher.",
    "watch": [
-    "How US markets finish their shortened session",
-    "US bond yields over the long weekend",
-    "FII flows when trading resumes on Monday"
+    "Whether foreign funds keep selling when trading resumes",
+    "US stocks and bond yields on Friday and through the weekend",
+    "Any recovery in IT after Thursday's slide"
    ],
    "src": {
-    "title": "24/7 Wall St.: Stock Market Today: A Holiday-Shortened Day Starts the 'Santa Claus Rally' Period",
-    "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/"
+    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
+    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1224",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Wall Street ends Christmas Eve higher",
+   "line": "The Dow added 432.69 points and the S&P 500 rose 0.71% in a session that ended at 1 pm ET",
+   "more": [
+    "The Nasdaq Composite rose 0.63% to 25,187.15",
+    "All 11 S&P 500 sectors gained; real estate led",
+    "The S&P 500 posted its highest close since 13 November",
+    "The US-China trade truce extension was cited as a driver"
+   ],
+   "src": {
+    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
+    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-25",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs sold ₹1,855 crore on Thursday",
+   "line": "Foreign funds were net sellers on 24 Dec while domestic institutions bought ₹2,211 crore",
+   "more": [
+    "FIIs had briefly turned net buyers on 23 Dec",
+    "NSE's combined table shows FII −₹1,863 crore and DII +₹1,637 crore",
+    "Figures are provisional"
+   ],
+   "src": {
+    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
+    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-25",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "nse-holiday-1225",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "No trading today; markets reopen Monday",
+   "line": "NSE and BSE are shut on 25 December; the next session is Monday, 28 December",
+   "more": [
+    "US markets are also closed on 25 December",
+    "The seasonal 'Santa Claus rally' window runs to 5 January",
+    "Thursday's session ended with IT and FMCG down about 2% each"
+   ],
+   "src": {
+    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
+    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+   },
+   "date": "2026-12-25",
+   "slot": "0845",
+   "when": "8:45",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-24",
+    "slot": "1105"
+   }
+  },
   {
    "key": "us-close-1223",
    "tag": "Global",
@@ -49,9 +147,9 @@
    "thread": "global-markets",
    "date": "2026-12-24",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
     "slot": "0700"
@@ -73,9 +171,9 @@
    },
    "date": "2026-12-24",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
     "slot": "1800"
@@ -97,36 +195,12 @@
    },
    "date": "2026-12-24",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "nse-holiday-1225",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Markets shut Friday; trading resumes Monday",
-   "line": "Indian exchanges are closed on 25 December for Christmas",
-   "more": [
-    "The next session is Monday, 28 December",
-    "Global moves over the long weekend will feed into Monday's open"
-   ],
-   "src": {
-    "title": "News24: Stock market today: Sensex, Nifty slip ahead of Christmas holiday",
-    "url": "https://news24online.com/business/stock-market-today-sensex-nifty-trade-lower-in-cautious-christmas-eve-session-as-fiis-remain-subdued/965677"
-   },
-   "date": "2026-12-24",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-24",
-    "slot": "1105"
    }
   },
   {
@@ -145,7 +219,7 @@
    },
    "date": "2026-12-24",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Thu · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -170,7 +244,7 @@
    "thread": "us-rates",
    "date": "2026-12-24",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -195,7 +269,7 @@
    "thread": "fii-flows",
    "date": "2026-12-24",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -219,7 +293,7 @@
    },
    "date": "2026-12-24",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Thu · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -244,7 +318,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-24",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Thu · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -269,7 +343,7 @@
    "thread": "crude-iran-war",
    "date": "2026-12-24",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Thu · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -293,7 +367,7 @@
    },
    "date": "2026-12-24",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Thu · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -317,7 +391,7 @@
    },
    "date": "2026-12-24",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -341,7 +415,7 @@
    },
    "date": "2026-12-24",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -1027,476 +1101,11 @@
    "date": "2026-12-19",
    "slot": "0800",
    "when": "Sat · 8:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-live-1218",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Micron halts the US chip rally",
-   "line": "S&P 500 and Nasdaq opened subdued after Micron flagged demand headwinds",
-   "more": [
-    "Micron shares fell about 8% despite a record quarter",
-    "A midday feed had the Dow up 0.27% and the Nasdaq down 0.29%",
-    "Reports differ on the size of the Dow's gain"
-   ],
-   "src": {
-    "title": "Investing.com (Reuters): S&P 500, Nasdaq open subdued as Micron results halt AI rally",
-    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-18",
-   "slot": "2100",
-   "when": "Fri · 21:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-18",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Friday flow data still not found",
-   "line": "Provisional FII/DII figures for Friday had not surfaced in searches by 9 pm",
-   "more": [
-    "FIIs and DIIs were both net buyers on Thursday",
-    "Exchanges usually publish the numbers by about 6 pm"
-   ],
-   "src": {
-    "title": "INDmoney: FII DII Data Today",
-    "url": "https://www.indmoney.com/share-market-today/fii-dii-data"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-18",
-   "slot": "2100",
-   "when": "Fri · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "close-1218",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Nifty snapped a 3-day losing streak",
-   "line": "PSU banks, pharma and capital-market stocks led Friday's recovery",
-   "more": [
-    "BSE and Cipla led the gainers, per Upstox",
-    "Nifty Realty fell the most among sectors"
-   ],
-   "src": {
-    "title": "Upstox: Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers",
-    "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-18-nifty-50-snaps-3-day-losing-streak-sensex-ends-higher-bse-cipla-lead-pack-of-gainers/article-205296/"
-   },
-   "date": "2026-12-18",
-   "slot": "1800",
-   "when": "Fri · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1605"
-   }
-  },
-  {
-   "key": "rbi-minutes-1218",
-   "tag": "Policy",
-   "impact": "watch",
-   "title": "RBI minutes yet to surface",
-   "line": "Minutes of the December meeting that hiked the repo rate to 6% are awaited",
-   "more": [
-    "October CPI inflation of 6.1% breached the 6% upper tolerance limit",
-    "The RBI raised its FY27 inflation forecast to 5.3% and sees growth at 7.5%"
-   ],
-   "src": {
-    "title": "Business Standard: RBI MPC raises FY27 inflation forecast to 5.3%, projects GDP growth at 7.5%",
-    "url": "https://www.business-standard.com/economy/news/rbi-mpc-raises-fy27-inflation-forecast-to-5-3-projects-gdp-growth-at-7-5-126120400215_1.html"
-   },
-   "thread": "rbi-policy",
-   "date": "2026-12-18",
-   "slot": "1800",
-   "when": "Fri · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "oyo-ipo",
-   "tag": "Listing",
-   "impact": "pos",
-   "title": "PRISM debuted at a 3.85% premium",
-   "line": "OYO parent listed at Rs 13.50 against its Rs 13 issue price",
-   "more": [
-    "The IPO was subscribed 1.74 times",
-    "Listing beat the muted grey-market signal"
-   ],
-   "src": {
-    "title": "Upstox: OYO shares list at nearly 4% premium on NSE, BSE; here's how much investors made per lot",
-    "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-18",
-   "slot": "1605",
-   "when": "Fri · 16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "pharma-1218",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Wockhardt, Sun Pharma lead pharma gains",
-   "line": "Pharma joins metals, IT and PSU banks among the afternoon's leaders",
-   "more": [
-    "No specific trigger for the pharma move had been reported",
-    "Nifty FMCG, Nifty Auto and Nifty Private Bank remained the weakest"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1535",
-   "when": "Fri · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1505"
-   }
-  },
-  {
-   "key": "sectors-1218",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Metals, IT and PSU banks lead the day",
-   "line": "The same sectors have led since the market recovered from its weak open",
-   "more": [
-    "Nifty PSU Bank gained about 2% earlier in the session",
-    "India VIX fell about 6% around midday"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 200 pts; Wockhardt, Sun Pharma lead gains in Nifty Pharma",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1535",
-   "when": "Fri · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "midday-1218",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Markets in the green on positive cues",
-   "line": "Kotak Neo credits positive domestic and global cues for the midday gains",
-   "more": [
-    "Wall Street's chip-led rally set a firm global tone",
-    "FIIs and DIIs were both net buyers on Thursday"
-   ],
-   "src": {
-    "title": "Kotak Neo: Market Midday, 18 December 2026: Sensex and Nifty 50 Trade in the Green on Positive Domestic and Global Cues",
-    "url": "https://www.kotakneo.com/news/market-news/market-midday-18-december-2026-sensex-and-nifty-50-trade-in-the-green-on-positive-domestic-and-global-cues/"
-   },
-   "date": "2026-12-18",
-   "slot": "1435",
-   "when": "Fri · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "smid-mixed-1218",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Midcaps and smallcaps trade mixed",
-   "line": "The broader market is not joining the benchmarks' gains decisively",
-   "more": [
-    "Premier Energies and Waaree Energies were among the morning's top midcap losers",
-    "Benchmarks are stuck in a range in choppy trade"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range in choppy trade, Nifty tops 25,700; SMIDs trade mixed",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1435",
-   "when": "Fri · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "vix-1218",
-   "tag": "Macro",
-   "impact": "pos",
-   "title": "India VIX drops about 6%",
-   "line": "Expected volatility eased as the benchmarks steadied in positive territory",
-   "more": [
-    "Metals, IT and PSU banks led the gains",
-    "FMCG, autos and private banks declined the most"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; VIX drops 6%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "thread": "volatility",
-   "date": "2026-12-18",
-   "slot": "1305",
-   "when": "Fri · 13:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "crude",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Brent nears $90 a barrel",
-   "line": "High energy prices and the inflation outlook remain the main worries",
-   "more": [
-    "IndiGo was the worst Sensex loser in the morning",
-    "Oil adds to inflation that the RBI already sees above 6% near term"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-18",
-   "slot": "1305",
-   "when": "Fri · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "bank-slide-1216",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Nifty PSU Bank gains 2%",
-   "line": "State-run lenders extend their rebound from this week's pension-ruling selloff",
-   "more": [
-    "The index fell sharply on Wednesday after the Supreme Court ruling",
-    "PSU banks were among the few gainers on Thursday too"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; Nifty PSU Bank gains 2%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1135",
-   "when": "Fri · 11:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "boj-1218",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "BoJ rate hike keeps investors cautious",
-   "line": "HDFC Sky cites the Bank of Japan's hike, with oil, as a reason for the weak open",
-   "more": [
-    "Brent crude was nearing $90 a barrel",
-    "The Nifty has been stuck in a narrow range for weeks"
-   ],
-   "src": {
-    "title": "HDFC Sky: Sensex Falls 350 Points, Nifty Slips Below 25,600",
-    "url": "https://hdfcsky.com/news/bse-nse-sensex-december-18-2026-open-report-sensex-nifty-open-lower-as-crude-oil-global-cues-and-boj-rate-hike-keep-investors-cautious"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-18",
-   "slot": "1105",
-   "when": "Fri · 11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "solar-1218",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Premier Energies, Waaree lead midcap losers",
-   "line": "Solar makers are among the weakest midcap stocks this morning",
-   "more": [
-    "No trigger for the fall had been reported by 11 am",
-    "The selling comes as the wider market tries to recover"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up 100 pts; Premier Energies, Waaree Energies tops MidCap losers",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1105",
-   "when": "Fri · 11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "adani-ports-1218",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Adani Ports leads Sensex gainers",
-   "line": "The ports operator was the top Sensex gainer at 10 am",
-   "more": [
-    "No trigger for the move had been reported",
-    "BSE shares were also among the early standout gainers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1035",
-   "when": "Fri · 10:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "bse-shares-1218",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "BSE shares jump over 5%",
-   "line": "The exchange operator is among the morning's standout gainers",
-   "more": [
-    "No trigger for the move had been reported by 10 am",
-    "The jump comes even as the wider market slips"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls nearly 200 pts, Nifty below 25,600; BSE shares jump over 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1005",
-   "when": "Fri · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "open-1218",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "Firm start fades",
-   "line": "Benchmarks opened higher, then slipped into the red",
-   "more": [
-    "Metal and IT stocks led the gains at 9:15 am",
-    "The weakness came despite a chip-led rally on Wall Street"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls nearly 200 pts, Nifty below 25,600; BSE shares jump over 5%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
-   },
-   "date": "2026-12-18",
-   "slot": "1005",
-   "when": "Fri · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "gift-nifty-1218",
-   "tag": "Opening",
-   "impact": "pos",
-   "title": "GIFT Nifty points to a higher start",
-   "line": "Futures traded at 25,754, up 66.5 points, at 7:34 am, per Kotak Neo",
-   "more": [
-    "DSIJ put GIFT Nifty about 102 points above Thursday's Nifty close at 7:01 am",
-    "Reports differ on the size of the gap because of the timing"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-18-december-2026-gift-nifty-signals-positive-opening-as-wall-street-rallies-rbi-minutes-in-focus/"
-   },
-   "date": "2026-12-18",
-   "slot": "0845",
-   "when": "Fri · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-close-1217",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street rallies hard, led by chips",
-   "line": "S&P 500 rose 3.19% and Nasdaq 4.14%; all 11 sectors closed higher",
-   "more": [
-    "Nvidia jumped about 12%",
-    "Micron beat estimates but slipped after hours"
-   ],
-   "src": {
-    "title": "Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-18",
-   "slot": "0845",
-   "when": "Fri · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-18",
-    "slot": "0700"
+    "date": "2026-12-19",
+    "slot": "0800"
    }
   }
  ]
