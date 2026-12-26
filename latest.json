@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-26T14:00:14+05:30",
+ "generated_at": "2026-12-26T18:00:01+05:30",
  "date": "2026-12-26",
- "slot": "1400",
- "slot_label": "14:00",
+ "slot": "1800",
+ "slot_label": "18:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-26T14:00:00+05:30",
+ "asof": "2026-12-26T18:00:00+05:30",
  "nifty": {
   "value": 25280.4,
   "pct": -0.96,
@@ -14,20 +14,20 @@
  },
  "mood": {
   "label": "Cautious into Monday",
-  "score": -0.2,
-  "summary": "Indian equities head into Monday after a week that closed at five-week lows on foreign selling, with firmer US stocks a help and fresh tanker incidents near Hormuz a risk to watch.",
+  "score": -0.25,
+  "summary": "Monday's session opens after a week that ended at five-week lows, with foreign selling and rising tension around Hormuz outweighing the support from firmer US stocks into the break.",
   "detail": {
    "leaders": "Banks, which fell least on Thursday, are best placed to steady the open",
-   "laggards": "IT and FMCG start the week on the back foot after Thursday's heavy losses",
-   "tone": "A forward-looking read for Monday 28 December, a shade more cautious than this morning's note because Iran reports more tanker fires near Hormuz.",
+   "laggards": "IT and FMCG start on the back foot after Thursday's heavy losses",
+   "tone": "A forward-looking read for Monday 28 December, more cautious than the afternoon note as Iran now reports four tankers hit and talks with the US stalled.",
    "watch": [
-    "Brent's reopening after the Hormuz tanker reports",
-    "Foreign fund flows on Monday",
+    "How Brent reopens after the weekend's Hormuz incidents",
+    "Whether foreign funds keep selling on Monday",
     "Positioning ahead of Tuesday's December F&O expiry"
    ],
    "src": {
-    "title": "Nation Press: Hormuz mines: Two more oil tankers catch fire, says Iran's IRGC",
-    "url": "https://www.nationpress.com/international/two-more-tankers-ablaze-in-hormuz-mine-strikes"
+    "title": "Times of Israel: Four tankers catch fire after hitting mines in Hormuz, Iran's military claims",
+    "url": "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/"
    }
   }
  },
@@ -36,22 +36,22 @@
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Iran reports more tanker fires near Hormuz",
-   "line": "Iran's IRGC said two more tankers caught fire after hitting mines east of the Strait",
+   "title": "Iran says four tankers hit mines near Hormuz",
+   "line": "IRGC statements raised the count to four tankers hit on Friday night into Saturday",
    "more": [
-    "The reports came on 25 December, after oil markets had shut for Christmas",
-    "Iran says 12 vessels hit mines and caught fire in two days",
-    "Iran's mine claims have been disputed before",
-    "Brent last settled at $90.80 on 24 December"
+    "Reuters could not verify the reports",
+    "Iranian officials said there were no serious talks with the US on ending the war",
+    "The IRGC threatened retaliation against US investments and regional energy sites",
+    "Iran has restricted passage through the strait since 28 February"
    ],
    "src": {
-    "title": "Nation Press: Hormuz mines: Two more oil tankers catch fire, says Iran's IRGC",
-    "url": "https://www.nationpress.com/international/two-more-tankers-ablaze-in-hormuz-mine-strikes"
+    "title": "Times of Israel: Four tankers catch fire after hitting mines in Hormuz, Iran's military claims",
+    "url": "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/"
    },
    "thread": "crude-iran-war",
    "date": "2026-12-26",
-   "slot": "1400",
-   "when": "14:00",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -74,13 +74,38 @@
     "url": "https://www.quantsapp.com/expiry-calendar"
    },
    "date": "2026-12-26",
-   "slot": "1400",
-   "when": "14:00",
+   "slot": "1800",
+   "when": "18:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "us-close-1224",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US stocks ended their last session higher",
+   "line": "Wall Street rose on 24 Dec, was shut on Christmas, and reopens on Monday",
+   "more": [
+    "The S&P 500 posted its highest close since 13 November",
+    "All 11 S&P 500 sectors gained"
+   ],
+   "src": {
+    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
+    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-26",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
    }
   },
   {
@@ -101,32 +126,6 @@
    "date": "2026-12-26",
    "slot": "1400",
    "when": "14:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-close-1224",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street's last close is a gain",
-   "line": "US stocks closed higher on 24 Dec; they were shut on Friday and reopen on Monday",
-   "more": [
-    "The S&P 500 rose 0.71% to its highest close since 13 November",
-    "The Dow added 432.69 points",
-    "The US-China trade truce extension helped sentiment"
-   ],
-   "src": {
-    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
-    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-26",
-   "slot": "0800",
-   "when": "8:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
