@@ -1,81 +1,164 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-25T08:46:44+05:30",
- "date": "2026-12-25",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-25T08:45:00+05:30",
+ "generated_at": "2026-12-26T08:00:23+05:30",
+ "date": "2026-12-26",
+ "slot": "0800",
+ "slot_label": "8:00",
+ "stage": "Weekend outlook",
+ "asof": "2026-12-26T08:00:00+05:30",
  "nifty": {
   "value": 25280.4,
   "pct": -0.96,
-  "chg": -245.6
+  "chg": -245.6,
+  "asof_quote": "Thu 24 Dec close"
  },
  "metrics": {
-  "fii_net_cr": {
-   "value": -1855.15,
-   "asof": "2026-12-24 provisional",
+  "brent_usd": {
+   "value": 90.8,
+   "asof": "Thu 24 Dec settlement (Feb contract)",
    "approx": false,
    "src": {
-    "title": "Kotak Neo: FII DII Data Today",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "title": "Nation Thailand: Brent steadies at US$90.80 a barrel on Christmas Eve",
+    "url": "https://www.nationthailand.com/news/world/40075037"
+   }
+  },
+  "fii_net_cr": {
+   "value": -1855.15,
+   "asof": "Thu 24 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
+    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
    }
   },
   "dii_net_cr": {
    "value": 2211.2,
-   "asof": "2026-12-24 provisional",
+   "asof": "Thu 24 Dec provisional",
    "approx": false,
    "src": {
-    "title": "Kotak Neo: FII DII Data Today",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
+    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
    }
   }
  },
  "mood": {
-  "label": "Market closed",
-  "score": -0.1,
-  "summary": "Indian markets are shut for Christmas; Monday's session opens with Thursday's broad sell-off and foreign selling to digest, against firmer global cues after a Wall Street rally.",
+  "label": "Cautious into Monday",
+  "score": -0.15,
+  "summary": "Monday's session follows a week that ended at five-week lows with foreign selling, set against firmer US stocks and steady crude, with the December F&O expiry on Tuesday likely to drive swings.",
   "detail": {
-   "leaders": "Banks held up best on Thursday; global cues are firmer after US gains",
-   "laggards": "IT and FMCG fell hardest on Thursday, with foreign funds net sellers",
-   "tone": "A forward-looking read for Monday with no trading today: slightly less cautious than the previous note, as US stocks finished their shortened session higher.",
+   "leaders": "Banks, which held up best in Thursday's sell-off, may again steady the market",
+   "laggards": "IT and FMCG, the hardest hit on Thursday, start the week under pressure",
+   "tone": "A forward-looking read for Monday 28 December, the next session after the Christmas break; little has changed since the holiday, with US stocks firmer and crude steady.",
    "watch": [
-    "Whether foreign funds keep selling when trading resumes",
-    "US stocks and bond yields on Friday and through the weekend",
-    "Any recovery in IT after Thursday's slide"
+    "Whether foreign funds keep selling on Monday",
+    "Positioning ahead of Tuesday's December F&O expiry",
+    "Crude, after tanker attacks off Oman"
    ],
    "src": {
-    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
-    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+    "title": "Multibagg: BSE Sensex falls 786 points to 82,179 on weekly expiry",
+    "url": "https://www.multibagg.ai/market-pulse/articles/sensex-weekly-expiry-decline"
    }
   }
  },
  "insights": [
   {
+   "key": "fo-expiry",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "December F&O series expires Tuesday",
+   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on Tuesday, 29 December",
+   "more": [
+    "It is the last NSE monthly expiry of 2026",
+    "The market has four sessions left this year, 28–31 December"
+   ],
+   "src": {
+    "title": "Quantsapp: F&O Expiry Calendar 2026",
+    "url": "https://www.quantsapp.com/expiry-calendar"
+   },
+   "date": "2026-12-26",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Brent steady near $91 after Oman attacks",
+   "line": "Brent settled at $90.80 on Christmas Eve as Trump played down further strikes on Iran",
+   "more": [
+    "Tanker attacks off Oman barely moved prices",
+    "WTI settled at $80.93",
+    "Brent is on course for an annual gain of about 48%"
+   ],
+   "src": {
+    "title": "The Company Chronicle: Oil barely moves as tankers are hit off Oman",
+    "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-26",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
    "key": "us-close-1224",
    "tag": "Global",
    "impact": "pos",
-   "title": "Wall Street ends Christmas Eve higher",
-   "line": "The Dow added 432.69 points and the S&P 500 rose 0.71% in a session that ended at 1 pm ET",
+   "title": "Wall Street's last close is a gain",
+   "line": "US stocks closed higher on 24 Dec; they were shut on Friday and reopen on Monday",
    "more": [
-    "The Nasdaq Composite rose 0.63% to 25,187.15",
-    "All 11 S&P 500 sectors gained; real estate led",
-    "The S&P 500 posted its highest close since 13 November",
-    "The US-China trade truce extension was cited as a driver"
+    "The S&P 500 rose 0.71% to its highest close since 13 November",
+    "The Dow added 432.69 points",
+    "The US-China trade truce extension helped sentiment"
    ],
    "src": {
     "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
     "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
    },
    "thread": "global-markets",
-   "date": "2026-12-25",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
+   "date": "2026-12-26",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-25",
     "slot": "0845"
+   }
+  },
+  {
+   "key": "weekly-losing-streak",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Nifty ended the week at five-week lows",
+   "line": "The Sensex lost 1,513 points over the holiday-shortened week",
+   "more": [
+    "Profit booking and holiday positioning were cited",
+    "Foreign funds sold ₹1,855 crore on Thursday"
+   ],
+   "src": {
+    "title": "Multibagg: BSE Sensex falls 786 points to 82,179 on weekly expiry",
+    "url": "https://www.multibagg.ai/market-pulse/articles/sensex-weekly-expiry-decline"
+   },
+   "date": "2026-12-26",
+   "slot": "0800",
+   "when": "8:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
    }
   },
   {
@@ -96,9 +179,9 @@
    "thread": "fii-flows",
    "date": "2026-12-25",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Fri · 8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-25",
     "slot": "0845"
@@ -121,9 +204,9 @@
    },
    "date": "2026-12-25",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Fri · 8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
     "slot": "1105"
@@ -322,8 +405,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1800"
+    "date": "2026-12-20",
+    "slot": "0800"
    }
   },
   {
@@ -807,7 +890,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "slot": "0800"
    }
   },
@@ -1053,8 +1136,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-19",
-    "slot": "1400"
+    "date": "2026-12-20",
+    "slot": "0800"
    }
   },
   {
@@ -1079,32 +1162,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-19",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "micron-results-1217",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Micron fell 6.2% despite the rally",
-   "line": "The chipmaker led tech decliners after its guidance disappointed",
-   "more": [
-    "The wider tech sector still finished the day higher",
-    "Watch whether chip weakness spills into Asia on Monday"
-   ],
-   "src": {
-    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-19",
-   "slot": "0800",
-   "when": "Sat · 8:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "slot": "0800"
    }
   }
