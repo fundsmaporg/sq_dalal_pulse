@@ -1,66 +1,64 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-26T08:00:23+05:30",
+ "generated_at": "2026-12-26T14:00:14+05:30",
  "date": "2026-12-26",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2026-12-26T08:00:00+05:30",
+ "asof": "2026-12-26T14:00:00+05:30",
  "nifty": {
   "value": 25280.4,
   "pct": -0.96,
   "chg": -245.6,
   "asof_quote": "Thu 24 Dec close"
  },
- "metrics": {
-  "brent_usd": {
-   "value": 90.8,
-   "asof": "Thu 24 Dec settlement (Feb contract)",
-   "approx": false,
-   "src": {
-    "title": "Nation Thailand: Brent steadies at US$90.80 a barrel on Christmas Eve",
-    "url": "https://www.nationthailand.com/news/world/40075037"
-   }
-  },
-  "fii_net_cr": {
-   "value": -1855.15,
-   "asof": "Thu 24 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
-    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
-   }
-  },
-  "dii_net_cr": {
-   "value": 2211.2,
-   "asof": "Thu 24 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
-    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
-   }
-  }
- },
  "mood": {
   "label": "Cautious into Monday",
-  "score": -0.15,
-  "summary": "Monday's session follows a week that ended at five-week lows with foreign selling, set against firmer US stocks and steady crude, with the December F&O expiry on Tuesday likely to drive swings.",
+  "score": -0.2,
+  "summary": "Indian equities head into Monday after a week that closed at five-week lows on foreign selling, with firmer US stocks a help and fresh tanker incidents near Hormuz a risk to watch.",
   "detail": {
-   "leaders": "Banks, which held up best in Thursday's sell-off, may again steady the market",
-   "laggards": "IT and FMCG, the hardest hit on Thursday, start the week under pressure",
-   "tone": "A forward-looking read for Monday 28 December, the next session after the Christmas break; little has changed since the holiday, with US stocks firmer and crude steady.",
+   "leaders": "Banks, which fell least on Thursday, are best placed to steady the open",
+   "laggards": "IT and FMCG start the week on the back foot after Thursday's heavy losses",
+   "tone": "A forward-looking read for Monday 28 December, a shade more cautious than this morning's note because Iran reports more tanker fires near Hormuz.",
    "watch": [
-    "Whether foreign funds keep selling on Monday",
-    "Positioning ahead of Tuesday's December F&O expiry",
-    "Crude, after tanker attacks off Oman"
+    "Brent's reopening after the Hormuz tanker reports",
+    "Foreign fund flows on Monday",
+    "Positioning ahead of Tuesday's December F&O expiry"
    ],
    "src": {
-    "title": "Multibagg: BSE Sensex falls 786 points to 82,179 on weekly expiry",
-    "url": "https://www.multibagg.ai/market-pulse/articles/sensex-weekly-expiry-decline"
+    "title": "Nation Press: Hormuz mines: Two more oil tankers catch fire, says Iran's IRGC",
+    "url": "https://www.nationpress.com/international/two-more-tankers-ablaze-in-hormuz-mine-strikes"
    }
   }
  },
  "insights": [
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Iran reports more tanker fires near Hormuz",
+   "line": "Iran's IRGC said two more tankers caught fire after hitting mines east of the Strait",
+   "more": [
+    "The reports came on 25 December, after oil markets had shut for Christmas",
+    "Iran says 12 vessels hit mines and caught fire in two days",
+    "Iran's mine claims have been disputed before",
+    "Brent last settled at $90.80 on 24 December"
+   ],
+   "src": {
+    "title": "Nation Press: Hormuz mines: Two more oil tankers catch fire, says Iran's IRGC",
+    "url": "https://www.nationpress.com/international/two-more-tankers-ablaze-in-hormuz-mine-strikes"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-26",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
   {
    "key": "fo-expiry",
    "tag": "Macro",
@@ -69,16 +67,16 @@
    "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on Tuesday, 29 December",
    "more": [
     "It is the last NSE monthly expiry of 2026",
-    "The market has four sessions left this year, 28–31 December"
+    "Only four sessions remain in 2026, from 28 to 31 December"
    ],
    "src": {
     "title": "Quantsapp: F&O Expiry Calendar 2026",
     "url": "https://www.quantsapp.com/expiry-calendar"
    },
    "date": "2026-12-26",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": false,
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-26",
@@ -86,29 +84,28 @@
    }
   },
   {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Brent steady near $91 after Oman attacks",
-   "line": "Brent settled at $90.80 on Christmas Eve as Trump played down further strikes on Iran",
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs were sellers going into the break",
+   "line": "Foreign funds sold ₹1,855 crore on 24 Dec while domestic institutions bought ₹2,211 crore",
    "more": [
-    "Tanker attacks off Oman barely moved prices",
-    "WTI settled at $80.93",
-    "Brent is on course for an annual gain of about 48%"
+    "Figures are provisional",
+    "Domestic buying has repeatedly absorbed foreign selling this month"
    ],
    "src": {
-    "title": "The Company Chronicle: Oil barely moves as tankers are hit off Oman",
-    "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
+    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
    },
-   "thread": "crude-iran-war",
+   "thread": "fii-flows",
    "date": "2026-12-26",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": false,
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
+    "date": "2026-12-25",
+    "slot": "0845"
    }
   },
   {
@@ -131,7 +128,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-25",
     "slot": "0845"
@@ -155,36 +152,10 @@
    "slot": "0800",
    "when": "8:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs sold ₹1,855 crore on Thursday",
-   "line": "Foreign funds were net sellers on 24 Dec while domestic institutions bought ₹2,211 crore",
-   "more": [
-    "FIIs had briefly turned net buyers on 23 Dec",
-    "NSE's combined table shows FII −₹1,863 crore and DII +₹1,637 crore",
-    "Figures are provisional"
-   ],
-   "src": {
-    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
-    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-25",
-   "slot": "0845",
-   "when": "Fri · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
