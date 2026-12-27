@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-27T17:59:57+05:30",
+ "generated_at": "2026-12-27T21:00:02+05:30",
  "date": "2026-12-27",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "outlook",
+ "slot_label": "Outlook",
  "stage": "Weekend outlook",
- "asof": "2026-12-27T18:00:00+05:30",
+ "asof": "2026-12-27T21:00:00+05:30",
  "nifty": {
   "value": 25280.4,
   "pct": -0.96,
@@ -15,47 +15,98 @@
  "mood": {
   "label": "Cautious into Monday",
   "score": -0.25,
-  "summary": "Monday's session sets up cautiously, with foreign selling and an unresolved Hormuz standoff weighing against the support from firmer US stocks into the Christmas break.",
+  "summary": "The year's last week opens Monday with foreign selling, Hormuz oil risk and a monthly expiry weighing on sentiment, while firmer US stocks into Christmas offer some support.",
   "detail": {
    "leaders": "Banks, which fell least on Thursday, are best placed to steady the open",
    "laggards": "IT and FMCG start on the back foot after Thursday's heavy losses",
-   "tone": "A forward-looking read for Monday 28 December; a quiet Sunday afternoon, with no new market-moving news since the earlier note.",
+   "tone": "The week's look-ahead for Monday 28 December, which follows a second straight weekly loss; the weekend added Hormuz tension but little else.",
    "watch": [
     "How Brent reopens after the conflicting Hormuz reports",
-    "Whether foreign funds keep selling on Monday",
-    "Positioning ahead of Tuesday's December F&O expiry"
+    "Whether foreign funds keep selling into Tuesday's F&O expiry",
+    "November industrial output on Monday"
    ],
    "src": {
-    "title": "Middle East Eye: Araghchi says Iran not engaging in any 'serious' ceasefire talks with US",
-    "url": "https://middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us"
+    "title": "Business Standard: Oil prices, foreign investors' trading activity may drive markets this week",
+    "url": "https://www.business-standard.com/amp/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html"
    }
   }
  },
  "insights": [
   {
+   "key": "week-ahead",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Oil and FII flows set to drive the week",
+   "line": "Expiry, November IIP, US Fed minutes and auto sales are the week's scheduled triggers",
+   "more": [
+    "November industrial output is due Monday; October grew 13.2%",
+    "Monthly F&O contracts expire Tuesday, 29 December",
+    "US Fed minutes land at 00:30 IST on Thursday, 31 December",
+    "Monthly auto sales follow at the turn of the year"
+   ],
+   "src": {
+    "title": "Upstox: Week ahead: NIFTY50 monthly expiry, auto sales, US Fed minutes and FIIs activity among key market triggers",
+    "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+   },
+   "date": "2026-12-27",
+   "slot": "outlook",
+   "when": "Outlook",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-27",
+    "slot": "0800"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "No serious US–Iran talks, says Araghchi",
-   "line": "Iran's foreign minister told TASS there are no serious ceasefire negotiations with the US",
+   "title": "Hormuz standoff unresolved into the week",
+   "line": "Iran reports tankers hit by mines; the US calls the claims false; talks remain stalled",
    "more": [
-    "He said Washington had made no serious moves",
-    "The Hormuz standoff leaves oil supply risk in place",
-    "Brent last settled at $90.80 on 24 December"
+    "Brent last settled at $90.80 on 24 December",
+    "Araghchi says there are no serious ceasefire talks",
+    "Oil markets reopen on Monday"
    ],
    "src": {
-    "title": "Middle East Eye: Araghchi says Iran not engaging in any 'serious' ceasefire talks with US",
-    "url": "https://middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us"
+    "title": "ANI: 'Crumbling IRGC leadership is lying': US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+    "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"
    },
    "thread": "crude-iran-war",
    "date": "2026-12-27",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "outlook",
+   "when": "Outlook",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs were sellers going into the break",
+   "line": "Foreign funds sold ₹1,855 crore on 24 Dec while domestic institutions bought ₹2,211 crore",
+   "more": [
+    "Figures are provisional",
+    "Business Standard flags foreign flows as a key driver this week"
+   ],
+   "src": {
+    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
+    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-27",
+   "slot": "outlook",
+   "when": "Outlook",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
    }
   },
   {
@@ -76,35 +127,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs were sellers going into the break",
-   "line": "Foreign funds sold ₹1,855 crore on 24 Dec while domestic institutions bought ₹2,211 crore",
-   "more": [
-    "Figures are provisional",
-    "Goodreturns expects FII outflows to weigh this week"
-   ],
-   "src": {
-    "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
-    "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-27",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
@@ -130,31 +156,6 @@
    "first_seen": {
     "date": "2026-12-27",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "week-ahead",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Cautious week ahead after two weekly losses",
-   "line": "Goodreturns expects fresh selling pressure as FII outflows weigh in the Dec 28–Jan 1 week",
-   "more": [
-    "Higher global bond yields and US rate worries hit Thursday's session",
-    "It calls the outlook cautious after a second straight weekly loss"
-   ],
-   "src": {
-    "title": "Goodreturns: Indian Stock Market Outlook Next Week, December 28-January 1",
-    "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-december-28-january-1-sensex-nifty-to-face-fresh-selling-pr-1556605.html"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-27",
-   "slot": "0800",
-   "when": "8:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-27",
-    "slot": "0800"
    }
   },
   {
