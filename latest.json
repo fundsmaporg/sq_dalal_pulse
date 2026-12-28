@@ -1,32 +1,60 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-28T13:06:29+05:30",
+ "generated_at": "2026-12-28T13:36:27+05:30",
  "date": "2026-12-28",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-28T13:05:00+05:30",
+ "asof": "2026-12-28T13:35:00+05:30",
  "mood": {
-  "label": "Directionless afternoon",
+  "label": "Rangebound, quiet",
   "score": -0.05,
-  "summary": "Indian equities are hovering around the flat line in a directionless afternoon, with the Nifty dipping slightly into the red as pharma cools and electronics manufacturers sell off.",
+  "summary": "Indian equities are stuck near the flat line in quiet afternoon trade, with healthcare names offering support while electronics makers and a few financials weigh.",
   "detail": {
-   "leaders": "No clear leaders; the Sensex is clinging to a small gain",
-   "laggards": "Cyient DLM, Cyient and Nifty Pharma are under pressure",
-   "tone": "A live read: slightly softer than the previous note, with the Nifty slipping just below Thursday's close while the Sensex holds a small gain.",
+   "leaders": "Dr Reddy's, Max Healthcare and Sun Pharma are among Nifty's top gainers",
+   "laggards": "Cyient DLM and Cyient are the hardest hit after a guidance cut",
+   "tone": "A live read on market behaviour rather than a fresh print: a quiet stretch, with the market little changed from the previous note and holding near Thursday's close.",
    "watch": [
-    "Whether the market can hold near the flat line into the close",
+    "Any late move ahead of Tuesday's December F&O expiry",
     "November industrial output due later today",
-    "Positioning before Tuesday's December F&O expiry"
+    "Whether banks recover their early losses"
    ],
    "src": {
-    "title": "DSIJ: Nifty 50 Slips Below 25,300, Sensex Gains 46 Points; Cyient and Syrma SGS Fall Over 7 Per Cent",
-    "url": "https://insights.dsij.in/dsijarticledetail/nifty-50-slips-below-25300-sensex-gains-46-points-cyient-and-syrma-sgs-fall-over-7-per-cent-61235"
+    "title": "HDFC Sky: Top Gainers & Losers Today, December 28, 2026 at 12:00 PM IST",
+    "url": "https://hdfcsky.com/news/nifty-50-top-gainers-losers-dr-reddys-gains-2-13percent-ongc-falls-1-36percent-dec-28-2026"
    },
    "movers": {
+    "up": {
+     "summary": "Healthcare names lead the Nifty's gainers in a flat market",
+     "why": "Healthcare stocks are among the few names making clear gains in an otherwise flat session.",
+     "names": [
+      {
+       "name": "Dr Reddy's",
+       "dir": "up",
+       "move": "+2.13%",
+       "line": "The top Nifty gainer in the midday reading"
+      },
+      {
+       "name": "Max Healthcare",
+       "dir": "up",
+       "move": "+1.74%",
+       "line": "Second among Nifty gainers as healthcare holds firm"
+      },
+      {
+       "name": "Sun Pharma",
+       "dir": "up",
+       "move": "+1.01%",
+       "line": "Joins Dr Reddy's among pharma gainers at midday"
+      }
+     ],
+     "src": {
+      "title": "HDFC Sky: Top Gainers & Losers Today, December 28, 2026 at 12:00 PM IST",
+      "url": "https://hdfcsky.com/news/nifty-50-top-gainers-losers-dr-reddys-gains-2-13percent-ongc-falls-1-36percent-dec-28-2026"
+     }
+    },
     "down": {
-     "summary": "Electronics makers and pharma weigh as the market slips",
-     "why": "Cyient DLM's guidance cut has hit the group hard, while pharma has given up its morning strength.",
+     "summary": "Electronics makers sell off after Cyient DLM's outlook cut",
+     "why": "Cyient DLM's FY27 guidance cut has hit the stock and its parent.",
      "names": [
       {
        "name": "Cyient DLM",
@@ -38,13 +66,7 @@
        "name": "Cyient",
        "dir": "down",
        "move": "-7.56%",
-       "line": "Parent of Cyient DLM; fell with its electronics arm's guidance cut"
-      },
-      {
-       "name": "Nifty Pharma",
-       "dir": "down",
-       "move": "-0.62%",
-       "line": "Slipped in the early afternoon after holding up in the morning"
+       "line": "Fell with its electronics arm after the guidance cut"
       }
      ],
      "src": {
@@ -57,23 +79,70 @@
  },
  "insights": [
   {
+   "key": "midday-movers-1228",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Healthcare leads, ONGC trails at midday",
+   "line": "Dr Reddy's rose 2.13% while ONGC fell 1.36% in the midday snapshot",
+   "more": [
+    "Adani Ports rose 1.66%",
+    "Shriram Finance fell 1.22% and Tata Consumer 0.96%"
+   ],
+   "src": {
+    "title": "HDFC Sky: Top Gainers & Losers Today, December 28, 2026 at 12:00 PM IST",
+    "url": "https://hdfcsky.com/news/nifty-50-top-gainers-losers-dr-reddys-gains-2-13percent-ongc-falls-1-36percent-dec-28-2026"
+   },
+   "date": "2026-12-28",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1335"
+   }
+  },
+  {
    "key": "cyient-dlm-guidance",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Cyient DLM crashes 20% on guidance cut",
-   "line": "Cyient DLM sank about 20%; parent Cyient fell as much as 8% to ₹1,348",
+   "title": "Cyient group shares stay under pressure",
+   "line": "Cyient DLM's guidance cut keeps the stock and its parent among the day's worst performers",
    "more": [
     "FY27 revenue growth guidance cut to 20–25% from 25–30%",
-    "Margin outlook lowered to 7.5–8% from 9–10%",
-    "Cyient was down 7.56% at ₹1,362.70 at midday"
+    "Margin outlook lowered to 7.5–8% from 9–10%"
    ],
    "src": {
     "title": "Equitypandit: Cyient Shares Fall 8% as DLM Cuts FY27 Growth Forecast",
     "url": "https://www.equitypandit.com/cyient-shares-fall-8-as-dlm-cuts-fy27-growth-forecast/"
    },
    "date": "2026-12-28",
-   "slot": "1305",
-   "when": "13:05",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "iip-nov-2026",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "November industrial output due today",
+   "line": "The quick estimate of November IIP is scheduled for release on 28 December",
+   "more": [
+    "October output grew 13.2%",
+    "IIP is released on the 28th of each month"
+   ],
+   "src": {
+    "title": "Subkuz: Indian Stock Market Week Ahead: IIP Data, F&O Expiry and Foreign Investors",
+    "url": "https://subkuz.com/news/english/details/indian-stock-market-outlook-foreign-investor-activity-iip-data-and-fo-expiry-in-focus/236823"
+   },
+   "date": "2026-12-28",
+   "slot": "1335",
+   "when": "13:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -99,34 +168,10 @@
    "slot": "1305",
    "when": "13:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "iip-nov-2026",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "November industrial output due today",
-   "line": "The quick estimate of November IIP is scheduled for release on 28 December",
-   "more": [
-    "October output grew 13.2%",
-    "IIP is released on the 28th of each month"
-   ],
-   "src": {
-    "title": "Subkuz: Indian Stock Market Week Ahead: IIP Data, F&O Expiry and Foreign Investors",
-    "url": "https://subkuz.com/news/english/details/indian-stock-market-outlook-foreign-investor-activity-iip-data-and-fo-expiry-in-focus/236823"
-   },
-   "date": "2026-12-28",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "0845"
    }
   },
   {
