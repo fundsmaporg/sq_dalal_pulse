@@ -1,28 +1,28 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-28T16:06:32+05:30",
+ "generated_at": "2026-12-28T16:36:28+05:30",
  "date": "2026-12-28",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-28T16:05:00+05:30",
+ "asof": "2026-12-28T16:35:00+05:30",
  "nifty": {
   "value": 25390.65,
   "pct": 0.44,
   "chg": 110.25
  },
  "mood": {
-  "label": "Late-day recovery",
-  "score": 0.25,
-  "summary": "Indian equities closed higher after recovering from early bank-led losses, with IT, realty and banks leading a late rally, though the Cyient group suffered heavy losses.",
+  "label": "Recovery holds",
+  "score": 0.2,
+  "summary": "Indian equities finished the session higher after shaking off early bank-led losses, with IT, realty and banks driving the late gains while the Cyient group was hit hard.",
   "detail": {
    "leaders": "Nifty IT, Nifty Realty and Bank Nifty led the gains",
    "laggards": "Cyient DLM and Cyient were the day's heaviest losers",
-   "tone": "A read of the finished session: firmer than the previous note, as a late rally lifted the market well clear of Thursday's close after a weak start.",
+   "tone": "A read of the finished session, slightly tempered from the previous note as November's industrial output came in well below forecasts.",
    "watch": [
-    "Whether the recovery holds into Tuesday's December F&O expiry",
-    "Provisional FII/DII figures for today",
-    "November industrial output data"
+    "Whether the weak industrial output data weighs on Tuesday's open",
+    "Tuesday's December F&O expiry",
+    "Provisional FII/DII figures for today"
    ],
    "src": {
     "title": "Zee Business: Closing Bell: Sensex jumps 340 points, Nifty reclaims 25,390; Bank Nifty, IT stocks lead rally",
@@ -84,6 +84,80 @@
  },
  "insights": [
   {
+   "key": "iip-nov-2026",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "November industrial output grows only 2.8%",
+   "line": "IIP growth slowed to 2.8%, well below the 5.5% economists polled by Reuters expected",
+   "more": [
+    "Mining contracted 4.7%; electricity grew 9.8%",
+    "The ministry cited a festive-calendar shift that cut working days",
+    "Sources put October growth at 13.2% or 14.2%"
+   ],
+   "src": {
+    "title": "Business Standard: India's industrial output grows 2.8% in November, shows govt data",
+    "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html"
+   },
+   "date": "2026-12-28",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Today's FII/DII figures not yet out",
+   "line": "Provisional data for 28 December had not been published by 4:30 pm",
+   "more": [
+    "Foreign funds sold ₹1,855 crore on 24 December",
+    "Over the last five sessions FIIs net sold ₹9,679 crore while DIIs bought ₹13,207 crore"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-28",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "December F&O series expires on Tuesday",
+   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
+   "more": [
+    "It is the last NSE monthly expiry of 2026",
+    "Three sessions remain in 2026 after today"
+   ],
+   "src": {
+    "title": "Quantsapp: F&O Expiry Calendar 2026",
+    "url": "https://www.quantsapp.com/expiry-calendar"
+   },
+   "date": "2026-12-28",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
    "key": "market-close-1228",
    "tag": "Stocks",
    "impact": "pos",
@@ -102,7 +176,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1605"
@@ -126,34 +200,10 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "December F&O series expires on Tuesday",
-   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
-   "more": [
-    "It is the last NSE monthly expiry of 2026",
-    "Three sessions remain in 2026 after today"
-   ],
-   "src": {
-    "title": "Quantsapp: F&O Expiry Calendar 2026",
-    "url": "https://www.quantsapp.com/expiry-calendar"
-   },
-   "date": "2026-12-28",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -178,30 +228,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1035"
-   }
-  },
-  {
-   "key": "iip-nov-2026",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "November industrial output due today",
-   "line": "The quick estimate of November IIP is scheduled for release on 28 December",
-   "more": [
-    "October output grew 13.2%",
-    "IIP is released on the 28th of each month"
-   ],
-   "src": {
-    "title": "Subkuz: Indian Stock Market Week Ahead: IIP Data, F&O Expiry and Foreign Investors",
-    "url": "https://subkuz.com/news/english/details/indian-stock-market-outlook-foreign-investor-activity-iip-data-and-fo-expiry-in-focus/236823"
-   },
-   "date": "2026-12-28",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "0845"
    }
   },
   {
@@ -347,31 +373,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1005"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "Foreign outflows cited for the weakness",
-   "line": "Analysts point to foreign investors pulling out funds, plus weak Asian markets",
-   "more": [
-    "Crude staying near $90 is adding to pressure",
-    "Thursday's provisional data showed FII net selling"
-   ],
-   "src": {
-    "title": "Telangana Today: Sensex falls over 250 points in early trade, Nifty slips below 25,200",
-    "url": "https://telanganatoday.com/sensex-falls-over-250-points-in-early-trade-nifty-slips-below-25-200"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-28",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
