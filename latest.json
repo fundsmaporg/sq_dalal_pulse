@@ -1,43 +1,37 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-28T11:36:26+05:30",
+ "generated_at": "2026-12-28T12:06:14+05:30",
  "date": "2026-12-28",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-28T11:35:00+05:30",
- "nifty": {
-  "value": 25352.85,
-  "pct": 0.29,
-  "chg": 72.45,
-  "asof_quote": "11:00"
- },
+ "asof": "2026-12-28T12:05:00+05:30",
  "mood": {
-  "label": "Large-cap rebound",
-  "score": 0.1,
-  "summary": "Indian equities have turned higher after an early dip, with value buying in banks and real estate lifting large caps, though more stocks are falling than rising and smallcaps lag.",
+  "label": "Narrow recovery holds",
+  "score": 0.05,
+  "summary": "Indian equities are holding modestly above Thursday's close after recovering from early losses, led by banks and realty, while weak breadth shows the broader market still under strain.",
   "detail": {
-   "leaders": "Nifty Bank and real estate stocks lead the recovery",
+   "leaders": "Nifty Bank and real estate stocks continue to lead",
    "laggards": "Smallcaps lag, with decliners outnumbering advancers",
-   "tone": "A live read: a clear turn from the previous note, as the market has recovered from its early lows, though the advance is narrow.",
+   "tone": "A live read on market behaviour rather than a fresh print: little changed from the previous note, with the large-cap recovery holding and breadth still weak.",
    "watch": [
-    "Whether the bank rebound holds through the afternoon",
-    "Breadth, which still favours decliners",
+    "Whether the bank-led recovery survives the afternoon",
+    "November industrial output due later today",
     "Positioning before Tuesday's December F&O expiry"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex gains 300 pts, Nifty tops 25,350; SMIDs trade mixed",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+    "title": "NewsBytes: Sensex, Nifty rebound as value buying lifts real estate, finance",
+    "url": "https://www.newsbytesapp.com/news/business/sensex-nifty-rebound-as-value-buying-lifts-real-estate-finance/tldr"
    },
    "movers": {
     "up": {
-     "summary": "Banks and realty have swung the market back into the green",
-     "why": "Value buying in banking and real estate shares after the early cyber-scare selling has pulled the benchmarks up.",
+     "summary": "Banks and realty are carrying the recovery",
+     "why": "Value buying in banking and real estate shares after the early cyber-scare selling is holding the benchmarks up.",
      "names": [
       {
        "name": "Nifty Bank",
        "dir": "up",
-       "line": "Turned positive as bargain hunters stepped in after the early slide"
+       "line": "Back in positive territory as bargain buyers step in"
       },
       {
        "name": "Nifty Realty",
@@ -51,14 +45,14 @@
      }
     },
     "down": {
-     "summary": "Smallcaps are lagging as the rebound stays narrow",
-     "why": "The recovery is concentrated in large companies, while broader-market stocks stay under pressure.",
+     "summary": "Smallcaps are lagging as the recovery stays narrow",
+     "why": "The rebound is concentrated in large companies, while broader-market stocks stay under pressure.",
      "names": [
       {
        "name": "Smallcap index",
        "dir": "down",
        "move": "-0.60%",
-       "line": "Fell even as the Sensex turned higher, showing a narrow rebound"
+       "line": "Fell even as the Sensex turned higher, a sign of a narrow rebound"
       }
      ],
      "src": {
@@ -71,23 +65,47 @@
  },
  "insights": [
   {
+   "key": "iip-nov-2026",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "November industrial output due today",
+   "line": "The quick estimate of November IIP is scheduled for release on 28 December",
+   "more": [
+    "October output grew 13.2%",
+    "IIP is released on the 28th of each month"
+   ],
+   "src": {
+    "title": "Subkuz: Indian Stock Market Week Ahead: IIP Data, F&O Expiry and Foreign Investors",
+    "url": "https://subkuz.com/news/english/details/indian-stock-market-outlook-foreign-investor-activity-iip-data-and-fo-expiry-in-focus/236823"
+   },
+   "date": "2026-12-28",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "value-buying-1228",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Value buying lifts market off early lows",
-   "line": "Buying in banking and real estate shares helped the indices shake off early losses",
+   "title": "Sensex recovers about 450 points from low",
+   "line": "Bargain buying in realty and bank shares pulled the Nifty back above 25,300",
    "more": [
-    "Bank Nifty turned positive",
-    "Declines outnumbered advances 2,311 to 1,388"
+    "Declines outnumbered advances 2,311 to 1,388",
+    "Investors remain cautious, given weak breadth"
    ],
    "src": {
     "title": "NewsBytes: Sensex, Nifty rebound as value buying lifts real estate, finance",
     "url": "https://www.newsbytesapp.com/news/business/sensex-nifty-rebound-as-value-buying-lifts-real-estate-finance/tldr"
    },
    "date": "2026-12-28",
-   "slot": "1135",
-   "when": "11:35",
-   "updated": false,
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-28",
@@ -98,7 +116,7 @@
    "key": "bank-cyber-incidents",
    "tag": "Stocks",
    "impact": "watch",
-   "title": "Bank cyber worries linger despite rebound",
+   "title": "Bank cyber worries remain in the background",
    "line": "Reports of incidents at several lenders this month can still weigh on bank shares",
    "more": [
     "Axis Bank is the ninth lender in two weeks to disclose one",
@@ -109,8 +127,8 @@
     "url": "https://univest.in/blogs/sensex-nifty-today-28-december-2026-early-fall-index-levels-support-resistance-sector-moves"
    },
    "date": "2026-12-28",
-   "slot": "1135",
-   "when": "11:35",
+   "slot": "1205",
+   "when": "12:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -136,7 +154,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
@@ -312,30 +330,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "iip-nov-2026",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "November industrial output due today",
-   "line": "November IIP data is due on Monday; October output grew 13.2%",
-   "more": [
-    "The December F&O series expires on Tuesday",
-    "US Fed minutes follow early on Thursday, IST"
-   ],
-   "src": {
-    "title": "Outlook Money: Stock Market Cues This Week: IIP Data, FII Activity And Global Developments In Focus",
-    "url": "https://www.outlookmoney.com/invest/stock-market-cues-this-week-iip-data-fii-activity-and-global-developments-in-focus"
-   },
-   "date": "2026-12-28",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "0845"
    }
   },
   {
