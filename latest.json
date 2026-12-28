@@ -1,37 +1,124 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-27T21:00:02+05:30",
- "date": "2026-12-27",
- "slot": "outlook",
- "slot_label": "Outlook",
- "stage": "Weekend outlook",
- "asof": "2026-12-27T21:00:00+05:30",
+ "generated_at": "2026-12-28T07:00:14+05:30",
+ "date": "2026-12-28",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-28T07:00:00+05:30",
  "nifty": {
   "value": 25280.4,
   "pct": -0.96,
-  "chg": -245.6,
-  "asof_quote": "Thu 24 Dec close"
+  "chg": -245.6
+ },
+ "metrics": {
+  "brent_usd": {
+   "value": 89.89,
+   "asof": "Mon 28 Dec, Asian trade",
+   "approx": false,
+   "src": {
+    "title": "Investing.com: Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
+    "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+   }
+  }
  },
  "mood": {
-  "label": "Cautious into Monday",
+  "label": "Soft start likely",
   "score": -0.25,
-  "summary": "The year's last week opens Monday with foreign selling, Hormuz oil risk and a monthly expiry weighing on sentiment, while firmer US stocks into Christmas offer some support.",
+  "summary": "Indian equities look set for a soft start to the year's last week, with Asian shares slipping on chip worries, foreign selling fresh in mind and oil steady despite Hormuz attacks.",
   "detail": {
-   "leaders": "Banks, which fell least on Thursday, are best placed to steady the open",
-   "laggards": "IT and FMCG start on the back foot after Thursday's heavy losses",
-   "tone": "The week's look-ahead for Monday 28 December, which follows a second straight weekly loss; the weekend added Hormuz tension but little else.",
+   "leaders": "Banks fell least on Thursday and may steady the open; a dip in crude eases pressure",
+   "laggards": "IT and tech-linked names face chip-curb worries after Thursday's heavy IT losses",
+   "tone": "A forward-looking read for today's session, the first since Christmas; slightly softer than the weekend outlook as Asia opens lower on chip concerns.",
    "watch": [
-    "How Brent reopens after the conflicting Hormuz reports",
-    "Whether foreign funds keep selling into Tuesday's F&O expiry",
-    "November industrial output on Monday"
+    "Whether Asian chip selling spreads to Indian IT",
+    "Foreign fund flows after Thursday's selling",
+    "Positioning ahead of Tuesday's December F&O expiry"
    ],
    "src": {
-    "title": "Business Standard: Oil prices, foreign investors' trading activity may drive markets this week",
-    "url": "https://www.business-standard.com/amp/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html"
+    "title": "Bloomberg via swissinfo: Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+    "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665"
    }
   }
  },
  "insights": [
+  {
+   "key": "chip-export-curbs",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Asia slips as US chip-curb bill set to become law",
+   "line": "Asian shares and Nasdaq futures fell as Trump said he would let chip-export curbs pass",
+   "more": [
+    "MSCI's Asia Pacific index edged down 0.2%",
+    "South Korea's Kospi fell 1.2%",
+    "The Nikkei opened about 0.4% lower, led by chip stocks",
+    "Australia, New Zealand and the UK are closed today"
+   ],
+   "src": {
+    "title": "Bloomberg via swissinfo: Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+    "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-28",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Brent dips below $90 despite Hormuz attacks",
+   "line": "Brent fell about 1% to $89.89 as Iran ruled out talks and tanker attacks continued",
+   "more": [
+    "WTI fell 0.9% to $80.24",
+    "Expectations of a global surplus next year are capping prices",
+    "Another report has February Brent down 0.9% at $89.98"
+   ],
+   "src": {
+    "title": "Investing.com: Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
+    "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-28",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Expiry week begins for December F&O",
+   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on Tuesday, 29 December",
+   "more": [
+    "It is the last NSE monthly expiry of 2026",
+    "November industrial output is also due today"
+   ],
+   "src": {
+    "title": "Quantsapp: F&O Expiry Calendar 2026",
+    "url": "https://www.quantsapp.com/expiry-calendar"
+   },
+   "date": "2026-12-28",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
   {
    "key": "week-ahead",
    "tag": "Macro",
@@ -50,37 +137,11 @@
    },
    "date": "2026-12-27",
    "slot": "outlook",
-   "when": "Outlook",
+   "when": "Sun · Outlook",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-27",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Hormuz standoff unresolved into the week",
-   "line": "Iran reports tankers hit by mines; the US calls the claims false; talks remain stalled",
-   "more": [
-    "Brent last settled at $90.80 on 24 December",
-    "Araghchi says there are no serious ceasefire talks",
-    "Oil markets reopen on Monday"
-   ],
-   "src": {
-    "title": "ANI: 'Crumbling IRGC leadership is lying': US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
-    "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-27",
-   "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-26",
     "slot": "0800"
    }
   },
@@ -101,36 +162,12 @@
    "thread": "fii-flows",
    "date": "2026-12-27",
    "slot": "outlook",
-   "when": "Outlook",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "December F&O series expires Tuesday",
-   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on Tuesday, 29 December",
-   "more": [
-    "It is the last NSE monthly expiry of 2026",
-    "Only four sessions remain in 2026, from 28 to 31 December"
-   ],
-   "src": {
-    "title": "Quantsapp: F&O Expiry Calendar 2026",
-    "url": "https://www.quantsapp.com/expiry-calendar"
-   },
-   "date": "2026-12-27",
-   "slot": "1800",
-   "when": "18:00",
+   "when": "Sun · Outlook",
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
+    "date": "2026-12-25",
+    "slot": "0845"
    }
   },
   {
@@ -150,7 +187,7 @@
    "thread": "mega-ipos-2026",
    "date": "2026-12-27",
    "slot": "1400",
-   "when": "14:00",
+   "when": "Sun · 14:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -425,8 +462,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0700"
+    "date": "2026-12-24",
+    "slot": "0925"
    }
   },
   {
@@ -788,8 +825,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1235"
+    "date": "2026-12-22",
+    "slot": "1135"
    }
   },
   {
@@ -907,282 +944,10 @@
    "date": "2026-12-22",
    "slot": "0700",
    "when": "Tue · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-live-1221",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street extends its rally, led by tech",
-   "line": "S&P 500 up 0.8%, Nasdaq up 1% and Dow up 0.5% in US trade on Monday",
-   "more": [
-    "Gains build on last week's strong finish",
-    "US markets close early on Thursday and shut on Friday for Christmas"
-   ],
-   "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-21",
-   "slot": "2100",
-   "when": "Mon · 21:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-21",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "fed-rate-cut-call-1221",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Trump calls for a three-point Fed rate cut",
-   "line": "The Fed has given no sign of such a cut, according to US market coverage",
-   "more": [
-    "Investors await Wednesday's GDP and PCE inflation data for clues on 2027 rates",
-    "US futures had risen before the open after the call"
-   ],
-   "src": {
-    "title": "24/7 Wall St.: Stock Market Today: Trump Demands Rate Cuts, but Fed Isn't In the Mood",
-    "url": "https://247wallst.com/investing/2026/12/21/stock-market-today-trump-demands-rate-cuts-but-fed-isnt-in-the-mood/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-21",
-   "slot": "2100",
-   "when": "Mon · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "adani-block-deal-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Adani block deal parties still not disclosed",
-   "line": "No report naming the buyer or seller had appeared by early evening",
-   "more": [
-    "About 4.94 crore Adani Enterprises shares, roughly 3.5% of equity, changed hands",
-    "Exchange block-deal data usually names the parties"
-   ],
-   "src": {
-    "title": "Business Upturn: Adani Enterprises shares fall over 5% as about 3.5% of equity changes hands in block deals",
-    "url": "https://businessupturn.com/finance/stock-market/why-are-adani-enterprises-shares-falling-over-5-today-explained/"
-   },
-   "date": "2026-12-21",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1005"
-   }
-  },
-  {
-   "key": "us-pce-1223",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US PCE inflation and GDP due Wednesday",
-   "line": "November PCE and the final Q3 GDP estimate land on December 23",
-   "more": [
-    "The data will shape US yields, already a headwind for foreign flows",
-    "US markets close early on Thursday and shut on Friday"
-   ],
-   "src": {
-    "title": "Newsquawk: Week in Focus – 21st-24th December 2026: Highlights include US PCE, Chinese LPR, Tokyo CPI",
-    "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-21",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "sector-selloff-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "PSU banks and metals among worst hit",
-   "line": "Zee Business names PSU banks and metals among the day's worst-hit sectors",
-   "more": [
-    "Midcaps and smallcaps were each down about 1% at 2 pm",
-    "Nifty IT is the most resilient sector"
-   ],
-   "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls 398 points, Nifty slips below 25,600; PSU banks drag",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-398-points-nifty-slips-below-25600-psu-banks-drag-407408"
-   },
-   "date": "2026-12-21",
-   "slot": "1535",
-   "when": "Mon · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "global-tech-1221",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "AI optimism lifts global tech; Indian IT holds up",
-   "line": "Global technology shares advanced on renewed optimism over the AI trade",
-   "more": [
-    "Nifty IT is the best-performing sector, though still lower",
-    "The wider Indian market has not followed the global tech move"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, down 500 pts, Nifty below 25,600",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
-   },
-   "thread": "it-sector",
-   "date": "2026-12-21",
-   "slot": "1305",
-   "when": "Mon · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "pharma-news-1221",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Dr Reddy's falls after a US FDA setback",
-   "line": "Dr Reddy's was among top Nifty losers after a CRL on its Abatacept biosimilar",
-   "more": [
-    "Alembic got final USFDA nod for Vortioxetine tablets",
-    "Aurobindo Pharma is buying a 70% stake in a US firm for $115.5 million"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; Adani Enterprises drops nearly 6%",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
-   },
-   "date": "2026-12-21",
-   "slot": "1005",
-   "when": "Mon · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "gift-nifty-1221",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Pre-open cues point flat to slightly higher",
-   "line": "GIFT Nifty was only modestly above Friday's futures close by 6:40 am",
-   "more": [
-    "Sunday Guardian expected a flat to slightly positive start",
-    "Upstox earlier read the futures as signalling a positive open",
-    "No opening-trade report was available at the time of writing"
-   ],
-   "src": {
-    "title": "Sunday Guardian: Sensex, Nifty Today: Markets Look Set For A Flat Start As GIFT Nifty Hovers Near 25,805",
-    "url": "https://sundayguardianlive.com/business/sensex-nifty-today-markets-look-set-for-a-flat-start-as-gift-nifty-hovers-near-25805-11-stocks-to-watch-and-key-levels-to-track-338970/"
-   },
-   "date": "2026-12-21",
-   "slot": "0925",
-   "when": "Mon · 9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "stocks-in-news-1221",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "RailTel order; Patanjali Foods pauses buyback",
-   "line": "RailTel won a ₹525 crore Indian Navy contract, per ScanX",
-   "more": [
-    "Patanjali Foods paused its ₹965 crore buyback to revise terms",
-    "Kotak Mahindra Bank, BPCL, Adani Ports and IndiGo are also on watch lists"
-   ],
-   "src": {
-    "title": "ScanX: Stocks to Watch Today, December 21, 2026: Cohance Lifesciences, Diamond Power, Alembic Pharmaceuticals, Orchid Pharma",
-    "url": "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-21-2026-cohance-lifesciences-diamond/59362221"
-   },
-   "date": "2026-12-21",
-   "slot": "0845",
-   "when": "Mon · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-streak-1218",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs bought in every session last week",
-   "line": "Friday's net foreign buying was ₹4,126 crore, the largest of the week",
-   "more": [
-    "FPIs have put ₹30,683 crore into Indian equities so far in December",
-    "Domestic institutions were net sellers of about ₹890 crore last week"
-   ],
-   "src": {
-    "title": "IANS: FPI inflows into India to continue amid strong fundamentals, weakening AI trade",
-    "url": "https://ianslive.in/fpi-inflows-into-india-to-continue-amid-strong-fundamentals-weakening-ai-trade--20261220090935"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-21",
-   "slot": "0845",
-   "when": "Mon · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-close-1218",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street ended last week with a broad rally",
-   "line": "S&P 500 rose 1.46% and Nasdaq 1.92% at Friday's close; Dow added 601 points",
-   "more": [
-    "S&P 500 gained 3.33% and Nasdaq 5.51% for the week",
-    "Micron fell 6.2% after disappointing guidance",
-    "US markets have been shut since Friday's close"
-   ],
-   "src": {
-    "title": "The Company Chronicle: Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
-    "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-21",
-   "slot": "0700",
-   "when": "Mon · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "slot": "0700"
    }
   }
