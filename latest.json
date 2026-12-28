@@ -1,36 +1,110 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-28T18:00:08+05:30",
+ "generated_at": "2026-12-28T21:00:12+05:30",
  "date": "2026-12-28",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-28T18:00:00+05:30",
+ "asof": "2026-12-28T21:00:00+05:30",
  "nifty": {
   "value": 25390.65,
   "pct": 0.44,
   "chg": 110.25
  },
  "mood": {
-  "label": "Cautious into expiry",
-  "score": -0.05,
-  "summary": "Tuesday's session follows a late recovery in Indian equities, but softer US futures, chip-export worries and weak industrial output data point to a cautious start into expiry day.",
+  "label": "Soft start likely",
+  "score": -0.15,
+  "summary": "Tuesday's expiry session follows a late Indian recovery, but a weak start on Wall Street led by chip stocks and soft industrial output data argue for a cautious open.",
   "detail": {
-   "leaders": "Banks and realty, which led today's late recovery, may try to extend it",
-   "laggards": "IT could face pressure if US chip stocks keep falling",
-   "tone": "A forward-looking read for Tuesday: more cautious than the previous note, as US futures slip on chip-export curbs and a US strike on Cuba.",
+   "leaders": "Banks and realty, which led Monday's late recovery, may try to extend it",
+   "laggards": "IT is exposed if US tech and chip stocks keep falling",
+   "tone": "A forward-looking read for Tuesday: a touch more cautious than the previous note, as US stocks are trading lower after the open with tech leading the decline.",
    "watch": [
-    "How US markets trade after the chip-export bill became law",
+    "How Wall Street finishes after its weak start",
     "Tuesday's December F&O expiry",
-    "Today's provisional FII/DII figures, still awaited"
+    "Today's provisional FII/DII figures, still not published"
    ],
    "src": {
-    "title": "Investing.com: U.S. stock futures dip as Trump lets China AI chip bill become law",
-    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-live-1228",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street trades lower, led by tech",
+   "line": "Around the open, the S&P 500 was down 0.54% and the Nasdaq 100 down 0.99%",
+   "more": [
+    "The Dow was down 0.25% at that point",
+    "Micron fell 3% in early trading",
+    "The US strike on Cuba and the chip-export law are weighing"
+   ],
+   "src": {
+    "title": "24/7 Wall St.: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "url": "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-28",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "iip-nov-2026",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Weak industrial output data in focus",
+   "line": "November IIP grew 2.8%, well below the 5.5% economists polled by Reuters expected",
+   "more": [
+    "Mining contracted 4.7%",
+    "The ministry cited a festive-calendar shift"
+   ],
+   "src": {
+    "title": "Business Standard: India's industrial output grows 2.8% in November, shows govt data",
+    "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html"
+   },
+   "date": "2026-12-28",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "December F&O series expires Tuesday",
+   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
+   "more": [
+    "It is the last NSE monthly expiry of 2026",
+    "Vedanta Aluminium's buyback record date is also on Tuesday"
+   ],
+   "src": {
+    "title": "Quantsapp: F&O Expiry Calendar 2026",
+    "url": "https://www.quantsapp.com/expiry-calendar"
+   },
+   "date": "2026-12-28",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
   {
    "key": "chip-export-curbs",
    "tag": "Global",
@@ -51,7 +125,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0700"
@@ -76,7 +150,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1800"
@@ -100,35 +174,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "iip-nov-2026",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "November industrial output grows only 2.8%",
-   "line": "IIP growth slowed to 2.8%, well below the 5.5% economists polled by Reuters expected",
-   "more": [
-    "Mining contracted 4.7%; electricity grew 9.8%",
-    "The ministry cited a festive-calendar shift that cut working days",
-    "Sources put October growth at 13.2% or 14.2%"
-   ],
-   "src": {
-    "title": "Business Standard: India's industrial output grows 2.8% in November, shows govt data",
-    "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html"
-   },
-   "date": "2026-12-28",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
-    "slot": "0845"
+    "slot": "1800"
    }
   },
   {
@@ -154,30 +203,6 @@
    "first_seen": {
     "date": "2026-12-25",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "December F&O series expires on Tuesday",
-   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
-   "more": [
-    "It is the last NSE monthly expiry of 2026",
-    "Three sessions remain in 2026 after today"
-   ],
-   "src": {
-    "title": "Quantsapp: F&O Expiry Calendar 2026",
-    "url": "https://www.quantsapp.com/expiry-calendar"
-   },
-   "date": "2026-12-28",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
