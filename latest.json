@@ -1,54 +1,144 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-28T09:26:36+05:30",
+ "generated_at": "2026-12-28T10:06:15+05:30",
  "date": "2026-12-28",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-28T09:25:00+05:30",
+ "asof": "2026-12-28T10:05:00+05:30",
  "nifty": {
-  "value": 25280.8,
-  "pct": 0.0,
-  "chg": 0.4,
-  "asof_quote": "09:15"
+  "value": 25182.7,
+  "pct": -0.39,
+  "chg": -97.7,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Flat, hesitant open",
-  "score": -0.05,
-  "summary": "Indian equities opened flat in the year's last week, failing to build on firmer pre-open cues, with state-run banks weighing early as traders stay light ahead of Tuesday's expiry.",
+  "label": "Drifting lower",
+  "score": -0.3,
+  "summary": "Indian equities have slipped into the red after a flat start, with selling broad across sectors, state-run banks the weakest and volatility gauges rising as expiry nears.",
   "detail": {
-   "leaders": "No clear early leadership yet",
-   "laggards": "PSU banks dragged at the open",
-   "tone": "A live read of the first minutes: softer than the pre-open note, as the open did not follow GIFT Nifty's firmer signal.",
+   "leaders": "Nifty IT is the only sector index holding out of the red",
+   "laggards": "Nifty PSU Bank leads a broad decline across sectors",
+   "tone": "A live read: weaker than the previous note, as the flat open has given way to broad selling and a jump in volatility.",
    "watch": [
-    "Whether buyers step in after the flat start",
-    "November industrial output due today",
-    "Positioning before Tuesday's December F&O expiry"
+    "Whether PSU bank selling deepens",
+    "India VIX ahead of Tuesday's expiry",
+    "November industrial output due today"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex opens flat, Nifty holds 25,280; PSU Banks drag",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-flat-nifty-holds-25280-psu-banks-drag-407727"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,200; VIX jumps 8%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
    },
    "movers": {
+    "up": {
+     "summary": "IT is the lone sector index not trading lower",
+     "why": "Every other sector index is in the red; IT is the exception after Thursday's heavy fall.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "flat",
+       "line": "The only sector index not in the red at 10 am"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,200; VIX jumps 8%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+     }
+    },
     "down": {
-     "summary": "State-run banks are the early drag on an otherwise flat market",
-     "why": "PSU banks led the early weakness, keeping the benchmarks pinned near Thursday's close.",
+     "summary": "State-run banks are falling the most in a broad decline",
+     "why": "PSU banks are the biggest losers as selling spreads to almost every sector.",
      "names": [
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "line": "Named as the main drag at the opening bell"
+       "move": "down over 1.5%",
+       "line": "The worst-performing sector index at 10 am"
       }
      ],
      "src": {
-      "title": "Zee Business: Stock Market Today: Sensex opens flat, Nifty holds 25,280; PSU Banks drag",
-      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-opens-flat-nifty-holds-25280-psu-banks-drag-407727"
+      "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,200; VIX jumps 8%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "india-vix-1228",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "India VIX jumps 8% in early trade",
+   "line": "The volatility gauge rose sharply as the market slipped ahead of Tuesday's expiry",
+   "more": [
+    "The Sensex was down 227.28 points at 10 am",
+    "All sector indices except IT were in the red"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty around 25,200; VIX jumps 8%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+   },
+   "thread": "volatility",
+   "date": "2026-12-28",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "December series expires on Tuesday",
+   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
+   "more": [
+    "It is the last NSE monthly expiry of 2026",
+    "BSE's weekly Sensex contracts expire on Thursday"
+   ],
+   "src": {
+    "title": "Quantsapp: F&O Expiry Calendar 2026",
+    "url": "https://www.quantsapp.com/expiry-calendar"
+   },
+   "date": "2026-12-28",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "infosys-hypopass-jv",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Infosys unit forms JV with HypoPass",
+   "line": "Infosys subsidiary Stater Belgium entered a joint venture with Belgium-based HypoPass CV",
+   "more": [
+    "The deal was disclosed before the open",
+    "Infosys was among stocks flagged in focus today"
+   ],
+   "src": {
+    "title": "Trade Brains: Sensex & Nifty 50 live updates, 28 December",
+    "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-28-december-gift-nifty-signals-cautious-start-infosys-ireda-and-tata-power-in-focus-12955459"
+   },
+   "thread": "it-sector",
+   "date": "2026-12-28",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1005"
+   }
+  },
   {
    "key": "gift-nifty-1228",
    "tag": "Opening",
@@ -67,7 +157,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
@@ -91,7 +181,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
@@ -116,7 +206,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0700"
@@ -186,30 +276,6 @@
     "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
    },
    "thread": "crude-iran-war",
-   "date": "2026-12-28",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Expiry week begins for December F&O",
-   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on Tuesday, 29 December",
-   "more": [
-    "It is the last NSE monthly expiry of 2026",
-    "November industrial output is also due today"
-   ],
-   "src": {
-    "title": "Quantsapp: F&O Expiry Calendar 2026",
-    "url": "https://www.quantsapp.com/expiry-calendar"
-   },
    "date": "2026-12-28",
    "slot": "0700",
    "when": "7:00",
