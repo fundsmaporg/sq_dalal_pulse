@@ -1,11 +1,17 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T15:06:40+05:30",
+ "generated_at": "2026-12-29T15:37:21+05:30",
  "date": "2026-12-29",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-29T15:05:00+05:30",
+ "asof": "2026-12-29T15:35:00+05:30",
+ "nifty": {
+  "value": 25154.1,
+  "pct": -0.93,
+  "chg": -236.55,
+  "asof_quote": "15:00"
+ },
  "metrics": {
   "brent_usd": {
    "value": 91.1,
@@ -18,32 +24,37 @@
   }
  },
  "mood": {
-  "label": "Weak into close",
+  "label": "Expiry-day slide",
   "score": -0.45,
-  "summary": "Indian equities are near the day's low in the final half hour of expiry day, with BEL, Tata Consumer and banks under pressure and crude firming, while IndiGo holds gains.",
+  "summary": "Indian equities ended expiry day firmly lower, giving back Monday's gains as PSU banks, realty and IT slid, though the indices pared some losses in the closing auction.",
   "detail": {
-   "leaders": "IndiGo and Bajaj Healthcare",
-   "laggards": "BEL, Tata Consumer and banks",
-   "tone": "A live read of market behaviour rather than a fresh index print: the market remains near the day's low, much as in the previous note, with no sign of a late recovery before settlement.",
+   "leaders": "Autos and IndiGo, with Bajaj Healthcare",
+   "laggards": "PSU banks, realty, IT, Tata Consumer and BEL",
+   "tone": "A read of the session just ended: selling built through the afternoon, and the benchmarks recovered only slightly from their lows in the closing auction, leaving the market weaker than in the previous note.",
    "watch": [
-    "Expiry settlement at 3:30 pm",
-    "Whether Brent holds above $91",
-    "Provisional FII/DII flows after the close"
+    "Final closing figures and provisional FII/DII flows",
+    "Whether Brent holds above $91 overnight",
+    "How the January series opens on Wednesday"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Crash LIVE: Sensex drops 500 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 459 points, Nifty at 25,222 in closing auction session",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IndiGo and Bajaj Healthcare hold gains against the selling",
-     "why": "An airline-industry push for a financial-stress mechanism lifted IndiGo, and an investor stake purchase is behind Bajaj Healthcare's rally.",
+     "summary": "Autos were the best sector, with IndiGo and Bajaj Healthcare also higher",
+     "why": "Nifty Auto rose the most of the sectors, IndiGo gained on an airline-industry push for a financial-stress mechanism, and an investor stake buy lifted Bajaj Healthcare.",
      "names": [
+      {
+       "name": "Nifty Auto",
+       "dir": "up",
+       "line": "The best-performing sector, with Bajaj Auto among the top Nifty gainers"
+      },
       {
        "name": "IndiGo",
        "dir": "up",
        "move": "up as much as 2%",
-       "line": "Airlines' body asked the minister for a mechanism to tackle financial stress"
+       "line": "Airlines' body sought a mechanism to tackle financial stress at airlines"
       },
       {
        "name": "Bajaj Healthcare",
@@ -53,19 +64,24 @@
       }
      ],
      "src": {
-      "title": "The Week: IndiGo, banks rally could keep Sensex, Nifty in the green",
-      "url": "https://www.theweek.in/news/biz-tech/2026/12/29/indigo-stocks-lead-sensex-rally.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 459 points, Nifty at 25,222 in closing auction session",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     },
     "down": {
-     "summary": "BEL and Tata Consumer lead the Nifty's losers, with banks also weak",
-     "why": "Defence-stock selling, year-end fund adjustments and pressure on heavyweight lenders are keeping the market near its low.",
+     "summary": "PSU banks led the slide, with realty, IT, Tata Consumer and BEL also weak",
+     "why": "PSU banks fell with no exchange filing to explain it, and heavyweights such as HDFC Bank and BEL dragged as positioning ahead of settlement weighed.",
      "names": [
       {
-       "name": "BEL",
+       "name": "Nifty PSU Bank",
        "dir": "down",
-       "move": "-3%",
-       "line": "Defence stocks face selling; no fresh company news since 23 December"
+       "move": "about -2%",
+       "line": "No NSE filing explained the slide, per Marketcalls; cyber worries linger"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "down",
+       "line": "Among the sectors that declined the most on the day"
       },
       {
        "name": "Tata Consumer",
@@ -74,14 +90,15 @@
        "line": "Experts cite year-end portfolio adjustments by funds"
       },
       {
-       "name": "Nifty Bank",
+       "name": "BEL",
        "dir": "down",
-       "line": "Heavyweight lenders such as HDFC Bank keep the index under pressure"
+       "move": "-3%",
+       "line": "Defence stocks faced selling; no fresh company news"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Crash LIVE: Sensex drops 500 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+      "title": "Marketcalls: Nifty expiry day: Monday's gain erased as PSU banks slide",
+      "url": "https://www.marketcalls.in/stock-watch/nifty-expiry-day-mondays-gain-erased-as-psu-banks-slide.html"
      }
     }
    }
@@ -89,15 +106,64 @@
  },
  "insights": [
   {
+   "key": "expiry-day-fall-1229",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Expiry-day selling erases Monday's gains",
+   "line": "Marketcalls found no NSE filing explaining the PSU bank slide on expiry day",
+   "more": [
+    "It says a modest fall on light volume may reflect positioning ahead of settlement",
+    "HDFC Bank and BEL were among the main drags",
+    "Crude, a weak rupee and geopolitics also weighed, per one report"
+   ],
+   "src": {
+    "title": "Marketcalls: Nifty expiry day: Monday's gain erased as PSU banks slide",
+    "url": "https://www.marketcalls.in/stock-watch/nifty-expiry-day-mondays-gain-erased-as-psu-banks-slide.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1535"
+   }
+  },
+  {
+   "key": "psu-bank-fpi-limit",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Jefferies sees FPI limit hike aiding PSU banks",
+   "line": "Raising the FPI limit to 49% from 20% could unlock passive inflows, says Jefferies",
+   "more": [
+    "Jefferies keeps Buy on SBI (target ₹1,330) and PNB (₹172)",
+    "It has Hold on Bank of Baroda with a ₹305 target",
+    "The change still needs approval"
+   ],
+   "src": {
+    "title": "BusinessToday: SBI, BOB, PNB shares: 49% FPI limit hike may unlock passive inflows, says Jefferies",
+    "url": "https://www.businesstoday.in/markets/stocks/story/sbi-bob-pnb-shares-49-fpi-limit-hike-may-unlock-passive-inflows-says-jefferies-575960-2026-12-28"
+   },
+   "date": "2026-12-29",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1535"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Brent rises to $91 on Hormuz tanker attacks",
-   "line": "Brent rose 1% to $91.10 after two tankers were attacked off Oman near Hormuz",
+   "title": "Brent holds near $91 into India's close",
+   "line": "Brent stayed near $91 after tanker attacks off Oman near the Strait of Hormuz",
    "more": [
     "Iran says it won't negotiate until the US lifts its naval blockade and oil sanctions",
-    "Brent settled at $90.15 on Monday",
-    "Expectations of a 2027 supply surplus are capping gains"
+    "Brent has gained more than 48% in 2026"
    ],
    "src": {
     "title": "HDFC Sky: Oil prices today: Brent rises 1% to $91 on supply fears",
@@ -105,8 +171,8 @@
    },
    "thread": "crude-iran-war",
    "date": "2026-12-29",
-   "slot": "1505",
-   "when": "15:05",
+   "slot": "1535",
+   "when": "15:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -132,7 +198,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1505"
@@ -156,7 +222,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1505"
