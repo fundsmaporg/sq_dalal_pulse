@@ -1,64 +1,48 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T10:36:43+05:30",
+ "generated_at": "2026-12-29T11:06:45+05:30",
  "date": "2026-12-29",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-29T10:35:00+05:30",
- "metrics": {
-  "fii_net_cr": {
-   "value": 1297.94,
-   "asof": "28 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "Squawk News: After ₹13,805 crore of selling last week, FIIs net buy ₹1,298 crore",
-    "url": "https://squawknews.com/news/1165171-after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
-   }
-  },
-  "dii_net_cr": {
-   "value": -441.85,
-   "asof": "28 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "Squawk News: After ₹13,805 crore of selling last week, FIIs net buy ₹1,298 crore",
-    "url": "https://squawknews.com/news/1165171-after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
-   }
-  }
+ "asof": "2026-12-29T11:05:00+05:30",
+ "nifty": {
+  "value": 25325.5,
+  "pct": -0.26,
+  "chg": -65.15,
+  "asof_quote": "11:00"
  },
  "mood": {
-  "label": "Rangebound, cautious",
-  "score": -0.1,
-  "summary": "Indian equities are drifting in a narrow, slightly negative range on expiry day, with private banks firm while realty, media, IT and FMCG weigh and broader markets mixed.",
+  "label": "Mildly lower",
+  "score": -0.15,
+  "summary": "Indian equities are holding mildly lower on expiry day, lagging a firmer Asia, as FMCG and IT weigh while private banks and autos offer patchy support.",
   "detail": {
-   "leaders": "Private banks and autos, with Axis Bank and M&M among the gainers",
-   "laggards": "Realty, media, IT and FMCG",
-   "tone": "A live read of market behaviour rather than a fresh index print: the market has slipped back after an early bounce and is holding a narrow range, much as in the previous note.",
+   "leaders": "Private banks and autos, led by Axis Bank and M&M",
+   "laggards": "FMCG, led by a slide in Tata Consumer, and IT",
+   "tone": "A live read: the market has slipped back into the red after a brief move higher, a touch weaker than the previous note, even as most of Asia trades firmer.",
    "watch": [
-    "Expiry-day swings as December contracts settle on a VWAP basis",
-    "Whether foreign buyers return for a second session",
-    "Any escalation after the US strikes on Cuba"
+    "Expiry-day swings into the 3:30 pm settlement",
+    "Whether selling in Tata Consumer spreads across FMCG",
+    "Whether Asia's rebound lifts Indian IT"
    ],
    "src": {
-    "title": "NewsBytes: Sensex and Nifty slip after early gains before expiry",
-    "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-slip-after-early-gains-before-expiry/tldr"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty tests 25,100; Tata Consumer shares drop over 4%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Private banks lead the few gainers, with autos just about holding up",
-     "why": "Private banks were the firmest sector at the open, with Axis Bank and Kotak Bank among the top Sensex gainers; autos edged up with M&M.",
+     "summary": "Private banks and autos give the market its main support",
+     "why": "Private banks were the firmest sector early, with Axis Bank and Kotak Bank among the top Sensex gainers, and M&M kept autos in the green.",
      "names": [
       {
-       "name": "Nifty Private Bank",
+       "name": "Axis Bank",
        "dir": "up",
-       "move": "+0.32% at open",
-       "line": "Axis Bank and Kotak Bank were among the top Sensex gainers"
+       "line": "Among the top Sensex gainers, lifting the private bank index"
       },
       {
-       "name": "Nifty Auto",
+       "name": "M&M",
        "dir": "up",
-       "move": "+0.01% at open",
-       "line": "M&M was among the leading Sensex gainers, keeping autos in the green"
+       "line": "Among the leading Sensex gainers, keeping autos positive"
       }
      ],
      "src": {
@@ -67,43 +51,111 @@
      }
     },
     "down": {
-     "summary": "Realty, media, IT and FMCG lead the declines",
-     "why": "Realty fell the most of any sector at the open, followed by media, IT and FMCG, as US strikes on Cuba kept investors cautious.",
+     "summary": "FMCG is the weakest sector, dragged by a steep fall in Tata Consumer; IT also lags",
+     "why": "FMCG was the weakest sector in early trade as Tata Consumer slid, while IT stayed under pressure from US chip-stock weakness.",
      "names": [
       {
-       "name": "Nifty Realty",
+       "name": "Tata Consumer",
        "dir": "down",
-       "move": "-0.71% at open",
-       "line": "The steepest sector fall at the open, extending the early weakness"
-      },
-      {
-       "name": "Nifty Media",
-       "dir": "down",
-       "move": "-0.53% at open",
-       "line": "Second-worst sector index in the opening trade"
-      },
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "move": "-0.36% at open",
-       "line": "Infosys among the top Sensex losers as US chip-stock weakness weighs"
+       "move": "down over 4%",
+       "line": "Sliding with no fresh company announcement, after falling on Monday too"
       },
       {
        "name": "Nifty FMCG",
        "dir": "down",
-       "move": "-0.24% at open",
-       "line": "IANS names FMCG with IT as the main drag in early deals"
+       "line": "The weakest sector index in early trade, led lower by Tata Consumer"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "Among the main early drags, with Infosys among the top Sensex losers"
       }
      ],
      "src": {
-      "title": "ANI: Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
-      "url": "https://aninews.in/news/business/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment20261229093858"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty tests 25,100; Tata Consumer shares drop over 4%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "tata-consumer-1229",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Tata Consumer slides over 4% without news",
+   "line": "Tata Consumer is down more than 4%, with no fresh company announcement behind the fall",
+   "more": [
+    "It was down 4.87% at ₹1,070 at the open, per one report",
+    "The stock closed at ₹1,124.80 on Monday, already lower on the day",
+    "Its latest NSE filing, on 22 December, concerned the trading window"
+   ],
+   "src": {
+    "title": "Equitypandit: Tata Consumer shares slide over 5% in early trade",
+    "url": "https://www.equitypandit.com/tata-consumer-shares-slide-over-5-in-early-trade/"
+   },
+   "date": "2026-12-29",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "asia-rebound-1229",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Asia rebounds, shrugging off Cuba and chip curbs",
+   "line": "Asian shares rose as investors looked past the US strikes on Cuba and US chip curbs",
+   "more": [
+    "AP had the Kospi up 1.2%, Hang Seng up 1.1% and Nikkei up 0.7%",
+    "Investing.com put the Nikkei up 1.3% and the Kospi up 1.5%",
+    "Asian markets had fallen on Monday"
+   ],
+   "src": {
+    "title": "WSOC-TV (AP): Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba",
+    "url": "https://www.wsoctv.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "chip-export-curbs",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Asian chip stocks bounce after US curbs",
+   "line": "SK Hynix rose 3% and Kioxia over 2% as chip stocks recovered in Asia",
+   "more": [
+    "TradingKey cites bargain-hunting and short covering",
+    "The new US chip-export law had hit US tech stocks on Monday"
+   ],
+   "src": {
+    "title": "TradingKey: Kospi retakes 5,200, Nikkei 225 reclaims 60,000 as SK Hynix surges 3%, Kioxia gains over 2%",
+    "url": "https://tradingkey.com/analysis/stocks/more/262363424-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-2027-tradingkey"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "0700"
+   }
+  },
   {
    "key": "fii-flows",
    "tag": "Flows",
@@ -124,7 +176,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-25",
     "slot": "0845"
@@ -149,7 +201,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
@@ -173,7 +225,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0925"
@@ -377,32 +429,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "chip-export-curbs",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US futures slip as chip-export curbs become law",
-   "line": "Nasdaq 100 futures fell 0.8% and S&P 500 futures 0.4% after Trump let the chip bill pass",
-   "more": [
-    "The law tightens AI chip exports to China and requires shipment tracking",
-    "Dow futures slipped 0.1%",
-    "Chip stocks fell in extended trading"
-   ],
-   "src": {
-    "title": "Investing.com: U.S. stock futures dip as Trump lets China AI chip bill become law",
-    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-28",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "0700"
    }
   },
   {
