@@ -1,91 +1,88 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T09:27:44+05:30",
+ "generated_at": "2026-12-29T10:06:42+05:30",
  "date": "2026-12-29",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2026-12-29T09:25:00+05:30",
- "nifty": {
-  "value": 25325,
-  "pct": -0.26,
-  "chg": -65,
-  "approx": true,
-  "asof_quote": "09:15"
+ "asof": "2026-12-29T10:05:00+05:30",
+ "metrics": {
+  "usd_inr": {
+   "value": 93.52,
+   "asof": "29 Dec opening trade",
+   "approx": false,
+   "src": {
+    "title": "NewsBytes: Indian rupee opens lower at 93.52 against US dollar",
+    "url": "https://www.newsbytesapp.com/news/business/indian-rupee-opens-lower-at-9352-against-us-dollar/tldr"
+   }
+  }
  },
  "mood": {
-  "label": "Soft expiry open",
-  "score": -0.15,
-  "summary": "Indian equities slipped at the open on expiry day despite firm pre-open cues, with IT, realty and FMCG lower while pharma and autos held up and midcaps lagged smallcaps.",
+  "label": "Choppy expiry trade",
+  "score": -0.1,
+  "summary": "Indian equities are choppy on expiry day, swinging either side of flat after a soft open, with autos firm while IT, realty and PSU banks weigh and the rupee stays weak.",
   "detail": {
-   "leaders": "Pharma and auto indices, plus a flat-to-firm smallcap index",
-   "laggards": "IT, realty, FMCG and PSU banks, with midcaps softer",
-   "tone": "A live read of the first trades: weaker than the flat-to-firm start the pre-open cues pointed to, with selling spread across most sectors on expiry day.",
+   "leaders": "Autos lead, with M&M among the top Sensex gainers",
+   "laggards": "IT, PSU banks and realty, with Infosys among the top losers",
+   "tone": "A live read of market behaviour rather than a fresh index print: the indices have swung between small gains and losses since the soft open, a little steadier than the previous note.",
    "watch": [
-    "Expiry-day swings as Nifty weekly and Bank Nifty monthly contracts settle",
-    "Whether IT selling deepens on US chip-stock weakness",
+    "Expiry-day swings as the December contracts settle",
+    "Whether the rupee slips past 94 against the dollar",
     "Any escalation after the US strikes on Cuba"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss, Nifty below 25,400; realty & IT shares weigh",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Pharma and autos are the only sector gainers; smallcaps edge up",
-     "why": "Only Nifty Pharma and Nifty Auto were in the green in early trade, as most other sectors opened lower.",
+     "summary": "Autos are the strongest sector, with M&M among the leading Sensex gainers",
+     "why": "Nifty Auto rose the most of the sector indices in early trade, while most other sectors were in the red.",
      "names": [
-      {
-       "name": "Nifty Pharma",
-       "dir": "up",
-       "line": "One of just two sector indices higher in the opening trade"
-      },
       {
        "name": "Nifty Auto",
        "dir": "up",
-       "line": "The other sector gainer; month-end auto sales data are due this week"
+       "line": "The best-performing sector index in early trade"
       },
       {
-       "name": "Nifty Smallcap 100",
+       "name": "M&M",
        "dir": "up",
-       "move": "+0.09%",
-       "line": "Smallcaps eked out a small gain while midcaps fell"
+       "line": "Among the top Sensex gainers at the open, leading the auto pack"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+      "title": "BusinessToday: BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29"
      }
     },
     "down": {
-     "summary": "IT, realty, FMCG and PSU banks lead the early losses; midcaps slip",
-     "why": "IT, FMCG and PSU Bank indices were the top losers, with realty and IT named as the main weights on the benchmarks.",
+     "summary": "IT, PSU banks and realty lead the decline; Infosys among the top Sensex losers",
+     "why": "Nifty PSU Bank, Nifty Realty and Nifty IT declined the most, with IT still facing overnight weakness in US chip stocks.",
      "names": [
       {
        "name": "Nifty IT",
        "dir": "down",
-       "line": "Among the top losers after overnight weakness in US chip stocks"
+       "line": "Among the worst sectors as US chip-stock weakness spills over"
+      },
+      {
+       "name": "Infosys",
+       "dir": "down",
+       "line": "Among the top Sensex losers, which slipped up to 1.29% at the open"
+      },
+      {
+       "name": "Nifty PSU Bank",
+       "dir": "down",
+       "line": "Among the sector indices that declined the most in early trade"
       },
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "line": "Named with IT as the main drag on the indices in early trade"
-      },
-      {
-       "name": "Nifty FMCG",
-       "dir": "down",
-       "line": "Among the top sectoral losers at the open"
-      },
-      {
-       "name": "Nifty Midcap 100",
-       "dir": "down",
-       "move": "-0.37%",
-       "line": "Midcaps trailed smallcaps in the broader market"
+       "line": "Named with IT as a main weight on the benchmarks this morning"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+      "title": "BusinessToday: BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29"
      }
     }
    }
@@ -95,26 +92,77 @@
   {
    "key": "opening-1229",
    "tag": "Opening",
-   "impact": "neg",
-   "title": "Market opens lower despite firm GIFT cue",
-   "line": "Sensex and Nifty opened slightly lower even as GIFT Nifty had pointed higher",
+   "impact": "watch",
+   "title": "Sensex swings between gains and losses",
+   "line": "After a lower open, the Sensex has swung between profit and loss on expiry day",
    "more": [
-    "Sensex had gained 132 points in the pre-open before slipping at the open",
-    "Only Nifty Pharma and Nifty Auto were higher in early trade",
-    "IT, FMCG and PSU Bank indices were the top losers"
+    "The Sensex fell 208 points to 82,311 in opening deals",
+    "BEL, PowerGrid, Infosys, UltraTech and NTPC were among the top Sensex losers",
+    "IndiGo, Axis Bank, M&M, Kotak Bank, Sun Pharma and ITC led the gainers"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss, Nifty below 25,400; realty & IT shares weigh",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "date": "2026-12-29",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": false,
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0925"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Rupee opens 2 paise lower at 93.52",
+   "line": "The rupee opened at 93.52 per dollar on strong dollar demand and higher crude",
+   "more": [
+    "Traders see the rupee hovering between 93 and 94 for now",
+    "Business Standard put Monday's close at 93.50, its weakest since 16 November",
+    "An earlier report had the provisional close at 93.49"
+   ],
+   "src": {
+    "title": "NewsBytes: Indian rupee opens lower at 93.52 against US dollar",
+    "url": "https://www.newsbytesapp.com/news/business/indian-rupee-opens-lower-at-9352-against-us-dollar/tldr"
+   },
+   "thread": "rupee",
+   "date": "2026-12-29",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-cuba-strike",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Cuba tension lifts dollar near 21-month high",
+   "line": "Tension over US actions in Cuba is pushing investors toward the dollar",
+   "more": [
+    "The dollar index is near a 21-month high",
+    "A stronger dollar adds pressure on the rupee and on oil-importing India"
+   ],
+   "src": {
+    "title": "NewsBytes: Indian rupee opens lower at 93.52 against US dollar",
+    "url": "https://www.newsbytesapp.com/news/business/indian-rupee-opens-lower-at-9352-against-us-dollar/tldr"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1800"
    }
   },
   {
@@ -136,35 +184,10 @@
    "slot": "0925",
    "when": "9:25",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "us-cuba-strike",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "No broad flare-up after US strikes on Cuba",
-   "line": "Business Standard says no broad flare-up has followed the US military strikes on Cuba",
-   "more": [
-    "The strikes had weighed on US stocks on Monday",
-    "Traders are tracking the US-Cuba tension alongside crude"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-29",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "1800"
    }
   },
   {
@@ -181,31 +204,6 @@
     "title": "Kotak Neo: Pre-Market 29 December 2026: GIFT Nifty Points to a Mildly Positive Start as Global Cues Weigh on Sentiment",
     "url": "https://www.kotakneo.com/news/market-news/pre-market-29-december-2026-gift-nifty-points-to-mildly-positive-start-as-global-cues-weigh-on-sentiment/"
    },
-   "date": "2026-12-29",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee slides 48 paise to 93.49",
-   "line": "The rupee closed at 93.49 against the dollar on Monday, under continued pressure",
-   "more": [
-    "The figure is provisional",
-    "Traders are watching US-Cuba tensions and crude"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 29 December 2026: GIFT Nifty Points to a Mildly Positive Start as Global Cues Weigh on Sentiment",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-29-december-2026-gift-nifty-points-to-mildly-positive-start-as-global-cues-weigh-on-sentiment/"
-   },
-   "thread": "rupee",
    "date": "2026-12-29",
    "slot": "0845",
    "when": "8:45",
