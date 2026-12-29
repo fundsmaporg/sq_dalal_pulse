@@ -1,36 +1,156 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-28T21:00:12+05:30",
- "date": "2026-12-28",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-28T21:00:00+05:30",
+ "generated_at": "2026-12-29T07:00:23+05:30",
+ "date": "2026-12-29",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-29T07:00:00+05:30",
  "nifty": {
   "value": 25390.65,
   "pct": 0.44,
   "chg": 110.25
  },
+ "metrics": {
+  "fii_net_cr": {
+   "value": 1298,
+   "asof": "Mon 28 Dec provisional",
+   "approx": true,
+   "src": {
+    "title": "FII DII Data Today (mrchartist)",
+    "url": "https://fii-diidata.mrchartist.com/"
+   }
+  },
+  "dii_net_cr": {
+   "value": -442,
+   "asof": "Mon 28 Dec provisional",
+   "approx": true,
+   "src": {
+    "title": "FII DII Data Today (mrchartist)",
+    "url": "https://fii-diidata.mrchartist.com/"
+   }
+  }
+ },
  "mood": {
-  "label": "Soft start likely",
+  "label": "Cautious start likely",
   "score": -0.15,
-  "summary": "Tuesday's expiry session follows a late Indian recovery, but a weak start on Wall Street led by chip stocks and soft industrial output data argue for a cautious open.",
+  "summary": "Indian equities face a cautious start to expiry day after Wall Street slipped on chip-export curbs and a US strike on Cuba, with weak industrial output data also in focus.",
   "detail": {
-   "leaders": "Banks and realty, which led Monday's late recovery, may try to extend it",
-   "laggards": "IT is exposed if US tech and chip stocks keep falling",
-   "tone": "A forward-looking read for Tuesday: a touch more cautious than the previous note, as US stocks are trading lower after the open with tech leading the decline.",
+   "leaders": "Banks and realty, which led Monday's late recovery, may try to hold up",
+   "laggards": "IT is exposed after US tech and chip stocks fell overnight",
+   "tone": "A forward-looking read for today's session: in line with the previous note, as Wall Street's losses were modest and tech-led.",
    "watch": [
-    "How Wall Street finishes after its weak start",
-    "Tuesday's December F&O expiry",
-    "Today's provisional FII/DII figures, still not published"
+    "Whether chip-stock weakness spills into Indian IT",
+    "Today's December F&O expiry",
+    "Reaction to the weak November industrial output data"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+    "title": "Motley Fool: Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1228",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street slips on chip curbs and Cuba",
+   "line": "The S&P 500 fell 0.2% and the Nasdaq 0.4% as tech and travel stocks led losses",
+   "more": [
+    "The Dow fell 0.1% to 50,481.92",
+    "AMD fell 1.3%; Carnival fell 1.9% after US strikes on Cuba",
+    "Expectations of a January Fed hike rose to 88%"
+   ],
+   "src": {
+    "title": "WTOP: How major US stock indexes fared Monday 12/28/2026",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-28-2026/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs turned buyers on Monday, one tracker shows",
+   "line": "One tracker shows FIIs net bought ₹1,298 crore and DIIs net sold ₹442 crore on 28 Dec",
+   "more": [
+    "The figures could not be confirmed with a second source",
+    "FIIs had sold ₹1,855 crore on 24 December"
+   ],
+   "src": {
+    "title": "FII DII Data Today (mrchartist)",
+    "url": "https://fii-diidata.mrchartist.com/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-29",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Brent holds near $88",
+   "line": "Brent was little changed at $88.23 in Monday's Asian trade",
+   "more": [
+    "A US push for direct talks with Iran raised hopes of de-escalation",
+    "Middle East developments still pose supply risks"
+   ],
+   "src": {
+    "title": "Policy Wire: Asian Markets and U.S. Futures Fall While Oil Prices Rise as Trading Year Winds Down",
+    "url": "https://policy-wire.com/asian-markets-and-u-s-futures-fall-while-oil-prices-rise-as-trading-year-winds-down/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-29",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "December F&O series expires today",
+   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
+   "more": [
+    "It is the last NSE monthly expiry of 2026",
+    "Two more sessions remain in 2026 after today"
+   ],
+   "src": {
+    "title": "Quantsapp: F&O Expiry Calendar 2026",
+    "url": "https://www.quantsapp.com/expiry-calendar"
+   },
+   "date": "2026-12-29",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
   {
    "key": "us-live-1228",
    "tag": "Global",
@@ -49,9 +169,9 @@
    "thread": "global-markets",
    "date": "2026-12-28",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Mon · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "2100"
@@ -73,36 +193,12 @@
    },
    "date": "2026-12-28",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Mon · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "December F&O series expires Tuesday",
-   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
-   "more": [
-    "It is the last NSE monthly expiry of 2026",
-    "Vedanta Aluminium's buyback record date is also on Tuesday"
-   ],
-   "src": {
-    "title": "Quantsapp: F&O Expiry Calendar 2026",
-    "url": "https://www.quantsapp.com/expiry-calendar"
-   },
-   "date": "2026-12-28",
-   "slot": "2100",
-   "when": "21:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -123,7 +219,7 @@
    "thread": "global-markets",
    "date": "2026-12-28",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Mon · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -148,7 +244,7 @@
    "thread": "global-markets",
    "date": "2026-12-28",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Mon · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -172,37 +268,12 @@
    },
    "date": "2026-12-28",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Mon · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Today's FII/DII figures not yet out",
-   "line": "Provisional data for 28 December had not been published by 4:30 pm",
-   "more": [
-    "Foreign funds sold ₹1,855 crore on 24 December",
-    "Over the last five sessions FIIs net sold ₹9,679 crore while DIIs bought ₹13,207 crore"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII Data Today",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-28",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
@@ -222,7 +293,7 @@
    },
    "date": "2026-12-28",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Mon · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -246,7 +317,7 @@
    },
    "date": "2026-12-28",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Mon · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -270,7 +341,7 @@
    },
    "date": "2026-12-28",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Mon · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -294,7 +365,7 @@
    },
    "date": "2026-12-28",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Mon · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -318,7 +389,7 @@
    },
    "date": "2026-12-28",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Mon · 13:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -342,7 +413,7 @@
    },
    "date": "2026-12-28",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Mon · 13:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -366,7 +437,7 @@
    },
    "date": "2026-12-28",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Mon · 12:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -390,7 +461,7 @@
    },
    "date": "2026-12-28",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Mon · 11:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -415,7 +486,7 @@
    "thread": "volatility",
    "date": "2026-12-28",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Mon · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -440,7 +511,7 @@
    "thread": "it-sector",
    "date": "2026-12-28",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Mon · 10:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -464,7 +535,7 @@
    },
    "date": "2026-12-28",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Mon · 9:25",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -488,38 +559,12 @@
    },
    "date": "2026-12-28",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Mon · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Brent dips below $90 despite Hormuz attacks",
-   "line": "Brent fell about 1% to $89.89 as Iran ruled out talks and tanker attacks continued",
-   "more": [
-    "WTI fell 0.9% to $80.24",
-    "Expectations of a global surplus next year are capping prices",
-    "Another report has February Brent down 0.9% at $89.98"
-   ],
-   "src": {
-    "title": "Investing.com: Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
-    "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-28",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -791,7 +836,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "slot": "0700"
    }
   },
@@ -865,7 +910,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "slot": "0845"
    }
   },
@@ -962,8 +1007,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-22",
-    "slot": "2100"
+    "date": "2026-12-23",
+    "slot": "0700"
    }
   },
   {
@@ -1176,156 +1221,10 @@
    "date": "2026-12-23",
    "slot": "0700",
    "when": "Wed · 7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0925"
-   }
-  },
-  {
-   "key": "bank-drag-1221",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Airtel and banks led Tuesday's decline",
-   "line": "The Sensex closed 446 points lower at 82,831.56",
-   "more": [
-    "Bharti Airtel and bank stocks were the top drags",
-    "The Nifty Midcap 100 and Smallcap 100 also declined"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls for 2nd day, down 446 pts; Nifty at 25,465; Airtel, banks top drags",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html"
-   },
-   "date": "2026-12-22",
-   "slot": "2100",
-   "when": "Tue · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "syrma-block-1222",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "₹710 crore Syrma SGS block deal",
-   "line": "About 44 lakh Syrma SGS Technology shares changed hands in Tuesday's morning window",
-   "more": [
-    "Buyers and sellers were not named",
-    "The trade was reported at about ₹1,614 a share, roughly 3% below the prior close"
-   ],
-   "src": {
-    "title": "Upstox: Syrma SGS Tech block deal: Shares worth ₹710 crore change hands in morning window",
-    "url": "https://upstox.com/news/market-news/stocks/syrma-sgs-tech-block-deal-shares-worth-710-crore-change-hands-in-morning-window-what-investors-should-know/article-205423/"
-   },
-   "date": "2026-12-22",
-   "slot": "1800",
-   "when": "Tue · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-22",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "gift-nifty-1222",
-   "tag": "Opening",
-   "impact": "pos",
-   "title": "GIFT Nifty points to a mildly higher open",
-   "line": "Futures traded above Monday's Nifty close in early Tuesday trade",
-   "more": [
-    "Reads at 7:01 am and 7:46 am both pointed to a positive start",
-    "Firm European markets and gains in parts of Asia support the cue"
-   ],
-   "src": {
-    "title": "Kotak Neo: Pre-Market 22 December 2026: GIFT Nifty Hints at a Positive Opening as Crude Oil and Global Cues Remain in Focus",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-22-december-2026-gift-nifty-hints-at-a-positive-opening-as-crude-oil-and-global-cues-remain-in-focus/"
-   },
-   "date": "2026-12-22",
-   "slot": "0845",
-   "when": "Tue · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "us-close-1221",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Wall Street extended its rally to four days",
-   "line": "S&P 500 rose 0.66%, Nasdaq 0.52% and Dow 0.45% on Monday",
-   "more": [
-    "Technology shares led the gains",
-    "US PCE inflation and GDP data are due on Wednesday"
-   ],
-   "src": {
-    "title": "LMT Online (AP): How major US stock indexes fared Monday 12/21/2026",
-    "url": "https://www.lmtonline.com/business/article/how-major-us-stock-indexes-fared-monday-12-21-2026-22592274.php"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-22",
-   "slot": "0845",
-   "when": "Tue · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-yields-dollar-1220",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US 10-year yield holds above 5%",
-   "line": "High US yields remain a headwind for foreign flows into emerging markets",
-   "more": [
-    "US PCE inflation and GDP data are due on Wednesday",
-    "Trump called for a three-point Fed rate cut; the Fed has not signalled one"
-   ],
-   "src": {
-    "title": "VistaP Global: Wall Street opens Christmas week higher as tech rebound extends and the 10-year yield holds above 5%",
-    "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-22",
-   "slot": "0700",
-   "when": "Tue · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "christmas-week-2026",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Nifty weekly expiry today",
-   "line": "Weekly options expire on Tuesday in a four-session Christmas week",
-   "more": [
-    "NSE and BSE are closed on Friday, December 25",
-    "Carlsberg India IPO allotment is due today; listing on December 24"
-   ],
-   "src": {
-    "title": "Kotak Neo: Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas",
-    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
-   },
-   "date": "2026-12-22",
-   "slot": "0700",
-   "when": "Tue · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "slot": "0700"
    }
   }
