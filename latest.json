@@ -1,89 +1,168 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T13:37:02+05:30",
+ "generated_at": "2026-12-29T14:06:44+05:30",
  "date": "2026-12-29",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-29T13:35:00+05:30",
+ "asof": "2026-12-29T14:05:00+05:30",
  "nifty": {
-  "value": 25211.35,
-  "pct": -0.71,
-  "chg": -179.3,
-  "asof_quote": "13:00"
+  "value": 25226.6,
+  "pct": -0.65,
+  "chg": -163.8,
+  "asof_quote": "14:00"
+ },
+ "metrics": {
+  "usd_inr": {
+   "value": 93.63,
+   "asof": "29 Dec early trade",
+   "approx": false,
+   "src": {
+    "title": "Daily Pioneer: Rising crude prices and stronger dollar weigh on rupee amid geopolitical tensions",
+    "url": "https://dailypioneer.com/business/rupee-falls-5-paise-93-63-against-us-dollar-early-trade"
+   }
+  }
  },
  "mood": {
-  "label": "Banks drag lower",
-  "score": -0.4,
-  "summary": "Indian equities stay pinned near the day's low into the afternoon, led lower by banks, PSU lenders and FMCG, while order winners in the broader market buck the trend.",
+  "label": "Weak, steadying",
+  "score": -0.35,
+  "summary": "Indian equities are holding just above the day's low into the final stretch of expiry day, with banks still weighing while select stocks with fresh triggers draw buyers.",
   "detail": {
-   "leaders": "Order winners Premier Explosives and Power & Instrumentation",
-   "laggards": "Bank Nifty, PSU banks and Tata Consumer",
-   "tone": "A live read: the market remains near the day's low, a touch weaker than the previous note, with bank selling spreading as the expiry settlement approaches.",
+   "leaders": "Bajaj Healthcare and Premier Explosives",
+   "laggards": "Bank Nifty and PSU banks",
+   "tone": "A live read: the market has steadied slightly off the day's low since the previous note but shows no real recovery, with geopolitical worries keeping buyers cautious.",
    "watch": [
-    "Expiry-day swings into the 3:30 pm settlement",
-    "Any further bank cyber-incident disclosures",
-    "Whether year-end fund selling eases"
+    "Expiry settlement at 3:30 pm",
+    "Whether banks recover into the close",
+    "Provisional FII/DII flows after the close"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts, Nifty tests 25,200; Nifty Bank falls 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty near 25,200; Nifty Bank falls 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Fresh order wins lift a few smaller stocks against the falling market",
-     "why": "Premier Explosives and Power & Instrumentation are rallying on new orders, standing out in an otherwise weak tape.",
+     "summary": "Stock-specific triggers lift Bajaj Healthcare and Premier Explosives",
+     "why": "An investor stake purchase and fresh defence orders are drawing buyers to a few names despite the weak market.",
      "names": [
+      {
+       "name": "Bajaj Healthcare",
+       "dir": "up",
+       "move": "+10%",
+       "line": "Hit a 52-week high after Vijay Kedia bought a 2.9% stake"
+      },
       {
        "name": "Premier Explosives",
        "dir": "up",
        "move": "+13%",
-       "line": "Won ₹374.84 crore of orders; its order book stood at ₹1,642 crore"
-      },
-      {
-       "name": "Power & Instrumentation",
-       "dir": "up",
-       "move": "+7%",
-       "line": "Received a ₹225.11 crore work order as lead bidder"
+       "line": "Won ₹374.84 crore of defence ministry orders"
       }
      ],
      "src": {
-      "title": "BusinessToday: Rs 1,642 crore order book: Premier Explosives shares rise 13% on fresh order win",
-      "url": "https://www.businesstoday.in/markets/stocks/story/rs-1642-crore-order-book-premier-explosives-shares-rise-13-on-fresh-order-win-576084-2026-12-29"
+      "title": "Business Standard: Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
+      "url": "https://business-standard.com/markets/news/bajaj-healthcare-shares-rally-10-to-52-week-high-on-high-volumes-126122900450_1.html"
      }
     },
     "down": {
-     "summary": "Banks lead the fall, with PSU lenders hit hardest and Tata Consumer sliding",
-     "why": "Bank Nifty and PSU banks are falling as cybersecurity concerns hang over lenders, while year-end fund selling weighs on Tata Consumer and FMCG.",
+     "summary": "Banks remain the main drag, with PSU lenders weakest",
+     "why": "Bank Nifty is lower as heavyweight lenders slip, and PSU banks are under pressure amid recent cybersecurity threats at Indian banks.",
      "names": [
       {
        "name": "Nifty Bank",
        "dir": "down",
-       "move": "-1.03%",
-       "line": "Heavyweight bank selling, led by HDFC Bank, drags the index"
+       "move": "down ~1%",
+       "line": "Heavyweight lenders such as HDFC Bank keep the index under pressure"
       },
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "move": "-1.99%",
-       "line": "Under pressure amid recent cybersecurity threats at Indian banks"
-      },
-      {
-       "name": "Tata Consumer",
-       "dir": "down",
-       "move": "-5.4% at low",
-       "line": "Experts cite year-end portfolio adjustments by funds"
+       "line": "Cybersecurity worries at lenders keep PSU banks weak"
       }
      ],
      "src": {
-      "title": "Zee Business: Sensex falls 527 points, Nifty slips below 25,250; why is stock market falling?",
-      "url": "https://www.zeebiz.com/market-news/news-sensex-falls-527-points-nifty-slips-below-25250-why-is-stock-market-falling-407798"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 400 pts, Nifty near 25,200; Nifty Bank falls 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "bajaj-healthcare-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Bajaj Healthcare hits 52-week high",
+   "line": "Shares rallied about 10% to ₹533.65 on heavy volumes",
+   "more": [
+    "The move follows Vijay Kedia's recent 2.9% stake purchase",
+    "Trading volumes were high, per Business Standard"
+   ],
+   "src": {
+    "title": "Business Standard: Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
+    "url": "https://business-standard.com/markets/news/bajaj-healthcare-shares-rally-10-to-52-week-high-on-high-volumes-126122900450_1.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Rupee slips to 93.63 against the dollar",
+   "line": "The rupee fell 5 paise in early trade on a firmer dollar and higher crude",
+   "more": [
+    "It opened at 93.55 and slipped to 93.72 before firming",
+    "Another report had it opening at 93.52",
+    "Monday's close of 93.50 was its weakest since 16 November"
+   ],
+   "src": {
+    "title": "Daily Pioneer: Rising crude prices and stronger dollar weigh on rupee amid geopolitical tensions",
+    "url": "https://dailypioneer.com/business/rupee-falls-5-paise-93-63-against-us-dollar-early-trade"
+   },
+   "thread": "rupee",
+   "date": "2026-12-29",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "us-futures-1229",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "US futures soft after Monday's losses",
+   "line": "S&P 500 futures were down 0.2% overnight after Wall Street's losing start to the week",
+   "more": [
+    "Nasdaq-100 futures were down 0.05%; Dow futures edged up 0.03%",
+    "Monday's losses were tied to chip curbs and the US strike on Cuba"
+   ],
+   "src": {
+    "title": "CNBC: S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note",
+    "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1405"
+   }
+  },
   {
    "key": "bank-cyber-incidents",
    "tag": "Stocks",
@@ -102,7 +181,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1035"
@@ -127,7 +206,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1105"
@@ -151,7 +230,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -175,7 +254,7 @@
    "slot": "1335",
    "when": "13:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1335"
@@ -525,32 +604,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0925"
-   }
-  },
-  {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee opens 2 paise lower at 93.52",
-   "line": "The rupee opened at 93.52 per dollar on strong dollar demand and higher crude",
-   "more": [
-    "Traders see the rupee hovering between 93 and 94 for now",
-    "Business Standard put Monday's close at 93.50, its weakest since 16 November",
-    "An earlier report had the provisional close at 93.49"
-   ],
-   "src": {
-    "title": "NewsBytes: Indian rupee opens lower at 93.52 against US dollar",
-    "url": "https://www.newsbytesapp.com/news/business/indian-rupee-opens-lower-at-9352-against-us-dollar/tldr"
-   },
-   "thread": "rupee",
-   "date": "2026-12-29",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "0845"
    }
   },
   {
