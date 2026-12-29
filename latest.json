@@ -1,86 +1,186 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T13:06:48+05:30",
+ "generated_at": "2026-12-29T13:37:02+05:30",
  "date": "2026-12-29",
- "slot": "1305",
- "slot_label": "13:05",
+ "slot": "1335",
+ "slot_label": "13:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-29T13:05:00+05:30",
+ "asof": "2026-12-29T13:35:00+05:30",
+ "nifty": {
+  "value": 25211.35,
+  "pct": -0.71,
+  "chg": -179.3,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Heavy near lows",
-  "score": -0.35,
-  "summary": "Indian equities are stuck near the day's low in the afternoon as HDFC Bank and other heavyweights drag, while stocks newly added to F&O draw buyers on a defensive expiry day.",
+  "label": "Banks drag lower",
+  "score": -0.4,
+  "summary": "Indian equities stay pinned near the day's low into the afternoon, led lower by banks, PSU lenders and FMCG, while order winners in the broader market buck the trend.",
   "detail": {
-   "leaders": "Ola Electric, Welspun Corp and Bajaj Auto",
-   "laggards": "HDFC Bank, Tata Consumer and BEL",
-   "tone": "A live read of market behaviour rather than a fresh index print: the benchmarks are holding near the day's low after the midday slide, with no real bounce since the previous note.",
+   "leaders": "Order winners Premier Explosives and Power & Instrumentation",
+   "laggards": "Bank Nifty, PSU banks and Tata Consumer",
+   "tone": "A live read: the market remains near the day's low, a touch weaker than the previous note, with bank selling spreading as the expiry settlement approaches.",
    "watch": [
     "Expiry-day swings into the 3:30 pm settlement",
-    "Whether HDFC Bank and other banks stabilise",
-    "A defensive turn in options positioning"
+    "Any further bank cyber-incident disclosures",
+    "Whether year-end fund selling eases"
    ],
    "src": {
-    "title": "Goodreturns: Stock Market Today: Sensex down, Nifty drops 0.66% as HDFC Bank, BEL drag market; 5 reasons behind fall",
-    "url": "https://www.goodreturns.in/news/stock-market-today-sensex-down-nifty-drops-0-66-as-hdfc-bank-bel-drag-market-5-reasons-behind-fall-1556955.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 500 pts, Nifty tests 25,200; Nifty Bank falls 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Stocks joining the F&O segment rally, with Bajaj Auto among the few large-cap gainers",
-     "why": "NSE's addition of seven stocks to the derivatives segment from 27 January has lifted Ola Electric, Meesho and Welspun Corp, while Bajaj Auto leads the Nifty gainers.",
+     "summary": "Fresh order wins lift a few smaller stocks against the falling market",
+     "why": "Premier Explosives and Power & Instrumentation are rallying on new orders, standing out in an otherwise weak tape.",
      "names": [
       {
-       "name": "Ola Electric",
+       "name": "Premier Explosives",
        "dir": "up",
-       "move": "up over 5%",
-       "line": "NSE will add the stock to its F&O segment from 27 January"
+       "move": "+13%",
+       "line": "Won ₹374.84 crore of orders; its order book stood at ₹1,642 crore"
       },
       {
-       "name": "Welspun Corp",
+       "name": "Power & Instrumentation",
        "dir": "up",
-       "line": "Also among the seven new F&O stocks announced by NSE"
-      },
-      {
-       "name": "Bajaj Auto",
-       "dir": "up",
-       "line": "The top Nifty gainer, extending the auto sector's early firmness"
+       "move": "+7%",
+       "line": "Received a ₹225.11 crore work order as lead bidder"
       }
      ],
      "src": {
-      "title": "Kotak Neo: Ola Electric shares rally 7%, Meesho and Welspun Corp gain as NSE announces seven new F&O stocks from 27 January",
-      "url": "https://www.kotakneo.com/news/stocks/ola-electric-shares-rally-7-percent-meesho-and-welspun-corp-gain-as-nse-announces-seven-new-f-and-o-stocks-from-27-january/"
+      "title": "BusinessToday: Rs 1,642 crore order book: Premier Explosives shares rise 13% on fresh order win",
+      "url": "https://www.businesstoday.in/markets/stocks/story/rs-1642-crore-order-book-premier-explosives-shares-rise-13-on-fresh-order-win-576084-2026-12-29"
      }
     },
     "down": {
-     "summary": "HDFC Bank is the biggest drag, with Tata Consumer and BEL also weighing",
-     "why": "HDFC Bank's fall has taken the most off the Nifty, and Tata Consumer and BEL add to the pressure on an expiry day with a defensive options stance.",
+     "summary": "Banks lead the fall, with PSU lenders hit hardest and Tata Consumer sliding",
+     "why": "Bank Nifty and PSU banks are falling as cybersecurity concerns hang over lenders, while year-end fund selling weighs on Tata Consumer and FMCG.",
      "names": [
       {
-       "name": "HDFC Bank",
+       "name": "Nifty Bank",
        "dir": "down",
-       "move": "-1.17%",
-       "line": "The biggest Nifty drag; the stock is down over 14% in 2026"
+       "move": "-1.03%",
+       "line": "Heavyweight bank selling, led by HDFC Bank, drags the index"
+      },
+      {
+       "name": "Nifty PSU Bank",
+       "dir": "down",
+       "move": "-1.99%",
+       "line": "Under pressure amid recent cybersecurity threats at Indian banks"
       },
       {
        "name": "Tata Consumer",
        "dir": "down",
-       "move": "down over 4%",
-       "line": "Among the biggest Nifty laggards, with no fresh company announcement"
-      },
-      {
-       "name": "BEL",
-       "dir": "down",
-       "line": "Named with HDFC Bank as a main drag on the market"
+       "move": "-5.4% at low",
+       "line": "Experts cite year-end portfolio adjustments by funds"
       }
      ],
      "src": {
-      "title": "Goodreturns: Stock Market Today: Sensex down, Nifty drops 0.66% as HDFC Bank, BEL drag market; 5 reasons behind fall",
-      "url": "https://www.goodreturns.in/news/stock-market-today-sensex-down-nifty-drops-0-66-as-hdfc-bank-bel-drag-market-5-reasons-behind-fall-1556955.html"
+      "title": "Zee Business: Sensex falls 527 points, Nifty slips below 25,250; why is stock market falling?",
+      "url": "https://www.zeebiz.com/market-news/news-sensex-falls-527-points-nifty-slips-below-25250-why-is-stock-market-falling-407798"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "bank-cyber-incidents",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Cyber worries weigh on PSU banks again",
+   "line": "PSU bank shares are under pressure amid recent cybersecurity threats at lenders",
+   "more": [
+    "Bandhan Bank said it detected a cyber threat; digital banking and payments are unaffected",
+    "Bank of India and Axis Bank had disclosed cybersecurity incidents earlier"
+   ],
+   "src": {
+    "title": "Mumbai Press: Bandhan Bank detects cyber threat, digital banking and payments unaffected",
+    "url": "https://mumbaipress.com/bandhan-bank-detects-cyber-threat-digital-banking-and-payments-unaffected/"
+   },
+   "date": "2026-12-29",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "tata-consumer-1229",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Year-end fund selling hits Tata Consumer",
+   "line": "Tata Consumer fell as much as 5.4% to ₹1,063, dragging Nifty FMCG lower",
+   "more": [
+    "An analyst saw no market trigger or company-specific reason for the fall",
+    "Experts point to year-end portfolio adjustments by funds",
+    "Upstox also cites weak IIP data and profit booking"
+   ],
+   "src": {
+    "title": "NewsBytes: Tata Consumer Products shares fall 5% on heavy trading",
+    "url": "https://www.newsbytesapp.com/news/business/tata-consumer-products-shares-fall-5-on-heavy-trading/tldr"
+   },
+   "date": "2026-12-29",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "order-wins-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Order winners rally against the tape",
+   "line": "Premier Explosives rose 13% to ₹607.60; Power & Instrumentation jumped 7%",
+   "more": [
+    "Premier's orders total ₹374.84 crore; its Q2-end order book was ₹1,642 crore",
+    "Power & Instrumentation won a ₹225.11 crore work order"
+   ],
+   "src": {
+    "title": "BusinessToday: Rs 1,642 crore order book: Premier Explosives shares rise 13% on fresh order win",
+    "url": "https://www.businesstoday.in/markets/stocks/story/rs-1642-crore-order-book-premier-explosives-shares-rise-13-on-fresh-order-win-576084-2026-12-29"
+   },
+   "date": "2026-12-29",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "vedanta-cfo-1229",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Vedanta Oil and Gas CFO resigns",
+   "line": "Vedanta Oil and Gas shares recovered after a 52-week low as CFO Arpit Mundra resigned",
+   "more": [
+    "Business Standard earlier tied a CFO exit to a 2% fall in Vedanta Aluminium",
+    "Vedanta Aluminium's buyback record date is today"
+   ],
+   "src": {
+    "title": "Upstox: Vedanta Oil and Gas shares recover after hitting 52-week low; CFO Arpit Mundra resigns",
+    "url": "https://upstox.com/news/market-news/stocks/vedanta-oil-and-gas-shares-recover-after-hitting-52-week-low-cfo-arpit-mundra-resigns/article-205739"
+   },
+   "date": "2026-12-29",
+   "slot": "1335",
+   "when": "13:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1335"
+   }
+  },
   {
    "key": "hdfc-bank",
    "tag": "Stocks",
@@ -100,7 +200,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1305"
@@ -124,7 +224,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1305"
@@ -149,7 +249,7 @@
    "slot": "1305",
    "when": "13:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
@@ -254,30 +354,6 @@
    }
   },
   {
-   "key": "order-wins-1229",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Premier Explosives jumps 11% on orders",
-   "line": "Premier Explosives rose 11% on ₹374.84 crore of defence ministry orders; HCC rose 3.3%",
-   "more": [
-    "HCC won a ₹375 crore contract from an Adani Group company",
-    "The 11% and 3.3% moves come from a single report"
-   ],
-   "src": {
-    "title": "Univest: Stocks to Watch Today, 29 Dec 2026: Premier, Bharat Forge, Nykaa",
-    "url": "https://univest.in/blogs/stocks-to-watch-today-expiry-29-december-2026"
-   },
-   "date": "2026-12-29",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "india-vix",
    "tag": "Stocks",
    "impact": "watch",
@@ -348,31 +424,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "tata-consumer-1229",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Tata Consumer slides over 4% without news",
-   "line": "Tata Consumer is down more than 4%, with no fresh company announcement behind the fall",
-   "more": [
-    "It was down 4.87% at ₹1,070 at the open, per one report",
-    "The stock closed at ₹1,124.80 on Monday, already lower on the day",
-    "Its latest NSE filing, on 22 December, concerned the trading window"
-   ],
-   "src": {
-    "title": "Equitypandit: Tata Consumer shares slide over 5% in early trade",
-    "url": "https://www.equitypandit.com/tata-consumer-shares-slide-over-5-in-early-trade/"
-   },
-   "date": "2026-12-29",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "1105"
    }
   },
   {
@@ -698,30 +749,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "bank-cyber-incidents",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Banks recover from cyber-scare selling",
-   "line": "Nifty Bank rose 0.32% by 2:11 pm after leading the market lower in the morning",
-   "more": [
-    "Axis Bank and Bank of India disclosed cybersecurity incidents",
-    "Nifty PSU Bank had fallen 1.3% in early trade"
-   ],
-   "src": {
-    "title": "Zee Business: Sensex rises 146 points, Nifty holds 25,300; Anil Singhvi shares strategy ahead of expiry",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-rises-146-points-nifty-holds-25300-anil-singhvi-shares-strategy-ahead-of-expiry-407751"
-   },
-   "date": "2026-12-28",
-   "slot": "1535",
-   "when": "Mon · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "1035"
    }
   },
   {
