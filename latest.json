@@ -1,47 +1,172 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T08:46:26+05:30",
+ "generated_at": "2026-12-29T09:27:44+05:30",
  "date": "2026-12-29",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-29T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-29T09:25:00+05:30",
  "nifty": {
-  "value": 25390.65,
-  "pct": 0.44,
-  "chg": 110.25
- },
- "metrics": {
-  "usd_inr": {
-   "value": 93.49,
-   "asof": "Mon 28 Dec close (provisional)",
-   "approx": false,
-   "src": {
-    "title": "Kotak Neo: Pre-Market 29 December 2026: GIFT Nifty Points to a Mildly Positive Start as Global Cues Weigh on Sentiment",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-29-december-2026-gift-nifty-points-to-mildly-positive-start-as-global-cues-weigh-on-sentiment/"
-   }
-  }
+  "value": 25325,
+  "pct": -0.26,
+  "chg": -65,
+  "approx": true,
+  "asof_quote": "09:15"
  },
  "mood": {
-  "label": "Flat-to-firm start",
-  "score": 0.0,
-  "summary": "Indian equities look set for a near-flat to mildly firmer start on expiry day, with a weak rupee and softer US tech stocks tempering the cues after Monday's late recovery.",
+  "label": "Soft expiry open",
+  "score": -0.15,
+  "summary": "Indian equities slipped at the open on expiry day despite firm pre-open cues, with IT, realty and FMCG lower while pharma and autos held up and midcaps lagged smallcaps.",
   "detail": {
-   "leaders": "Order winners such as Premier Explosives and HCC are in focus",
-   "laggards": "IT faces pressure from overnight US chip-stock weakness",
-   "tone": "A forward-looking read before the open: a touch less cautious than the previous note, as GIFT Nifty points to a marginally positive start.",
+   "leaders": "Pharma and auto indices, plus a flat-to-firm smallcap index",
+   "laggards": "IT, realty, FMCG and PSU banks, with midcaps softer",
+   "tone": "A live read of the first trades: weaker than the flat-to-firm start the pre-open cues pointed to, with selling spread across most sectors on expiry day.",
    "watch": [
-    "Expiry-day swings in the December F&O series",
-    "Whether the rupee steadies after Monday's slide",
-    "Spillover from US chip-stock weakness into Indian IT"
+    "Expiry-day swings as Nifty weekly and Bank Nifty monthly contracts settle",
+    "Whether IT selling deepens on US chip-stock weakness",
+    "Any escalation after the US strikes on Cuba"
    ],
    "src": {
-    "title": "Kotak Neo: Pre-Market 29 December 2026: GIFT Nifty Points to a Mildly Positive Start as Global Cues Weigh on Sentiment",
-    "url": "https://www.kotakneo.com/news/market-news/pre-market-29-december-2026-gift-nifty-points-to-mildly-positive-start-as-global-cues-weigh-on-sentiment/"
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "Pharma and autos are the only sector gainers; smallcaps edge up",
+     "why": "Only Nifty Pharma and Nifty Auto were in the green in early trade, as most other sectors opened lower.",
+     "names": [
+      {
+       "name": "Nifty Pharma",
+       "dir": "up",
+       "line": "One of just two sector indices higher in the opening trade"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "up",
+       "line": "The other sector gainer; month-end auto sales data are due this week"
+      },
+      {
+       "name": "Nifty Smallcap 100",
+       "dir": "up",
+       "move": "+0.09%",
+       "line": "Smallcaps eked out a small gain while midcaps fell"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+     }
+    },
+    "down": {
+     "summary": "IT, realty, FMCG and PSU banks lead the early losses; midcaps slip",
+     "why": "IT, FMCG and PSU Bank indices were the top losers, with realty and IT named as the main weights on the benchmarks.",
+     "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "line": "Among the top losers after overnight weakness in US chip stocks"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "down",
+       "line": "Named with IT as the main drag on the indices in early trade"
+      },
+      {
+       "name": "Nifty FMCG",
+       "dir": "down",
+       "line": "Among the top sectoral losers at the open"
+      },
+      {
+       "name": "Nifty Midcap 100",
+       "dir": "down",
+       "move": "-0.37%",
+       "line": "Midcaps trailed smallcaps in the broader market"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "opening-1229",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Market opens lower despite firm GIFT cue",
+   "line": "Sensex and Nifty opened slightly lower even as GIFT Nifty had pointed higher",
+   "more": [
+    "Sensex had gained 132 points in the pre-open before slipping at the open",
+    "Only Nifty Pharma and Nifty Auto were higher in early trade",
+    "IT, FMCG and PSU Bank indices were the top losers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   },
+   "date": "2026-12-29",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Nifty weekly, Bank Nifty monthly expire today",
+   "line": "Nifty weekly and Bank Nifty monthly contracts settle today, 29 December",
+   "more": [
+    "The next Sensex weekly contracts expire on 31 December",
+    "Nifty recovered from early losses to close higher on Monday"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   },
+   "thread": "volatility",
+   "date": "2026-12-29",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "us-cuba-strike",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "No broad flare-up after US strikes on Cuba",
+   "line": "Business Standard says no broad flare-up has followed the US military strikes on Cuba",
+   "more": [
+    "The strikes had weighed on US stocks on Monday",
+    "Traders are tracking the US-Cuba tension alongside crude"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1800"
+   }
+  },
   {
    "key": "gift-nifty-1229",
    "tag": "Opening",
@@ -60,7 +185,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -85,7 +210,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -109,7 +234,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -181,30 +306,6 @@
     "url": "https://policy-wire.com/asian-markets-and-u-s-futures-fall-while-oil-prices-rise-as-trading-year-winds-down/"
    },
    "thread": "crude-iran-war",
-   "date": "2026-12-29",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "December F&O series expires today",
-   "line": "Monthly Nifty, Bank Nifty and Fin Nifty contracts expire on 29 December",
-   "more": [
-    "It is the last NSE monthly expiry of 2026",
-    "Two more sessions remain in 2026 after today"
-   ],
-   "src": {
-    "title": "Quantsapp: F&O Expiry Calendar 2026",
-    "url": "https://www.quantsapp.com/expiry-calendar"
-   },
    "date": "2026-12-29",
    "slot": "0700",
    "when": "7:00",
@@ -289,31 +390,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "us-cuba-strike",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US strike on Cuba adds to global caution",
-   "line": "A US strike on Cuban military facilities is weighing on US futures alongside chip stocks",
-   "more": [
-    "Dow futures were down about 190 points in one report",
-    "The Iran standoff and Fed minutes are also in focus this week"
-   ],
-   "src": {
-    "title": "CNBC: Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline",
-    "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-28",
-   "slot": "1800",
-   "when": "Mon · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "1800"
    }
   },
   {
