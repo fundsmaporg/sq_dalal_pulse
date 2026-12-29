@@ -1,54 +1,65 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T14:37:02+05:30",
+ "generated_at": "2026-12-29T15:06:40+05:30",
  "date": "2026-12-29",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-29T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-29T15:05:00+05:30",
+ "metrics": {
+  "brent_usd": {
+   "value": 91.1,
+   "asof": "29 Dec intraday",
+   "approx": false,
+   "src": {
+    "title": "HDFC Sky: Oil prices today: Brent rises 1% to $91 on supply fears",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks"
+   }
+  }
+ },
  "mood": {
-  "label": "Fresh lows",
+  "label": "Weak into close",
   "score": -0.45,
-  "summary": "Indian equities have slipped to fresh lows in the last hour of expiry day, with defence, FMCG and bank stocks leading the selling and only a few stock-specific names holding gains.",
+  "summary": "Indian equities are near the day's low in the final half hour of expiry day, with BEL, Tata Consumer and banks under pressure and crude firming, while IndiGo holds gains.",
   "detail": {
-   "leaders": "Bajaj Healthcare and Ola Electric",
+   "leaders": "IndiGo and Bajaj Healthcare",
    "laggards": "BEL, Tata Consumer and banks",
-   "tone": "A live read of market behaviour rather than a fresh index print: the brief steadying in the previous note has given way to fresh selling, pushing the benchmarks to new lows before the settlement.",
+   "tone": "A live read of market behaviour rather than a fresh index print: the market remains near the day's low, much as in the previous note, with no sign of a late recovery before settlement.",
    "watch": [
     "Expiry settlement at 3:30 pm",
-    "Whether the market claws back any losses into the close",
+    "Whether Brent holds above $91",
     "Provisional FII/DII flows after the close"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "Business Standard: Stock Market Crash LIVE: Sensex drops 500 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Only stock-specific triggers are drawing buyers",
-     "why": "An investor stake purchase and an upcoming F&O inclusion are keeping a few names higher while the broad market falls.",
+     "summary": "IndiGo and Bajaj Healthcare hold gains against the selling",
+     "why": "An airline-industry push for a financial-stress mechanism lifted IndiGo, and an investor stake purchase is behind Bajaj Healthcare's rally.",
      "names": [
+      {
+       "name": "IndiGo",
+       "dir": "up",
+       "move": "up as much as 2%",
+       "line": "Airlines' body asked the minister for a mechanism to tackle financial stress"
+      },
       {
        "name": "Bajaj Healthcare",
        "dir": "up",
        "move": "+10%",
        "line": "Hit a 52-week high after Vijay Kedia bought a 2.9% stake"
-      },
-      {
-       "name": "Ola Electric",
-       "dir": "up",
-       "move": "up over 5%",
-       "line": "NSE will add it to the F&O segment from 27 January"
       }
      ],
      "src": {
-      "title": "Business Standard: Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
-      "url": "https://business-standard.com/markets/news/bajaj-healthcare-shares-rally-10-to-52-week-high-on-high-volumes-126122900450_1.html"
+      "title": "The Week: IndiGo, banks rally could keep Sensex, Nifty in the green",
+      "url": "https://www.theweek.in/news/biz-tech/2026/12/29/indigo-stocks-lead-sensex-rally.html"
      }
     },
     "down": {
-     "summary": "BEL and Tata Consumer lead the losses, with banks still under pressure",
-     "why": "Selling across defence stocks and year-end fund adjustments are hitting BEL and Tata Consumer, while heavyweight lenders keep the bank index lower.",
+     "summary": "BEL and Tata Consumer lead the Nifty's losers, with banks also weak",
+     "why": "Defence-stock selling, year-end fund adjustments and pressure on heavyweight lenders are keeping the market near its low.",
      "names": [
       {
        "name": "BEL",
@@ -59,7 +70,7 @@
       {
        "name": "Tata Consumer",
        "dir": "down",
-       "move": "down over 4%",
+       "move": "down 5%",
        "line": "Experts cite year-end portfolio adjustments by funds"
       },
       {
@@ -69,14 +80,88 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+      "title": "Business Standard: Stock Market Crash LIVE: Sensex drops 500 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent rises to $91 on Hormuz tanker attacks",
+   "line": "Brent rose 1% to $91.10 after two tankers were attacked off Oman near Hormuz",
+   "more": [
+    "Iran says it won't negotiate until the US lifts its naval blockade and oil sanctions",
+    "Brent settled at $90.15 on Monday",
+    "Expectations of a 2027 supply surplus are capping gains"
+   ],
+   "src": {
+    "title": "HDFC Sky: Oil prices today: Brent rises 1% to $91 on supply fears",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-29",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "indigo-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Airlines seek help on financial stress; IndiGo up",
+   "line": "Federation of Indian Airlines wrote to the aviation minister on financial stress",
+   "more": [
+    "It asked for a mechanism across ministries, regulators and lenders to spot stress at viable airlines",
+    "IndiGo rose as much as 2% and led the Sensex gainers in the morning"
+   ],
+   "src": {
+    "title": "The Week: IndiGo, banks rally could keep Sensex, Nifty in the green",
+    "url": "https://www.theweek.in/news/biz-tech/2026/12/29/indigo-stocks-lead-sensex-rally.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "annual-loss-2026",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Indices head for first yearly loss in 11 years",
+   "line": "Sensex and Nifty have fallen for two straight weeks and face a losing year",
+   "more": [
+    "Trading volumes are thin into year-end",
+    "Two sessions remain in 2026 after today"
+   ],
+   "src": {
+    "title": "The Week: IndiGo, banks rally could keep Sensex, Nifty in the green",
+    "url": "https://www.theweek.in/news/biz-tech/2026/12/29/indigo-stocks-lead-sensex-rally.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1505"
+   }
+  },
   {
    "key": "bel-1229",
    "tag": "Stocks",
@@ -96,7 +181,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1435"
@@ -120,7 +205,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1235"
@@ -145,7 +230,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
@@ -418,32 +503,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1205"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Crude slips on prospect of US-Iran talks",
-   "line": "Oil prices eased as the prospect of US-Iran talks offset Hormuz supply risks",
-   "more": [
-    "Earlier on Tuesday Brent was at $90.56, up 0.5%, after tankers were struck near Oman",
-    "Brent settled at $90.15 on Monday",
-    "Brent is up more than 48% this year"
-   ],
-   "src": {
-    "title": "Business Standard: Crude oil prices fall as prospects of US-Iran talks offset supply risks",
-    "url": "https://business-standard.com/amp/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-29",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
