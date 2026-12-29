@@ -1,85 +1,164 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T11:06:45+05:30",
+ "generated_at": "2026-12-29T11:36:53+05:30",
  "date": "2026-12-29",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-29T11:05:00+05:30",
- "nifty": {
-  "value": 25325.5,
-  "pct": -0.26,
-  "chg": -65.15,
-  "asof_quote": "11:00"
+ "asof": "2026-12-29T11:35:00+05:30",
+ "metrics": {
+  "india_vix": {
+   "value": 13.21,
+   "asof": "29 Dec morning",
+   "approx": false,
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   }
+  }
  },
  "mood": {
-  "label": "Mildly lower",
-  "score": -0.15,
-  "summary": "Indian equities are holding mildly lower on expiry day, lagging a firmer Asia, as FMCG and IT weigh while private banks and autos offer patchy support.",
+  "label": "Volatile, rangebound",
+  "score": -0.1,
+  "summary": "Indian equities are trading in a volatile, narrow band on expiry day, with selective midcap buying offsetting pressure in FMCG and PSU banks as the volatility gauge creeps up.",
   "detail": {
-   "leaders": "Private banks and autos, led by Axis Bank and M&M",
-   "laggards": "FMCG, led by a slide in Tata Consumer, and IT",
-   "tone": "A live read: the market has slipped back into the red after a brief move higher, a touch weaker than the previous note, even as most of Asia trades firmer.",
+   "leaders": "Midcaps led by IREDA and MOFSL, plus Belrise at a new high",
+   "laggards": "FMCG led by Tata Consumer, and PSU banks",
+   "tone": "A live read of market behaviour rather than a fresh index print: the indices keep swinging in a tight band, much as in the previous note, with volatility edging higher into expiry.",
    "watch": [
     "Expiry-day swings into the 3:30 pm settlement",
-    "Whether selling in Tata Consumer spreads across FMCG",
-    "Whether Asia's rebound lifts Indian IT"
+    "Whether India VIX keeps rising",
+    "Whether FMCG selling spreads beyond Tata Consumer"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty tests 25,100; Tata Consumer shares drop over 4%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Private banks and autos give the market its main support",
-     "why": "Private banks were the firmest sector early, with Axis Bank and Kotak Bank among the top Sensex gainers, and M&M kept autos in the green.",
+     "summary": "Selective midcap buying, with IREDA and MOFSL leading and Belrise at a record",
+     "why": "IREDA and MOFSL are leading midcap gains, and Belrise has hit a new high on a healthy outlook, keeping pockets of the broader market firm.",
      "names": [
       {
-       "name": "Axis Bank",
+       "name": "IREDA",
        "dir": "up",
-       "line": "Among the top Sensex gainers, lifting the private bank index"
+       "line": "Tops the midcap gainers alongside MOFSL in a mixed broader market"
       },
       {
-       "name": "M&M",
+       "name": "Belrise Industries",
        "dir": "up",
-       "line": "Among the leading Sensex gainers, keeping autos positive"
+       "move": "up 24% in 6 days",
+       "line": "Hit a new high on a healthy outlook"
       }
      ],
      "src": {
-      "title": "ANI: Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
-      "url": "https://aninews.in/news/business/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment20261229093858"
+      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     },
     "down": {
-     "summary": "FMCG is the weakest sector, dragged by a steep fall in Tata Consumer; IT also lags",
-     "why": "FMCG was the weakest sector in early trade as Tata Consumer slid, while IT stayed under pressure from US chip-stock weakness.",
+     "summary": "FMCG and PSU banks weigh, with Tata Consumer the steepest Nifty faller",
+     "why": "Selling in FMCG and PSU bank shares is weighing on the market, led by a fall of over 4% in Tata Consumer with no fresh company news.",
      "names": [
       {
        "name": "Tata Consumer",
        "dir": "down",
        "move": "down over 4%",
-       "line": "Sliding with no fresh company announcement, after falling on Monday too"
+       "line": "Among the top Nifty losers with no fresh company announcement"
       },
       {
        "name": "Nifty FMCG",
        "dir": "down",
-       "line": "The weakest sector index in early trade, led lower by Tata Consumer"
+       "line": "Dragged lower by Tata Consumer"
       },
       {
-       "name": "Nifty IT",
+       "name": "Nifty PSU Bank",
        "dir": "down",
-       "line": "Among the main early drags, with Infosys among the top Sensex losers"
+       "line": "Selling in PSU bank shares weighs on the indices"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty tests 25,100; Tata Consumer shares drop over 4%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+      "title": "NewsBytes: Sensex and Nifty slip after early gains before expiry",
+      "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-slip-after-early-gains-before-expiry/tldr"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "india-vix",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "India VIX tops 13 on expiry day",
+   "line": "The volatility gauge rose 2.01% to 13.21 as the December contracts near settlement",
+   "more": [
+    "India VIX had closed 2.29% higher at 12.95 on Monday",
+    "HDFC Sky linked Monday's rise to banking weakness and the expiry"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   },
+   "thread": "volatility",
+   "date": "2026-12-29",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "belrise-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Belrise rallies 24% in six days to a new high",
+   "line": "The auto-component maker hit a fresh high on a healthy outlook",
+   "more": [
+    "The gain spans six sessions, per Business Standard",
+    "It is one of the stronger names in a mixed broader market"
+   ],
+   "src": {
+    "title": "Business Standard: Belrise rallies 24% in 6 days; hits new high on healthy outlook",
+    "url": "https://www.business-standard.com/amp/markets/news/belrise-rallies-24-in-6-days-hits-new-high-on-healthy-outlook-126122900148_1.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "midcap-gainers-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "IREDA, MOFSL lead midcap gains",
+   "line": "IREDA and Motilal Oswal Financial Services are the top midcap gainers this morning",
+   "more": [
+    "Midcaps fell while smallcaps edged up at the open",
+    "Bajaj Auto and BSE managed small gains, per NewsBytes"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1135"
+   }
+  },
   {
    "key": "tata-consumer-1229",
    "tag": "Stocks",
@@ -99,7 +178,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1105"
@@ -125,7 +204,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1105"
@@ -150,7 +229,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0700"
