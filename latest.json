@@ -1,88 +1,103 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T10:06:42+05:30",
+ "generated_at": "2026-12-29T10:36:43+05:30",
  "date": "2026-12-29",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-29T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-29T10:35:00+05:30",
  "metrics": {
-  "usd_inr": {
-   "value": 93.52,
-   "asof": "29 Dec opening trade",
+  "fii_net_cr": {
+   "value": 1297.94,
+   "asof": "28 Dec provisional",
    "approx": false,
    "src": {
-    "title": "NewsBytes: Indian rupee opens lower at 93.52 against US dollar",
-    "url": "https://www.newsbytesapp.com/news/business/indian-rupee-opens-lower-at-9352-against-us-dollar/tldr"
+    "title": "Squawk News: After ₹13,805 crore of selling last week, FIIs net buy ₹1,298 crore",
+    "url": "https://squawknews.com/news/1165171-after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
+   }
+  },
+  "dii_net_cr": {
+   "value": -441.85,
+   "asof": "28 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "Squawk News: After ₹13,805 crore of selling last week, FIIs net buy ₹1,298 crore",
+    "url": "https://squawknews.com/news/1165171-after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
    }
   }
  },
  "mood": {
-  "label": "Choppy expiry trade",
+  "label": "Rangebound, cautious",
   "score": -0.1,
-  "summary": "Indian equities are choppy on expiry day, swinging either side of flat after a soft open, with autos firm while IT, realty and PSU banks weigh and the rupee stays weak.",
+  "summary": "Indian equities are drifting in a narrow, slightly negative range on expiry day, with private banks firm while realty, media, IT and FMCG weigh and broader markets mixed.",
   "detail": {
-   "leaders": "Autos lead, with M&M among the top Sensex gainers",
-   "laggards": "IT, PSU banks and realty, with Infosys among the top losers",
-   "tone": "A live read of market behaviour rather than a fresh index print: the indices have swung between small gains and losses since the soft open, a little steadier than the previous note.",
+   "leaders": "Private banks and autos, with Axis Bank and M&M among the gainers",
+   "laggards": "Realty, media, IT and FMCG",
+   "tone": "A live read of market behaviour rather than a fresh index print: the market has slipped back after an early bounce and is holding a narrow range, much as in the previous note.",
    "watch": [
-    "Expiry-day swings as the December contracts settle",
-    "Whether the rupee slips past 94 against the dollar",
+    "Expiry-day swings as December contracts settle on a VWAP basis",
+    "Whether foreign buyers return for a second session",
     "Any escalation after the US strikes on Cuba"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss, Nifty below 25,400; realty & IT shares weigh",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "NewsBytes: Sensex and Nifty slip after early gains before expiry",
+    "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-slip-after-early-gains-before-expiry/tldr"
    },
    "movers": {
     "up": {
-     "summary": "Autos are the strongest sector, with M&M among the leading Sensex gainers",
-     "why": "Nifty Auto rose the most of the sector indices in early trade, while most other sectors were in the red.",
+     "summary": "Private banks lead the few gainers, with autos just about holding up",
+     "why": "Private banks were the firmest sector at the open, with Axis Bank and Kotak Bank among the top Sensex gainers; autos edged up with M&M.",
      "names": [
+      {
+       "name": "Nifty Private Bank",
+       "dir": "up",
+       "move": "+0.32% at open",
+       "line": "Axis Bank and Kotak Bank were among the top Sensex gainers"
+      },
       {
        "name": "Nifty Auto",
        "dir": "up",
-       "line": "The best-performing sector index in early trade"
-      },
-      {
-       "name": "M&M",
-       "dir": "up",
-       "line": "Among the top Sensex gainers at the open, leading the auto pack"
+       "move": "+0.01% at open",
+       "line": "M&M was among the leading Sensex gainers, keeping autos in the green"
       }
      ],
      "src": {
-      "title": "BusinessToday: BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers",
-      "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29"
+      "title": "ANI: Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
+      "url": "https://aninews.in/news/business/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment20261229093858"
      }
     },
     "down": {
-     "summary": "IT, PSU banks and realty lead the decline; Infosys among the top Sensex losers",
-     "why": "Nifty PSU Bank, Nifty Realty and Nifty IT declined the most, with IT still facing overnight weakness in US chip stocks.",
+     "summary": "Realty, media, IT and FMCG lead the declines",
+     "why": "Realty fell the most of any sector at the open, followed by media, IT and FMCG, as US strikes on Cuba kept investors cautious.",
      "names": [
-      {
-       "name": "Nifty IT",
-       "dir": "down",
-       "line": "Among the worst sectors as US chip-stock weakness spills over"
-      },
-      {
-       "name": "Infosys",
-       "dir": "down",
-       "line": "Among the top Sensex losers, which slipped up to 1.29% at the open"
-      },
-      {
-       "name": "Nifty PSU Bank",
-       "dir": "down",
-       "line": "Among the sector indices that declined the most in early trade"
-      },
       {
        "name": "Nifty Realty",
        "dir": "down",
-       "line": "Named with IT as a main weight on the benchmarks this morning"
+       "move": "-0.71% at open",
+       "line": "The steepest sector fall at the open, extending the early weakness"
+      },
+      {
+       "name": "Nifty Media",
+       "dir": "down",
+       "move": "-0.53% at open",
+       "line": "Second-worst sector index in the opening trade"
+      },
+      {
+       "name": "Nifty IT",
+       "dir": "down",
+       "move": "-0.36% at open",
+       "line": "Infosys among the top Sensex losers as US chip-stock weakness weighs"
+      },
+      {
+       "name": "Nifty FMCG",
+       "dir": "down",
+       "move": "-0.24% at open",
+       "line": "IANS names FMCG with IT as the main drag in early deals"
       }
      ],
      "src": {
-      "title": "BusinessToday: BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers",
-      "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29"
+      "title": "ANI: Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
+      "url": "https://aninews.in/news/business/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment20261229093858"
      }
     }
    }
@@ -90,23 +105,73 @@
  },
  "insights": [
   {
-   "key": "opening-1229",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Sensex swings between gains and losses",
-   "line": "After a lower open, the Sensex has swung between profit and loss on expiry day",
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs net buy ₹1,298 crore after heavy selling",
+   "line": "FIIs bought a net ₹1,297.94 crore on Monday; DIIs sold a net ₹441.85 crore",
    "more": [
-    "The Sensex fell 208 points to 82,311 in opening deals",
-    "BEL, PowerGrid, Infosys, UltraTech and NTPC were among the top Sensex losers",
-    "IndiGo, Axis Bank, M&M, Kotak Bank, Sun Pharma and ITC led the gainers"
+    "FIIs had sold about ₹13,800 crore in the holiday-shortened week to 25 December",
+    "ANI says FII buying is supporting market sentiment today",
+    "Figures are provisional NSE and BSE data"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss, Nifty below 25,400; realty & IT shares weigh",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "Squawk News: After ₹13,805 crore of selling last week, FIIs net buy ₹1,298 crore",
+    "url": "https://squawknews.com/news/1165171-after-13-805-crore-of-selling-last-week-fiis-net-buy-1-298-crore"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-29",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fo-expiry",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Expiry contracts settle on 30-minute VWAP",
+   "line": "Expiring index contracts now settle on a 30-minute VWAP, not the closing auction price",
+   "more": [
+    "The change took effect from 7 December 2026",
+    "An analyst warned thin year-end liquidity could amplify swings on expiry day"
+   ],
+   "src": {
+    "title": "Accelpix: F&O Expiry Day India 2026: Rules & Settlement",
+    "url": "https://accelpix.com/blog/expiry-day-data-what-changes/"
+   },
+   "thread": "volatility",
+   "date": "2026-12-29",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "opening-1229",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "Early bounce fades on expiry day",
+   "line": "Sensex and Nifty slipped after early gains, amid expiry and thin year-end trade",
+   "more": [
+    "IANS put the early weakness down to US military strikes on Cuba",
+    "Midcaps fell while smallcaps edged up at the open"
+   ],
+   "src": {
+    "title": "NewsBytes: Sensex and Nifty slip after early gains before expiry",
+    "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-slip-after-early-gains-before-expiry/tldr"
    },
    "date": "2026-12-29",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -134,7 +199,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -159,35 +224,10 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "fo-expiry",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Nifty weekly, Bank Nifty monthly expire today",
-   "line": "Nifty weekly and Bank Nifty monthly contracts settle today, 29 December",
-   "more": [
-    "The next Sensex weekly contracts expire on 31 December",
-    "Nifty recovered from early losses to close higher on Monday"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
-   },
-   "thread": "volatility",
-   "date": "2026-12-29",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -262,31 +302,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs turned buyers on Monday, one tracker shows",
-   "line": "One tracker shows FIIs net bought ₹1,298 crore and DIIs net sold ₹442 crore on 28 Dec",
-   "more": [
-    "The figures could not be confirmed with a second source",
-    "FIIs had sold ₹1,855 crore on 24 December"
-   ],
-   "src": {
-    "title": "FII DII Data Today (mrchartist)",
-    "url": "https://fii-diidata.mrchartist.com/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-29",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
