@@ -1,17 +1,26 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T16:36:30+05:30",
+ "generated_at": "2026-12-29T18:00:52+05:30",
  "date": "2026-12-29",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-29T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-29T18:00:00+05:30",
  "nifty": {
   "value": 25274.85,
   "pct": -0.46,
   "chg": -115.8
  },
  "metrics": {
+  "brent_usd": {
+   "value": 91.1,
+   "asof": "29 Dec intraday",
+   "approx": false,
+   "src": {
+    "title": "HDFC Sky: Oil prices today: Brent rises 1% to $91 on supply fears",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks"
+   }
+  },
   "usd_inr": {
    "value": 93.6,
    "asof": "29 Dec close (provisional)",
@@ -23,85 +32,101 @@
   }
  },
  "mood": {
-  "label": "Weak close",
-  "score": -0.35,
-  "summary": "Indian equities finished expiry day in the red, with PSU banks, IT and realty weighing and heavyweights dragging, while pharma and healthcare offered the only sectoral support.",
+  "label": "Cautious into Wednesday",
+  "score": -0.3,
+  "summary": "Indian equities head into Wednesday on a cautious footing after an expiry-day decline, with US futures soft, US yields climbing and crude holding above $90 a barrel.",
   "detail": {
-   "leaders": "Pharma and healthcare, with IndiGo and Power & Instrumentation",
-   "laggards": "PSU banks, Reliance, Tata Consumer and BEL",
-   "tone": "A read of the finished session: nothing has changed since the previous note on the close, and provisional flow data was still awaited at this hour.",
+   "leaders": "Pharma and healthcare held up best in Tuesday's session",
+   "laggards": "PSU banks, Reliance and FMCG remain under pressure",
+   "tone": "A forward-looking read for the next session: the global backdrop has turned a little less friendly since the close, with US futures and bonds both under pressure.",
    "watch": [
-    "Provisional FII/DII flows for today",
-    "Whether the rupee holds near 93.60 as crude stays above $90",
-    "How the January series opens on Wednesday"
+    "How Wall Street trades as US yields hold above 5%",
+    "Provisional FII/DII flows for Tuesday",
+    "Brent near $91 and the rupee near 93.60"
    ],
    "src": {
-    "title": "The Tribune (ANI): Sensex closes 337 points down, Nifty falls 0.46% as rising crude and rupee depreciation drag markets",
-    "url": "https://www.tribuneindia.com/news/business/sensex-closes-337-points-down-nifty-falls-0-46-as-rising-crude-and-rupee-depreciation-drag-markets"
-   },
-   "movers": {
-    "up": {
-     "summary": "Pharma and healthcare led sectors; IndiGo and Power & Instrumentation gained",
-     "why": "Pharma and healthcare indices rose the most, an airline-industry push lifted IndiGo, and a large solar order powered Power & Instrumentation.",
-     "names": [
-      {
-       "name": "Nifty Pharma",
-       "dir": "up",
-       "line": "Among the top sectors, with Sun Pharma among the Nifty gainers"
-      },
-      {
-       "name": "IndiGo",
-       "dir": "up",
-       "line": "Airlines' body sought a mechanism to tackle financial stress at airlines"
-      },
-      {
-       "name": "Power & Instrumentation",
-       "dir": "up",
-       "move": "+7%",
-       "line": "Won a ₹225.11 crore work order as lead bidder"
-      }
-     ],
-     "src": {
-      "title": "The Tribune (ANI): Sensex closes 337 points down, Nifty falls 0.46% as rising crude and rupee depreciation drag markets",
-      "url": "https://www.tribuneindia.com/news/business/sensex-closes-337-points-down-nifty-falls-0-46-as-rising-crude-and-rupee-depreciation-drag-markets"
-     }
-    },
-    "down": {
-     "summary": "PSU banks fell the most, with Reliance, Tata Consumer and BEL also dragging",
-     "why": "PSU banks slid with no exchange filing to explain it, banks and Reliance weighed on the Sensex, and year-end fund selling hit Tata Consumer.",
-     "names": [
-      {
-       "name": "Nifty PSU Bank",
-       "dir": "down",
-       "move": "down 1%",
-       "line": "The worst sector; no NSE filing explained the fall, per Marketcalls"
-      },
-      {
-       "name": "Reliance",
-       "dir": "down",
-       "line": "Named with the banks as the main drag on the Sensex"
-      },
-      {
-       "name": "Tata Consumer",
-       "dir": "down",
-       "line": "Experts cite year-end portfolio adjustments by funds"
-      },
-      {
-       "name": "BEL",
-       "dir": "down",
-       "move": "-3%",
-       "line": "Defence stocks faced selling with no fresh company news"
-      }
-     ],
-     "src": {
-      "title": "Business Standard: Stock Market Close: Banks, RIL drag Sensex 337 pts lower, Nifty below 25,300; PSU Bank index down 1%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
-     }
-    }
+    "title": "Investing.com (Reuters): US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+    "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-yields",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US 10-year yield back above 5%",
+   "line": "The 10-year Treasury yield climbed above 5% for the first time since 4 December",
+   "more": [
+    "Analysts tied the move to inflation and fiscal worries after the US strikes on Cuba",
+    "Higher yields pushed US stock futures lower, per Reuters",
+    "Reports differ on Monday's close, from 5.024% to 5.06%"
+   ],
+   "src": {
+    "title": "Investing.com (Reuters): US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+    "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-29",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "us-futures-1229",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US futures slip on Cuba, chip curbs and yields",
+   "line": "Dow futures fell 0.19%, S&P 500 futures 0.15% and Nasdaq 100 futures 0.34%",
+   "more": [
+    "Tech and chip shares were weak; quantum computing stocks rallied",
+    "Wall Street fell on Monday, with the S&P 500 down 0.16%"
+   ],
+   "src": {
+    "title": "FXStreet: Dow Jones futures decline as geopolitical tensions, AI chip curbs weigh on sentiment",
+    "url": "https://www.fxstreet.com/news/dow-jones-futures-decline-as-geopolitical-tensions-ai-chip-curbs-weigh-on-sentiment-202612290832"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-29",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1405"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Tuesday's FII/DII data still awaited",
+   "line": "Provisional flow figures for 29 December could not be found by early evening",
+   "more": [
+    "Forex traders cited FII inflows as support for the rupee",
+    "On Monday FIIs bought a net ₹1,297.94 crore; DIIs sold ₹441.85 crore"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII data today (28 Dec): FII +1,298 Cr, DII −442 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-29",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
   {
    "key": "rupee",
    "tag": "Macro",
@@ -121,7 +146,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -145,34 +170,9 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Today's FII/DII figures still awaited",
-   "line": "Provisional flow data for 29 December was not out by 4:30 pm",
-   "more": [
-    "Forex traders cited FII inflows as support for the rupee",
-    "FIIs bought a net ₹1,297.94 crore on Monday"
-   ],
-   "src": {
-    "title": "The Hans India: Rupee slides 2 paise to settle at 93.60 against US dollar",
-    "url": "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-29",
-   "slot": "1635",
-   "when": "16:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-25",
     "slot": "0845"
    }
   },
@@ -412,31 +412,6 @@
     "title": "Business Standard: Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
     "url": "https://business-standard.com/markets/news/bajaj-healthcare-shares-rally-10-to-52-week-high-on-high-volumes-126122900450_1.html"
    },
-   "date": "2026-12-29",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "1405"
-   }
-  },
-  {
-   "key": "us-futures-1229",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US futures soft after Monday's losses",
-   "line": "S&P 500 futures were down 0.2% overnight after Wall Street's losing start to the week",
-   "more": [
-    "Nasdaq-100 futures were down 0.05%; Dow futures edged up 0.03%",
-    "Monday's losses were tied to chip curbs and the US strike on Cuba"
-   ],
-   "src": {
-    "title": "CNBC: S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note",
-    "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
-   },
-   "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "1405",
    "when": "14:05",
