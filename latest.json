@@ -1,27 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T16:06:50+05:30",
+ "generated_at": "2026-12-29T16:36:30+05:30",
  "date": "2026-12-29",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-29T16:05:00+05:30",
+ "asof": "2026-12-29T16:35:00+05:30",
  "nifty": {
   "value": 25274.85,
   "pct": -0.46,
   "chg": -115.8
  },
+ "metrics": {
+  "usd_inr": {
+   "value": 93.6,
+   "asof": "29 Dec close (provisional)",
+   "approx": false,
+   "src": {
+    "title": "The Hans India: Rupee slides 2 paise to settle at 93.60 against US dollar",
+    "url": "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
+   }
+  }
+ },
  "mood": {
-  "label": "Lower on expiry",
+  "label": "Weak close",
   "score": -0.35,
-  "summary": "Indian equities closed lower on expiry day after a choppy session, with PSU banks, IT and realty leading losses while pharma and healthcare held up, in thin year-end trade.",
+  "summary": "Indian equities finished expiry day in the red, with PSU banks, IT and realty weighing and heavyweights dragging, while pharma and healthcare offered the only sectoral support.",
   "detail": {
-   "leaders": "Pharma and healthcare, with IndiGo and Bajaj Healthcare",
+   "leaders": "Pharma and healthcare, with IndiGo and Power & Instrumentation",
    "laggards": "PSU banks, Reliance, Tata Consumer and BEL",
-   "tone": "A read of the finished session: the benchmarks recovered part of the afternoon slide in the final minutes but still closed lower, a little better than the previous note suggested.",
+   "tone": "A read of the finished session: nothing has changed since the previous note on the close, and provisional flow data was still awaited at this hour.",
    "watch": [
     "Provisional FII/DII flows for today",
-    "Brent holding above $90 and the rupee's next move",
+    "Whether the rupee holds near 93.60 as crude stays above $90",
     "How the January series opens on Wednesday"
    ],
    "src": {
@@ -30,8 +41,8 @@
    },
    "movers": {
     "up": {
-     "summary": "Pharma and healthcare were the best sectors; IndiGo and Bajaj Healthcare gained",
-     "why": "Pharma and healthcare indices rose the most, an airline-industry push lifted IndiGo, and an investor stake buy powered Bajaj Healthcare.",
+     "summary": "Pharma and healthcare led sectors; IndiGo and Power & Instrumentation gained",
+     "why": "Pharma and healthcare indices rose the most, an airline-industry push lifted IndiGo, and a large solar order powered Power & Instrumentation.",
      "names": [
       {
        "name": "Nifty Pharma",
@@ -44,10 +55,10 @@
        "line": "Airlines' body sought a mechanism to tackle financial stress at airlines"
       },
       {
-       "name": "Bajaj Healthcare",
+       "name": "Power & Instrumentation",
        "dir": "up",
-       "move": "+10%",
-       "line": "Hit a 52-week high after Vijay Kedia bought a 2.9% stake"
+       "move": "+7%",
+       "line": "Won a ₹225.11 crore work order as lead bidder"
       }
      ],
      "src": {
@@ -57,7 +68,7 @@
     },
     "down": {
      "summary": "PSU banks fell the most, with Reliance, Tata Consumer and BEL also dragging",
-     "why": "PSU banks slid with no exchange filing to explain it, Reliance and the banks weighed on the Sensex, and year-end fund selling hit Tata Consumer.",
+     "why": "PSU banks slid with no exchange filing to explain it, banks and Reliance weighed on the Sensex, and year-end fund selling hit Tata Consumer.",
      "names": [
       {
        "name": "Nifty PSU Bank",
@@ -68,7 +79,7 @@
       {
        "name": "Reliance",
        "dir": "down",
-       "line": "Named with the banks as the main drag on the Sensex at the close"
+       "line": "Named with the banks as the main drag on the Sensex"
       },
       {
        "name": "Tata Consumer",
@@ -92,6 +103,80 @@
  },
  "insights": [
   {
+   "key": "rupee",
+   "tag": "Macro",
+   "impact": "neg",
+   "title": "Rupee settles 2 paise lower at 93.60",
+   "line": "The rupee closed at 93.60 (provisional) on a stronger dollar and higher crude",
+   "more": [
+    "Forex traders said FII inflows prevented a further slide",
+    "PTI put Monday's close at 93.58, a six-week low; other reports said 93.50"
+   ],
+   "src": {
+    "title": "The Hans India: Rupee slides 2 paise to settle at 93.60 against US dollar",
+    "url": "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
+   },
+   "thread": "rupee",
+   "date": "2026-12-29",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "order-wins-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Power & Instrumentation's ₹225 crore solar order",
+   "line": "The order is from Mahasamruddhi Renewable Energy; the stock rose 7%",
+   "more": [
+    "The company is lead member of the bidding group",
+    "It reports an active bid pipeline above ₹400 crore"
+   ],
+   "src": {
+    "title": "BusinessToday: Power & Instrumentation shares jump 7% on ₹225 crore order win",
+    "url": "https://www.businesstoday.in/markets/stocks/story/power-instrumentation-shares-jump-after-bagging-rs225-crore-solar-order-check-details-576081-2026-12-29"
+   },
+   "date": "2026-12-29",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Today's FII/DII figures still awaited",
+   "line": "Provisional flow data for 29 December was not out by 4:30 pm",
+   "more": [
+    "Forex traders cited FII inflows as support for the rupee",
+    "FIIs bought a net ₹1,297.94 crore on Monday"
+   ],
+   "src": {
+    "title": "The Hans India: Rupee slides 2 paise to settle at 93.60 against US dollar",
+    "url": "https://www.thehansindia.com/business/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar-1157224"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-29",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "market-drivers-1229",
    "tag": "Macro",
    "impact": "neg",
@@ -110,7 +195,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1605"
@@ -134,35 +219,10 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1235"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Today's FII/DII figures not yet out",
-   "line": "Provisional flow data for 29 December had not been published by 4 pm",
-   "more": [
-    "FIIs bought a net ₹1,297.94 crore on Monday",
-    "DIIs sold a net ₹441.85 crore on Monday"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII data today (28 Dec): FII +1,298 Cr, DII −442 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-29",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
@@ -363,32 +423,6 @@
    }
   },
   {
-   "key": "rupee",
-   "tag": "Macro",
-   "impact": "neg",
-   "title": "Rupee slips to 93.63 against the dollar",
-   "line": "The rupee fell 5 paise in early trade on a firmer dollar and higher crude",
-   "more": [
-    "It opened at 93.55 and slipped to 93.72 before firming",
-    "Another report had it opening at 93.52",
-    "Monday's close of 93.50 was its weakest since 16 November"
-   ],
-   "src": {
-    "title": "Daily Pioneer: Rising crude prices and stronger dollar weigh on rupee amid geopolitical tensions",
-    "url": "https://dailypioneer.com/business/rupee-falls-5-paise-93-63-against-us-dollar-early-trade"
-   },
-   "thread": "rupee",
-   "date": "2026-12-29",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "us-futures-1229",
    "tag": "Global",
    "impact": "watch",
@@ -460,30 +494,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "order-wins-1229",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Order winners rally against the tape",
-   "line": "Premier Explosives rose 13% to ₹607.60; Power & Instrumentation jumped 7%",
-   "more": [
-    "Premier's orders total ₹374.84 crore; its Q2-end order book was ₹1,642 crore",
-    "Power & Instrumentation won a ₹225.11 crore work order"
-   ],
-   "src": {
-    "title": "BusinessToday: Rs 1,642 crore order book: Premier Explosives shares rise 13% on fresh order win",
-    "url": "https://www.businesstoday.in/markets/stocks/story/rs-1642-crore-order-book-premier-explosives-shares-rise-13-on-fresh-order-win-576084-2026-12-29"
-   },
-   "date": "2026-12-29",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "0845"
    }
   },
   {
