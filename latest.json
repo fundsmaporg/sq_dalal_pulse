@@ -1,91 +1,196 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T11:36:53+05:30",
+ "generated_at": "2026-12-29T12:06:49+05:30",
  "date": "2026-12-29",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-29T11:35:00+05:30",
+ "asof": "2026-12-29T12:05:00+05:30",
  "metrics": {
-  "india_vix": {
-   "value": 13.21,
-   "asof": "29 Dec morning",
+  "brent_usd": {
+   "value": 90.56,
+   "asof": "29 Dec, 01:05 GMT",
    "approx": false,
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "BusinessToday Malaysia: Hormuz tensions keep oil prices near US$90 a barrel",
+    "url": "https://www.businesstoday.com.my/2026/12/29/hormuz-tensions-keep-oil-prices-near-us90-a-barrel/"
    }
   }
  },
  "mood": {
-  "label": "Volatile, rangebound",
-  "score": -0.1,
-  "summary": "Indian equities are trading in a volatile, narrow band on expiry day, with selective midcap buying offsetting pressure in FMCG and PSU banks as the volatility gauge creeps up.",
+  "label": "Softer at midday",
+  "score": -0.2,
+  "summary": "Indian equities are softer at midday on expiry day, with large caps under mild pressure, midcaps slipping and smallcaps holding up, as stock-specific buying meets selling in FMCG.",
   "detail": {
-   "leaders": "Midcaps led by IREDA and MOFSL, plus Belrise at a new high",
-   "laggards": "FMCG led by Tata Consumer, and PSU banks",
-   "tone": "A live read of market behaviour rather than a fresh index print: the indices keep swinging in a tight band, much as in the previous note, with volatility edging higher into expiry.",
+   "leaders": "Divi's Labs at a record, Premier Explosives on orders, smallcaps firm",
+   "laggards": "Tata Consumer, FMCG and PSU banks, with midcaps slipping",
+   "tone": "A live read of market behaviour rather than a fresh index print: the benchmarks have drifted lower within the day's small range, a little weaker than the previous note, in thin trade.",
    "watch": [
     "Expiry-day swings into the 3:30 pm settlement",
-    "Whether India VIX keeps rising",
-    "Whether FMCG selling spreads beyond Tata Consumer"
+    "Whether crude extends its slide on talk of US-Iran talks",
+    "Whether FMCG selling deepens"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty tests 25,300; SMIDs trade mixed",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Selective midcap buying, with IREDA and MOFSL leading and Belrise at a record",
-     "why": "IREDA and MOFSL are leading midcap gains, and Belrise has hit a new high on a healthy outlook, keeping pockets of the broader market firm.",
+     "summary": "Stock-specific winners and a firm smallcap index support the broader market",
+     "why": "Divi's Labs hit a new high and Premier Explosives jumped on defence orders, while smallcaps held gains even as large caps eased.",
      "names": [
       {
-       "name": "IREDA",
+       "name": "Divi's Labs",
        "dir": "up",
-       "line": "Tops the midcap gainers alongside MOFSL in a mixed broader market"
+       "line": "Hit a new high, up 51% from its October low, in a tepid market"
       },
       {
-       "name": "Belrise Industries",
+       "name": "Premier Explosives",
        "dir": "up",
-       "move": "up 24% in 6 days",
-       "line": "Hit a new high on a healthy outlook"
+       "move": "+11%",
+       "line": "Won defence ministry orders worth ₹374.84 crore"
+      },
+      {
+       "name": "Nifty Smallcap 100",
+       "dir": "up",
+       "move": "+0.25%",
+       "line": "Smallcaps held firm while midcaps slipped"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile; IREDA, MOFSL shares lead MidCap gains; VIX tops 13",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty tests 25,300; SMIDs trade mixed",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     },
     "down": {
-     "summary": "FMCG and PSU banks weigh, with Tata Consumer the steepest Nifty faller",
-     "why": "Selling in FMCG and PSU bank shares is weighing on the market, led by a fall of over 4% in Tata Consumer with no fresh company news.",
+     "summary": "FMCG and PSU banks weigh, Tata Consumer slides and midcaps ease",
+     "why": "Selling in FMCG and public sector bank shares is limiting the market, with Tata Consumer the steepest large-cap faller.",
      "names": [
       {
        "name": "Tata Consumer",
        "dir": "down",
        "move": "down over 4%",
-       "line": "Among the top Nifty losers with no fresh company announcement"
-      },
-      {
-       "name": "Nifty FMCG",
-       "dir": "down",
-       "line": "Dragged lower by Tata Consumer"
+       "line": "Sliding with no fresh company announcement"
       },
       {
        "name": "Nifty PSU Bank",
        "dir": "down",
-       "line": "Selling in PSU bank shares weighs on the indices"
+       "line": "Public sector bank selling is limiting gains, per HDFC Sky"
+      },
+      {
+       "name": "Nifty Midcap 100",
+       "dir": "down",
+       "move": "-0.26%",
+       "line": "Midcaps slipped even as IREDA and MOFSL gained"
       }
      ],
      "src": {
-      "title": "NewsBytes: Sensex and Nifty slip after early gains before expiry",
-      "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-slip-after-early-gains-before-expiry/tldr"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 200 pts, Nifty tests 25,300; SMIDs trade mixed",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "divis-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Divi's Labs hits a record, up 51% from October",
+   "line": "Divi's Labs hit a new high in a tepid market, extending a 51% rise from its October low",
+   "more": [
+    "Business Standard flags the move against a weak broader tape",
+    "Pharma was among the few sectors higher in early trade"
+   ],
+   "src": {
+    "title": "Business Standard: Divi's Labs zooms 51% from October low; hits new high in tepid market",
+    "url": "https://business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html"
+   },
+   "date": "2026-12-29",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Crude slips on prospect of US-Iran talks",
+   "line": "Oil prices eased as the prospect of US-Iran talks offset Hormuz supply risks",
+   "more": [
+    "Earlier on Tuesday Brent was at $90.56, up 0.5%, after tankers were struck near Oman",
+    "Brent settled at $90.15 on Monday",
+    "Brent is up more than 48% this year"
+   ],
+   "src": {
+    "title": "Business Standard: Crude oil prices fall as prospects of US-Iran talks offset supply risks",
+    "url": "https://business-standard.com/amp/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-29",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "order-wins-1229",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Premier Explosives jumps 11% on orders",
+   "line": "Premier Explosives rose 11% on ₹374.84 crore of defence ministry orders; HCC rose 3.3%",
+   "more": [
+    "HCC won a ₹375 crore contract from an Adani Group company",
+    "The 11% and 3.3% moves come from a single report"
+   ],
+   "src": {
+    "title": "Univest: Stocks to Watch Today, 29 Dec 2026: Premier, Bharat Forge, Nykaa",
+    "url": "https://univest.in/blogs/stocks-to-watch-today-expiry-29-december-2026"
+   },
+   "date": "2026-12-29",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "0845"
+   }
+  },
+  {
+   "key": "record-date-1229",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Can Fin, Vedanta Aluminium record date today",
+   "line": "Today is the record date for Can Fin's ₹8.50 dividend and a ₹3,400 crore buyback",
+   "more": [
+    "The buyback is by Vedanta Aluminium Metal",
+    "Both stocks traded lower in the morning, per Angel One"
+   ],
+   "src": {
+    "title": "Angel One: Can Fin Homes, Vedanta Aluminium Metal shares in focus on December 29, 2026, as dividend and buyback record date falls today",
+    "url": "https://www.angelone.in/news/stocks/can-fin-homes-vedanta-aluminium-metal-shares-in-focus-on-december-29-2026-as-dividend-and-buyback-record-date-falls-today"
+   },
+   "date": "2026-12-29",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1205"
+   }
+  },
   {
    "key": "india-vix",
    "tag": "Stocks",
@@ -105,7 +210,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1135"
@@ -129,7 +234,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1135"
@@ -153,7 +258,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1135"
@@ -386,30 +491,6 @@
    }
   },
   {
-   "key": "order-wins-1229",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Premier Explosives, HCC win orders",
-   "line": "Premier Explosives won defence orders of ₹374.84 crore; HCC won a ₹375 crore contract",
-   "more": [
-    "HCC's contract is a cement grinding unit for an Adani Group company",
-    "PC Jeweller launched a second QIP on Monday"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch Today (29 Dec): Inox Wind, Premier Explosives, HCC, RVNL, Bharat Forge, Nykaa and more",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-29-dec-inox-wind-premier-explosives-hcc-rvnl-bharat-forge-nykaa-and-more-407770"
-   },
-   "date": "2026-12-29",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "0845"
-   }
-  },
-  {
    "key": "us-close-1228",
    "tag": "Global",
    "impact": "neg",
@@ -433,31 +514,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Brent holds near $88",
-   "line": "Brent was little changed at $88.23 in Monday's Asian trade",
-   "more": [
-    "A US push for direct talks with Iran raised hopes of de-escalation",
-    "Middle East developments still pose supply risks"
-   ],
-   "src": {
-    "title": "Policy Wire: Asian Markets and U.S. Futures Fall While Oil Prices Rise as Trading Year Winds Down",
-    "url": "https://policy-wire.com/asian-markets-and-u-s-futures-fall-while-oil-prices-rise-as-trading-year-winds-down/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-29",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
