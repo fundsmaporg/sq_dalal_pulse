@@ -1,23 +1,29 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T13:36:55+05:30",
+ "generated_at": "2026-12-30T14:07:03+05:30",
  "date": "2026-12-30",
- "slot": "1335",
- "slot_label": "13:35",
+ "slot": "1405",
+ "slot_label": "14:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-30T13:35:00+05:30",
+ "asof": "2026-12-30T14:05:00+05:30",
+ "nifty": {
+  "value": 25071.9,
+  "pct": -0.8,
+  "chg": -202.95,
+  "asof_quote": "14:00"
+ },
  "mood": {
-  "label": "At day's low",
-  "score": -0.35,
-  "summary": "Indian equities have slid to the day's low in the afternoon, with metals, pharma and healthcare leading the decline and smallcaps hit hard by heavy selling in recent winners.",
+  "label": "Selling deepens",
+  "score": -0.4,
+  "summary": "Indian equities are near the day's low in the afternoon, with heavy losses in metal, pharma and healthcare shares and BSE, Shriram Finance and Hindalco leading the Nifty's fallers.",
   "detail": {
    "leaders": "IndiGo and Trent",
-   "laggards": "Metals led by SAIL, pharma, and Cupid",
-   "tone": "A live read of market behaviour rather than a fresh index print: the slide has continued since the previous note and the benchmarks are now at the day's low.",
+   "laggards": "BSE, Shriram Finance, Hindalco and pharma",
+   "tone": "A live read: selling has deepened since the previous note, with the benchmarks still pinned near the day's low.",
    "watch": [
     "The US Fed minutes, due after the Indian close",
-    "Whether buyers step in near the day's low",
-    "Further smallcap selling"
+    "Whether buyers defend the day's low into the close",
+    "Provisional FII/DII flows after the close"
    ],
    "src": {
     "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
@@ -45,25 +51,28 @@
      }
     },
     "down": {
-     "summary": "Metals, pharma and healthcare drag; Cupid's slump deepens",
-     "why": "Metal stocks are broadly lower, pharma and healthcare are weighing on the indices, and Cupid's F&O-debut selloff has deepened.",
+     "summary": "BSE, Shriram Finance and Hindalco lead the losers; pharma also weak",
+     "why": "Heavy selling in metals, pharma and healthcare is pulling the indices lower, with BSE sliding ahead of new derivatives margin rules.",
      "names": [
       {
-       "name": "SAIL",
+       "name": "BSE",
        "dir": "down",
-       "move": "-3.30%",
-       "line": "Leads the losses in a broadly lower metal pack"
+       "line": "The top Nifty loser; extra derivatives margins start 1 January"
+      },
+      {
+       "name": "Hindalco",
+       "dir": "down",
+       "line": "Among the top Nifty losers as metal stocks slide"
+      },
+      {
+       "name": "Shriram Finance",
+       "dir": "down",
+       "line": "Among the top Nifty losers, extending a fall of over 9% in a month"
       },
       {
        "name": "Nifty Pharma",
        "dir": "down",
-       "line": "Pharma and healthcare weigh most, with Sun Pharma and Dr Reddy's lower"
-      },
-      {
-       "name": "Cupid",
-       "dir": "down",
-       "move": "down 28%",
-       "line": "Selling deepens on its first day in the F&O segment"
+       "line": "Pharma and healthcare are among the heaviest losers"
       }
      ],
      "src": {
@@ -75,6 +84,78 @@
   }
  },
  "insights": [
+  {
+   "key": "metal-slide-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Metals among the heaviest losers",
+   "line": "Heavy losses in metal shares are dragging the indices, with Hindalco a top Nifty loser",
+   "more": [
+    "SAIL fell 3.30% and NALCO 2.19% earlier in the day",
+    "13 of 17 tracked metal stocks were lower in the morning"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "bse-margin-1230",
+   "tag": "Regulation",
+   "impact": "neg",
+   "title": "BSE remains the top Nifty loser",
+   "line": "BSE leads the Nifty's fallers ahead of its 15% extra margin on select derivatives",
+   "more": [
+    "The extra margin starts on 1 January",
+    "No source has directly tied the fall to the new rule"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "pharma-slide-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Pharma, healthcare losses deepen",
+   "line": "Pharma and healthcare shares are among the heaviest losers this afternoon",
+   "more": [
+    "Sun Pharma and Dr Reddy's were among the top losers earlier",
+    "No specific trigger has been reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1405",
+   "when": "14:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1305"
+   }
+  },
   {
    "key": "cupid-1230",
    "tag": "Stocks",
@@ -93,58 +174,10 @@
    "slot": "1335",
    "when": "13:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "metal-slide-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Metal stocks slide; SAIL down 3.3%",
-   "line": "SAIL fell 3.30% and NALCO 2.19% as metal stocks traded largely lower",
-   "more": [
-    "Hindalco fell 0.87% and JSW Steel 0.21% in the morning",
-    "13 of 17 tracked metal stocks were lower"
-   ],
-   "src": {
-    "title": "Business Upturn: Metal sector stocks today, December 30: SAIL falls 3.30%, NALCO declines 2.19%, Hindalco down 0.87%",
-    "url": "https://businessupturn.com/finance/stock-market/metal-sector-stocks-today-december-30-sail-falls-3-30-nalco-declines-2-19-hindalco-down-0-87/"
-   },
-   "date": "2026-12-30",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1335"
-   }
-  },
-  {
-   "key": "pharma-slide-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Metals join pharma among the laggards",
-   "line": "Losses are concentrated in metal, pharma and healthcare shares",
-   "more": [
-    "Sun Pharma and Dr Reddy's are among the top losers",
-    "No specific pharma trigger has been reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
-   },
-   "date": "2026-12-30",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1305"
    }
   },
   {
@@ -195,30 +228,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "bse-margin-1230",
-   "tag": "Regulation",
-   "impact": "neg",
-   "title": "BSE to levy 15% extra margin on some F&O",
-   "line": "BSE will add a 15% margin on select equity derivatives from 1 January",
-   "more": [
-    "Securities will be picked on three-month rolling data and reviewed monthly",
-    "BSE's own stock fell 2.83% by noon; no cause was stated"
-   ],
-   "src": {
-    "title": "BusinessToday: BSE to levy 15% extra margin on select equity derivatives from January 1",
-    "url": "https://businesstoday.in/markets/stocks/story/bse-to-levy-15-extra-margin-on-select-equity-derivatives-from-january-1-576163-2026-12-29"
-   },
-   "date": "2026-12-30",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1235"
    }
   },
   {
