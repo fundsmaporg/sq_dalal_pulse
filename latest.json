@@ -1,38 +1,45 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T15:06:54+05:30",
+ "generated_at": "2026-12-30T15:37:10+05:30",
  "date": "2026-12-30",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-30T15:05:00+05:30",
+ "asof": "2026-12-30T15:35:00+05:30",
  "nifty": {
-  "value": 25044.8,
-  "pct": -0.91,
-  "asof_quote": "15:00"
+  "value": 25148.0,
+  "pct": -0.5,
+  "chg": -126.85,
+  "asof_quote": "15:30"
  },
  "mood": {
-  "label": "Lows extended",
-  "score": -0.5,
-  "summary": "Indian equities are sliding into the final half hour, with selling spread across metals, consumer durables, FMCG and defence, small caps hit hardest, and only IT and realty in the green.",
+  "label": "Late recovery",
+  "score": -0.35,
+  "summary": "Indian equities pared some of their losses into the close after a broad afternoon sell-off, but stayed in the red, with small caps, metals and defence hit hardest and IT and realty holding up.",
   "detail": {
    "leaders": "IT, realty and TCS",
-   "laggards": "Small caps, metals, consumer durables and defence",
-   "tone": "A live read: the benchmarks have slipped to fresh lows since the previous note, with no sign of buyers stepping in before the close.",
+   "laggards": "Small caps, metals and BSE",
+   "tone": "A read on the finishing session: buyers stepped in during the final half hour and lifted the benchmarks off the lows seen in the previous note, though the day still ended lower.",
    "watch": [
-    "Whether the slide deepens in the final half hour",
     "The US Fed minutes, due after the Indian close",
-    "Provisional FII/DII flows after the close"
+    "Provisional FII/DII flows after the close",
+    "Whether the late buying carries into tomorrow"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Data Patterns, Bharat Forge lead losses in Nifty Defence",
+    "title": "Business Standard: Stock Market LIVE: Sensex declines 311 points, Nifty at 25,148 in closing auction session",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT and realty are the only sectors in the green, with TCS among the gainers",
-     "why": "IT and realty have held up through the slide while almost every other sector fell.",
+     "summary": "IT and realty held up all afternoon, with TCS among the gainers",
+     "why": "IT and realty stayed steady while losses spread to almost every other sector.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "up",
+       "move": "+0.39%",
+       "line": "Held up at 1:15 pm, unlike its slide last week"
+      },
       {
        "name": "Nifty Realty",
        "dir": "up",
@@ -40,16 +47,10 @@
        "line": "One of only two sector indices higher at 1:15 pm"
       },
       {
-       "name": "Nifty IT",
-       "dir": "up",
-       "move": "+0.39%",
-       "line": "Holding up this time, unlike its slide last week"
-      },
-      {
        "name": "TCS",
        "dir": "up",
        "move": "+1.01%",
-       "line": "Among the top Nifty gainers at 1:15 pm as IT stays firm"
+       "line": "Among the top Nifty gainers as IT stayed firm"
       }
      ],
      "src": {
@@ -58,29 +59,25 @@
      }
     },
     "down": {
-     "summary": "Small caps lead the fall; metals, consumer durables and defence weak",
-     "why": "Losses have spread to almost every sector in thin year-end trade, and a firmer dollar is weighing on metals.",
+     "summary": "Small caps fell hardest; metals and BSE were the main drags",
+     "why": "Selling was broad in thin year-end trade, and a firmer dollar weighed on metals.",
      "names": [
       {
        "name": "Nifty Smallcap 100",
        "dir": "down",
        "move": "-1.97%",
-       "line": "Falling far harder than the large-cap benchmarks"
+       "line": "Fell far harder than the large-cap benchmarks in the afternoon"
       },
       {
        "name": "Nifty Metal",
        "dir": "down",
-       "line": "Among the biggest sector decliners as a stronger dollar weighs"
+       "line": "Among the biggest sector decliners as a stronger dollar weighed"
       },
       {
-       "name": "Nifty Consumer Durables",
+       "name": "BSE",
        "dir": "down",
-       "line": "Among the biggest decliners; Dixon fell 14% after ending a joint venture"
-      },
-      {
-       "name": "Nifty India Defence",
-       "dir": "down",
-       "line": "Data Patterns and Bharat Forge lead the losses"
+       "move": "-2.83%",
+       "line": "The top Nifty loser at noon, ahead of extra derivatives margins from 1 January"
       }
      ],
      "src": {
@@ -92,6 +89,80 @@
   }
  },
  "insights": [
+  {
+   "key": "us-yields",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US 10-year yield tops 5.07%",
+   "line": "The US 10-year yield hit its highest since early December ahead of the Fed minutes",
+   "more": [
+    "Reports put it between 5.0785% and 5.105%",
+    "US stock futures were broadly flat"
+   ],
+   "src": {
+    "title": "FinScans: US stock futures steady as 10-year yield tops 5.07% ahead of FOMC minutes",
+    "url": "https://finscans.com/news/2026/12/30/us-stock-futures-steady-as-10-year-yield-tops-507-ahead-of"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-30",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "fed-minutes",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Fed minutes due after the Indian close",
+   "line": "Minutes of the 8–9 December meeting, which raised rates by 25 bp, are due at 2 pm ET",
+   "more": [
+    "CME FedWatch shows an 85% chance of another 25 bp hike at the 26–27 January meeting",
+    "Payrolls and CPI data are also in focus"
+   ],
+   "src": {
+    "title": "Goodreturns: US Stock Market Today: Fed Minutes, US Futures in Focus",
+    "url": "https://www.goodreturns.in/news/us-stock-market-today-december-30-fed-minutes-futures-will-dow-jones-nasdaq-s-p-500-fall-for-3rd-day-1557115.html"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-30",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "physicswallah-smartschool",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Physicswallah to buy into SmartSchool",
+   "line": "Physicswallah will buy up to 25.85% of SmartSchool Education for up to ₹43.72 crore",
+   "more": [
+    "The board approved the deal in a filing dated 29 December",
+    "Six tranches could take its stake up to 65.85%"
+   ],
+   "src": {
+    "title": "Blacklitt: Physicswallah to buy up to 25.85% of SmartSchool for ₹44 crore",
+    "url": "https://blacklitt.com/insights/physicswallah-to-buy-up-to-25-85-of-smartschool-for-44-crore"
+   },
+   "date": "2026-12-30",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1535"
+   }
+  },
   {
    "key": "defence-stocks",
    "tag": "Stocks",
@@ -110,7 +181,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1505"
@@ -136,7 +207,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1505"
@@ -160,7 +231,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1505"
@@ -308,32 +379,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "fed-minutes",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Markets price 85% odds of a January Fed hike",
-   "line": "Futures put about 85% odds on a quarter-point Fed hike at the 27 January meeting",
-   "more": [
-    "The minutes are due at 2 pm ET, after India's close",
-    "The Fed raised rates to 4%–4.25% on 9 December, its second hike of 2026",
-    "Signs that most officials favour another hike would strengthen the case"
-   ],
-   "src": {
-    "title": "investingLive: Fed minutes preview: three things to watch as markets bet on a January rate hike",
-    "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-30",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "2100"
    }
   },
   {
@@ -727,32 +772,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "2100"
-   }
-  },
-  {
-   "key": "us-yields",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US 10-year yield back above 5%",
-   "line": "The 10-year Treasury yield climbed above 5% for the first time since 4 December",
-   "more": [
-    "Analysts tied the move to inflation and fiscal worries after the US strikes on Cuba",
-    "Higher yields pushed US stock futures lower, per Reuters",
-    "Reports differ on Monday's close, from 5.024% to 5.06%"
-   ],
-   "src": {
-    "title": "Investing.com (Reuters): US stock futures slip as AI trade and Cuba jitters persist; yields jump",
-    "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-29",
-   "slot": "1800",
-   "when": "Tue · 18:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "1800"
    }
   },
   {
