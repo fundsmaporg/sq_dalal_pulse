@@ -1,98 +1,104 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T16:06:49+05:30",
+ "generated_at": "2026-12-30T16:37:03+05:30",
  "date": "2026-12-30",
- "slot": "1605",
- "slot_label": "16:05",
+ "slot": "1635",
+ "slot_label": "16:35",
  "stage": "Post-market mood",
- "asof": "2026-12-30T16:05:00+05:30",
+ "asof": "2026-12-30T16:35:00+05:30",
  "nifty": {
   "value": 25078.65,
   "pct": -0.78,
   "chg": -196.2
  },
  "metrics": {
-  "usd_inr": {
-   "value": 93.6,
-   "asof": "2026-12-30 close",
-   "approx": false,
+  "brent_usd": {
+   "value": 87,
+   "asof": "30 Dec, around the Indian close",
+   "approx": true,
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex falls for 2nd day, down 636pts, Nifty at 25,079; Nifty Realty outperforms",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "Business Recorder (Reuters): Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
+    "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil"
    }
   }
  },
  "mood": {
-  "label": "Second day lower",
+  "label": "Broad retreat",
   "score": -0.45,
-  "summary": "Indian equities closed lower for a second day after an early rally gave way to broad selling, with small caps, metals, financials and consumer durables hit hardest and only realty rising.",
+  "summary": "Indian equities ended a second straight losing session after reversing an early rally, with financials, metals and FMCG leading a broad fall that left 14 of 16 sectors and most small caps lower.",
   "detail": {
-   "leaders": "Realty and Power Grid",
-   "laggards": "BSE, Shriram Finance, Tata Consumer and small caps",
-   "tone": "A read on the finished session: the late bounce in the previous note faded in the closing minutes, and the benchmarks ended near the afternoon lows.",
+   "leaders": "Realty, Power Grid and UltraTech",
+   "laggards": "BSE, Shriram Finance, Jio Financial and small caps",
+   "tone": "A read on the finished session: the day ended near its afternoon lows, and the later reports now give specific reasons for the biggest falls.",
    "watch": [
     "The US Fed minutes, due tonight",
-    "Provisional FII/DII flows, not yet out",
-    "Whether the year-end selling carries into the final session"
+    "Provisional FII/DII flows, not yet published",
+    "Whether the year-end selling carries into the final session of 2026"
    ],
    "src": {
-    "title": "Business Standard: Stock Market Close: Sensex falls for 2nd day, down 636pts, Nifty at 25,079; Nifty Realty outperforms",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "Business Recorder (Reuters): Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
+    "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil"
    },
    "movers": {
     "up": {
-     "summary": "Realty was the only sector to rise; Power Grid led the Nifty gainers",
-     "why": "Realty held up against the broad selling, and a handful of large caps such as Power Grid closed higher.",
+     "summary": "Realty was among the few sectors to rise; Power Grid and UltraTech led gainers",
+     "why": "A handful of large caps held up against the broad selling; no specific trigger was reported for their gains.",
      "names": [
       {
        "name": "Nifty Realty",
        "dir": "up",
-       "line": "The only sector index to close higher"
+       "line": "One of only two sectors to finish higher"
       },
       {
        "name": "Power Grid",
        "dir": "up",
-       "move": "+2.6%",
-       "line": "The top Nifty gainer; no company trigger was reported"
+       "move": "+2.62%",
+       "line": "The top Nifty gainer, closing at ₹273.70"
+      },
+      {
+       "name": "UltraTech Cement",
+       "dir": "up",
+       "move": "+2.39%",
+       "line": "Among the top Nifty gainers, closing at ₹11,995"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market Close: Sensex falls for 2nd day, down 636pts, Nifty at 25,079; Nifty Realty outperforms",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+      "title": "Angel One: Top Gainers and Losers on December 30, 2026: Power Grid and UltraTech Gain, While BSE Drops Over 6%",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-30-2026-power-grid-and-ultratech-gain-while-bse-drops-over-6"
      }
     },
     "down": {
-     "summary": "BSE, Shriram Finance and Tata Consumer led the losses; small caps fell hard",
-     "why": "Selling spread across metals, financials and consumer durables in thin year-end trade, and small caps fell more than twice as hard as the benchmarks.",
+     "summary": "Capital-market and lending stocks led the losses; small caps fell hard",
+     "why": "Financials fell on cyber-security worries and loan-quality reports, and small caps fell more steeply than the benchmarks.",
      "names": [
       {
        "name": "BSE",
        "dir": "down",
-       "move": "-6.3%",
-       "line": "The top Nifty loser, ahead of extra derivatives margins from 1 January"
+       "move": "-6.30%",
+       "line": "Profit-booking hit capital-market stocks; closed at ₹3,966"
       },
       {
        "name": "Shriram Finance",
        "dir": "down",
-       "move": "-4%",
-       "line": "Among the top Nifty losers as financials fell"
+       "move": "-4.06%",
+       "line": "Reports of higher delinquencies in gold and commercial vehicle loans"
       },
       {
-       "name": "Tata Consumer",
+       "name": "Jio Financial Services",
        "dir": "down",
-       "move": "-3.5%",
-       "line": "A third straight day among the top Nifty losers"
+       "move": "-2.1%",
+       "line": "Its payments bank unit disclosed a cyber-security incident"
       },
       {
-       "name": "Nifty Smallcap 100",
+       "name": "Nifty Smallcap 250",
        "dir": "down",
-       "move": "-1.94%",
-       "line": "Fell far harder than the large-cap benchmarks"
+       "move": "-1.53%",
+       "line": "Fell more steeply than the large-cap benchmarks"
       }
      ],
      "src": {
-      "title": "Upstox: Top gainers & losers on Dec 30: BSE lost 6.3%, Shriram Fin down 4%, Tata Con down 3.5%, Power Grid up 2.6%",
-      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-on-dec-30-bse-lost-6-3-shriram-fin-down-4-tata-con-down-3-5-power-grid-up-2-6-check-movers/article-205834/"
+      "title": "Marketcalls: Post-Market 30 December 2026: 14 of 16 Sectors Fall",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
      }
     }
    }
@@ -100,27 +106,100 @@
  },
  "insights": [
   {
+   "key": "bank-cyber-incidents",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Jio Financial hit by payments bank cyber incident",
+   "line": "Jio Financial fell 2.1% after its payments bank unit disclosed a cyber-security incident",
+   "more": [
+    "Heavyweight financials fell 1.5%",
+    "It follows breaches reported at Bandhan Bank, Axis Bank, Bank of India and Bank of Maharashtra"
+   ],
+   "src": {
+    "title": "Business Recorder (Reuters): Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
+    "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil"
+   },
+   "date": "2026-12-30",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "shriram-finance",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Shriram Finance falls on loan-quality reports",
+   "line": "Shriram Finance fell 4.06% after reports of higher delinquencies in gold and CV loans",
+   "more": [
+    "It was among the top Nifty losers",
+    "The stock was also among the top losers earlier in the session"
+   ],
+   "src": {
+    "title": "Marketcalls: Post-Market 30 December 2026: 14 of 16 Sectors Fall",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1635"
+   }
+  },
+  {
    "key": "bse-margin-1230",
    "tag": "Regulation",
    "impact": "neg",
-   "title": "BSE ends as the top Nifty loser",
-   "line": "BSE fell 6.3% ahead of a 15% extra margin on select derivatives from 1 January",
+   "title": "BSE fall blamed on profit-booking",
+   "line": "BSE closed 6.30% lower at ₹3,966 as profit-booking hit capital-market stocks",
    "more": [
-    "It was down 2.83% at noon, so the selling deepened through the day",
-    "No source has directly tied the fall to the new rule"
+    "Its 15% extra margin on select derivatives starts on 1 January",
+    "Reports differ on the cause; no source tied the fall to the new margin rule"
    ],
    "src": {
-    "title": "Upstox: Top gainers & losers on Dec 30: BSE lost 6.3%, Shriram Fin down 4%, Tata Con down 3.5%, Power Grid up 2.6%",
-    "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-on-dec-30-bse-lost-6-3-shriram-fin-down-4-tata-con-down-3-5-power-grid-up-2-6-check-movers/article-205834/"
+    "title": "Marketcalls: Post-Market 30 December 2026: 14 of 16 Sectors Fall",
+    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
    },
    "date": "2026-12-30",
-   "slot": "1605",
-   "when": "16:05",
+   "slot": "1635",
+   "when": "16:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1235"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Easing oil fails to lift Indian shares",
+   "line": "Brent fell about 2.5% to roughly $87 a barrel, but Indian shares still closed lower",
+   "more": [
+    "Hopes of US-Iran talks have been weighing on oil",
+    "Cyber-security worries in financials outweighed the cheaper crude"
+   ],
+   "src": {
+    "title": "Business Recorder (Reuters): Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
+    "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-30",
+   "slot": "1635",
+   "when": "16:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
    }
   },
   {
@@ -142,7 +221,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -166,7 +245,7 @@
    "slot": "1605",
    "when": "16:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1105"
@@ -559,31 +638,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Brent falls 1% on talk of US-Iran talks",
-   "line": "Brent fell about 1% to $88.50 on rising US crude stocks and hopes of direct US-Iran talks",
-   "more": [
-    "The Week also cites cheaper crude as the main push for Indian shares",
-    "Foreign buying is adding support, per The Week"
-   ],
-   "src": {
-    "title": "NewsBytes: Sensex jumps 700 points: Key factors driving today's rally",
-    "url": "https://www.newsbytesapp.com/news/business/sensex-jumps-700-points-key-factors-driving-today-s-rally/story"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-30",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -1076,30 +1130,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "bank-cyber-incidents",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Cyber worries weigh on PSU banks again",
-   "line": "PSU bank shares are under pressure amid recent cybersecurity threats at lenders",
-   "more": [
-    "Bandhan Bank said it detected a cyber threat; digital banking and payments are unaffected",
-    "Bank of India and Axis Bank had disclosed cybersecurity incidents earlier"
-   ],
-   "src": {
-    "title": "Mumbai Press: Bandhan Bank detects cyber threat, digital banking and payments unaffected",
-    "url": "https://mumbaipress.com/bandhan-bank-detects-cyber-threat-digital-banking-and-payments-unaffected/"
-   },
-   "date": "2026-12-29",
-   "slot": "1335",
-   "when": "Tue · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "1035"
    }
   },
   {
