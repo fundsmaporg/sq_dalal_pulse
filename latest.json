@@ -1,36 +1,124 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-29T21:00:31+05:30",
- "date": "2026-12-29",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-29T21:00:00+05:30",
+ "generated_at": "2026-12-30T07:00:54+05:30",
+ "date": "2026-12-30",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2026-12-30T07:00:00+05:30",
  "nifty": {
   "value": 25274.85,
   "pct": -0.46,
   "chg": -115.8
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 89.37,
+   "asof": "29 Dec settlement",
+   "approx": false,
+   "src": {
+    "title": "Forbes Middle East: Oil prices reverse gains as US dollar strengthens, Brent under $90",
+    "url": "https://forbesmiddleeast.com/industry/energy/brent-falls-below-90-as-dollar-firms-despite-hormuz-tanker-attacks"
+   }
+  }
+ },
  "mood": {
-  "label": "Cautious start likely",
+  "label": "Soft start likely",
   "score": -0.25,
-  "summary": "Indian equities face a cautious Wednesday after an expiry-day decline, with Wall Street little changed but chips and travel stocks weak, US yields elevated and crude firm.",
+  "summary": "Indian equities look set for a soft start after Wall Street closed lower on another pullback in big tech, with crude easing slightly and Hormuz shipping risks still in focus.",
   "detail": {
-   "leaders": "Pharma and healthcare were Tuesday's firmest sectors",
-   "laggards": "PSU banks, IT and Reliance stay in focus after Tuesday's fall",
-   "tone": "A forward-looking read for Wednesday: the US session is underway and broadly flat, so the overnight setup is little changed since the previous note.",
+   "leaders": "Pharma and healthcare were the firmest sectors in Tuesday's session",
+   "laggards": "IT may feel the US tech pullback; PSU banks stay in focus",
+   "tone": "A forward-looking read before India trades: overnight cues are a touch weaker than the previous note expected, with US tech leading Wall Street lower.",
    "watch": [
-    "How Wall Street finishes, especially chip stocks",
-    "US Fed minutes due on 30 December",
-    "Provisional FII/DII flows for Tuesday"
+    "How Asia trades after the US tech pullback",
+    "Provisional FII/DII figures for Tuesday",
+    "US Fed minutes due later today"
    ],
    "src": {
-    "title": "CP24 (AP): Wall Street opens mostly lower as declines in travel and tech stocks weigh on market",
-    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
+    "title": "Toledo Blade (AP): Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
    }
   }
  },
  "insights": [
+  {
+   "key": "us-close-1229",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street ends lower as big tech slips",
+   "line": "The S&P 500 fell 0.3% to 7,393.40 and the Nasdaq 0.6% to 24,936.33",
+   "more": [
+    "The Dow slipped 0.1% to 50,455.94",
+    "Alphabet fell 1.6% and Netflix 2.4%; Moderna rose 6.9%",
+    "About 58% of S&P 500 stocks closed lower"
+   ],
+   "src": {
+    "title": "Toledo Blade (AP): Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-30",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Indian sailor killed in Hormuz drone strike",
+   "line": "India said one of its sailors died when a drone hit the cargo ship Ocean Freedom",
+   "more": [
+    "Brent settled at $89.37, down 78 cents, after touching $91.36",
+    "Iran listed sanctions relief and an end to the US blockade as conditions for talks",
+    "February Brent stops trading on 30 December"
+   ],
+   "src": {
+    "title": "BBN Times: Oil price today: Brent slips back to $90 after topping $91 as Hormuz attack kills sailor and Iran sets terms",
+    "url": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-30",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Tuesday's FII data unconfirmed",
+   "line": "One tracker shows FIIs net bought ₹4,731 crore and DIIs net sold ₹2,094.10 crore",
+   "more": [
+    "No second source has confirmed the 29 December figures",
+    "On Monday FIIs bought a net ₹1,297.94 crore"
+   ],
+   "src": {
+    "title": "5paisa: FII DII Data Today",
+    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-30",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
   {
    "key": "wall-street-1229",
    "tag": "Global",
@@ -49,9 +137,9 @@
    "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "2100"
@@ -74,9 +162,9 @@
    "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1800"
@@ -99,9 +187,9 @@
    "thread": "us-rates",
    "date": "2026-12-29",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Tue · 21:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "2100"
@@ -125,7 +213,7 @@
    "thread": "us-rates",
    "date": "2026-12-29",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Tue · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -150,37 +238,12 @@
    "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Tue · 18:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Tuesday's FII/DII data still awaited",
-   "line": "Provisional flow figures for 29 December could not be found by early evening",
-   "more": [
-    "Forex traders cited FII inflows as support for the rupee",
-    "On Monday FIIs bought a net ₹1,297.94 crore; DIIs sold ₹441.85 crore"
-   ],
-   "src": {
-    "title": "Quantsapp: FII DII data today (28 Dec): FII +1,298 Cr, DII −442 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-29",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
@@ -200,7 +263,7 @@
    "thread": "rupee",
    "date": "2026-12-29",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Tue · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -224,7 +287,7 @@
    },
    "date": "2026-12-29",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Tue · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -249,7 +312,7 @@
    },
    "date": "2026-12-29",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Tue · 16:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -273,7 +336,7 @@
    },
    "date": "2026-12-29",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Tue · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -298,7 +361,7 @@
    },
    "date": "2026-12-29",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Tue · 15:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -323,37 +386,12 @@
    },
    "date": "2026-12-29",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Tue · 15:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1535"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Brent holds near $91 into India's close",
-   "line": "Brent stayed near $91 after tanker attacks off Oman near the Strait of Hormuz",
-   "more": [
-    "Iran says it won't negotiate until the US lifts its naval blockade and oil sanctions",
-    "Brent has gained more than 48% in 2026"
-   ],
-   "src": {
-    "title": "HDFC Sky: Oil prices today: Brent rises 1% to $91 on supply fears",
-    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-29",
-   "slot": "1535",
-   "when": "15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -372,7 +410,7 @@
    },
    "date": "2026-12-29",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Tue · 15:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -396,7 +434,7 @@
    },
    "date": "2026-12-29",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Tue · 15:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -421,7 +459,7 @@
    },
    "date": "2026-12-29",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Tue · 14:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -446,7 +484,7 @@
    "thread": "volatility",
    "date": "2026-12-29",
    "slot": "1435",
-   "when": "14:35",
+   "when": "Tue · 14:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -470,7 +508,7 @@
    },
    "date": "2026-12-29",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Tue · 14:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -494,7 +532,7 @@
    },
    "date": "2026-12-29",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Tue · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -519,7 +557,7 @@
    },
    "date": "2026-12-29",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Tue · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -543,7 +581,7 @@
    },
    "date": "2026-12-29",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Tue · 13:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -568,7 +606,7 @@
    },
    "date": "2026-12-29",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Tue · 13:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -592,7 +630,7 @@
    },
    "date": "2026-12-29",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Tue · 13:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -616,7 +654,7 @@
    },
    "date": "2026-12-29",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Tue · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -640,7 +678,7 @@
    },
    "date": "2026-12-29",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Tue · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -665,7 +703,7 @@
    "thread": "volatility",
    "date": "2026-12-29",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Tue · 11:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -689,7 +727,7 @@
    },
    "date": "2026-12-29",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Tue · 11:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -713,7 +751,7 @@
    },
    "date": "2026-12-29",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Tue · 11:35",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -739,7 +777,7 @@
    "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Tue · 11:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -764,7 +802,7 @@
    "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "1105",
-   "when": "11:05",
+   "when": "Tue · 11:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -788,7 +826,7 @@
    },
    "date": "2026-12-29",
    "slot": "1035",
-   "when": "10:35",
+   "when": "Tue · 10:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -812,7 +850,7 @@
    },
    "date": "2026-12-29",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Tue · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -838,7 +876,7 @@
    "thread": "global-markets",
    "date": "2026-12-29",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Tue · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -1431,8 +1469,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1800"
+    "date": "2026-12-24",
+    "slot": "0700"
    }
   },
   {
@@ -1456,7 +1494,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "slot": "0700"
    }
   },
@@ -1530,7 +1568,7 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "slot": "0845"
    }
   },
@@ -1603,248 +1641,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-24",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "us-chips-1222",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Wall Street steady after inflation data",
-   "line": "The Dow was up 0.2%, the S&P 500 little changed and the Nasdaq down 0.1% in live trade",
-   "more": [
-    "US futures had pared gains after the PCE print",
-    "US markets close early on Thursday for Christmas Eve"
-   ],
-   "src": {
-    "title": "TipRanks: U.S. Stocks Edge Higher as Traders Digest 3.8% November PCE Inflation",
-    "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-traders-digest-3-8-november-pce-inflation"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-23",
-   "slot": "2100",
-   "when": "Wed · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "0700"
-   }
-  },
-  {
-   "key": "psu-bank-rebound-1223",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Market ended Wednesday modestly higher",
-   "line": "The Sensex closed 133.77 points higher at 82,965.33 after erasing early losses",
-   "more": [
-    "The Nifty Smallcap 100 rose 1.22% and realty gained 1.02%",
-    "Nifty IT fell 1.28%, the weakest sector"
-   ],
-   "src": {
-    "title": "DSIJ: Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28%",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
-   },
-   "date": "2026-12-23",
-   "slot": "2100",
-   "when": "Wed · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "ipo-subscriptions-1223",
-   "tag": "Listing",
-   "impact": "watch",
-   "title": "Four IPOs close day two of bidding",
-   "line": "Supreet Chemicals, Krishna Buildspace, Sagar Defence and Maharaja Polyfab IPOs are open",
-   "more": [
-    "Subscription figures were not yet reported in the sources read",
-    "Bidding continues on Thursday"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex swings between profit & loss; Nifty around 25,400 in choppy trade",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
-   },
-   "thread": "mega-ipos-2026",
-   "date": "2026-12-23",
-   "slot": "1535",
-   "when": "Wed · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "sebi-fpi-sme-1222",
-   "tag": "Regulation",
-   "impact": "pos",
-   "title": "Sebi scraps extra FPI disclosures",
-   "line": "The board also approved reforms for SME listings",
-   "more": [
-    "The minimum SME IPO application size is cut to ₹1 lakh from ₹2 lakh",
-    "Removing extra disclosure rules eases compliance for foreign investors"
-   ],
-   "src": {
-    "title": "Business Standard: Sebi approves scrapping additional FPI disclosures, reforms for SME listing",
-    "url": "https://business-standard.com/markets/news/sebi-cuts-minimum-sme-ipo-application-size-to-1-lakh-from-2-lakh-126122201034_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1435",
-   "when": "Wed · 14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1435"
-   }
-  },
-  {
-   "key": "maruti-supplier-fire-1223",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Maruti lags on supplier-fire warning",
-   "line": "The stock fell to an intraday low of ₹13,411 earlier in the session",
-   "more": [
-    "A supplier fire could hit FY27 output by up to 35,000 vehicles",
-    "Auto shares were among the morning's drags"
-   ],
-   "src": {
-    "title": "Business Standard: Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
-    "url": "https://business-standard.com/markets/news/maruti-suzuki-shares-dip-as-fire-incident-may-hurt-production-by-35k-units-126122300222_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1335",
-   "when": "Wed · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "smallcap-circuits-1223",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Some small caps still at lower circuits",
-   "line": "Hubtown, Ratnaveer and AGI Infra were locked at 20% lower circuits for a second day",
-   "more": [
-    "Ratnaveer called rumours of an ED raid false and baseless",
-    "The broader smallcap index is outperforming despite them"
-   ],
-   "src": {
-    "title": "Business Standard: Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
-    "url": "https://www.business-standard.com/amp/markets/news/ratnaveer-hubtown-agi-infra-motisons-tank-20-for-second-straight-day-126122300151_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1305",
-   "when": "Wed · 13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1235"
-   }
-  },
-  {
-   "key": "vedanta-alu-buyback-1223",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Vedanta Aluminium up ~3% on buyback",
-   "line": "The ₹3,400 crore buyback will be via the tender-offer route",
-   "more": [
-    "The stock gained nearly 3% in intraday trade",
-    "It is among the few gainers on a weak day"
-   ],
-   "src": {
-    "title": "Business Standard: Vedanta Aluminium shares surge nearly 3% on ₹3,400-crore buyback bonanza",
-    "url": "https://www.business-standard.com/markets/news/vedanta-aluminium-shares-surge-nearly-3-on-3-400-crore-buyback-bonanza-126122300288_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "bosch-split-bonus-1223",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Bosch hits ₹2,931 after split and bonus",
-   "line": "The price was adjusted to about ₹2,800 at the open from a prior ₹55,800 close",
-   "more": [
-    "It rose 5.08% from the adjusted base",
-    "Part of the move reflects the adjustment, not new buying"
-   ],
-   "src": {
-    "title": "Business Standard: Bosch shares jump 5% after 1:5 stock split, 3:1 bonus issue adjustment",
-    "url": "https://business-standard.com/markets/news/bosch-shares-jump-5-after-1-5-stock-split-3-1-bonus-issue-adjustment-126122300137_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1205",
-   "when": "Wed · 12:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "1135"
-   }
-  },
-  {
-   "key": "gift-nifty-1223",
-   "tag": "Opening",
-   "impact": "watch",
-   "title": "Benchmarks pare losses as SMIDs advance",
-   "line": "The Sensex was down about 100 points after a deeper early dip",
-   "more": [
-    "Media, metal and PSU bank indices outperformed",
-    "Tech Mahindra, IndiGo and Maruti were among the top Nifty losers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,400; SMIDs advance",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
-   },
-   "date": "2026-12-23",
-   "slot": "1005",
-   "when": "Wed · 10:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "opening-1222",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Congress passes AI chip export curbs",
-   "line": "A bill tightening limits on AI chip sales to China cleared Congress",
-   "more": [
-    "Reports tied the US chip-stock slide to the bill",
-    "It had already weighed on AI-linked sentiment in Asia on Tuesday"
-   ],
-   "src": {
-    "title": "StockTitan: Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-   },
-   "date": "2026-12-23",
-   "slot": "0700",
-   "when": "Wed · 7:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-23",
     "slot": "0700"
    }
   }
