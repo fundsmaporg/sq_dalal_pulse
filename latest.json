@@ -1,94 +1,160 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T12:06:28+05:30",
+ "generated_at": "2026-12-30T12:36:41+05:30",
  "date": "2026-12-30",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-30T12:05:00+05:30",
- "metrics": {
-  "usd_inr": {
-   "value": 93.64,
-   "asof": "30 Dec opening trade",
-   "approx": false,
-   "src": {
-    "title": "Univest: Rupee today: 93.64 against dollar, drivers, impact and range",
-    "url": "https://univest.in/blogs/rupee-today-rupee-opens-7-paise-lower-93-64-against-us-dollar-oil-importers-dollar-demand-fii-inflows-fed-rate-hike-expectations-30-december-2026"
-   }
-  }
+ "asof": "2026-12-30T12:35:00+05:30",
+ "nifty": {
+  "value": 25200,
+  "pct": -0.3,
+  "approx": true,
+  "asof_quote": "12:27"
  },
  "mood": {
-  "label": "Modest gains",
-  "score": 0.1,
-  "summary": "Indian equities are holding only modest gains at midday after fading from an early rally, with realty firm, consumer durables and smallcaps weak, and the rupee a touch softer.",
+  "label": "Gains erased",
+  "score": -0.15,
+  "summary": "Indian equities have erased their early rally and slipped into the red, as caution ahead of the US Fed minutes and rising US yields outweigh cheaper crude, with smallcaps weak.",
   "detail": {
-   "leaders": "Realty, plus IndiGo and HCL Tech",
-   "laggards": "Consumer durables led by Dixon, and smallcaps led by Cupid",
-   "tone": "A live read of market behaviour rather than a fresh index print: the market has steadied at modest gains, much as in the previous note, with no new push in either direction.",
+   "leaders": "IndiGo and Trent",
+   "laggards": "BSE, Cupid and Dixon Technologies",
+   "tone": "A live read: the market has slipped from modest gains into the red since the previous note, giving back the whole morning rally.",
    "watch": [
-    "Whether the benchmarks hold above Tuesday's close",
-    "US Fed minutes later today",
-    "The rupee and crude through the afternoon"
+    "US Fed minutes due later today",
+    "Whether the selling deepens into the close",
+    "US Treasury yields"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up only 100 points; Cupid, Sai Life drag Nifty SmallCap 100 1% down",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "Archyde: Sensex erases gains as Cupid falls 20%",
+    "url": "https://www.archyde.com/sensex-erases-gains-cupid-falls-20-below-82-156/"
    },
    "movers": {
     "up": {
-     "summary": "Realty leads sectors, with IndiGo and HCL Tech still higher",
-     "why": "Realty is the best-performing sector, cheaper crude helps airlines, and IT names such as HCL Tech remain among the gainers.",
+     "summary": "A few large caps such as IndiGo and Trent hold gains",
+     "why": "Cheaper crude is still supporting airlines, and Trent remains among the Nifty gainers even as the index turns lower.",
      "names": [
-      {
-       "name": "Nifty Realty",
-       "dir": "up",
-       "line": "The leading sectoral gainer at the 11 am update"
-      },
       {
        "name": "IndiGo",
        "dir": "up",
        "line": "Airlines benefit as Brent falls on hopes of US-Iran talks"
       },
       {
-       "name": "HCL Tech",
+       "name": "Trent",
        "dir": "up",
-       "line": "Among the top Sensex gainers, leading IT higher"
+       "line": "Still among the Nifty gainers after leading the morning rally"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up only 100 points; Cupid, Sai Life drag Nifty SmallCap 100 1% down",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+      "title": "Upstox: NIFTY falls 0.3%, SENSEX declines 142 points; Cupid, Honasa, Supreet Chemicals, Juniper Green among buzzing stocks",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-falls-0-3-sensex-declines-142-points-cupid-honasa-supreet-chemicals-juniper-green-among-buzzing-stocks/article-205812/"
      }
     },
     "down": {
-     "summary": "Consumer durables fall the most as Dixon slumps; smallcaps slip",
-     "why": "Dixon's slump after ending its display JV is dragging consumer durables, and profit-taking in names such as Cupid is weighing on smallcaps.",
+     "summary": "BSE leads the Nifty losers; Cupid and Dixon stay weak",
+     "why": "Profit-taking and caution have hit recent winners, while BSE slides ahead of new margin rules on derivatives.",
      "names": [
       {
-       "name": "Nifty Consumer Durables",
+       "name": "BSE",
        "dir": "down",
-       "line": "The worst sector, dragged by Dixon"
+       "move": "-2.83% at 12 pm",
+       "line": "The worst Nifty stock; extra derivatives margins start 1 January"
+      },
+      {
+       "name": "Cupid",
+       "dir": "down",
+       "move": "down 20%",
+       "line": "Profit booking and volatility on its first day in the F&O segment"
       },
       {
        "name": "Dixon Technologies",
        "dir": "down",
        "line": "Ended its display JV with HKC, leaving it to fund the business alone"
-      },
-      {
-       "name": "Cupid",
-       "dir": "down",
-       "line": "Profit booking on its first day in the F&O segment"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up only 100 points; Cupid, Sai Life drag Nifty SmallCap 100 1% down",
-      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex falls 700 pts from day's high, Nifty below 25,300; BSE down over 3%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "fed-minutes",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Caution ahead of Fed minutes erases gains",
+   "line": "Investors turned cautious ahead of the US Federal Reserve's December meeting minutes",
+   "more": [
+    "Rising US Treasury yields added to risk aversion",
+    "Cheaper crude and foreign inflows had driven the morning rally"
+   ],
+   "src": {
+    "title": "Archyde: Sensex erases gains as Cupid falls 20%",
+    "url": "https://www.archyde.com/sensex-erases-gains-cupid-falls-20-below-82-156/"
+   },
+   "thread": "us-rates",
+   "date": "2026-12-30",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "2100"
+   }
+  },
+  {
+   "key": "bse-margin-1230",
+   "tag": "Regulation",
+   "impact": "neg",
+   "title": "BSE to levy 15% extra margin on some F&O",
+   "line": "BSE will add a 15% margin on select equity derivatives from 1 January",
+   "more": [
+    "Securities will be picked on three-month rolling data and reviewed monthly",
+    "BSE's own stock fell 2.83% by noon; no cause was stated"
+   ],
+   "src": {
+    "title": "BusinessToday: BSE to levy 15% extra margin on select equity derivatives from January 1",
+    "url": "https://businesstoday.in/markets/stocks/story/bse-to-levy-15-extra-margin-on-select-equity-derivatives-from-january-1-576163-2026-12-29"
+   },
+   "date": "2026-12-30",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1235"
+   }
+  },
+  {
+   "key": "us-cuba-strike",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Cuba tension adds to midday risk aversion",
+   "line": "Geopolitical tension after the US strikes on Cuba added to the risk-off turn",
+   "more": [
+    "The Sensex had hit an intraday high earlier on cheaper crude",
+    "Smallcaps remain under pressure, led by Cupid"
+   ],
+   "src": {
+    "title": "Archyde: Sensex erases gains as Cupid falls 20%",
+    "url": "https://www.archyde.com/sensex-erases-gains-cupid-falls-20-below-82-156/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-30",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-28",
+    "slot": "1800"
+   }
+  },
   {
    "key": "order-wins-1230",
    "tag": "Stocks",
@@ -107,7 +173,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "0845"
@@ -132,7 +198,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "0845"
@@ -156,7 +222,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1205"
@@ -447,56 +513,6 @@
     "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
    },
    "thread": "global-markets",
-   "date": "2026-12-29",
-   "slot": "2100",
-   "when": "Tue · 21:00",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "2100"
-   }
-  },
-  {
-   "key": "us-cuba-strike",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "Markets weigh Trump's next move on Cuba",
-   "line": "The latest US strikes hit a naval shipyard in Cuba's capital, AP reports",
-   "more": [
-    "Travel stocks were the most exposed in US trade",
-    "Investors are watching for further US action, per Yahoo Finance"
-   ],
-   "src": {
-    "title": "CP24 (AP): Wall Street opens mostly lower as declines in travel and tech stocks weigh on market",
-    "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
-   },
-   "thread": "global-markets",
-   "date": "2026-12-29",
-   "slot": "2100",
-   "when": "Tue · 21:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-28",
-    "slot": "1800"
-   }
-  },
-  {
-   "key": "fed-minutes",
-   "tag": "Global",
-   "impact": "watch",
-   "title": "US Fed minutes due on 30 December",
-   "line": "Analysts flagged the Fed minutes, due on 30 December, as a key event this week",
-   "more": [
-    "The US 10-year yield is back above 5%",
-    "Higher US yields can weigh on foreign flows into India"
-   ],
-   "src": {
-    "title": "Multibagg: GIFT Nifty signals mildly positive start amid expiry risks",
-    "url": "https://www.multibagg.ai/market-pulse/articles/gift-nifty-expiry-market-outlook"
-   },
-   "thread": "us-rates",
    "date": "2026-12-29",
    "slot": "2100",
    "when": "Tue · 21:00",
