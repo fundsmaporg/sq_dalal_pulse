@@ -1,83 +1,85 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T14:07:03+05:30",
+ "generated_at": "2026-12-30T14:36:47+05:30",
  "date": "2026-12-30",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-30T14:05:00+05:30",
- "nifty": {
-  "value": 25071.9,
-  "pct": -0.8,
-  "chg": -202.95,
-  "asof_quote": "14:00"
- },
+ "asof": "2026-12-30T14:35:00+05:30",
  "mood": {
-  "label": "Selling deepens",
-  "score": -0.4,
-  "summary": "Indian equities are near the day's low in the afternoon, with heavy losses in metal, pharma and healthcare shares and BSE, Shriram Finance and Hindalco leading the Nifty's fallers.",
+  "label": "Weak, thin trade",
+  "score": -0.45,
+  "summary": "Indian equities are stuck near the day's low in thin year-end trade, with small caps falling hardest, metals hit by a firmer dollar, and only IT and realty holding steady.",
   "detail": {
-   "leaders": "IndiGo and Trent",
-   "laggards": "BSE, Shriram Finance, Hindalco and pharma",
-   "tone": "A live read: selling has deepened since the previous note, with the benchmarks still pinned near the day's low.",
+   "leaders": "IT, realty and IndiGo",
+   "laggards": "Small caps, metals, Shriram Finance and Kaynes",
+   "tone": "A live read of market behaviour rather than a fresh print: still pinned near the day's low, with no recovery since the previous note and losses spreading into small caps.",
    "watch": [
     "The US Fed minutes, due after the Indian close",
-    "Whether buyers defend the day's low into the close",
+    "Whether thin year-end volumes deepen the slide into the close",
     "Provisional FII/DII flows after the close"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "Zee Business: Stock Market Today: Sensex falls over 580 points, Nifty below 25,100; small-caps tumble",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-over-580-points-nifty-below-25100-small-caps-tumble-407883"
    },
    "movers": {
     "up": {
-     "summary": "IndiGo and Trent are among the few gainers",
-     "why": "Cheaper crude is still supporting airlines, and Trent remains among the Nifty gainers as the broader market slips.",
+     "summary": "IT, realty and IndiGo are holding up while most sectors fall",
+     "why": "IT and realty have stayed steady through the slide, and cheaper oil is supporting airlines.",
      "names": [
+      {
+       "name": "Nifty IT",
+       "dir": "flat",
+       "line": "Held steady while losses spread to almost every other sector"
+      },
+      {
+       "name": "Nifty Realty",
+       "dir": "flat",
+       "line": "Among the few sectors holding up in the afternoon"
+      },
       {
        "name": "IndiGo",
        "dir": "up",
        "line": "Airlines benefit as Brent falls on hopes of US-Iran talks"
-      },
-      {
-       "name": "Trent",
-       "dir": "up",
-       "line": "Still among the Nifty gainers after leading the morning rally"
       }
      ],
      "src": {
-      "title": "Upstox: NIFTY falls 0.3%, SENSEX declines 142 points; Cupid, Honasa, Supreet Chemicals, Juniper Green among buzzing stocks",
-      "url": "https://upstox.com/news/market-news/stocks/nifty-falls-0-3-sensex-declines-142-points-cupid-honasa-supreet-chemicals-juniper-green-among-buzzing-stocks/article-205812/"
+      "title": "NewsBytes: Indian stock market plunges as Nifty falls below 25,100",
+      "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-plunges-as-nifty-falls-below-25100/tldr"
      }
     },
     "down": {
-     "summary": "BSE, Shriram Finance and Hindalco lead the losers; pharma also weak",
-     "why": "Heavy selling in metals, pharma and healthcare is pulling the indices lower, with BSE sliding ahead of new derivatives margin rules.",
+     "summary": "Small caps fall hardest; metals, Shriram Finance and Kaynes lead the losses",
+     "why": "Selling is broad in thin trade, with volumes about half the usual average, and a firmer dollar is weighing on metals.",
      "names": [
       {
-       "name": "BSE",
+       "name": "Nifty Smallcap 100",
        "dir": "down",
-       "line": "The top Nifty loser; extra derivatives margins start 1 January"
+       "move": "-2.15%",
+       "line": "Falling more than twice as hard as the large-cap benchmarks at 1:56 pm"
       },
       {
-       "name": "Hindalco",
+       "name": "Nifty Metal",
        "dir": "down",
-       "line": "Among the top Nifty losers as metal stocks slide"
+       "line": "A stronger US dollar is dragging on metal stocks"
       },
       {
        "name": "Shriram Finance",
        "dir": "down",
-       "line": "Among the top Nifty losers, extending a fall of over 9% in a month"
+       "move": "-2.96%",
+       "line": "The biggest Sensex loser at 1:56 pm, at Rs 828.50"
       },
       {
-       "name": "Nifty Pharma",
+       "name": "Kaynes Technology",
        "dir": "down",
-       "line": "Pharma and healthcare are among the heaviest losers"
+       "move": "down over 10%",
+       "line": "Hit a three-year low on heavy volume amid operating margin concerns"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+      "title": "Zee Business: Stock Market Today: Sensex falls over 580 points, Nifty below 25,100; small-caps tumble",
+      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-over-580-points-nifty-below-25100-small-caps-tumble-407883"
      }
     }
    }
@@ -85,27 +87,75 @@
  },
  "insights": [
   {
+   "key": "kaynes-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Kaynes slumps to a three-year low",
+   "line": "Kaynes Technology fell over 10% on heavy volume amid operating margin concerns",
+   "more": [
+    "It touched a three-year low of Rs 2,340",
+    "About 4 million shares changed hands"
+   ],
+   "src": {
+    "title": "Business Standard: Volume shocker: Kaynes tanks 10% on trades of 4 mn shares; hits 3-year low",
+    "url": "https://business-standard.com/markets/news/volume-shocker-kaynes-tanks-10-on-trades-of-4-mn-shares-hits-3-year-low-126123000524_1.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1435"
+   }
+  },
+  {
    "key": "metal-slide-1230",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Metals among the heaviest losers",
-   "line": "Heavy losses in metal shares are dragging the indices, with Hindalco a top Nifty loser",
+   "title": "Firmer dollar blamed for metal slide",
+   "line": "A stronger US dollar is weighing on metal stocks, the day's weakest pocket",
    "more": [
-    "SAIL fell 3.30% and NALCO 2.19% earlier in the day",
-    "13 of 17 tracked metal stocks were lower in the morning"
+    "Hindalco is among the top Nifty losers",
+    "SAIL fell 3.30% and NALCO 2.19% earlier in the day"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "NewsBytes: Indian stock market plunges as Nifty falls below 25,100",
+    "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-plunges-as-nifty-falls-below-25100/tldr"
    },
    "date": "2026-12-30",
-   "slot": "1405",
-   "when": "14:05",
+   "slot": "1435",
+   "when": "14:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1335"
+   }
+  },
+  {
+   "key": "thin-volumes-1230",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Thin year-end volumes amplify swings",
+   "line": "Trading volumes are running at about half the usual average as the year winds down",
+   "more": [
+    "A fresh F&O series began, with seven new stocks making their derivatives debut",
+    "Cupid fell 28% and Dixon 14% on stock-specific news"
+   ],
+   "src": {
+    "title": "NewsBytes: Indian stock market plunges as Nifty falls below 25,100",
+    "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-plunges-as-nifty-falls-below-25100/tldr"
+   },
+   "date": "2026-12-30",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1435"
    }
   },
   {
@@ -126,7 +176,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1235"
@@ -150,7 +200,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1305"
