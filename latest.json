@@ -1,91 +1,171 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T14:36:47+05:30",
+ "generated_at": "2026-12-30T15:06:54+05:30",
  "date": "2026-12-30",
- "slot": "1435",
- "slot_label": "14:35",
- "stage": "Mid-market mood",
- "asof": "2026-12-30T14:35:00+05:30",
+ "slot": "1505",
+ "slot_label": "15:05",
+ "stage": "Closing mood",
+ "asof": "2026-12-30T15:05:00+05:30",
+ "nifty": {
+  "value": 25044.8,
+  "pct": -0.91,
+  "asof_quote": "15:00"
+ },
  "mood": {
-  "label": "Weak, thin trade",
-  "score": -0.45,
-  "summary": "Indian equities are stuck near the day's low in thin year-end trade, with small caps falling hardest, metals hit by a firmer dollar, and only IT and realty holding steady.",
+  "label": "Lows extended",
+  "score": -0.5,
+  "summary": "Indian equities are sliding into the final half hour, with selling spread across metals, consumer durables, FMCG and defence, small caps hit hardest, and only IT and realty in the green.",
   "detail": {
-   "leaders": "IT, realty and IndiGo",
-   "laggards": "Small caps, metals, Shriram Finance and Kaynes",
-   "tone": "A live read of market behaviour rather than a fresh print: still pinned near the day's low, with no recovery since the previous note and losses spreading into small caps.",
+   "leaders": "IT, realty and TCS",
+   "laggards": "Small caps, metals, consumer durables and defence",
+   "tone": "A live read: the benchmarks have slipped to fresh lows since the previous note, with no sign of buyers stepping in before the close.",
    "watch": [
+    "Whether the slide deepens in the final half hour",
     "The US Fed minutes, due after the Indian close",
-    "Whether thin year-end volumes deepen the slide into the close",
     "Provisional FII/DII flows after the close"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls over 580 points, Nifty below 25,100; small-caps tumble",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-over-580-points-nifty-below-25100-small-caps-tumble-407883"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Data Patterns, Bharat Forge lead losses in Nifty Defence",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
    },
    "movers": {
     "up": {
-     "summary": "IT, realty and IndiGo are holding up while most sectors fall",
-     "why": "IT and realty have stayed steady through the slide, and cheaper oil is supporting airlines.",
+     "summary": "IT and realty are the only sectors in the green, with TCS among the gainers",
+     "why": "IT and realty have held up through the slide while almost every other sector fell.",
      "names": [
       {
-       "name": "Nifty IT",
-       "dir": "flat",
-       "line": "Held steady while losses spread to almost every other sector"
-      },
-      {
        "name": "Nifty Realty",
-       "dir": "flat",
-       "line": "Among the few sectors holding up in the afternoon"
+       "dir": "up",
+       "move": "+0.58%",
+       "line": "One of only two sector indices higher at 1:15 pm"
       },
       {
-       "name": "IndiGo",
+       "name": "Nifty IT",
        "dir": "up",
-       "line": "Airlines benefit as Brent falls on hopes of US-Iran talks"
+       "move": "+0.39%",
+       "line": "Holding up this time, unlike its slide last week"
+      },
+      {
+       "name": "TCS",
+       "dir": "up",
+       "move": "+1.01%",
+       "line": "Among the top Nifty gainers at 1:15 pm as IT stays firm"
       }
      ],
      "src": {
-      "title": "NewsBytes: Indian stock market plunges as Nifty falls below 25,100",
-      "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-plunges-as-nifty-falls-below-25100/tldr"
+      "title": "Marketcalls: Nifty Smallcap 100 falls 2% as Nifty slips; only IT and realty hold",
+      "url": "https://marketcalls.in/stock-watch/nifty-smallcap-100-falls-2-as-nifty-slips-only-it-and-realty-hold.html"
      }
     },
     "down": {
-     "summary": "Small caps fall hardest; metals, Shriram Finance and Kaynes lead the losses",
-     "why": "Selling is broad in thin trade, with volumes about half the usual average, and a firmer dollar is weighing on metals.",
+     "summary": "Small caps lead the fall; metals, consumer durables and defence weak",
+     "why": "Losses have spread to almost every sector in thin year-end trade, and a firmer dollar is weighing on metals.",
      "names": [
       {
        "name": "Nifty Smallcap 100",
        "dir": "down",
-       "move": "-2.15%",
-       "line": "Falling more than twice as hard as the large-cap benchmarks at 1:56 pm"
+       "move": "-1.97%",
+       "line": "Falling far harder than the large-cap benchmarks"
       },
       {
        "name": "Nifty Metal",
        "dir": "down",
-       "line": "A stronger US dollar is dragging on metal stocks"
+       "line": "Among the biggest sector decliners as a stronger dollar weighs"
       },
       {
-       "name": "Shriram Finance",
+       "name": "Nifty Consumer Durables",
        "dir": "down",
-       "move": "-2.96%",
-       "line": "The biggest Sensex loser at 1:56 pm, at Rs 828.50"
+       "line": "Among the biggest decliners; Dixon fell 14% after ending a joint venture"
       },
       {
-       "name": "Kaynes Technology",
+       "name": "Nifty India Defence",
        "dir": "down",
-       "move": "down over 10%",
-       "line": "Hit a three-year low on heavy volume amid operating margin concerns"
+       "line": "Data Patterns and Bharat Forge lead the losses"
       }
      ],
      "src": {
-      "title": "Zee Business: Stock Market Today: Sensex falls over 580 points, Nifty below 25,100; small-caps tumble",
-      "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-over-580-points-nifty-below-25100-small-caps-tumble-407883"
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Data Patterns, Bharat Forge lead losses in Nifty Defence",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "defence-stocks",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Defence stocks slide; Data Patterns leads",
+   "line": "Data Patterns and Bharat Forge are leading the losses in the Nifty India Defence index",
+   "more": [
+    "Both rose after their consortium was named lowest bidder for the AMCA fighter jet",
+    "No specific trigger for today's fall has been reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 600 pts, Data Patterns, Bharat Forge lead losses in Nifty Defence",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "blue-chip-unravel",
+   "tag": "Flows",
+   "impact": "watch",
+   "title": "Investors hunt new winners as blue chips lag",
+   "line": "Foreign investors are moving away from old favourites toward newer themes",
+   "more": [
+    "Precision engineering and aerospace are among the themes drawing interest",
+    "Smaller companies have driven much of the market's gains",
+    "NSE shares are up over 40% since their September debut"
+   ],
+   "src": {
+    "title": "Business Standard: Investors seek new winners in Indian market as blue-chip bets unravel",
+    "url": "https://www.business-standard.com/markets/news/investors-seek-new-winners-in-indian-market-as-blue-chip-bets-unravel-126123000137_1.html"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-30",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "fo-new-entrants",
+   "tag": "Regulation",
+   "impact": "watch",
+   "title": "Ola Electric, Himadri to join F&O",
+   "line": "NSE will add Ola Electric and Himadri Speciality Chemical to F&O from 27 January",
+   "more": [
+    "Ola Electric jumped over 8% on the news before giving back some gains",
+    "Himadri rose about 4%"
+   ],
+   "src": {
+    "title": "Free Press Journal: Ola Electric shares surge over 8% after NSE announces F&O inclusion from Jan 27",
+    "url": "https://www.freepressjournal.in/business/ola-electric-shares-surge-over-8-after-nse-announces-fo-inclusion-from-jan-27"
+   },
+   "date": "2026-12-30",
+   "slot": "1505",
+   "when": "15:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1505"
+   }
+  },
   {
    "key": "kaynes-1230",
    "tag": "Stocks",
@@ -104,7 +184,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1435"
@@ -128,7 +208,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1335"
@@ -152,7 +232,7 @@
    "slot": "1435",
    "when": "14:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1435"
