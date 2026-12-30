@@ -1,77 +1,103 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T10:06:32+05:30",
+ "generated_at": "2026-12-30T10:36:51+05:30",
  "date": "2026-12-30",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-30T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-30T10:35:00+05:30",
  "nifty": {
-  "value": 25393.4,
-  "pct": 0.47,
-  "chg": 118.55,
-  "asof_quote": "09:17"
+  "value": 25477.7,
+  "pct": 0.8,
+  "chg": 202.85,
+  "asof_quote": "10:00"
+ },
+ "metrics": {
+  "fii_net_cr": {
+   "value": 4731.02,
+   "asof": "29 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "ANI: Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains",
+    "url": "https://www.aninews.in/news/business/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains20261230092559/"
+   }
+  },
+  "dii_net_cr": {
+   "value": -2094.1,
+   "asof": "29 Dec provisional",
+   "approx": false,
+   "src": {
+    "title": "5paisa: FII DII Data Today",
+    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
+   }
+  }
  },
  "mood": {
-  "label": "Broad rally",
+  "label": "Rally holds",
   "score": 0.45,
-  "summary": "Indian equities are rallying broadly in morning trade, with almost every Nifty stock higher and IT, consumer and aviation names leading, while Dixon Technologies extends its slump.",
+  "summary": "Indian equities are holding a broad rally through mid-morning, helped by foreign buying and easier crude, with midcaps and smallcaps joining in and only consumer durables lagging.",
   "detail": {
-   "leaders": "Trent, IndiGo and IT stocks such as Infosys",
-   "laggards": "Dixon Technologies",
-   "tone": "A live read: the rally has broadened since the previous note, with gains spreading well beyond the early realty and cement leaders.",
+   "leaders": "Trent, IndiGo and IT, with midcaps and smallcaps also higher",
+   "laggards": "Dixon Technologies and the consumer durables index",
+   "tone": "A live read: the rally has held and firmed slightly since the previous note, with broader markets now joining the large caps.",
    "watch": [
-    "Whether the rally holds into the afternoon",
+    "Whether foreign buying continues through the day",
     "US Fed minutes later today",
-    "Crude's next move after easing in Asia"
+    "Any reversal in crude"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 600 pts, Nifty tops 25,400; Dixon Tech shares slump 14%",
+    "title": "Business Standard: Stock Market LIVE: Sensex jumps 500 pts, Nifty tops 25,400; Nifty Consumer Durables falls 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
    },
    "movers": {
     "up": {
-     "summary": "A broad rally led by Trent, IndiGo and IT stocks",
-     "why": "Easing crude is lifting oil-sensitive names such as IndiGo, IT stocks are recovering, and buying is spread across nearly all Nifty constituents.",
+     "summary": "Broad gains led by Trent, IndiGo and IT, with midcaps and smallcaps joining",
+     "why": "Foreign fund inflows and easing crude are lifting the market, with buying spread across large caps and the broader market.",
      "names": [
       {
        "name": "Trent",
        "dir": "up",
        "move": "+3.13%",
-       "line": "The top Nifty gainer in a rally where 48 of 50 stocks are up"
+       "line": "Among the top Nifty gainers in a broad-based rally"
       },
       {
        "name": "IndiGo",
        "dir": "up",
        "move": "+1.86%",
-       "line": "Airlines gain as oil prices decline in Asian trade"
+       "line": "Airlines benefit from the easing in crude prices"
       },
       {
-       "name": "Infosys",
+       "name": "Nifty Midcap",
        "dir": "up",
-       "move": "up over 1%",
-       "line": "Leads IT stocks higher with HCL Tech"
+       "move": "+0.33%",
+       "line": "Midcaps join the rally as broader-market buying picks up"
       }
      ],
      "src": {
-      "title": "Quantsapp: Nifty Heatmap Today (30 Dec)",
-      "url": "https://www.quantsapp.com/nifty-heatmap"
+      "title": "Business Standard: Stock Market LIVE: Sensex jumps 500 pts, Nifty tops 25,400; Nifty Consumer Durables falls 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
      }
     },
     "down": {
-     "summary": "Dixon Technologies extends its slump to about 14%",
-     "why": "Dixon will now own all of its display business and fund the ₹1,200 crore capex alone, after a change to its venture with HKC.",
+     "summary": "Dixon slumps to a seven-month low, dragging consumer durables",
+     "why": "Dixon ended its display joint venture with China's HKC, leaving it to fund the business alone, and that is pulling the consumer durables index lower.",
      "names": [
       {
        "name": "Dixon Technologies",
        "dir": "down",
-       "move": "down ~14%",
-       "line": "Takes 100% of the display unit, and its ₹1,200 crore capex, after the HKC JV rejig"
+       "move": "-13.72%",
+       "line": "Ended its JV with HKC after conditions could not be met by 31 December"
+      },
+      {
+       "name": "Nifty Consumer Durables",
+       "dir": "down",
+       "move": "-1%",
+       "line": "Dragged lower by Dixon's slump"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex jumps 600 pts, Nifty tops 25,400; Dixon Tech shares slump 14%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+      "title": "Business Standard: Dixon Tech slumps 12%, hits 7-month low; what's making Street nervous?",
+      "url": "https://www.business-standard.com/markets/news/dixon-tech-slumps-12-hits-7-month-low-what-s-making-street-nervous-126123000178_1.html"
      }
     }
    }
@@ -79,27 +105,76 @@
  },
  "insights": [
   {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs bought ₹4,731 crore on Tuesday",
+   "line": "Foreign investors bought equities worth ₹4,731.02 crore on Tuesday, per exchange data",
+   "more": [
+    "One tracker shows DIIs net sold ₹2,094.10 crore",
+    "It is a second straight session of foreign buying after Monday's ₹1,297.94 crore"
+   ],
+   "src": {
+    "title": "ANI: Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains",
+    "url": "https://www.aninews.in/news/business/sensex-nifty-open-higher-amid-continued-fii-inflows-global-rate-concerns-cap-gains20261230092559/"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-30",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "dixon-1230",
    "tag": "Stocks",
    "impact": "neg",
-   "title": "Dixon's slump deepens to 14%",
-   "line": "Dixon Technologies extended its fall after the change to its display venture with HKC",
+   "title": "Dixon ends HKC display JV, hits 7-month low",
+   "line": "Dixon and HKC mutually ended their JV as conditions could not be met by 31 December",
    "more": [
-    "It will own 100% of the display unit, up from 74%",
-    "It will fund the ₹1,200 crore display capex alone, per JM Financial"
+    "The stock fell as much as 13.72% to ₹10,457",
+    "It is about 29% below its August 52-week high"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex jumps 600 pts, Nifty tops 25,400; Dixon Tech shares slump 14%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "Business Standard: Dixon Tech slumps 12%, hits 7-month low; what's making Street nervous?",
+    "url": "https://www.business-standard.com/markets/news/dixon-tech-slumps-12-hits-7-month-low-what-s-making-street-nervous-126123000178_1.html"
    },
    "date": "2026-12-30",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "0925"
+   }
+  },
+  {
+   "key": "sagar-defence-listing",
+   "tag": "Listing",
+   "impact": "pos",
+   "title": "Sagar Defence lists at 7% premium",
+   "line": "Shares opened at ₹105 on NSE against an issue price of ₹98",
+   "more": [
+    "The ₹3,409.29 crore IPO was subscribed 1.74 times",
+    "Investors made ₹1,071 per lot on listing"
+   ],
+   "src": {
+    "title": "Upstox: Sagar Defence shares debut at 7% premium on NSE",
+    "url": "https://upstox.com/news/market-news/ipo/sagar-defence-shares-debut-at-7-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205802/"
+   },
+   "date": "2026-12-30",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1035"
    }
   },
   {
@@ -121,7 +196,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
@@ -145,7 +220,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "0925"
@@ -247,31 +322,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "0700"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Tuesday's FII data unconfirmed",
-   "line": "One tracker shows FIIs net bought ₹4,731 crore and DIIs net sold ₹2,094.10 crore",
-   "more": [
-    "No second source has confirmed the 29 December figures",
-    "On Monday FIIs bought a net ₹1,297.94 crore"
-   ],
-   "src": {
-    "title": "5paisa: FII DII Data Today",
-    "url": "https://www.5paisa.com/share-market-today/fii-dii-data"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-30",
-   "slot": "0700",
-   "when": "7:00",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
