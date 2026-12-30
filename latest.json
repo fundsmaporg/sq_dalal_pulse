@@ -1,38 +1,37 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-30T12:36:41+05:30",
+ "generated_at": "2026-12-30T13:06:38+05:30",
  "date": "2026-12-30",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-30T12:35:00+05:30",
+ "asof": "2026-12-30T13:05:00+05:30",
  "nifty": {
-  "value": 25200,
-  "pct": -0.3,
-  "approx": true,
-  "asof_quote": "12:27"
+  "value": 25155.95,
+  "pct": -0.46,
+  "asof_quote": "13:00"
  },
  "mood": {
-  "label": "Gains erased",
-  "score": -0.15,
-  "summary": "Indian equities have erased their early rally and slipped into the red, as caution ahead of the US Fed minutes and rising US yields outweigh cheaper crude, with smallcaps weak.",
+  "label": "Afternoon slide",
+  "score": -0.25,
+  "summary": "Indian equities are trading lower in the afternoon after reversing a strong morning, with pharma, healthcare and HDFC Bank weighing as caution builds ahead of the US Fed minutes.",
   "detail": {
    "leaders": "IndiGo and Trent",
-   "laggards": "BSE, Cupid and Dixon Technologies",
-   "tone": "A live read: the market has slipped from modest gains into the red since the previous note, giving back the whole morning rally.",
+   "laggards": "Pharma and healthcare, HDFC Bank and Cupid",
+   "tone": "A live read: selling has deepened since the previous note, with the benchmarks sliding further below Tuesday's close.",
    "watch": [
-    "US Fed minutes due later today",
-    "Whether the selling deepens into the close",
-    "US Treasury yields"
+    "The US Fed minutes, due after the Indian close",
+    "Whether pharma selling spreads",
+    "Any late recovery into the close"
    ],
    "src": {
-    "title": "Archyde: Sensex erases gains as Cupid falls 20%",
-    "url": "https://www.archyde.com/sensex-erases-gains-cupid-falls-20-below-82-156/"
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty below 25,200; pharma, healthcare shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
    },
    "movers": {
     "up": {
-     "summary": "A few large caps such as IndiGo and Trent hold gains",
-     "why": "Cheaper crude is still supporting airlines, and Trent remains among the Nifty gainers even as the index turns lower.",
+     "summary": "IndiGo and Trent are among the few gainers",
+     "why": "Cheaper crude is still supporting airlines, and Trent remains among the Nifty gainers as the broader market slips.",
      "names": [
       {
        "name": "IndiGo",
@@ -51,29 +50,29 @@
      }
     },
     "down": {
-     "summary": "BSE leads the Nifty losers; Cupid and Dixon stay weak",
-     "why": "Profit-taking and caution have hit recent winners, while BSE slides ahead of new margin rules on derivatives.",
+     "summary": "Pharma and healthcare lead the declines; HDFC Bank and Cupid also weigh",
+     "why": "Pharma and healthcare shares are the main drag on the indices, while HDFC Bank's slide weighs on the Sensex and Cupid extends its F&O-debut slump.",
      "names": [
       {
-       "name": "BSE",
+       "name": "Nifty Pharma",
        "dir": "down",
-       "move": "-2.83% at 12 pm",
-       "line": "The worst Nifty stock; extra derivatives margins start 1 January"
+       "line": "Pharma and healthcare weigh most, with Sun Pharma and Dr Reddy's lower"
+      },
+      {
+       "name": "HDFC Bank",
+       "dir": "down",
+       "move": "-1.07% at midday",
+       "line": "Among the top Sensex losers as the index heavyweight slips"
       },
       {
        "name": "Cupid",
        "dir": "down",
        "move": "down 20%",
        "line": "Profit booking and volatility on its first day in the F&O segment"
-      },
-      {
-       "name": "Dixon Technologies",
-       "dir": "down",
-       "line": "Ended its display JV with HKC, leaving it to fund the business alone"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex falls 700 pts from day's high, Nifty below 25,300; BSE down over 3%",
+      "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty below 25,200; pharma, healthcare shares weigh",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
      }
     }
@@ -84,26 +83,75 @@
   {
    "key": "fed-minutes",
    "tag": "Global",
-   "impact": "neg",
-   "title": "Caution ahead of Fed minutes erases gains",
-   "line": "Investors turned cautious ahead of the US Federal Reserve's December meeting minutes",
+   "impact": "watch",
+   "title": "Markets price 85% odds of a January Fed hike",
+   "line": "Futures put about 85% odds on a quarter-point Fed hike at the 27 January meeting",
    "more": [
-    "Rising US Treasury yields added to risk aversion",
-    "Cheaper crude and foreign inflows had driven the morning rally"
+    "The minutes are due at 2 pm ET, after India's close",
+    "The Fed raised rates to 4%–4.25% on 9 December, its second hike of 2026",
+    "Signs that most officials favour another hike would strengthen the case"
    ],
    "src": {
-    "title": "Archyde: Sensex erases gains as Cupid falls 20%",
-    "url": "https://www.archyde.com/sensex-erases-gains-cupid-falls-20-below-82-156/"
+    "title": "investingLive: Fed minutes preview: three things to watch as markets bet on a January rate hike",
+    "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
    },
    "thread": "us-rates",
    "date": "2026-12-30",
-   "slot": "1235",
-   "when": "12:35",
+   "slot": "1305",
+   "when": "13:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-29",
     "slot": "2100"
+   }
+  },
+  {
+   "key": "pharma-slide-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Pharma, healthcare drag the market lower",
+   "line": "Pharma and healthcare shares are the main weight on the indices this afternoon",
+   "more": [
+    "Sun Pharma and Dr Reddy's are among the top losers",
+    "No specific trigger has been reported"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex drops 200 pts, Nifty below 25,200; pharma, healthcare shares weigh",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+   },
+   "date": "2026-12-30",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "heavyweights-drag-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "HDFC Bank, Shriram Finance among top losers",
+   "line": "Shriram Finance, HDFC Bank and Sun Pharma are the top Sensex losers",
+   "more": [
+    "Hindalco fell 1.17% and HDFC Bank 1.07% at midday",
+    "Shriram Finance was down 1.36%"
+   ],
+   "src": {
+    "title": "HDFC Sky: Nifty 50 top gainers & losers, December 30, 2026 at 12:00 PM",
+    "url": "https://hdfcsky.com/news/nifty-50-top-gainers-losers-december-30-2026-at-12-pm"
+   },
+   "date": "2026-12-30",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1305"
    }
   },
   {
@@ -124,7 +172,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1235"
@@ -149,7 +197,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1800"
