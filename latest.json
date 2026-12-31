@@ -1,85 +1,98 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T10:36:38+05:30",
+ "generated_at": "2026-12-31T11:06:14+05:30",
  "date": "2026-12-31",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2026-12-31T10:35:00+05:30",
- "nifty": {
-  "value": 25086.9,
-  "pct": 0.03,
-  "chg": 8.25,
-  "asof_quote": "10:00"
+ "asof": "2026-12-31T11:05:00+05:30",
+ "metrics": {
+  "india_vix": {
+   "value": 13.66,
+   "asof": "31 Dec morning",
+   "approx": false,
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,000; Nifty Pharma falls for 2nd day",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   }
+  }
  },
  "mood": {
-  "label": "Flat, metals surge",
-  "score": 0.05,
-  "summary": "Indian equities are flat overall, but metals and copper-linked stocks are surging on a US copper tariff, while pharma, cement and Cupid weigh.",
+  "label": "Choppy, metals lead",
+  "score": -0.05,
+  "summary": "Indian equities have turned choppy, slipping from early gains as pharma weakness offsets a copper-led metal rally, with consumer durables under pressure.",
   "detail": {
-   "leaders": "Hindustan Copper, Polycab and Hindalco",
-   "laggards": "Cupid, pharma and cement",
-   "tone": "A live read: the benchmarks are little changed since the previous note, but the copper tariff has turned metals into a clear outperformer.",
+   "leaders": "Hindustan Copper, Polycab, Vedanta and NALCO",
+   "laggards": "Pharma, Voltas and Cupid",
+   "tone": "A live read rather than a fresh print: the market has turned volatile and eased from its early gains since the previous note, and India VIX is edging up.",
    "watch": [
-    "Whether the metal rally spreads to the benchmarks",
-    "Foreign flows on the year's last day",
+    "Whether the market slips into the red on the year's last day",
+    "Whether the copper rally holds",
     "The Sensex weekly expiry later today"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up only 100 pts; Hind Copper, NALCO shares lead gains in Nifty Metal",
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,000; Nifty Pharma falls for 2nd day",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Copper and metal stocks rally on a new US tariff on refined copper",
-     "why": "A US tariff on refined copper imports has sent international copper prices sharply higher, lifting Indian copper and metal names.",
+     "summary": "Copper and aluminium names rally on the US copper tariff",
+     "why": "The US tariff on refined copper imports has lifted copper prices, helping producers and cable makers.",
      "names": [
       {
        "name": "Hindustan Copper",
        "dir": "up",
-       "move": "+10%",
-       "line": "Surged to ₹382.10 as copper prices jumped on the US tariff"
+       "move": "+8.06%",
+       "line": "The biggest gainer as copper prices jump on the US tariff"
       },
       {
        "name": "Polycab",
        "dir": "up",
-       "move": "+9.43%",
-       "line": "Copper-linked cable maker rallies with copper prices"
+       "move": "+7.37%",
+       "line": "Cable maker rallies with copper"
       },
       {
-       "name": "Hindalco",
+       "name": "Vedanta",
        "dir": "up",
-       "line": "A top Nifty gainer as metal stocks rally 3–8%"
+       "move": "+5.2%",
+       "line": "Rose to ₹228.72 on the copper rally"
+      },
+      {
+       "name": "NALCO",
+       "dir": "up",
+       "move": "up over 5%",
+       "line": "The US left primary aluminium tariffs unchanged, easing a concern"
       }
      ],
      "src": {
-      "title": "Business Standard: Hindustan Copper, Polycab, KEI, Vedanta rally up to 10%; here's why",
-      "url": "https://business-standard.com/amp/markets/news/hindustan-copper-polycab-kei-vedanta-rally-up-to-10-here-s-why-126123100168_1.html"
+      "title": "Business Upturn: Copper rally lifts Hindustan Copper, Polycab, KEI and Vedanta while Voltas falls",
+      "url": "https://businessupturn.com/business/copper-rally-lifts-hindustan-copper-polycab-kei-and-vedanta-while-voltas-falls-who-gains-from-the-us-tariff/"
      }
     },
     "down": {
-     "summary": "Cupid hits its lower circuit; pharma and cement lag",
-     "why": "Selling persists in Cupid after its F&O entry, and pharma and cement are the weakest sectors.",
+     "summary": "Pharma falls for a second day; Voltas and Cupid slide",
+     "why": "Pharma is the weakest sector again, and costlier copper weighs on appliance makers.",
      "names": [
+      {
+       "name": "Nifty Pharma",
+       "dir": "down",
+       "line": "The worst sector, falling for a second straight day"
+      },
+      {
+       "name": "Voltas",
+       "dir": "down",
+       "move": "-4.05%",
+       "line": "Copper is a key input for air conditioners; fell as much as 6%"
+      },
       {
        "name": "Cupid",
        "dir": "down",
        "move": "-15%",
-       "line": "Hit its 15% lower circuit as post-F&O-entry selling continued"
-      },
-      {
-       "name": "Nifty Pharma",
-       "dir": "down",
-       "line": "Among the biggest sector decliners this morning"
-      },
-      {
-       "name": "Nifty Cement",
-       "dir": "down",
-       "line": "Among the biggest sector decliners this morning"
+       "line": "Hit its lower circuit as post-F&O-entry selling continued"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex up only 100 pts; Hind Copper, NALCO shares lead gains in Nifty Metal",
+      "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,000; Nifty Pharma falls for 2nd day",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
      }
     }
@@ -90,22 +103,22 @@
   {
    "key": "us-copper-tariff",
    "tag": "Global",
-   "impact": "pos",
-   "title": "US copper tariff lifts Indian metal stocks",
-   "line": "Trump signed a proclamation imposing tariffs on refined copper imports into the US",
+   "impact": "watch",
+   "title": "Copper tariff hits appliance makers",
+   "line": "Voltas fell as much as 6% as costlier copper raises input-cost worries for AC makers",
    "more": [
-    "One report says a 15% tariff starts on 1 January 2027",
-    "International copper prices surged more than 15%, per Zee Business",
-    "Hindustan Copper rose 10% to ₹382.10; Hindalco, Vedanta, NALCO and SAIL rose 3–8%"
+    "Blue Star, Amber Enterprises and Whirlpool of India also traded lower",
+    "The 15% tariff from 1 January 2027 rises to 30% from 1 January 2028",
+    "MCX copper futures jumped 6% in early trade"
    ],
    "src": {
-    "title": "Business Standard: Hindustan Copper, Polycab, KEI, Vedanta rally up to 10%; here's why",
-    "url": "https://business-standard.com/amp/markets/news/hindustan-copper-polycab-kei-vedanta-rally-up-to-10-here-s-why-126123100168_1.html"
+    "title": "Business Upturn: Why are Voltas shares falling 5% today? Explained",
+    "url": "https://businessupturn.com/finance/stock-market/why-are-voltas-shares-falling-5-today-explained/"
    },
    "date": "2026-12-31",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": false,
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-31",
@@ -116,24 +129,48 @@
    "key": "metal-slide-1230",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Metals reverse Wednesday's slide",
-   "line": "Hindustan Copper and NALCO lead gains in Nifty Metal, a day after metals led the losses",
+   "title": "NALCO, Vedanta join the metal rally",
+   "line": "NALCO rose over 5% as the US left primary aluminium tariffs unchanged",
    "more": [
-    "Polycab rose 9.43% and KEI also rallied on the copper move",
-    "A stronger dollar had weighed on metals on Wednesday"
+    "Vedanta rose 5.2% to ₹228.72 at 9:25 am",
+    "Hindalco rose as much as 3.9% to ₹909"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex up only 100 pts; Hind Copper, NALCO shares lead gains in Nifty Metal",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+    "title": "Repute Today: NALCO shares rebound over 5% after US copper tariff move eases aluminium sector concerns",
+    "url": "https://www.reputetoday.com/business/nalco-shares-rebound-over-5-after-us-copper-tariff-move-eases-aluminium-sector-concerns/14825/"
    },
    "date": "2026-12-31",
-   "slot": "1035",
-   "when": "10:35",
+   "slot": "1105",
+   "when": "11:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1335"
+   }
+  },
+  {
+   "key": "pharma-slide-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Pharma falls for a second day",
+   "line": "Nifty Pharma is the worst-performing sector for a second straight session",
+   "more": [
+    "One analysis called Wednesday's dip profit booking rather than a sector problem",
+    "Pharma is still the best-performing sector of 2026"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,000; Nifty Pharma falls for 2nd day",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   },
+   "date": "2026-12-31",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1305"
    }
   },
   {
@@ -154,7 +191,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1105"
@@ -773,30 +810,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1435"
-   }
-  },
-  {
-   "key": "pharma-slide-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Pharma, healthcare losses deepen",
-   "line": "Pharma and healthcare shares are among the heaviest losers this afternoon",
-   "more": [
-    "Sun Pharma and Dr Reddy's were among the top losers earlier",
-    "No specific trigger has been reported"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
-   },
-   "date": "2026-12-30",
-   "slot": "1405",
-   "when": "Wed · 14:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1305"
    }
   },
   {
