@@ -1,37 +1,38 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T14:06:26+05:30",
+ "generated_at": "2026-12-31T14:36:48+05:30",
  "date": "2026-12-31",
- "slot": "1405",
- "slot_label": "14:05",
+ "slot": "1435",
+ "slot_label": "14:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-31T14:05:00+05:30",
+ "asof": "2026-12-31T14:35:00+05:30",
  "nifty": {
-  "value": 25213,
-  "pct": 0.54,
-  "asof_quote": "13:15"
+  "value": 25155.55,
+  "pct": 0.31,
+  "chg": 76.9,
+  "asof_quote": "14:00"
  },
  "mood": {
-  "label": "Rally broadens",
-  "score": 0.25,
-  "summary": "Indian equities have pushed higher into the afternoon of the year's last session, with the rally broadening from metals to FMCG and financials.",
+  "label": "Gains hold",
+  "score": 0.15,
+  "summary": "Indian equities are holding modest gains on the year's last afternoon, led by metals and financials, while pharma and jewellery stocks fall sharply.",
   "detail": {
-   "leaders": "Metals, FMCG and financials",
-   "laggards": "Pharma, Voltas and Cupid",
-   "tone": "A live read: the market is firmer than in the previous note, with the gains no longer confined to metals.",
+   "leaders": "Metals, Shriram Finance and FMCG",
+   "laggards": "Pharma, Titan and Kalyan Jewellers",
+   "tone": "A live read: the market has eased slightly from its early-afternoon highs since the previous note, but remains in positive territory.",
    "watch": [
-    "Whether the gains hold into the close, avoiding a third straight losing session",
-    "Crude, after reports of renewed US strikes on Iran",
+    "Whether the gains hold into the year's close",
+    "Whether pharma selling deepens",
     "The Sensex weekly expiry at the close"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex gains 426 points, Nifty rises above 25,200; metals outperform",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-gains-426-points-nifty-rises-above-25200-metals-outperform-407943"
+    "title": "Business Standard: Stock Market LIVE: Sensex gains 400 pts; Titan, Kalyan Jewellers drag Nifty Consumer 1% down",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Metals lead, with FMCG and financial stocks joining the afternoon rise",
-     "why": "The US copper tariff is lifting metals, and buying has spread to FMCG and financial stocks.",
+     "summary": "Metals and financials keep the benchmarks higher",
+     "why": "The US copper tariff is lifting metals, and financials led by Shriram Finance are adding support.",
      "names": [
       {
        "name": "Nifty Metal",
@@ -40,22 +41,16 @@
        "line": "Leads on the US tariff on refined copper imports"
       },
       {
+       "name": "Shriram Finance",
+       "dir": "up",
+       "move": "+3.08%",
+       "line": "The top Sensex contributor, recovering after Wednesday's fall"
+      },
+      {
        "name": "Nifty FMCG",
        "dir": "up",
        "move": "+1.07%",
-       "line": "Joins the rally in the afternoon"
-      },
-      {
-       "name": "Nifty Financial Services",
-       "dir": "up",
-       "move": "+0.98%",
-       "line": "Financials add support to the benchmarks"
-      },
-      {
-       "name": "Hindustan Copper",
-       "dir": "up",
-       "move": "+11%",
-       "line": "The biggest metal gainer as copper prices jump"
+       "line": "Among the sector gainers this afternoon"
       }
      ],
      "src": {
@@ -64,34 +59,116 @@
      }
     },
     "down": {
-     "summary": "Pharma, Voltas and Cupid stay weak",
-     "why": "Pharma is weak for a second day, costlier copper hurts appliance makers, and Cupid's post-F&O-entry selling continues.",
+     "summary": "Pharma slides on profit booking; jewellery stocks fall on Fed-hike worries",
+     "why": "Pharma, 2026's best sector, is seeing year-end profit booking, and rate-hike fears are hitting gold and jewellers.",
      "names": [
       {
        "name": "Nifty Pharma",
        "dir": "down",
-       "line": "The weakest sector for a second straight day"
+       "move": "-3%",
+       "line": "Year-end profit booking after the sector's strong 2026 run"
       },
       {
-       "name": "Voltas",
+       "name": "Biocon",
        "dir": "down",
-       "line": "Copper is a key input for air conditioners"
+       "move": "-4%",
+       "line": "Among the steepest pharma decliners"
       },
       {
-       "name": "Cupid",
+       "name": "Kalyan Jewellers",
        "dir": "down",
-       "line": "Extends its slide after its F&O entry"
+       "move": "nearly -4%",
+       "line": "Gold falls on fears of more Fed rate hikes in 2027"
+      },
+      {
+       "name": "Titan",
+       "dir": "down",
+       "move": "-2.5%",
+       "line": "Drags the Nifty Consumer index with jewellery stocks"
       }
      ],
      "src": {
-      "title": "Upstox: NIFTY, SENSEX trade flat in afternoon deals; Hindustan Copper, Yes Bank, Cupid among buzzing stocks",
-      "url": "https://upstox.com/news/market-news/stocks/nifty-sensex-trade-flat-in-afternoon-deals-hindustan-copper-yes-bank-cupid-among-buzzing-stocks/article-205881/"
+      "title": "Business Standard: Nifty Pharma index slips 3%; Wockhardt, Biocon, Sun, Glenmark fall up to 5%",
+      "url": "https://www.business-standard.com/amp/markets/news/nifty-pharma-index-slips-3-wockhardt-biocon-sun-glenmark-fall-up-to-5-126123100420_1.html"
      }
     }
    }
   }
  },
  "insights": [
+  {
+   "key": "pharma-slide-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Pharma slides up to 5% on profit booking",
+   "line": "Nifty Pharma fell as much as 3% on profit booking in 2026's best-performing sector",
+   "more": [
+    "Biocon fell 4%, Wockhardt 3.80% and Sun Pharma 3.04% in morning trade",
+    "Wockhardt also faces a recent cybersecurity incident",
+    "Reports differ on the index fall: 3% intraday or over 1.5% in morning trade"
+   ],
+   "src": {
+    "title": "Business Standard: Nifty Pharma index slips 3%; Wockhardt, Biocon, Sun, Glenmark fall up to 5%",
+    "url": "https://www.business-standard.com/amp/markets/news/nifty-pharma-index-slips-3-wockhardt-biocon-sun-glenmark-fall-up-to-5-126123100420_1.html"
+   },
+   "date": "2026-12-31",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1305"
+   }
+  },
+  {
+   "key": "jewellery-1231",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Jewellery stocks fall on Fed-hike fears",
+   "line": "Kalyan Jewellers fell nearly 4% and Titan 2.5% as gold weakened",
+   "more": [
+    "Concern that the Fed may raise rates further in 2027 weighed on bullion",
+    "Gold is about 36% below its January record of $5,594.82 an ounce"
+   ],
+   "src": {
+    "title": "The Reader: Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
+    "url": "https://thereader.ai/news/market/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-6b3605b2b04c1f2fe403d96d"
+   },
+   "date": "2026-12-31",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "1435"
+   }
+  },
+  {
+   "key": "yearend-rally-1231",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Shriram Finance leads Sensex gains",
+   "line": "Shriram Finance rose 3.08%, the biggest contributor to the Sensex's gain",
+   "more": [
+    "Metals and FMCG are the other leading sectors",
+    "Pharma and jewellery stocks are the main drags"
+   ],
+   "src": {
+    "title": "Zee Business: Stock Market Today: Sensex gains 426 points, Nifty rises above 25,200; metals outperform",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-gains-426-points-nifty-rises-above-25200-metals-outperform-407943"
+   },
+   "date": "2026-12-31",
+   "slot": "1435",
+   "when": "14:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "1405"
+   }
+  },
   {
    "key": "us-copper-tariff",
    "tag": "Global",
@@ -110,7 +187,7 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1035"
@@ -134,34 +211,10 @@
    "slot": "1405",
    "when": "14:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "yearend-rally-1231",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "FMCG, financials join the metal rally",
-   "line": "Buying spread beyond metals to FMCG and financial stocks by early afternoon",
-   "more": [
-    "Metals remained the top sector",
-    "Pharma was the weakest sector earlier in the day"
-   ],
-   "src": {
-    "title": "Zee Business: Stock Market Today: Sensex gains 426 points, Nifty rises above 25,200; metals outperform",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-gains-426-points-nifty-rises-above-25200-metals-outperform-407943"
-   },
-   "date": "2026-12-31",
-   "slot": "1405",
-   "when": "14:05",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-31",
-    "slot": "1405"
    }
   },
   {
@@ -309,30 +362,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "pharma-slide-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Sun Pharma leads Sensex losses",
-   "line": "Sun Pharma is among the top Sensex losers as pharma falls for a second day",
-   "more": [
-    "No specific trigger has been reported",
-    "Titan is also among the top Sensex losers"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sun Pharma, Titan lead losses in Sensex; Nifty around 25,000; Cupid slumps 23%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
-   },
-   "date": "2026-12-31",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1305"
    }
   },
   {
