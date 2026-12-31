@@ -1,56 +1,153 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T08:46:36+05:30",
+ "generated_at": "2026-12-31T09:26:50+05:30",
  "date": "2026-12-31",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2026-12-31T08:45:00+05:30",
- "nifty": {
-  "value": 25078.65,
-  "pct": -0.78,
-  "chg": -196.2
- },
- "metrics": {
-  "fii_net_cr": {
-   "value": -369.08,
-   "asof": "30 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "AIR News: FIIs sell ₹369.08 crore on Dec 30; DIIs buy ₹2,479.38 crore",
-    "url": "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore?feed=stocks"
-   }
-  },
-  "dii_net_cr": {
-   "value": 2479.38,
-   "asof": "30 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "AIR News: FIIs sell ₹369.08 crore on Dec 30; DIIs buy ₹2,479.38 crore",
-    "url": "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore?feed=stocks"
-   }
-  }
- },
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2026-12-31T09:25:00+05:30",
  "mood": {
-  "label": "Cautious, flat start",
-  "score": -0.15,
-  "summary": "Indian equities look set for a cautious, near-flat start to the year's final session, with a hawkish Fed and foreign selling weighing against cheaper crude and steady domestic buying.",
+  "label": "Flat, mixed open",
+  "score": -0.05,
+  "summary": "Indian equities opened the final session of 2026 roughly flat and mixed, with metals bouncing while pharma, cement and small caps slipped.",
   "detail": {
-   "leaders": "Stock-specific names such as Zydus, JSW Energy and IRFC on fresh deals",
-   "laggards": "Rate-sensitive financials, after the hawkish Fed minutes",
-   "tone": "A forward-looking read for the open: GIFT Nifty points to a slightly firmer start than the overnight Wall Street fall suggested, but the signals are mixed.",
+   "leaders": "Metals and Shriram Finance",
+   "laggards": "Small caps, pharma and Cupid",
+   "tone": "A read on the open: the market has started flat after pre-open cues pointed to a muted start, and reports differ on whether the Nifty is slightly up or slightly down, so this note carries no index print.",
    "watch": [
-    "Whether the open holds or fades, as it did in the previous session",
+    "Whether the open holds, after Wednesday's early rally faded",
     "Foreign flows after FIIs turned net sellers",
     "The Sensex weekly expiry today"
    ],
    "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals positive start; hawkish Fed minutes and rising crude oil in focus",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-hawkish-fed-minutes-and-rising-crude-oil-in-focus-61294"
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 200 pts, Nifty above 25,100; Cupid extends loss, drops 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   },
+   "movers": {
+    "up": {
+     "summary": "Metals lead early, and Shriram Finance bounces",
+     "why": "Some of the previous session's hardest-hit names are recovering in early trade.",
+     "names": [
+      {
+       "name": "Nifty Metal",
+       "dir": "up",
+       "line": "The top sector gainer early, after leading Wednesday's losses"
+      },
+      {
+       "name": "Shriram Finance",
+       "dir": "up",
+       "line": "Among the top Sensex gainers after Wednesday's 4% fall on loan-quality reports"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex rises 200 pts, Nifty above 25,100; Cupid extends loss, drops 6%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+     }
+    },
+    "down": {
+     "summary": "Small caps, pharma and Cupid are under pressure",
+     "why": "The broader market is weaker than the benchmarks, and pharma and cement are the weakest sectors early.",
+     "names": [
+      {
+       "name": "Nifty Smallcap 100",
+       "dir": "down",
+       "move": "-0.6%",
+       "line": "Weaker than the benchmarks in opening trade"
+      },
+      {
+       "name": "Nifty Pharma",
+       "dir": "down",
+       "line": "Among the biggest sector decliners early"
+      },
+      {
+       "name": "Cupid",
+       "dir": "down",
+       "move": "-6%",
+       "line": "Extends its slide after a 28% fall on its F&O debut"
+      }
+     ],
+     "src": {
+      "title": "Business Standard: Stock Market LIVE: Sensex rises 200 pts, Nifty above 25,100; Cupid extends loss, drops 6%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+     }
+    }
    }
   }
  },
  "insights": [
+  {
+   "key": "opening-1231",
+   "tag": "Opening",
+   "impact": "watch",
+   "title": "Muted open on 2026's final day",
+   "line": "Breadth in the Sensex was split, with 16 stocks lower and 14 higher in opening trade",
+   "more": [
+    "ICICI Bank and Shriram Finance led the Sensex gainers; Bajaj Finance was the top loser",
+    "GIFT Nifty had pointed to a muted start",
+    "Reports differ on whether the Nifty opened slightly up or slightly down"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 200 pts, Nifty above 25,100; Cupid extends loss, drops 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   },
+   "date": "2026-12-31",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "metal-slide-1230",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Metals bounce after Wednesday's slide",
+   "line": "Nifty Metal is the top sector gainer early, a day after it led the market's losses",
+   "more": [
+    "A stronger dollar had weighed on metals on Wednesday",
+    "Pharma and cement are the weakest sectors early"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 200 pts, Nifty above 25,100; Cupid extends loss, drops 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   },
+   "date": "2026-12-31",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1335"
+   }
+  },
+  {
+   "key": "cupid-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Cupid extends post-F&O-debut slide",
+   "line": "Cupid fell about 6% in early trade, extending its losses after its F&O debut",
+   "more": [
+    "It fell as much as 28% on Wednesday, its first day in F&O",
+    "It was one of seven stocks that entered F&O this week"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex rises 200 pts, Nifty above 25,100; Cupid extends loss, drops 6%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   },
+   "date": "2026-12-31",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1105"
+   }
+  },
   {
    "key": "gift-nifty-1231",
    "tag": "Opening",
@@ -69,7 +166,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "0845"
@@ -95,7 +192,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-25",
     "slot": "0845"
@@ -119,7 +216,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "0845"
@@ -143,7 +240,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "0845"
@@ -167,7 +264,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "0845"
@@ -618,30 +715,6 @@
    }
   },
   {
-   "key": "metal-slide-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Firmer dollar blamed for metal slide",
-   "line": "A stronger US dollar is weighing on metal stocks, the day's weakest pocket",
-   "more": [
-    "Hindalco is among the top Nifty losers",
-    "SAIL fell 3.30% and NALCO 2.19% earlier in the day"
-   ],
-   "src": {
-    "title": "NewsBytes: Indian stock market plunges as Nifty falls below 25,100",
-    "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-plunges-as-nifty-falls-below-25100/tldr"
-   },
-   "date": "2026-12-30",
-   "slot": "1435",
-   "when": "Wed · 14:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1335"
-   }
-  },
-  {
    "key": "thin-volumes-1230",
    "tag": "Flows",
    "impact": "watch",
@@ -687,30 +760,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "cupid-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Cupid's crash deepens to 28%",
-   "line": "Cupid shares have crashed 28% on their first day in the F&O segment",
-   "more": [
-    "Reports cite profit booking after a long rally",
-    "The stock is under the long-term ASM framework"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex at day's low, drops 500 pts, Nifty breaks 25,100; Cupid shares crash 28%",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
-   },
-   "date": "2026-12-30",
-   "slot": "1335",
-   "when": "Wed · 13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1105"
    }
   },
   {
