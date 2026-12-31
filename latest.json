@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T18:00:34+05:30",
+ "generated_at": "2026-12-31T21:00:09+05:30",
  "date": "2026-12-31",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Evening wrap",
- "asof": "2026-12-31T18:00:00+05:30",
+ "asof": "2026-12-31T21:00:00+05:30",
  "nifty": {
   "value": 25309.9,
   "pct": 0.92,
@@ -13,31 +13,49 @@
  },
  "metrics": {
   "brent_usd": {
-   "value": 89,
-   "asof": "31 Dec, US morning",
+   "value": 89.31,
+   "asof": "31 Dec, 5:30 am ET",
+   "approx": false,
+   "src": {
+    "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+   }
+  },
+  "fii_net_cr": {
+   "value": 1493,
+   "asof": "31 Dec provisional",
    "approx": true,
    "src": {
-    "title": "TipRanks: Wall Street braces for final trading day of 2026 as oil prices jump 5%",
-    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    "title": "Quantsapp: FII DII Data Today (31 Dec): FII +1,493 Cr, DII +1,283 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   }
+  },
+  "dii_net_cr": {
+   "value": 1283,
+   "asof": "31 Dec provisional",
+   "approx": true,
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (31 Dec): FII +1,493 Cr, DII +1,283 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
    }
   }
  },
  "mood": {
   "label": "Cautious into 2027",
-  "score": -0.1,
-  "summary": "Indian equities head into 2027's first session after a strong year-end rally, but a sharp jump in crude and weaker US futures point to a cautious start.",
+  "score": -0.15,
+  "summary": "Indian equities start 2027 after a strong year-end rally, but an oil spike on Iran strike reports, higher US yields and a weak Wall Street point to a cautious first session.",
   "detail": {
    "leaders": "Metals and autos, with December sales due",
-   "laggards": "Oil-sensitive sectors, as crude jumps",
-   "tone": "A forward-looking read for Friday's open: the session closed strongly, but evening cues from oil and US futures have turned less supportive.",
+   "laggards": "Oil-sensitive and rate-sensitive sectors",
+   "tone": "A forward-looking read for Friday's open: overnight cues have weakened since the evening note, with Wall Street lower and crude sharply higher.",
    "watch": [
-    "Crude, after reports the US is weighing fresh strikes on Iran",
-    "December auto sales figures on 1 January",
-    "Today's provisional FII/DII flows, not yet confirmed"
+    "Any US decision on strikes against Iran",
+    "December auto sales on 1 January",
+    "Whether foreign buying continues into the new year"
    ],
    "src": {
-    "title": "TipRanks: Wall Street braces for final trading day of 2026 as oil prices jump 5%",
-    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall at start of 2026's final trading day as oil jumps",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
    }
   }
  },
@@ -46,20 +64,21 @@
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Brent jumps 5% on Iran strike reports",
-   "line": "Brent rose 5.32% to $89 a barrel as the US weighed fresh strikes on Iran",
+   "title": "Oil spikes on reports of new Iran strikes",
+   "line": "Brent rose as much as 5.9% to $89.31 after reports Trump is weighing new strikes on Iran",
    "more": [
-    "Tech weakness and Fed-rate worries also weighed on US futures",
-    "Earlier reports today were split on whether oil rose or fell in Asian trade"
+    "Prices now refer to the March contract, so they are not directly comparable with Wednesday's $87.03",
+    "Trump has considered restarting strikes several times this year and backed away",
+    "Brent is up more than 40% in 2026"
    ],
    "src": {
-    "title": "TipRanks: Wall Street braces for final trading day of 2026 as oil prices jump 5%",
-    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
    },
    "thread": "crude-iran-war",
    "date": "2026-12-31",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -71,25 +90,50 @@
    "key": "us-session-1231",
    "tag": "Global",
    "impact": "neg",
-   "title": "US futures slip into year's last session",
-   "line": "S&P 500 and Nasdaq-100 futures fell about 0.4% before the final 2026 session",
+   "title": "Wall Street falls on the year's last day",
+   "line": "The Dow, S&P 500 and Nasdaq fell at the start of trading as oil jumped",
    "more": [
-    "Wall Street fell for a third straight day on Wednesday",
-    "US markets are shut on 1 January for New Year's Day"
+    "The US 10-year Treasury yield topped 5.1%",
+    "US markets are shut on 1 January"
    ],
    "src": {
-    "title": "Invezz: Dow futures crash over 290 points: 5 things to know before Wall Street opens",
-    "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/"
+    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall at start of 2026's final trading day as oil jumps",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
    },
    "thread": "global-markets",
    "date": "2026-12-31",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": false,
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1800"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "pos",
+   "title": "FIIs return as buyers on the last day",
+   "line": "FIIs bought a net ₹1,493 crore and DIIs ₹1,283 crore on 31 December, per Quantsapp",
+   "more": [
+    "This comes from a single tracker and is not yet confirmed",
+    "FIIs had sold ₹369.08 crore on 30 December"
+   ],
+   "src": {
+    "title": "Quantsapp: FII DII Data Today (31 Dec): FII +1,493 Cr, DII +1,283 Cr",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-31",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
    }
   },
   {
@@ -110,35 +154,10 @@
    "slot": "1800",
    "when": "18:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1800"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs sold about ₹3.11 lakh crore in 2026",
-   "line": "Foreign investors sold about ₹3.11 lakh crore of Indian shares in 2026, per tracker data",
-   "more": [
-    "Domestic institutions bought about ₹6.82 lakh crore over the year",
-    "Today's provisional figures were not yet confirmed"
-   ],
-   "src": {
-    "title": "Daily Financial: Nifty slides to 25,079 as Fed minutes turn hawkish; can the year's last session trim a 4% annual loss?",
-    "url": "https://dailyfinancial.in/nifty-slides-to-25079-as-fed-minutes-turn-hawkish-can-the-years-last-session-trim-a-4-annual-loss"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-31",
-   "slot": "1800",
-   "when": "18:00",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   },
   {
