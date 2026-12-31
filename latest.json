@@ -1,85 +1,86 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T10:06:43+05:30",
+ "generated_at": "2026-12-31T10:36:38+05:30",
  "date": "2026-12-31",
- "slot": "1005",
- "slot_label": "10:05",
- "stage": "Opening mood",
- "asof": "2026-12-31T10:05:00+05:30",
+ "slot": "1035",
+ "slot_label": "10:35",
+ "stage": "Mid-market mood",
+ "asof": "2026-12-31T10:35:00+05:30",
  "nifty": {
-  "value": 25088.4,
-  "pct": 0.04,
-  "chg": 9.75,
-  "asof_quote": "09:17"
+  "value": 25086.9,
+  "pct": 0.03,
+  "chg": 8.25,
+  "asof_quote": "10:00"
  },
  "mood": {
-  "label": "Quiet, flat trade",
-  "score": 0,
-  "summary": "Indian equities are holding roughly flat in thin year-end trade, with metals and beaten-down names bouncing while pharma, cement and Cupid lag.",
+  "label": "Flat, metals surge",
+  "score": 0.05,
+  "summary": "Indian equities are flat overall, but metals and copper-linked stocks are surging on a US copper tariff, while pharma, cement and Cupid weigh.",
   "detail": {
-   "leaders": "Metals, Hindalco and BSE",
-   "laggards": "Cupid, pharma and small caps",
-   "tone": "A live read: the market is little changed since the open, and analysts warn that thin year-end volumes could make intraday moves sharper.",
+   "leaders": "Hindustan Copper, Polycab and Hindalco",
+   "laggards": "Cupid, pharma and cement",
+   "tone": "A live read: the benchmarks are little changed since the previous note, but the copper tariff has turned metals into a clear outperformer.",
    "watch": [
-    "Whether the market holds near flat into the year's close",
-    "Foreign flows after FIIs turned net sellers",
+    "Whether the metal rally spreads to the benchmarks",
+    "Foreign flows on the year's last day",
     "The Sensex weekly expiry later today"
    ],
    "src": {
-    "title": "DSIJ: Opening Bell: Sensex rises 166 points, Nifty 50 gains 10 points; metal stocks lead early gains",
-    "url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-rises-166-points-nifty-50-gains-10-points-metal-stocks-lead-early-gains-61297"
+    "title": "Business Standard: Stock Market LIVE: Sensex up only 100 pts; Hind Copper, NALCO shares lead gains in Nifty Metal",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Metals lead, with Hindalco and BSE among the top Nifty gainers",
-     "why": "Some of the previous session's hardest-hit stocks are recovering, led by metals.",
+     "summary": "Copper and metal stocks rally on a new US tariff on refined copper",
+     "why": "A US tariff on refined copper imports has sent international copper prices sharply higher, lifting Indian copper and metal names.",
      "names": [
       {
-       "name": "Nifty Metal",
+       "name": "Hindustan Copper",
        "dir": "up",
-       "line": "The top sector gainer, a day after leading the market's losses"
+       "move": "+10%",
+       "line": "Surged to ₹382.10 as copper prices jumped on the US tariff"
+      },
+      {
+       "name": "Polycab",
+       "dir": "up",
+       "move": "+9.43%",
+       "line": "Copper-linked cable maker rallies with copper prices"
       },
       {
        "name": "Hindalco",
        "dir": "up",
-       "line": "A top Nifty gainer as metals rebound"
-      },
-      {
-       "name": "BSE",
-       "dir": "up",
-       "line": "Among the top Nifty gainers after Wednesday's 6.3% fall"
+       "line": "A top Nifty gainer as metal stocks rally 3–8%"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex gains 100 pts, Nifty near 25,100; Cupid shares slump 15%",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+      "title": "Business Standard: Hindustan Copper, Polycab, KEI, Vedanta rally up to 10%; here's why",
+      "url": "https://business-standard.com/amp/markets/news/hindustan-copper-polycab-kei-vedanta-rally-up-to-10-here-s-why-126123100168_1.html"
      }
     },
     "down": {
-     "summary": "Cupid hits its lower circuit; pharma and small caps are weak",
-     "why": "Selling persists in recent F&O entrant Cupid, while pharma and cement are the weakest sectors.",
+     "summary": "Cupid hits its lower circuit; pharma and cement lag",
+     "why": "Selling persists in Cupid after its F&O entry, and pharma and cement are the weakest sectors.",
      "names": [
       {
        "name": "Cupid",
        "dir": "down",
        "move": "-15%",
-       "line": "Hit its lower circuit as selling after its F&O entry continued"
+       "line": "Hit its 15% lower circuit as post-F&O-entry selling continued"
       },
       {
        "name": "Nifty Pharma",
        "dir": "down",
-       "line": "Among the biggest sector decliners"
+       "line": "Among the biggest sector decliners this morning"
       },
       {
-       "name": "Nifty Smallcap 100",
+       "name": "Nifty Cement",
        "dir": "down",
-       "move": "-0.6%",
-       "line": "Weaker than the benchmarks in early trade"
+       "line": "Among the biggest sector decliners this morning"
       }
      ],
      "src": {
-      "title": "Business Today: Cupid shares extend sharp decline, hit 15% lower circuit; ₹17,326 crore m-cap wiped out in two days",
-      "url": "https://www.businesstoday.in/markets/stocks/story/cupid-shares-extend-sharp-decline-hit-15-lower-circuit-rs17326-crore-m-cap-wiped-out-in-two-days-576535-2026-12-31"
+      "title": "Business Standard: Stock Market LIVE: Sensex up only 100 pts; Hind Copper, NALCO shares lead gains in Nifty Metal",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
      }
     }
    }
@@ -87,52 +88,76 @@
  },
  "insights": [
   {
-   "key": "cupid-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Cupid hits 15% lower circuit",
-   "line": "Cupid's two-day fall has wiped about ₹17,326 crore off its market value",
+   "key": "us-copper-tariff",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "US copper tariff lifts Indian metal stocks",
+   "line": "Trump signed a proclamation imposing tariffs on refined copper imports into the US",
    "more": [
-    "It is down 33.94% over two sessions but still up 138.86% this year",
-    "Sources tie the fall to its F&O entry and profit-taking after a long rally",
-    "It is in Stage 1 of the long-term additional surveillance measures"
+    "One report says a 15% tariff starts on 1 January 2027",
+    "International copper prices surged more than 15%, per Zee Business",
+    "Hindustan Copper rose 10% to ₹382.10; Hindalco, Vedanta, NALCO and SAIL rose 3–8%"
    ],
    "src": {
-    "title": "Business Today: Cupid shares extend sharp decline, hit 15% lower circuit; ₹17,326 crore m-cap wiped out in two days",
-    "url": "https://www.businesstoday.in/markets/stocks/story/cupid-shares-extend-sharp-decline-hit-15-lower-circuit-rs17326-crore-m-cap-wiped-out-in-two-days-576535-2026-12-31"
+    "title": "Business Standard: Hindustan Copper, Polycab, KEI, Vedanta rally up to 10%; here's why",
+    "url": "https://business-standard.com/amp/markets/news/hindustan-copper-polycab-kei-vedanta-rally-up-to-10-here-s-why-126123100168_1.html"
    },
    "date": "2026-12-31",
-   "slot": "1005",
-   "when": "10:05",
-   "updated": true,
+   "slot": "1035",
+   "when": "10:35",
+   "updated": false,
    "is_new": true,
    "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1105"
+    "date": "2026-12-31",
+    "slot": "1035"
    }
   },
   {
    "key": "metal-slide-1230",
    "tag": "Stocks",
    "impact": "pos",
-   "title": "Hindalco leads metals' rebound",
-   "line": "Hindalco is among the top Nifty gainers as metals lead the early trade",
+   "title": "Metals reverse Wednesday's slide",
+   "line": "Hindustan Copper and NALCO lead gains in Nifty Metal, a day after metals led the losses",
    "more": [
-    "Metals were the weakest sector on Wednesday",
-    "BSE and TCS are also among the top Nifty gainers"
+    "Polycab rose 9.43% and KEI also rallied on the copper move",
+    "A stronger dollar had weighed on metals on Wednesday"
    ],
    "src": {
-    "title": "DSIJ: Opening Bell: Sensex rises 166 points, Nifty 50 gains 10 points; metal stocks lead early gains",
-    "url": "https://insights.dsij.in/dsijarticledetail/opening-bell-sensex-rises-166-points-nifty-50-gains-10-points-metal-stocks-lead-early-gains-61297"
+    "title": "Business Standard: Stock Market LIVE: Sensex up only 100 pts; Hind Copper, NALCO shares lead gains in Nifty Metal",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
    },
    "date": "2026-12-31",
-   "slot": "1005",
-   "when": "10:05",
+   "slot": "1035",
+   "when": "10:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1335"
+   }
+  },
+  {
+   "key": "cupid-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Cupid two-day fall nears 34%",
+   "line": "Cupid hit its 15% lower circuit this morning, extending its post-F&O-entry slide",
+   "more": [
+    "It is down 33.94% over two sessions",
+    "It is still up 138.86% for the year"
+   ],
+   "src": {
+    "title": "Business Today: Cupid shares extend sharp decline, hit 15% lower circuit; ₹17,326 crore m-cap wiped out in two days",
+    "url": "https://www.businesstoday.in/markets/stocks/story/cupid-shares-extend-sharp-decline-hit-15-lower-circuit-rs17326-crore-m-cap-wiped-out-in-two-days-576535-2026-12-31"
+   },
+   "date": "2026-12-31",
+   "slot": "1035",
+   "when": "10:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1105"
    }
   },
   {
@@ -153,7 +178,7 @@
    "slot": "1005",
    "when": "10:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1435"
