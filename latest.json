@@ -1,94 +1,146 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T16:36:49+05:30",
+ "generated_at": "2026-12-31T18:00:34+05:30",
  "date": "2026-12-31",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2026-12-31T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2026-12-31T18:00:00+05:30",
  "nifty": {
   "value": 25309.9,
   "pct": 0.92,
   "chg": 231.25
  },
+ "metrics": {
+  "brent_usd": {
+   "value": 89,
+   "asof": "31 Dec, US morning",
+   "approx": true,
+   "src": {
+    "title": "TipRanks: Wall Street braces for final trading day of 2026 as oil prices jump 5%",
+    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+   }
+  }
+ },
  "mood": {
-  "label": "Broad year-end gains",
-  "score": 0.35,
-  "summary": "Indian equities closed 2026's final session with broad gains, as 15 of 16 sectors rose on a copper-led metal rally while pharma and cement lagged.",
+  "label": "Cautious into 2027",
+  "score": -0.1,
+  "summary": "Indian equities head into 2027's first session after a strong year-end rally, but a sharp jump in crude and weaker US futures point to a cautious start.",
   "detail": {
-   "leaders": "Metals, BSE and Hindalco",
-   "laggards": "Pharma, Sun Pharma and UltraTech Cement",
-   "tone": "A read on the finished session: the closing picture is unchanged since the previous note, with gains spread across almost every sector; today's provisional flow data is not yet out.",
+   "leaders": "Metals and autos, with December sales due",
+   "laggards": "Oil-sensitive sectors, as crude jumps",
+   "tone": "A forward-looking read for Friday's open: the session closed strongly, but evening cues from oil and US futures have turned less supportive.",
    "watch": [
-    "Provisional FII/DII flows for today",
-    "How the new year opens after 2026's annual loss",
-    "Whether metals hold the copper-tariff gains"
+    "Crude, after reports the US is weighing fresh strikes on Iran",
+    "December auto sales figures on 1 January",
+    "Today's provisional FII/DII flows, not yet confirmed"
    ],
    "src": {
-    "title": "Marketcalls: Post-Market 31 December 2026: Metals Lift Nifty",
-    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
-   },
-   "movers": {
-    "up": {
-     "summary": "Metals led, with BSE and Hindalco among the top Nifty gainers",
-     "why": "The US tariff on refined copper imports lifted metal stocks, and buying spread across almost every sector.",
-     "names": [
-      {
-       "name": "Nifty Metal",
-       "dir": "up",
-       "move": "+2.15%",
-       "line": "Led all sectors on the US copper tariff from 1 January 2027"
-      },
-      {
-       "name": "BSE",
-       "dir": "up",
-       "move": "+4.64%",
-       "line": "Rebounded to ₹4,149.90 after its 6.3% fall on Wednesday"
-      },
-      {
-       "name": "Hindalco",
-       "dir": "up",
-       "move": "+3.88%",
-       "line": "Ended at ₹909 as metal prices rose on the copper tariff"
-      }
-     ],
-     "src": {
-      "title": "Marketcalls: Post-Market 31 December 2026: Metals Lift Nifty",
-      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
-     }
-    },
-    "down": {
-     "summary": "Pharma was the only sector to fall; UltraTech and Sun Pharma led the losers",
-     "why": "Pharma saw year-end profit booking after leading 2026, and cement stocks also slid.",
-     "names": [
-      {
-       "name": "Nifty Pharma",
-       "dir": "down",
-       "move": "-1.05%",
-       "line": "The only sector lower, on year-end profit booking"
-      },
-      {
-       "name": "Sun Pharma",
-       "dir": "down",
-       "move": "-2.95%",
-       "line": "Fell to ₹2,140 as pharma slipped"
-      },
-      {
-       "name": "UltraTech Cement",
-       "dir": "down",
-       "move": "-3.38%",
-       "line": "Ended at ₹11,590 as cement stocks lagged"
-      }
-     ],
-     "src": {
-      "title": "Marketcalls: Post-Market 31 December 2026: Metals Lift Nifty",
-      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
-     }
-    }
+    "title": "TipRanks: Wall Street braces for final trading day of 2026 as oil prices jump 5%",
+    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
    }
   }
  },
  "insights": [
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent jumps 5% on Iran strike reports",
+   "line": "Brent rose 5.32% to $89 a barrel as the US weighed fresh strikes on Iran",
+   "more": [
+    "Tech weakness and Fed-rate worries also weighed on US futures",
+    "Earlier reports today were split on whether oil rose or fell in Asian trade"
+   ],
+   "src": {
+    "title": "TipRanks: Wall Street braces for final trading day of 2026 as oil prices jump 5%",
+    "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+   },
+   "thread": "crude-iran-war",
+   "date": "2026-12-31",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "us-session-1231",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US futures slip into year's last session",
+   "line": "S&P 500 and Nasdaq-100 futures fell about 0.4% before the final 2026 session",
+   "more": [
+    "Wall Street fell for a third straight day on Wednesday",
+    "US markets are shut on 1 January for New Year's Day"
+   ],
+   "src": {
+    "title": "Invezz: Dow futures crash over 290 points: 5 things to know before Wall Street opens",
+    "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/"
+   },
+   "thread": "global-markets",
+   "date": "2026-12-31",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "auto-sales-1231",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "December auto sales due on 1 January",
+   "line": "Automakers usually report monthly sales early in the month, putting autos in focus",
+   "more": [
+    "Bajaj Auto rose 4.23% to ₹10,840 today, among the top Nifty gainers",
+    "NSE and BSE are open on 1 January; the first 2027 holiday is Republic Day"
+   ],
+   "src": {
+    "title": "Univest: Nifty Auto prediction for tomorrow: 1 Jan 2027 levels",
+    "url": "https://univest.in/blogs/nifty-auto-prediction-for-tomorrow-1-january-2027"
+   },
+   "date": "2026-12-31",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs sold about ₹3.11 lakh crore in 2026",
+   "line": "Foreign investors sold about ₹3.11 lakh crore of Indian shares in 2026, per tracker data",
+   "more": [
+    "Domestic institutions bought about ₹6.82 lakh crore over the year",
+    "Today's provisional figures were not yet confirmed"
+   ],
+   "src": {
+    "title": "Daily Financial: Nifty slides to 25,079 as Fed minutes turn hawkish; can the year's last session trim a 4% annual loss?",
+    "url": "https://dailyfinancial.in/nifty-slides-to-25079-as-fed-minutes-turn-hawkish-can-the-years-last-session-trim-a-4-annual-loss"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-31",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-25",
+    "slot": "0845"
+   }
+  },
   {
    "key": "us-copper-tariff",
    "tag": "Global",
@@ -107,7 +159,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1035"
@@ -131,7 +183,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1235"
@@ -155,7 +207,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1305"
@@ -331,31 +383,6 @@
    }
   },
   {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil jumps on reports of US-Iran strike talk",
-   "line": "Brent rose 3.5% to $87.28 on reports the US is weighing renewed strikes on Iran",
-   "more": [
-    "Investing.com instead reports Brent down 1.9% at $85.56 on a US stockpile build",
-    "Upstox cites higher crude, fresh foreign outflows and Fed-hike bets as pressure on Indian stocks"
-   ],
-   "src": {
-    "title": "SquawkNews: Oil jumps on Iran reports and copper surges — Asia market wrap",
-    "url": "https://squawknews.com/news/1174572-oil-jumps-on-iran-reports-and-copper-surges-asia-market-wrap"
-   },
-   "thread": "crude-iran-war",
-   "date": "2026-12-31",
-   "slot": "1305",
-   "when": "13:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
-   }
-  },
-  {
    "key": "yes-bank-smbc-1224",
    "tag": "Stocks",
    "impact": "watch",
@@ -523,32 +550,6 @@
    "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
-    "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "neg",
-   "title": "FIIs turn net sellers; DIIs buy",
-   "line": "FIIs sold a net ₹369.08 crore on 30 December; DIIs bought ₹2,479.38 crore",
-   "more": [
-    "It follows FII net buying of ₹4,731.02 crore on 29 December",
-    "NSE's own segment data shows FIIs at −₹327.57 crore and DIIs at +₹2,293.76 crore",
-    "All figures are provisional"
-   ],
-   "src": {
-    "title": "AIR News: FIIs sell ₹369.08 crore on Dec 30; DIIs buy ₹2,479.38 crore",
-    "url": "https://www.airnews.in/articles/2c0b8256e1-fiis-sell-369-08-crore-on-dec-30-diis-buy-2-479-38-crore?feed=stocks"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-31",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
     "slot": "0845"
    }
   },
