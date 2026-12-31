@@ -1,31 +1,32 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T12:06:52+05:30",
+ "generated_at": "2026-12-31T12:36:32+05:30",
  "date": "2026-12-31",
- "slot": "1205",
- "slot_label": "12:05",
+ "slot": "1235",
+ "slot_label": "12:35",
  "stage": "Mid-market mood",
- "asof": "2026-12-31T12:05:00+05:30",
+ "asof": "2026-12-31T12:35:00+05:30",
  "nifty": {
-  "value": 25104.6,
-  "pct": 0.1,
-  "asof_quote": "11:20"
+  "value": 25084.85,
+  "pct": 0.02,
+  "chg": 6.2,
+  "asof_quote": "12:00"
  },
  "mood": {
-  "label": "Thin, slight gains",
-  "score": 0.05,
-  "summary": "Indian equities are inching higher in thin year-end trade, with copper-linked metals leading while banks, pharma and small caps hold the benchmarks back.",
+  "label": "Flat, thin trade",
+  "score": 0,
+  "summary": "Indian equities are flat and rangebound at midday in thin trade, with copper-linked metals holding gains while Sun Pharma, Titan and Cupid-linked stocks weigh.",
   "detail": {
    "leaders": "Hindustan Copper, Polycab and Vedanta",
-   "laggards": "Banks, pharma, Voltas and Afcons",
-   "tone": "A live read: the market is still stuck in a narrow range in thin trade, slightly firmer than the previous note.",
+   "laggards": "Sun Pharma, Titan, Cupid and TFCI",
+   "tone": "A live read: the benchmarks are little changed since the previous note, still stuck in a narrow range in thin year-end trade.",
    "watch": [
     "Whether the benchmarks can avoid a third straight losing session",
-    "Whether banks recover into the close",
+    "Whether selling in Cupid spreads further",
     "The Sensex weekly expiry later today"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range in thin trade; Afcons Infra hits 52-week low",
+    "title": "Business Standard: Stock Market LIVE: Sun Pharma, Titan lead losses in Sensex; Nifty around 25,000; Cupid slumps 23%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
    },
    "movers": {
@@ -57,34 +58,34 @@
      }
     },
     "down": {
-     "summary": "Banks slip, pharma and Voltas stay weak, and Afcons hits a 52-week low",
-     "why": "Banks are a drag on the benchmarks, pharma is weak for a second day, and costlier copper hurts appliance makers.",
+     "summary": "Sun Pharma and Titan lead Sensex losses; Cupid and linked stocks slide",
+     "why": "Pharma is weak for a second day, and Cupid's slide is spilling over to companies with shareholding links to it.",
      "names": [
       {
-       "name": "Nifty Bank",
+       "name": "Sun Pharma",
        "dir": "down",
-       "move": "-0.46%",
-       "line": "Lower at 11:20 am even as the Nifty edged up"
+       "line": "Leads Sensex losses as pharma falls for a second day"
       },
       {
-       "name": "Nifty Pharma",
+       "name": "Titan",
        "dir": "down",
-       "line": "The weakest sector for a second straight day"
+       "move": "-1.42%",
+       "line": "Among the top Sensex losers as gold prices slip"
       },
       {
-       "name": "Voltas",
+       "name": "Cupid",
        "dir": "down",
-       "move": "-4.05%",
-       "line": "Copper is a key input for air conditioners"
+       "move": "-23%",
+       "line": "Extends its post-F&O-entry crash to a lower price band of ₹227.15"
       },
       {
-       "name": "Afcons Infrastructure",
+       "name": "TFCI",
        "dir": "down",
-       "line": "Hit a fresh 52-week low, extending a long slide"
+       "line": "Slides on its shareholding link to Cupid"
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range in thin trade; Afcons Infra hits 52-week low",
+      "title": "Business Standard: Stock Market LIVE: Sun Pharma, Titan lead losses in Sensex; Nifty around 25,000; Cupid slumps 23%",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
      }
     }
@@ -93,15 +94,63 @@
  },
  "insights": [
   {
+   "key": "cupid-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Cupid crash spreads to linked stocks",
+   "line": "TFCI and Baazar Style Retail slid further on their shareholding links to Cupid",
+   "more": [
+    "Business Today says Cupid fell a further 23% to a lower price band of ₹227.15",
+    "Kotak Neo instead reports a 15% lower circuit at ₹250 on BSE",
+    "Reports differ on the size of the fall"
+   ],
+   "src": {
+    "title": "Business Today: TFCI, Baazar Style Retail shares slide further; what is their Cupid connection?",
+    "url": "https://www.businesstoday.in/markets/stocks/story/tfci-baazar-style-retail-shares-slide-further-what-is-their-cupid-connection-576544-2026-12-31"
+   },
+   "date": "2026-12-31",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "pharma-slide-1230",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Sun Pharma leads Sensex losses",
+   "line": "Sun Pharma is among the top Sensex losers as pharma falls for a second day",
+   "more": [
+    "No specific trigger has been reported",
+    "Titan is also among the top Sensex losers"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sun Pharma, Titan lead losses in Sensex; Nifty around 25,000; Cupid slumps 23%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+   },
+   "date": "2026-12-31",
+   "slot": "1235",
+   "when": "12:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-30",
+    "slot": "1305"
+   }
+  },
+  {
    "key": "annual-loss-2026",
    "tag": "Flows",
-   "impact": "neg",
-   "title": "India stocks set for first yearly loss since 2015",
-   "line": "The benchmarks are on course to end a 10-year winning streak on 2026's last day",
+   "impact": "watch",
+   "title": "Last session decides 2026's annual loss",
+   "line": "Today's session settles whether 2026 is the first losing year since 2015",
    "more": [
-    "Foreign investors have sold more than $23 billion of Indian shares in 2026",
-    "Reports cite oil supply disruptions and money moving to AI and chip markets",
-    "Analysts question a valuation of more than 20 times earnings"
+    "Foreign investors sold more than $23 billion of Indian shares in 2026",
+    "Thin year-end trade is keeping moves small"
    ],
    "src": {
     "title": "Siasat: Nifty, Sensex 2026: 10-yr winning streak set to end after wild ride",
@@ -109,8 +158,8 @@
    },
    "thread": "fii-flows",
    "date": "2026-12-31",
-   "slot": "1205",
-   "when": "12:05",
+   "slot": "1235",
+   "when": "12:35",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -136,7 +185,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1205"
@@ -160,7 +209,7 @@
    "slot": "1205",
    "when": "12:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1035"
@@ -261,54 +310,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "pharma-slide-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Pharma falls for a second day",
-   "line": "Nifty Pharma is the worst-performing sector for a second straight session",
-   "more": [
-    "One analysis called Wednesday's dip profit booking rather than a sector problem",
-    "Pharma is still the best-performing sector of 2026"
-   ],
-   "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex trades volatile, Nifty around 25,000; Nifty Pharma falls for 2nd day",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
-   },
-   "date": "2026-12-31",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1305"
-   }
-  },
-  {
-   "key": "cupid-1230",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Cupid two-day fall nears 34%",
-   "line": "Cupid hit its 15% lower circuit this morning, extending its post-F&O-entry slide",
-   "more": [
-    "It is down 33.94% over two sessions",
-    "It is still up 138.86% for the year"
-   ],
-   "src": {
-    "title": "Business Today: Cupid shares extend sharp decline, hit 15% lower circuit; ₹17,326 crore m-cap wiped out in two days",
-    "url": "https://www.businesstoday.in/markets/stocks/story/cupid-shares-extend-sharp-decline-hit-15-lower-circuit-rs17326-crore-m-cap-wiped-out-in-two-days-576535-2026-12-31"
-   },
-   "date": "2026-12-31",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-30",
-    "slot": "1105"
    }
   },
   {
