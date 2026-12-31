@@ -1,82 +1,82 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T15:06:24+05:30",
+ "generated_at": "2026-12-31T15:36:43+05:30",
  "date": "2026-12-31",
- "slot": "1505",
- "slot_label": "15:05",
+ "slot": "1535",
+ "slot_label": "15:35",
  "stage": "Closing mood",
- "asof": "2026-12-31T15:05:00+05:30",
+ "asof": "2026-12-31T15:35:00+05:30",
  "nifty": {
-  "value": 25157.65,
-  "pct": 0.32,
-  "chg": 79,
-  "asof_quote": "14:02"
+  "value": 25217.9,
+  "pct": 0.56,
+  "chg": 139.25,
+  "approx": true,
+  "asof_quote": "15:30"
  },
  "mood": {
-  "label": "Steady gains",
-  "score": 0.15,
-  "summary": "Indian equities are holding modest gains into the final half hour of 2026, with metals and financials leading while pharma and jewellery stocks remain weak.",
+  "label": "Year-end bounce",
+  "score": 0.3,
+  "summary": "Indian equities ended 2026's final session firmly higher, led by a metal rally and financials, though pharma and jewellery stocks fell and the year still ends in the red.",
   "detail": {
-   "leaders": "Metals, Hindustan Copper, Hindalco and Shriram Finance",
+   "leaders": "Metals, Hindustan Copper and Shriram Finance",
    "laggards": "Pharma, Titan and Kalyan Jewellers",
-   "tone": "A live read: the market is little changed since the previous note, holding onto its afternoon gains rather than extending them.",
+   "tone": "A read on the finishing session: buying extended into the close, leaving the benchmarks firmer than in the previous note, though an exchange closing report has yet to confirm the final figures.",
    "watch": [
-    "Whether the gains hold through the closing auction",
-    "The Sensex weekly expiry at the close",
-    "Provisional FII/DII flows after the close"
+    "Confirmation of the final closing levels",
+    "Provisional FII/DII flows after the close",
+    "How the new year opens after 2026's first annual loss since 2015"
    ],
    "src": {
-    "title": "NewsBytes: Sensex and Nifty gain on final trading day of 2026",
-    "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-gain-on-final-trading-day-of-2026/tldr"
+    "title": "NewsBytes: Indian stock market ends 2026 higher with Nifty, Sensex gains",
+    "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-ends-2026-higher-with-nifty-sensex-gains/tldr"
    },
    "movers": {
     "up": {
-     "summary": "Metals and financials keep the benchmarks in positive territory",
-     "why": "The US copper tariff has lifted global copper prices, and value buying at lower levels is supporting the market.",
+     "summary": "Metals led the final-day rally, helped by financials",
+     "why": "The US copper tariff lifted metal stocks, and buying spread to financials and FMCG.",
      "names": [
+      {
+       "name": "Nifty Metal",
+       "dir": "up",
+       "line": "Surged on the US tariff on refined copper imports"
+      },
       {
        "name": "Hindustan Copper",
        "dir": "up",
-       "line": "Leads the metal rally as global copper prices jump on the US tariff"
-      },
-      {
-       "name": "Hindalco",
-       "dir": "up",
-       "line": "Among the metal leaders on the copper rally"
+       "line": "Drove the metal index higher as copper prices jumped"
       },
       {
        "name": "Shriram Finance",
        "dir": "up",
        "move": "+3.08%",
-       "line": "The top Sensex contributor, recovering after Wednesday's fall"
+       "line": "The top Sensex contributor earlier, recovering after Wednesday's fall"
       }
      ],
      "src": {
-      "title": "NewsBytes: Sensex and Nifty gain on final trading day of 2026",
-      "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-gain-on-final-trading-day-of-2026/tldr"
+      "title": "NewsBytes: Indian stock market ends 2026 higher with Nifty, Sensex gains",
+      "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-ends-2026-higher-with-nifty-sensex-gains/tldr"
      }
     },
     "down": {
-     "summary": "Pharma and jewellery stocks remain the main drags",
-     "why": "Pharma is seeing year-end profit booking, and Fed-hike fears are weighing on gold and jewellers.",
+     "summary": "Pharma and jewellery stocks fell on the year's last day",
+     "why": "Pharma saw year-end profit booking, and Fed-hike fears weighed on gold and jewellers.",
      "names": [
       {
        "name": "Nifty Pharma",
        "dir": "down",
-       "move": "-3%",
        "line": "Year-end profit booking after the sector's strong 2026 run"
       },
       {
        "name": "Titan",
        "dir": "down",
        "move": "-2.5%",
-       "line": "Gold falls on fears of more Fed rate hikes in 2027"
+       "line": "Gold fell on fears of more Fed rate hikes in 2027"
       },
       {
        "name": "Kalyan Jewellers",
        "dir": "down",
        "move": "nearly -4%",
-       "line": "Jewellery stocks slide with gold"
+       "line": "Jewellery stocks slid with gold"
       }
      ],
      "src": {
@@ -88,6 +88,79 @@
   }
  },
  "insights": [
+  {
+   "key": "annual-loss-2026",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "Last-day rally fails to save 2026",
+   "line": "The benchmarks rose on the final day but still post their first yearly loss since 2015",
+   "more": [
+    "Foreign investors sold more than $23 billion of Indian shares in 2026",
+    "Pharma was 2026's standout sector despite today's fall"
+   ],
+   "src": {
+    "title": "NewsBytes: Indian stock market ends 2026 higher with Nifty, Sensex gains",
+    "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-ends-2026-higher-with-nifty-sensex-gains/tldr"
+   },
+   "thread": "fii-flows",
+   "date": "2026-12-31",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1505"
+   }
+  },
+  {
+   "key": "us-copper-tariff",
+   "tag": "Global",
+   "impact": "pos",
+   "title": "Copper tariff powers year-end metal rally",
+   "line": "Nifty Metal rose nearly 2%, driven mainly by Hindustan Copper, after the US copper tariff",
+   "more": [
+    "Reports put the jump in global copper prices at more than 10% or more than 15%",
+    "Appliance makers such as Voltas fell on costlier copper"
+   ],
+   "src": {
+    "title": "NewsBytes: Indian stock market ends 2026 higher with Nifty, Sensex gains",
+    "url": "https://www.newsbytesapp.com/news/business/indian-stock-market-ends-2026-higher-with-nifty-sensex-gains/tldr"
+   },
+   "date": "2026-12-31",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "jewellery-1231",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Jewellery stocks end 2026 lower",
+   "line": "Kalyan Jewellers and Titan fell as gold weakened on Fed-hike fears",
+   "more": [
+    "Gold is about 36% below its January record",
+    "Titan also dragged the Nifty Consumer index"
+   ],
+   "src": {
+    "title": "The Reader: Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
+    "url": "https://thereader.ai/news/market/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-6b3605b2b04c1f2fe403d96d"
+   },
+   "date": "2026-12-31",
+   "slot": "1535",
+   "when": "15:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-31",
+    "slot": "1435"
+   }
+  },
   {
    "key": "yearend-rally-1231",
    "tag": "Stocks",
@@ -106,34 +179,10 @@
    "slot": "1505",
    "when": "15:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1405"
-   }
-  },
-  {
-   "key": "us-copper-tariff",
-   "tag": "Global",
-   "impact": "pos",
-   "title": "Global copper up over 10% on US tariff",
-   "line": "The US copper tariff pushed global copper prices up more than 10%, per NewsBytes",
-   "more": [
-    "Zee Business earlier put the jump at more than 15%",
-    "The tariff starts at 15% on 1 January 2027"
-   ],
-   "src": {
-    "title": "NewsBytes: Sensex and Nifty gain on final trading day of 2026",
-    "url": "https://www.newsbytesapp.com/news/business/sensex-and-nifty-gain-on-final-trading-day-of-2026/tldr"
-   },
-   "date": "2026-12-31",
-   "slot": "1505",
-   "when": "15:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-31",
-    "slot": "1035"
    }
   },
   {
@@ -154,7 +203,7 @@
    "slot": "1505",
    "when": "15:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1505"
@@ -183,30 +232,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1305"
-   }
-  },
-  {
-   "key": "jewellery-1231",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Jewellery stocks fall on Fed-hike fears",
-   "line": "Kalyan Jewellers fell nearly 4% and Titan 2.5% as gold weakened",
-   "more": [
-    "Concern that the Fed may raise rates further in 2027 weighed on bullion",
-    "Gold is about 36% below its January record of $5,594.82 an ounce"
-   ],
-   "src": {
-    "title": "The Reader: Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns",
-    "url": "https://thereader.ai/news/market/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-6b3605b2b04c1f2fe403d96d"
-   },
-   "date": "2026-12-31",
-   "slot": "1435",
-   "when": "14:35",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-31",
-    "slot": "1435"
    }
   },
   {
@@ -255,31 +280,6 @@
    "first_seen": {
     "date": "2026-12-30",
     "slot": "1335"
-   }
-  },
-  {
-   "key": "annual-loss-2026",
-   "tag": "Flows",
-   "impact": "watch",
-   "title": "Year-end streak hangs on the final session",
-   "line": "Upstox says the benchmarks are set to snap a decade-long run of annual gains",
-   "more": [
-    "Metals are lifting the market on the year's last day",
-    "Pharma and small caps are lagging"
-   ],
-   "src": {
-    "title": "Upstox: NIFTY50, SENSEX in red on December 31; set to snap decade-long year-end winning streak",
-    "url": "https://upstox.com/news/market-news/stocks/nifty-50-sensex-in-red-on-december-31-set-to-snap-decade-long-year-end-winning-streak/article-205867/"
-   },
-   "thread": "fii-flows",
-   "date": "2026-12-31",
-   "slot": "1335",
-   "when": "13:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "1505"
    }
   },
   {
