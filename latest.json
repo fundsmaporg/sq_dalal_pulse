@@ -1,37 +1,50 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T12:37:17+05:30",
+ "generated_at": "2027-01-01T13:06:54+05:30",
  "date": "2027-01-01",
- "slot": "1235",
- "slot_label": "12:35",
+ "slot": "1305",
+ "slot_label": "13:05",
  "stage": "Mid-market mood",
- "asof": "2027-01-01T12:35:00+05:30",
+ "asof": "2027-01-01T13:05:00+05:30",
+ "nifty": {
+  "value": 25313.4,
+  "pct": 0.01,
+  "chg": 3.5,
+  "asof_quote": "13:00"
+ },
  "mood": {
-  "label": "Choppy, near flat",
-  "score": 0.0,
-  "summary": "Indian shares are holding close to flat in choppy trade after recovering from an oil-led opening dip, with auto names firm and gas and fuel stocks still the weakest spots.",
+  "label": "Back to flat",
+  "score": 0.05,
+  "summary": "Indian shares have erased their opening losses and are hovering around the previous close in choppy trade, with autos leading while gas and fuel stocks stay weak.",
   "detail": {
-   "leaders": "Eicher Motors, Bajel Projects and Force Motors on sales and orders",
+   "leaders": "Autos led by Eicher Motors; Bajel Projects and Force Motors",
    "laggards": "Petronet LNG on Qatar supply; BPCL, HPCL and IOC on crude",
-   "tone": "A live read: little has changed since the previous note, with trade choppy in a narrow range; this is a read on behaviour rather than a fresh index print, as no newer update was found.",
+   "tone": "A live read: the market is a little firmer than the previous note and has now recovered its entire opening loss, though trade remains choppy.",
    "watch": [
     "Maruti, M&M and TVS December numbers still to come",
     "Whether Brent holds above $90",
     "Any US decision on Iran strikes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range in volatile trade; Petronet LNG, BPCL lead oil & gas losses",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty tests 25,300; Nifty Auto up 1% as Eicher Motors lead",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Strong December sales and order wins lift select stocks",
-     "why": "Company news is driving the gainers: record motorcycle sales, a big transmission order and a jump in monthly volumes.",
+     "summary": "Autos lead on strong December sales; order wins lift select names",
+     "why": "Record motorcycle sales and strong monthly volumes are lifting auto stocks, while company orders drive other gainers.",
      "names": [
       {
        "name": "Eicher Motors",
        "dir": "up",
-       "line": "Hit a 52-week high as Royal Enfield posted record December sales, up 46%"
+       "move": "+3.8%",
+       "line": "Rose to ₹8,810 after record Royal Enfield December sales, up 46%"
+      },
+      {
+       "name": "Nifty Auto",
+       "dir": "up",
+       "move": "+1%",
+       "line": "Sector index up as December sales come in, with Eicher leading"
       },
       {
        "name": "Bajel Projects",
@@ -47,8 +60,8 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; Nifty around 25,250; Eicher Motors hit 52-week high",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty tests 25,300; Nifty Auto up 1% as Eicher Motors lead",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
      }
     },
     "down": {
@@ -87,6 +100,79 @@
  },
  "insights": [
   {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Eicher up 3.8% after record December",
+   "line": "Eicher Motors rose 3.8% to ₹8,810 on NSE, leading a 1% gain in Nifty Auto",
+   "more": [
+    "Royal Enfield sold 1,51,474 motorcycles, beating estimates of 1,31,000",
+    "Models up to 350cc and EVs rose 42% to 1,35,576 units"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex trades choppy, Nifty tests 25,300; Nifty Auto up 1% as Eicher Motors lead",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+   },
+   "date": "2027-01-01",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "petronet-qatar-fm",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Qatar cuts Petronet's 2027 LNG allocation",
+   "line": "Petronet's 2027 supply allocation was cut by a third to 5 million tonnes",
+   "more": [
+    "QatarEnergy lost two of 14 LNG trains, or 12.8 million tonnes of yearly capacity",
+    "Petronet is offering extra regasification capacity to customers"
+   ],
+   "src": {
+    "title": "Business Standard: Petronet renews force majeure on LNG supplies as Qatar disruption persists",
+    "url": "https://business-standard.com/amp/companies/news/petronet-renews-force-majeure-on-lng-supplies-as-qatar-disruption-persists-126123100681_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2027-01-01",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "sebi-reforms-2027",
+   "tag": "Regulation",
+   "impact": "watch",
+   "title": "SEBI lines up 2027 market reforms",
+   "line": "SEBI plans to halve the minimum application size for SME IPOs",
+   "more": [
+    "It will also remove issue-size thresholds for IPO monitoring agencies",
+    "NewsBytes reports these as part of a 2027 reform package"
+   ],
+   "src": {
+    "title": "NewsBytes: SEBI unveils 2027 reforms for more transparent, efficient Indian markets",
+    "url": "https://www.newsbytesapp.com/news/business/sebi-unveils-2027-reforms-for-more-transparent-efficient-indian-markets/tldr"
+   },
+   "date": "2027-01-01",
+   "slot": "1305",
+   "when": "13:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1305"
+   }
+  },
+  {
    "key": "lt-data-centre-sale",
    "tag": "Stocks",
    "impact": "watch",
@@ -104,7 +190,7 @@
    "slot": "1235",
    "when": "12:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1235"
@@ -129,60 +215,10 @@
    "slot": "1235",
    "when": "12:35",
    "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2027-01-01",
-    "slot": "1105"
-   }
-  },
-  {
-   "key": "auto-sales",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Maruti's December number still awaited",
-   "line": "Maruti's December 2025 sales of 2,17,854 units are the base for today's release",
-   "more": [
-    "Zee Business expects total sales to fall about 20% to nearly 1.75 lakh units",
-    "The preview cites production and supply issues"
-   ],
-   "src": {
-    "title": "Zee Business: December Auto Sales Preview: Maruti Suzuki, M&M, Tata Motors, TVS, Escorts seen posting mixed numbers",
-    "url": "https://www.zeebiz.com/automobile/news-december-auto-sales-royal-enfield-mm-tata-motors-maruti-and-others-who-will-lead-the-race-407979"
-   },
-   "date": "2027-01-01",
-   "slot": "1235",
-   "when": "12:35",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2027-01-01",
-    "slot": "1035"
-   }
-  },
-  {
-   "key": "petronet-qatar-fm",
-   "tag": "Stocks",
-   "impact": "neg",
-   "title": "Petronet reissues Qatar force majeure notice",
-   "line": "Petronet LNG fell 3.1% after reissuing a force majeure notice to QatarEnergy",
-   "more": [
-    "No word from QatarEnergy on cargo volumes from January 2027",
-    "Back-to-back notices went to GAIL, IOCL and BPCL",
-    "Petronet cited Strait of Hormuz disruption and said the impact cannot be estimated yet"
-   ],
-   "src": {
-    "title": "ANI: Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
-    "url": "https://www.aninews.in/news/business/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions20261231200957/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2027-01-01",
-   "slot": "1205",
-   "when": "12:05",
-   "updated": false,
    "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
-    "slot": "1205"
+    "slot": "1105"
    }
   },
   {
