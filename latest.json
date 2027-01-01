@@ -1,43 +1,55 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T11:07:03+05:30",
+ "generated_at": "2027-01-01T11:37:16+05:30",
  "date": "2027-01-01",
- "slot": "1105",
- "slot_label": "11:05",
+ "slot": "1135",
+ "slot_label": "11:35",
  "stage": "Mid-market mood",
- "asof": "2027-01-01T11:05:00+05:30",
+ "asof": "2027-01-01T11:35:00+05:30",
+ "nifty": {
+  "value": 25258.5,
+  "pct": -0.2,
+  "chg": -50.9,
+  "asof_quote": "11:00"
+ },
  "mood": {
-  "label": "Recovering from lows",
-  "score": -0.15,
-  "summary": "Indian shares have clawed back much of their early fall but remain lower, with oil marketing firms still weak on crude while stock-specific order wins draw buyers.",
+  "label": "Rangebound, mildly lower",
+  "score": -0.1,
+  "summary": "Indian shares are rangebound just below the previous close, having recovered most of the early crude-driven fall, with order wins and auto sales driving individual stocks.",
   "detail": {
-   "leaders": "Bajel Projects on a Power Grid order",
+   "leaders": "Bajel Projects on an order; Force Motors on December sales",
    "laggards": "Oil marketing firms IOCL, BPCL and HPCL on the crude spike",
-   "tone": "A live read: the market is well off its lows and firmer than the previous note, though still in the red; this is a read on behaviour rather than a fresh index print, as no newer update was found.",
+   "tone": "A live read: the market has settled into a narrow range, a touch firmer than the previous note, with most of the opening loss recovered.",
    "watch": [
-    "December auto sales as they are released",
+    "Bigger automakers' December sales still to come",
     "Whether Brent holds above $90",
     "Any US decision on Iran strikes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off 400 pts from day's low, Nifty tops 25,200; Adani Ports down 1%",
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; Nifty around 25,250; VIX above 13",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
    },
    "movers": {
     "up": {
-     "summary": "Order wins lift select stocks in a weak market",
-     "why": "Company-specific orders are drawing buying even as the broader market trades lower.",
+     "summary": "Order wins and strong monthly sales lift select stocks",
+     "why": "Company news is driving the gainers: a large transmission order and a jump in December volumes.",
      "names": [
       {
        "name": "Bajel Projects",
        "dir": "up",
        "move": "+13.02%",
        "line": "Won a Power Grid transmission order worth over ₹350 crore"
+      },
+      {
+       "name": "Force Motors",
+       "dir": "up",
+       "move": "up over 3%",
+       "line": "December sales rose 26.84% to 3,866 units"
       }
      ],
      "src": {
-      "title": "Business Upturn: Bajel Projects rises after winning a Power Grid transmission order worth over Rs 350 crore",
-      "url": "https://businessupturn.com/finance/stock-market/bajel-projects-rises-after-winning-a-power-grid-transmission-order-worth-over-rs-350-crore/"
+      "title": "Business Standard: Force Motors jumps over 3% after December sales surge 27%; exports decline",
+      "url": "https://www.business-standard.com/markets/news/force-motors-jumps-over-3-after-december-sales-surge-27-exports-decline-127010100189_1.html"
      }
     },
     "down": {
@@ -71,6 +83,80 @@
  },
  "insights": [
   {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Force Motors sales up 27%; shares rise",
+   "line": "Force Motors sold 3,866 units in December, up 26.84%; the stock rose over 3% on NSE",
+   "more": [
+    "Domestic sales grew 28.12%",
+    "Exports fell 12.5% to 84 units from 96"
+   ],
+   "src": {
+    "title": "Business Standard: Force Motors jumps over 3% after December sales surge 27%; exports decline",
+    "url": "https://www.business-standard.com/markets/news/force-motors-jumps-over-3-after-december-sales-surge-27-exports-decline-127010100189_1.html"
+   },
+   "date": "2027-01-01",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "escorts-tractor-sales",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Escorts Kubota tractor sales fall 16.5%",
+   "line": "Escorts Kubota sold 6,324 tractors in December, down from 7,577 a year earlier",
+   "more": [
+    "Domestic tractor sales fell 13.4% to 5,915 units",
+    "Exports fell 45.4% to 409 units",
+    "Lower rabi sowing and a high base were cited"
+   ],
+   "src": {
+    "title": "Autocar Professional: Escorts Kubota tractor sales fall 16.5% to 6,324 units in December",
+    "url": "https://www.autocarpro.in/news/escorts-kubota-tractor-sales-fall-165-percent-to-6324-units-in-december-136933"
+   },
+   "date": "2027-01-01",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1135"
+   }
+  },
+  {
+   "key": "volatility",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "India VIX above 13 on first day of 2027",
+   "line": "India VIX, the market's volatility gauge, is trading above 13 in the first session of 2027",
+   "more": [
+    "Business Standard ties the day's weakness to oil prices surging on geopolitical worries",
+    "Brent rose about 7% to above $90 on 31 December"
+   ],
+   "src": {
+    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; Nifty around 25,250; VIX above 13",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+   },
+   "thread": "volatility",
+   "date": "2027-01-01",
+   "slot": "1135",
+   "when": "11:35",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1135"
+   }
+  },
+  {
    "key": "order-wins",
    "tag": "Stocks",
    "impact": "pos",
@@ -89,35 +175,10 @@
    "slot": "1105",
    "when": "11:05",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "auto-sales",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Registrations point to strong 2W December",
-   "line": "Jefferies: two-wheeler registrations rose about 26% in December, PVs and trucks 11–12%",
-   "more": [
-    "Tractor registrations fell 22%, per Jefferies",
-    "The data covers the first 28 days of December",
-    "Maruti's registration share was 41% vs 40% a year earlier"
-   ],
-   "src": {
-    "title": "The Tribune: Two-wheeler registrations surge 26% in December 2026, PVs and trucks rise 11-12%; tractors decline 22%: Jefferies",
-    "url": "https://www.tribuneindia.com/news/business/two-wheeler-registrations-surge-26-in-december-2026-pvs-and-trucks-rise-11-12-tractors-decline-22-jefferies"
-   },
-   "date": "2027-01-01",
-   "slot": "1105",
-   "when": "11:05",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2027-01-01",
-    "slot": "1035"
    }
   },
   {
@@ -138,7 +199,7 @@
    "slot": "1105",
    "when": "11:05",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0845"
