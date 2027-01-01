@@ -1,39 +1,44 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T11:37:16+05:30",
+ "generated_at": "2027-01-01T12:06:45+05:30",
  "date": "2027-01-01",
- "slot": "1135",
- "slot_label": "11:35",
+ "slot": "1205",
+ "slot_label": "12:05",
  "stage": "Mid-market mood",
- "asof": "2027-01-01T11:35:00+05:30",
+ "asof": "2027-01-01T12:05:00+05:30",
  "nifty": {
-  "value": 25258.5,
-  "pct": -0.2,
-  "chg": -50.9,
-  "asof_quote": "11:00"
+  "value": 25286.6,
+  "pct": -0.09,
+  "chg": -23.3,
+  "asof_quote": "12:00"
  },
  "mood": {
-  "label": "Rangebound, mildly lower",
-  "score": -0.1,
-  "summary": "Indian shares are rangebound just below the previous close, having recovered most of the early crude-driven fall, with order wins and auto sales driving individual stocks.",
+  "label": "Near flat, steadying",
+  "score": 0.0,
+  "summary": "Indian shares have shrugged off an oil-driven opening slide and are trading close to flat, with strong December auto sales lifting some names while gas and fuel stocks stay weak.",
   "detail": {
-   "leaders": "Bajel Projects on an order; Force Motors on December sales",
-   "laggards": "Oil marketing firms IOCL, BPCL and HPCL on the crude spike",
-   "tone": "A live read: the market has settled into a narrow range, a touch firmer than the previous note, with most of the opening loss recovered.",
+   "leaders": "Eicher Motors, Bajel Projects and Force Motors on sales and orders",
+   "laggards": "Petronet LNG on Qatar supply; BPCL, HPCL and IOC on crude",
+   "tone": "A live read: the market has recovered almost all of its opening loss and is firmer than the previous note, though still trading in a tight range.",
    "watch": [
-    "Bigger automakers' December sales still to come",
+    "Maruti, M&M and TVS December numbers still to come",
     "Whether Brent holds above $90",
     "Any US decision on Iran strikes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; Nifty around 25,250; VIX above 13",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
+    "title": "The Week: Sensex, Nifty shrug off an oil shock to recover on the first day of 2027",
+    "url": "https://www.theweek.in/news/biz-tech/2027/01/01/indian-stock-market-new-year.html"
    },
    "movers": {
     "up": {
-     "summary": "Order wins and strong monthly sales lift select stocks",
-     "why": "Company news is driving the gainers: a large transmission order and a jump in December volumes.",
+     "summary": "Strong December sales and order wins lift select stocks",
+     "why": "Company news is driving the gainers: record motorcycle sales, a big transmission order and a jump in monthly volumes.",
      "names": [
+      {
+       "name": "Eicher Motors",
+       "dir": "up",
+       "line": "Hit a 52-week high as Royal Enfield posted record December sales, up 46%"
+      },
       {
        "name": "Bajel Projects",
        "dir": "up",
@@ -48,34 +53,39 @@
       }
      ],
      "src": {
-      "title": "Business Standard: Force Motors jumps over 3% after December sales surge 27%; exports decline",
-      "url": "https://www.business-standard.com/markets/news/force-motors-jumps-over-3-after-december-sales-surge-27-exports-decline-127010100189_1.html"
+      "title": "Business Standard: Stock Market LIVE: Sensex stuck in range; Nifty around 25,250; Eicher Motors hit 52-week high",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
      }
     },
     "down": {
-     "summary": "Oil marketing companies fall as crude climbs back above $90",
-     "why": "A near-7% jump in Brent on renewed West Asia tensions raises costs for fuel retailers.",
+     "summary": "Gas importer and fuel retailers lag on supply risk and crude",
+     "why": "Qatar LNG disruption and Brent above $90 are weighing on the energy chain.",
      "names": [
       {
-       "name": "Indian Oil (IOCL)",
+       "name": "Petronet LNG",
        "dir": "down",
-       "move": "-2.7%",
-       "line": "Fell to ₹143.30 on the BSE as crude climbed back above $90"
+       "move": "-3.1%",
+       "line": "Reissued a force majeure notice to QatarEnergy over Hormuz disruption"
       },
       {
        "name": "BPCL",
        "dir": "down",
-       "line": "Among OMCs down up to 3% as Brent jumped on West Asia tensions"
+       "line": "Refiners fell 1.4–2.3% in the morning as oil rose above $90"
       },
       {
        "name": "HPCL",
        "dir": "down",
-       "line": "Under pressure with other fuel retailers as crude costs rise"
+       "line": "Among refiners lower as Middle East worries lift crude"
+      },
+      {
+       "name": "Indian Oil (IOC)",
+       "dir": "down",
+       "line": "Down with other refiners on higher crude costs"
       }
      ],
      "src": {
-      "title": "Business Standard: IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90",
-      "url": "https://www.business-standard.com/markets/news/iocl-to-bpcl-omc-stocks-fall-up-to-3-as-crude-prices-climb-back-above-90-127010100185_1.html"
+      "title": "Business Recorder: Indian shares slip as Middle East worries push oil above $90",
+      "url": "https://www.brecorder.com/news/40456310/indian-shares-slip-as-middle-east-worries-push-oil-above-90"
      }
     }
    }
@@ -85,25 +95,77 @@
   {
    "key": "auto-sales",
    "tag": "Stocks",
-   "impact": "watch",
-   "title": "Force Motors sales up 27%; shares rise",
-   "line": "Force Motors sold 3,866 units in December, up 26.84%; the stock rose over 3% on NSE",
+   "impact": "pos",
+   "title": "Royal Enfield posts record December sales",
+   "line": "Royal Enfield sold 1,51,474 motorcycles in December, up 46% from 1,03,574",
    "more": [
-    "Domestic sales grew 28.12%",
-    "Exports fell 12.5% to 84 units from 96"
+    "Beat consensus estimates of about 1,31,000 units",
+    "Models above 350cc rose 96% to 15,898 units",
+    "Eicher Motors hit a 52-week high, per Business Standard"
    ],
    "src": {
-    "title": "Business Standard: Force Motors jumps over 3% after December sales surge 27%; exports decline",
-    "url": "https://www.business-standard.com/markets/news/force-motors-jumps-over-3-after-december-sales-surge-27-exports-decline-127010100189_1.html"
+    "title": "Business Upturn: Royal Enfield December 2026 sales: record 1,51,474 units, up 46%",
+    "url": "https://businessupturn.com/business/corporates/royal-enfield-posts-record-monthly-sales-of-1-51-474-motorcycles-in-december-2026-up-46-bigger-bikes-nearly-double/"
    },
    "date": "2027-01-01",
-   "slot": "1135",
-   "when": "11:35",
+   "slot": "1205",
+   "when": "12:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1035"
+   }
+  },
+  {
+   "key": "petronet-qatar-fm",
+   "tag": "Stocks",
+   "impact": "neg",
+   "title": "Petronet reissues Qatar force majeure notice",
+   "line": "Petronet LNG fell 3.1% after reissuing a force majeure notice to QatarEnergy",
+   "more": [
+    "No word from QatarEnergy on cargo volumes from January 2027",
+    "Back-to-back notices went to GAIL, IOCL and BPCL",
+    "Petronet cited Strait of Hormuz disruption and said the impact cannot be estimated yet"
+   ],
+   "src": {
+    "title": "ANI: Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
+    "url": "https://www.aninews.in/news/business/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions20261231200957/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2027-01-01",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1205"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Market recovers from oil shock",
+   "line": "Stocks recovered on the first day of 2027 despite Brent holding above $90",
+   "more": [
+    "Refiners BPCL, HPCL and IOC fell 1.4–2.3% in the morning",
+    "Oil-linked stocks were the weakest group"
+   ],
+   "src": {
+    "title": "The Week: Sensex, Nifty shrug off an oil shock to recover on the first day of 2027",
+    "url": "https://www.theweek.in/news/biz-tech/2027/01/01/indian-stock-market-new-year.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2027-01-01",
+   "slot": "1205",
+   "when": "12:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
    }
   },
   {
@@ -125,7 +187,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1135"
@@ -150,7 +212,7 @@
    "slot": "1135",
    "when": "11:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1135"
@@ -203,32 +265,6 @@
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "OMC stocks drop up to 3% as crude tops $90",
-   "line": "OMC shares fell up to 3% as Brent rebounded above $90 on renewed West Asia tensions",
-   "more": [
-    "IOCL fell 2.7% to ₹143.30 on the BSE",
-    "CareEdge expects OMC profitability to moderate in FY27 from near-record FY26 levels",
-    "PSU Watch ties the selloff to a near-7% jump in Brent"
-   ],
-   "src": {
-    "title": "Business Standard: IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90",
-    "url": "https://www.business-standard.com/markets/news/iocl-to-bpcl-omc-stocks-fall-up-to-3-as-crude-prices-climb-back-above-90-127010100185_1.html"
-   },
-   "thread": "crude-iran-war",
-   "date": "2027-01-01",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
