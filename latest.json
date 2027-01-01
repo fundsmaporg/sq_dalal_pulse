@@ -1,84 +1,110 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T09:26:44+05:30",
+ "generated_at": "2027-01-01T10:07:36+05:30",
  "date": "2027-01-01",
- "slot": "0925",
- "slot_label": "9:25",
+ "slot": "1005",
+ "slot_label": "10:05",
  "stage": "Opening mood",
- "asof": "2027-01-01T09:25:00+05:30",
+ "asof": "2027-01-01T10:05:00+05:30",
  "nifty": {
-  "value": 25173.3,
-  "pct": -0.53,
-  "chg": -135.4,
-  "asof_quote": "09:15"
+  "value": 25196,
+  "pct": -0.45,
+  "chg": -113.9,
+  "approx": true,
+  "asof_quote": "09:38"
  },
  "mood": {
-  "label": "Weak open",
+  "label": "Crude-led weakness",
   "score": -0.3,
-  "summary": "Indian equities opened 2027 lower in thin trade, tracking a weak Wall Street, higher US yields and a jump in crude, with Asian markets shut for New Year.",
+  "summary": "Markets stay in the red on 2027's first session as oil and gas shares slide on higher crude, while auto stocks await December sales and price hikes take effect.",
   "detail": {
-   "leaders": "Stock-specific names with fresh orders and approvals",
-   "laggards": "Broad market, pressured by oil and global cues",
-   "tone": "A read on the open: the market has started lower, in line with the pre-open cues; early reports do not yet name the leading gainers and losers, so no movers are listed.",
+   "leaders": "ITC among Sensex gainers; BSE and ICICI Bank firm early",
+   "laggards": "Oil and gas shares, down as much as 3% on crude",
+   "tone": "A live read: losses have narrowed a little from the open, but the crude spike keeps energy names under pressure; reports do not yet give reasons for single-stock moves, so no movers are listed.",
    "watch": [
-    "Whether domestic institutional buying steadies the market",
-    "Crude, and any US decision on strikes against Iran",
-    "December auto sales data during the day"
+    "December auto sales numbers through the day",
+    "Crude, and any US decision on Iran",
+    "Whether domestic buying cuts the losses further"
    ],
    "src": {
-    "title": "Zee Business: Stock Market Today: Sensex falls over 300 points, Nifty below 25,200 on first trading day of 2027",
-    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-over-300-points-nifty-below-25200-on-first-trading-day-of-2027-407990"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,200; oil & gas shares fall up to 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
    }
   }
  },
  "insights": [
   {
-   "key": "opening-0101",
-   "tag": "Opening",
-   "impact": "neg",
-   "title": "2027 opens lower in thin trade",
-   "line": "The benchmarks opened lower as US stocks extended a four-day losing streak and yields rose",
-   "more": [
-    "Most major international markets are closed for New Year's Day",
-    "An HST Wealth analyst expects domestic buying and stock news to drive the session"
-   ],
-   "src": {
-    "title": "Business Standard: Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
-    "url": "https://www.business-standard.com/markets/news/nifty50-analysts-flag-a-cautious-start-to-new-year-2027-as-brent-soars-127010100067_1.html"
-   },
-   "date": "2027-01-01",
-   "slot": "0925",
-   "when": "9:25",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2027-01-01",
-    "slot": "0925"
-   }
-  },
-  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Brent above $90 may revive inflation",
-   "line": "An analyst warns Brent above $90 could revive inflation and weigh further on the rupee",
+   "title": "Oil and gas shares slide as Brent tops $90",
+   "line": "Oil and gas shares fell as much as 3% after Brent's jump above $90 on Iran tensions",
    "more": [
-    "The rebound came amid concerns over a possible US-Iran escalation",
-    "Enrich Money says the near-term outlook remains cautious"
+    "Brent settled at $90.33 on 31 December",
+    "ITC led Sensex gainers early; Kotak Mahindra Bank was the worst loser",
+    "HDFC Sky ties the weak start to Middle East tensions"
    ],
    "src": {
-    "title": "Business Standard: Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
-    "url": "https://www.business-standard.com/markets/news/nifty50-analysts-flag-a-cautious-start-to-new-year-2027-as-brent-soars-127010100067_1.html"
+    "title": "Business Standard: Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,200; oil & gas shares fall up to 3%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
    },
    "thread": "crude-iran-war",
    "date": "2027-01-01",
-   "slot": "0925",
-   "when": "9:25",
+   "slot": "1005",
+   "when": "10:05",
    "updated": true,
    "is_new": true,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
+   }
+  },
+  {
+   "key": "auto-sales-dec26",
+   "tag": "Data",
+   "impact": "watch",
+   "title": "December auto sales due through the day",
+   "line": "Maruti, M&M, Tata Motors PV and Eicher are in focus as December sales come in",
+   "more": [
+    "About 16 brands raised prices from 1 January 2027, Upstox reports",
+    "Price hikes include Maruti Suzuki, M&M, Tata Motors PV and Hyundai"
+   ],
+   "src": {
+    "title": "Upstox: December Auto Sales 2026 Live Updates: Maruti Suzuki, M&M, Hyundai, Tata Motors PV, Eicher Motors in focus",
+    "url": "https://upstox.com/news/market-news/stocks/december-auto-sales-2026-live-updates-tata-motors-pv-maruti-suzuki-mahindra-and-mahindra-bajaj-auto-hyundai-eicher-tvs-hero-motocorp-force-share-price/liveblog-205919/"
+   },
+   "date": "2027-01-01",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1005"
+   }
+  },
+  {
+   "key": "opening-0101",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "2027 opens lower in thin trade",
+   "line": "The benchmarks opened lower as Wall Street and higher US yields weighed on sentiment",
+   "more": [
+    "BSE and ICICI Bank were among the top Nifty gainers early, per Upstox",
+    "SBI Life, Adani Ports and Adani Enterprises were among early Nifty laggards"
+   ],
+   "src": {
+    "title": "Upstox: Markets open new year on a negative note; NIFTY50 drops 120 points, SENSEX slips below 82,000",
+    "url": "https://upstox.com/news/market-news/stocks/markets-open-new-year-on-a-negative-note-nifty-50-drops-120-points-sensex-slips-below-82-000/article-205926/"
+   },
+   "date": "2027-01-01",
+   "slot": "1005",
+   "when": "10:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "0925"
    }
   },
   {
@@ -99,7 +125,7 @@
    "slot": "0925",
    "when": "9:25",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0925"
