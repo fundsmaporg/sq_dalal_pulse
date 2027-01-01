@@ -1,65 +1,110 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T08:46:44+05:30",
+ "generated_at": "2027-01-01T09:26:44+05:30",
  "date": "2027-01-01",
- "slot": "0845",
- "slot_label": "8:45",
- "stage": "Pre-market mood",
- "asof": "2027-01-01T08:45:00+05:30",
+ "slot": "0925",
+ "slot_label": "9:25",
+ "stage": "Opening mood",
+ "asof": "2027-01-01T09:25:00+05:30",
  "nifty": {
-  "value": 25309.9,
-  "pct": 0.92,
-  "chg": 231.25
- },
- "metrics": {
-  "brent_usd": {
-   "value": 90.33,
-   "asof": "31 Dec settlement",
-   "approx": false,
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals weak start; Brent crude surges 7.1% above $90",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-brent-crude-surges-71-above-90-61318"
-   }
-  },
-  "fii_net_cr": {
-   "value": 1492.62,
-   "asof": "31 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "The Reader: FIIs, DIIs turn net buyers on last trading day of 2026; foreign investors pump in ₹1,493 crore",
-    "url": "https://thereader.ai/news/market/fiis-diis-turn-net-buyers-on-last-trading-day-of-2026-foreign-investors-pump-in-1493-crore-6b36714a9aad75affc07c976"
-   }
-  },
-  "dii_net_cr": {
-   "value": 1282.5,
-   "asof": "31 Dec provisional",
-   "approx": false,
-   "src": {
-    "title": "The Reader: FIIs, DIIs turn net buyers on last trading day of 2026; foreign investors pump in ₹1,493 crore",
-    "url": "https://thereader.ai/news/market/fiis-diis-turn-net-buyers-on-last-trading-day-of-2026-foreign-investors-pump-in-1493-crore-6b36714a9aad75affc07c976"
-   }
-  }
+  "value": 25173.3,
+  "pct": -0.53,
+  "chg": -135.4,
+  "asof_quote": "09:15"
  },
  "mood": {
-  "label": "Weak start likely",
+  "label": "Weak open",
   "score": -0.3,
-  "summary": "Indian equities look set for a weak, thin start to 2027, with an oil spike and weak Wall Street weighing, Asian markets shut for New Year and focus on stock-specific news.",
+  "summary": "Indian equities opened 2027 lower in thin trade, tracking a weak Wall Street, higher US yields and a jump in crude, with Asian markets shut for New Year.",
   "detail": {
-   "leaders": "Upstream oil producers and stocks with fresh orders",
-   "laggards": "Oil marketing companies and airlines, as crude jumps",
-   "tone": "A forward-looking read for the open: GIFT Nifty points lower, and with Asian markets closed, trade is expected to be thin and stock-specific.",
+   "leaders": "Stock-specific names with fresh orders and approvals",
+   "laggards": "Broad market, pressured by oil and global cues",
+   "tone": "A read on the open: the market has started lower, in line with the pre-open cues; early reports do not yet name the leading gainers and losers, so no movers are listed.",
    "watch": [
+    "Whether domestic institutional buying steadies the market",
     "Crude, and any US decision on strikes against Iran",
-    "December auto sales data during the day",
-    "Whether foreign buying continues after the last session of 2026"
+    "December auto sales data during the day"
    ],
    "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals weak start; Brent crude surges 7.1% above $90",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-brent-crude-surges-71-above-90-61318"
+    "title": "Zee Business: Stock Market Today: Sensex falls over 300 points, Nifty below 25,200 on first trading day of 2027",
+    "url": "https://www.zeebiz.com/market-news/news-stock-market-today-sensex-falls-over-300-points-nifty-below-25200-on-first-trading-day-of-2027-407990"
    }
   }
  },
  "insights": [
+  {
+   "key": "opening-0101",
+   "tag": "Opening",
+   "impact": "neg",
+   "title": "2027 opens lower in thin trade",
+   "line": "The benchmarks opened lower as US stocks extended a four-day losing streak and yields rose",
+   "more": [
+    "Most major international markets are closed for New Year's Day",
+    "An HST Wealth analyst expects domestic buying and stock news to drive the session"
+   ],
+   "src": {
+    "title": "Business Standard: Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
+    "url": "https://www.business-standard.com/markets/news/nifty50-analysts-flag-a-cautious-start-to-new-year-2027-as-brent-soars-127010100067_1.html"
+   },
+   "date": "2027-01-01",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "0925"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Brent above $90 may revive inflation",
+   "line": "An analyst warns Brent above $90 could revive inflation and weigh further on the rupee",
+   "more": [
+    "The rebound came amid concerns over a possible US-Iran escalation",
+    "Enrich Money says the near-term outlook remains cautious"
+   ],
+   "src": {
+    "title": "Business Standard: Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
+    "url": "https://www.business-standard.com/markets/news/nifty50-analysts-flag-a-cautious-start-to-new-year-2027-as-brent-soars-127010100067_1.html"
+   },
+   "thread": "crude-iran-war",
+   "date": "2027-01-01",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "budget-2027",
+   "tag": "Policy",
+   "impact": "watch",
+   "title": "Union Budget expected on 1 February",
+   "line": "The Union Budget 2027 is expected on 1 February, one of the key events ahead",
+   "more": [
+    "High US yields and crude are the other main risks flagged",
+    "Iran-related news remains a swing factor"
+   ],
+   "src": {
+    "title": "Daily Financial: Nifty ends 2026 at 25,310 with its first annual loss in 11 years; will a 7% jump in Brent spoil day one of 2027?",
+    "url": "https://dailyfinancial.in/nifty-ends-2026-at-25310-with-its-first-annual-loss-in-11-years-will-a-7-jump-in-brent-spoil-day-one-of-2027/"
+   },
+   "date": "2027-01-01",
+   "slot": "0925",
+   "when": "9:25",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "0925"
+   }
+  },
   {
    "key": "gift-nifty-0101",
    "tag": "Opening",
@@ -79,7 +124,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0845"
@@ -104,35 +149,10 @@
    "slot": "0845",
    "when": "8:45",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Oil spike puts OMCs and airlines in focus",
-   "line": "DSIJ says oil marketing and aviation stocks could stay under pressure after crude's jump",
-   "more": [
-    "Brent settled at $90.33, up 7.1% against the expired contract, per DSIJ",
-    "Upstream oil producers could benefit from higher prices"
-   ],
-   "src": {
-    "title": "DSIJ: Pre-Market Update: GIFT Nifty signals weak start; Brent crude surges 7.1% above $90",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-brent-crude-surges-71-above-90-61318"
-   },
-   "thread": "crude-iran-war",
-   "date": "2027-01-01",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": true,
-   "is_new": true,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -153,7 +173,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0845"
@@ -177,7 +197,7 @@
    "slot": "0845",
    "when": "8:45",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0845"
