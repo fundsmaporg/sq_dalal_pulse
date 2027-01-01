@@ -1,38 +1,48 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T10:37:15+05:30",
+ "generated_at": "2027-01-01T11:07:03+05:30",
  "date": "2027-01-01",
- "slot": "1035",
- "slot_label": "10:35",
+ "slot": "1105",
+ "slot_label": "11:05",
  "stage": "Mid-market mood",
- "asof": "2027-01-01T10:35:00+05:30",
- "nifty": {
-  "value": 25232.4,
-  "pct": -0.31,
-  "chg": -77.5,
-  "asof_quote": "10:00"
- },
+ "asof": "2027-01-01T11:05:00+05:30",
  "mood": {
-  "label": "Losses narrowing",
-  "score": -0.25,
-  "summary": "Indian shares are trimming early losses but stay in the red, with oil marketing firms under pressure from a crude spike and midcaps and smallcaps also weaker.",
+  "label": "Recovering from lows",
+  "score": -0.15,
+  "summary": "Indian shares have clawed back much of their early fall but remain lower, with oil marketing firms still weak on crude while stock-specific order wins draw buyers.",
   "detail": {
-   "leaders": "Few gainers; ITC tops the Sensex as most stocks trade lower",
+   "leaders": "Bajel Projects on a Power Grid order",
    "laggards": "Oil marketing firms IOCL, BPCL and HPCL on the crude spike",
-   "tone": "A live read: the market is off its lows compared with the previous note, but breadth stays weak; no sourced reason explains the few gainers, so only the losing side is broken down.",
+   "tone": "A live read: the market is well off its lows and firmer than the previous note, though still in the red; this is a read on behaviour rather than a fresh index print, as no newer update was found.",
    "watch": [
-    "Whether Brent holds above $90",
     "December auto sales as they are released",
-    "US comments on possible Iran strikes"
+    "Whether Brent holds above $90",
+    "Any US decision on Iran strikes"
    ],
    "src": {
-    "title": "Business Standard: Stock Market LIVE: Sensex off 300 pts from day's low; Lodha, BHEL top MidCap losers",
+    "title": "Business Standard: Stock Market LIVE: Sensex off 400 pts from day's low, Nifty tops 25,200; Adani Ports down 1%",
     "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html"
    },
    "movers": {
+    "up": {
+     "summary": "Order wins lift select stocks in a weak market",
+     "why": "Company-specific orders are drawing buying even as the broader market trades lower.",
+     "names": [
+      {
+       "name": "Bajel Projects",
+       "dir": "up",
+       "move": "+13.02%",
+       "line": "Won a Power Grid transmission order worth over ₹350 crore"
+      }
+     ],
+     "src": {
+      "title": "Business Upturn: Bajel Projects rises after winning a Power Grid transmission order worth over Rs 350 crore",
+      "url": "https://businessupturn.com/finance/stock-market/bajel-projects-rises-after-winning-a-power-grid-transmission-order-worth-over-rs-350-crore/"
+     }
+    },
     "down": {
      "summary": "Oil marketing companies fall as crude climbs back above $90",
-     "why": "A near-7% jump in Brent on renewed West Asia tensions raises input costs for fuel retailers, whose margins are already expected to moderate.",
+     "why": "A near-7% jump in Brent on renewed West Asia tensions raises costs for fuel retailers.",
      "names": [
       {
        "name": "Indian Oil (IOCL)",
@@ -61,6 +71,80 @@
  },
  "insights": [
   {
+   "key": "order-wins",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Bajel jumps 13% on Power Grid order",
+   "line": "Bajel Projects rose 13.02% to ₹142.70 on a Power Grid order worth over ₹350 crore",
+   "more": [
+    "The stock touched ₹143.90 in early trade",
+    "Ion Exchange won a ₹162 crore five-year O&M contract from BPCL's Kochi refinery",
+    "Ion Exchange also has a ₹199.20 crore Adani Power order"
+   ],
+   "src": {
+    "title": "Business Upturn: Bajel Projects rises after winning a Power Grid transmission order worth over Rs 350 crore",
+    "url": "https://businessupturn.com/finance/stock-market/bajel-projects-rises-after-winning-a-power-grid-transmission-order-worth-over-rs-350-crore/"
+   },
+   "date": "2027-01-01",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1105"
+   }
+  },
+  {
+   "key": "auto-sales",
+   "tag": "Stocks",
+   "impact": "watch",
+   "title": "Registrations point to strong 2W December",
+   "line": "Jefferies: two-wheeler registrations rose about 26% in December, PVs and trucks 11–12%",
+   "more": [
+    "Tractor registrations fell 22%, per Jefferies",
+    "The data covers the first 28 days of December",
+    "Maruti's registration share was 41% vs 40% a year earlier"
+   ],
+   "src": {
+    "title": "The Tribune: Two-wheeler registrations surge 26% in December 2026, PVs and trucks rise 11-12%; tractors decline 22%: Jefferies",
+    "url": "https://www.tribuneindia.com/news/business/two-wheeler-registrations-surge-26-in-december-2026-pvs-and-trucks-rise-11-12-tractors-decline-22-jefferies"
+   },
+   "date": "2027-01-01",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1035"
+   }
+  },
+  {
+   "key": "lupin-vortioxetine-0101",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Lupin gets 180-day exclusivity on US launch",
+   "line": "Lupin launched generic Vortioxetine in the US after USFDA approval of its ANDA",
+   "more": [
+    "It is among the first applicants, eligible for 180 days of shared generic exclusivity",
+    "Launch covers 5, 10, 15 and 20 mg tablets"
+   ],
+   "src": {
+    "title": "BSE filing: Lupin launches Vortioxetine Tablets in the United States",
+    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/66ecb942-8fd7-4178-afcb-3a55133981d4.pdf"
+   },
+   "date": "2027-01-01",
+   "slot": "1105",
+   "when": "11:05",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "0845"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
@@ -80,34 +164,10 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "auto-sales",
-   "tag": "Stocks",
-   "impact": "watch",
-   "title": "Auto makers report December sales today",
-   "line": "Automakers are set to announce December 2026 sales today, putting auto stocks in focus",
-   "more": [
-    "Jefferies expects Maruti volumes to fall about 20% after a supplier fire, per reports",
-    "Nuvama projects 29% growth for TVS Motor and 26% for Royal Enfield"
-   ],
-   "src": {
-    "title": "Upstox: Stocks to watch, January 1: Cupid, Adani Green Energy, Maruti, Tata Motors, Vedanta Aluminium, IndiGo",
-    "url": "https://upstox.com/news/market-news/stocks/stocks-to-watch-january-1-cupid-adani-green-energy-maruti-tata-motors-vedanta-aluminium-indi-go/article-205920/"
-   },
-   "date": "2027-01-01",
-   "slot": "1035",
-   "when": "10:35",
-   "updated": false,
-   "is_new": true,
-   "first_seen": {
-    "date": "2027-01-01",
-    "slot": "1035"
    }
   },
   {
@@ -128,7 +188,7 @@
    "slot": "1035",
    "when": "10:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-28",
     "slot": "1800"
@@ -254,30 +314,6 @@
    "first_seen": {
     "date": "2026-12-26",
     "slot": "1400"
-   }
-  },
-  {
-   "key": "lupin-vortioxetine-0101",
-   "tag": "Stocks",
-   "impact": "pos",
-   "title": "Lupin launches Vortioxetine in the US",
-   "line": "Lupin launched Vortioxetine tablets in the US after USFDA approval",
-   "more": [
-    "One outlet says it has 180-day exclusivity",
-    "Ion Exchange won a ₹162 crore BPCL contract and a ₹199.20 crore Adani Power order"
-   ],
-   "src": {
-    "title": "Zee Business: Stocks to Watch Today (Jan 1, 2027): NCC, L&T, RVNL, Vedanta Aluminum, Lupin and more",
-    "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-jan-1-2027-ncc-lt-rvnl-vedanta-aluminum-lupin-and-more-407986"
-   },
-   "date": "2027-01-01",
-   "slot": "0845",
-   "when": "8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2027-01-01",
-    "slot": "0845"
    }
   },
   {
