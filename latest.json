@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2026-12-31T21:00:09+05:30",
- "date": "2026-12-31",
- "slot": "2100",
- "slot_label": "21:00",
- "stage": "Evening wrap",
- "asof": "2026-12-31T21:00:00+05:30",
+ "generated_at": "2027-01-01T07:00:15+05:30",
+ "date": "2027-01-01",
+ "slot": "0700",
+ "slot_label": "7:00",
+ "stage": "Pre-market mood",
+ "asof": "2027-01-01T07:00:00+05:30",
  "nifty": {
   "value": 25309.9,
   "pct": 0.92,
@@ -13,72 +13,105 @@
  },
  "metrics": {
   "brent_usd": {
-   "value": 89.31,
-   "asof": "31 Dec, 5:30 am ET",
+   "value": 90.33,
+   "asof": "31 Dec settlement",
    "approx": false,
    "src": {
-    "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran",
-    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
-   }
-  },
-  "fii_net_cr": {
-   "value": 1493,
-   "asof": "31 Dec provisional",
-   "approx": true,
-   "src": {
-    "title": "Quantsapp: FII DII Data Today (31 Dec): FII +1,493 Cr, DII +1,283 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
-   }
-  },
-  "dii_net_cr": {
-   "value": 1283,
-   "asof": "31 Dec provisional",
-   "approx": true,
-   "src": {
-    "title": "Quantsapp: FII DII Data Today (31 Dec): FII +1,493 Cr, DII +1,283 Cr",
-    "url": "https://www.quantsapp.com/fii-dii"
+    "title": "The Circuitry: Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil",
+    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
    }
   }
  },
  "mood": {
-  "label": "Cautious into 2027",
-  "score": -0.15,
-  "summary": "Indian equities start 2027 after a strong year-end rally, but an oil spike on Iran strike reports, higher US yields and a weak Wall Street point to a cautious first session.",
+  "label": "Soft start likely",
+  "score": -0.3,
+  "summary": "Indian equities face a soft start to 2027 after Wall Street ended the year lower, US yields jumped and oil surged on Iran strike fears.",
   "detail": {
    "leaders": "Metals and autos, with December sales due",
    "laggards": "Oil-sensitive and rate-sensitive sectors",
-   "tone": "A forward-looking read for Friday's open: overnight cues have weakened since the evening note, with Wall Street lower and crude sharply higher.",
+   "tone": "A forward-looking read for the first session of 2027: overnight cues have turned negative across stocks, bonds and oil.",
    "watch": [
-    "Any US decision on strikes against Iran",
-    "December auto sales on 1 January",
-    "Whether foreign buying continues into the new year"
+    "Any US decision on renewed strikes against Iran",
+    "December auto sales data today",
+    "Whether foreign investors keep buying"
    ],
    "src": {
-    "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall at start of 2026's final trading day as oil jumps",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    "title": "Springfield News-Sun (AP): Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+    "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
    }
   }
  },
  "insights": [
   {
+   "key": "us-close-1231",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Wall Street ends 2026 with a fourth loss",
+   "line": "The S&P 500 fell 0.9% to 7,265.61 and the Nasdaq 1% on the year's last day",
+   "more": [
+    "The Dow fell 441.73 points to 49,520.78",
+    "The S&P 500 still gained about 6% in 2026, its weakest year since 2022",
+    "The S&P 500 fell in each of the last four months"
+   ],
+   "src": {
+    "title": "Springfield News-Sun (AP): Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+    "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
+   },
+   "thread": "global-markets",
+   "date": "2027-01-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "0700"
+   }
+  },
+  {
+   "key": "us-yields",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "US 10-year yield ends 2026 at 5.2%",
+   "line": "The 10-year Treasury yield jumped more than 14 bp to about 5.2% as oil rallied",
+   "more": [
+    "Reports put the close at 5.20% or 5.21%",
+    "Most accounts call it the highest year-end level since 2001"
+   ],
+   "src": {
+    "title": "CNBC: 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   },
+   "thread": "us-rates",
+   "date": "2027-01-01",
+   "slot": "0700",
+   "when": "7:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-29",
+    "slot": "1800"
+   }
+  },
+  {
    "key": "crude-iran-war",
    "tag": "Global",
    "impact": "neg",
-   "title": "Oil spikes on reports of new Iran strikes",
-   "line": "Brent rose as much as 5.9% to $89.31 after reports Trump is weighing new strikes on Iran",
+   "title": "Brent ends 2026 at $90.33",
+   "line": "Brent settled at $90.33 as fears of new US strikes on Iran lifted oil",
    "more": [
-    "Prices now refer to the March contract, so they are not directly comparable with Wednesday's $87.03",
-    "Trump has considered restarting strikes several times this year and backed away",
-    "Brent is up more than 40% in 2026"
+    "Brent gained about 48% in 2026, its biggest annual rise since 2021",
+    "Trump told Axios he has not decided on renewed strikes",
+    "Iran warned of a 'painful' wider war if attacked"
    ],
    "src": {
-    "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran",
-    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    "title": "The Circuitry: Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil",
+    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
    },
    "thread": "crude-iran-war",
-   "date": "2026-12-31",
-   "slot": "2100",
-   "when": "21:00",
+   "date": "2027-01-01",
+   "slot": "0700",
+   "when": "7:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -103,9 +136,9 @@
    "thread": "global-markets",
    "date": "2026-12-31",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2026-12-31",
     "slot": "1800"
@@ -128,12 +161,12 @@
    "thread": "fii-flows",
    "date": "2026-12-31",
    "slot": "2100",
-   "when": "21:00",
+   "when": "Thu · 21:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
+    "date": "2026-12-26",
+    "slot": "1400"
    }
   },
   {
@@ -152,7 +185,7 @@
    },
    "date": "2026-12-31",
    "slot": "1800",
-   "when": "18:00",
+   "when": "Thu · 18:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -176,7 +209,7 @@
    },
    "date": "2026-12-31",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -200,7 +233,7 @@
    },
    "date": "2026-12-31",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -224,7 +257,7 @@
    },
    "date": "2026-12-31",
    "slot": "1635",
-   "when": "16:35",
+   "when": "Thu · 16:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -249,7 +282,7 @@
    "thread": "fii-flows",
    "date": "2026-12-31",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Thu · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -273,7 +306,7 @@
    },
    "date": "2026-12-31",
    "slot": "1605",
-   "when": "16:05",
+   "when": "Thu · 16:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -297,7 +330,7 @@
    },
    "date": "2026-12-31",
    "slot": "1535",
-   "when": "15:35",
+   "when": "Thu · 15:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -321,7 +354,7 @@
    },
    "date": "2026-12-31",
    "slot": "1505",
-   "when": "15:05",
+   "when": "Thu · 15:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -345,7 +378,7 @@
    },
    "date": "2026-12-31",
    "slot": "1405",
-   "when": "14:05",
+   "when": "Thu · 14:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -369,7 +402,7 @@
    },
    "date": "2026-12-31",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Thu · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -393,7 +426,7 @@
    },
    "date": "2026-12-31",
    "slot": "1335",
-   "when": "13:35",
+   "when": "Thu · 13:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -417,7 +450,7 @@
    },
    "date": "2026-12-31",
    "slot": "1305",
-   "when": "13:05",
+   "when": "Thu · 13:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -442,7 +475,7 @@
    },
    "date": "2026-12-31",
    "slot": "1235",
-   "when": "12:35",
+   "when": "Thu · 12:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -466,7 +499,7 @@
    },
    "date": "2026-12-31",
    "slot": "1205",
-   "when": "12:05",
+   "when": "Thu · 12:05",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -491,7 +524,7 @@
    "thread": "rupee",
    "date": "2026-12-31",
    "slot": "1135",
-   "when": "11:35",
+   "when": "Thu · 11:35",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -515,7 +548,7 @@
    },
    "date": "2026-12-31",
    "slot": "1005",
-   "when": "10:05",
+   "when": "Thu · 10:05",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -540,7 +573,7 @@
    },
    "date": "2026-12-31",
    "slot": "0925",
-   "when": "9:25",
+   "when": "Thu · 9:25",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -564,7 +597,7 @@
    },
    "date": "2026-12-31",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -588,7 +621,7 @@
    },
    "date": "2026-12-31",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -612,7 +645,7 @@
    },
    "date": "2026-12-31",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -636,7 +669,7 @@
    },
    "date": "2026-12-31",
    "slot": "0845",
-   "when": "8:45",
+   "when": "Thu · 8:45",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -662,7 +695,7 @@
    "thread": "us-rates",
    "date": "2026-12-31",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": true,
    "is_new": false,
    "first_seen": {
@@ -687,7 +720,7 @@
    "thread": "global-markets",
    "date": "2026-12-31",
    "slot": "0700",
-   "when": "7:00",
+   "when": "Thu · 7:00",
    "updated": false,
    "is_new": false,
    "first_seen": {
@@ -838,31 +871,6 @@
    "first_seen": {
     "date": "2026-12-29",
     "slot": "1105"
-   }
-  },
-  {
-   "key": "us-yields",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "US 10-year yield tops 5.07%",
-   "line": "The US 10-year yield hit its highest since early December ahead of the Fed minutes",
-   "more": [
-    "Reports put it between 5.0785% and 5.105%",
-    "US stock futures were broadly flat"
-   ],
-   "src": {
-    "title": "FinScans: US stock futures steady as 10-year yield tops 5.07% ahead of FOMC minutes",
-    "url": "https://finscans.com/news/2026/12/30/us-stock-futures-steady-as-10-year-yield-tops-507-ahead-of"
-   },
-   "thread": "us-rates",
-   "date": "2026-12-30",
-   "slot": "1535",
-   "when": "Wed · 15:35",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-29",
-    "slot": "1800"
    }
   },
   {
@@ -2259,8 +2267,8 @@
    "updated": true,
    "is_new": false,
    "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
+    "date": "2026-12-26",
+    "slot": "0800"
    }
   },
   {
@@ -2285,31 +2293,6 @@
    "first_seen": {
     "date": "2026-12-26",
     "slot": "0800"
-   }
-  },
-  {
-   "key": "nse-holiday-1225",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "No trading today; markets reopen Monday",
-   "line": "NSE and BSE are shut on 25 December; the next session is Monday, 28 December",
-   "more": [
-    "US markets are also closed on 25 December",
-    "The seasonal 'Santa Claus rally' window runs to 5 January",
-    "Thursday's session ended with IT and FMCG down about 2% each"
-   ],
-   "src": {
-    "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
-    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
-   },
-   "date": "2026-12-25",
-   "slot": "0845",
-   "when": "Fri · 8:45",
-   "updated": false,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-25",
-    "slot": "0845"
    }
   }
  ]
