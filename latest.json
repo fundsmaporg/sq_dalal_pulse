@@ -1,99 +1,111 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-01T16:37:15+05:30",
+ "generated_at": "2027-01-01T18:00:27+05:30",
  "date": "2027-01-01",
- "slot": "1635",
- "slot_label": "16:35",
- "stage": "Post-market mood",
- "asof": "2027-01-01T16:35:00+05:30",
+ "slot": "1800",
+ "slot_label": "18:00",
+ "stage": "Evening wrap",
+ "asof": "2027-01-01T18:00:00+05:30",
  "nifty": {
   "value": 25275.5,
   "pct": -0.14,
   "chg": -34.4
  },
- "metrics": {
-  "india_vix": {
-   "value": 13.29,
-   "asof": "2027-01-01 close",
-   "approx": true,
-   "src": {
-    "title": "Marketcalls: Post-Market 1 January 2027: Eicher Jumps 4.25%",
-    "url": "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
-   }
-  }
- },
  "mood": {
-  "label": "Flat, slightly lower",
-  "score": -0.05,
-  "summary": "Indian shares closed the first session of 2027 a shade lower after recovering an oil-led morning slide, with autos and select private banks gaining while realty, PSU banks and energy lagged.",
+  "label": "Cautious into Monday",
+  "score": -0.1,
+  "summary": "Indian equities head into Monday cautious after a flat first session of 2027, with crude elevated on Iran tensions and global markets shut for New Year's Day.",
   "detail": {
-   "leaders": "Eicher Motors on record sales; Axis Bank; Nifty Auto",
-   "laggards": "Oil and gas, led by Petronet LNG, on crude and Qatar supply",
-   "tone": "A read of the finished session: little changed from the previous note; provisional FII/DII figures for the day were not yet available.",
+   "leaders": "Autos after strong December sales",
+   "laggards": "Energy stocks on elevated crude and LNG supply worries",
+   "tone": "A forward-looking read: there has been little fresh news since the close, and with US and most global markets shut today, Monday's first cues will come from crude and the US reopening.",
    "watch": [
-    "Provisional FII/DII flows for the day",
-    "TVS, Bajaj and Hero December numbers",
-    "Brent and any US decision on Iran strikes"
+    "How oil trades when markets reopen after Trump's Iran comments",
+    "US manufacturing data on 5 January and jobs data on 8 January",
+    "Provisional FII/DII flows for Friday"
    ],
    "src": {
-    "title": "HDFC Sky: Stock Market Closing: Sensex falls 95 points, Nifty down on first trading day of 2027 as oil boils",
-    "url": "https://hdfcsky.com/news/market-close-report-today-january-1-2027-sensex-nifty-edge-lower-on-first-trading-day-of-2027-as-oil-boils"
-   },
-   "movers": {
-    "up": {
-     "summary": "Autos and a private lender lead a narrow set of gainers",
-     "why": "Record December motorcycle sales lifted autos, and a Max Life filing helped Axis Bank.",
-     "names": [
-      {
-       "name": "Eicher Motors",
-       "dir": "up",
-       "move": "+4.25%",
-       "line": "Closed at ₹8,846, the top Nifty gainer, after record Royal Enfield sales"
-      },
-      {
-       "name": "Axis Bank",
-       "dir": "up",
-       "move": "+1.53%",
-       "line": "Timelines for its Axis Max Life arrangements were extended by a year"
-      },
-      {
-       "name": "Nifty Auto",
-       "dir": "up",
-       "move": "+0.51%",
-       "line": "The top sector as automakers reported December sales"
-      }
-     ],
-     "src": {
-      "title": "Marketcalls: Post-Market 1 January 2027: Eicher Jumps 4.25%",
-      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-1-january-2027.html"
-     }
-    },
-    "down": {
-     "summary": "Energy stocks lag on elevated crude and LNG supply worries",
-     "why": "Brent above $90 on West Asia tensions and Qatar supply disruption weighed on the oil and gas chain.",
-     "names": [
-      {
-       "name": "Nifty Oil & Gas",
-       "dir": "down",
-       "move": "-0.92%",
-       "line": "Fell as crude stayed elevated on US-Iran tensions"
-      },
-      {
-       "name": "Petronet LNG",
-       "dir": "down",
-       "move": "-3.1%",
-       "line": "Fell 3.1% after reissuing a force majeure notice to QatarEnergy"
-      }
-     ],
-     "src": {
-      "title": "Zee Business: Closing Bell: Sensex, Nifty fail to cheer New Year; IT, PSU bank and realty stocks drag",
-      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fail-to-cheer-new-year-it-psu-bank-and-realty-stocks-drag-408026"
-     }
-    }
+    "title": "The Company Chronicle: Trump says \"nothing imminent\" on Iran strikes, but calls Tehran \"misbehaving\" as markets stay shut",
+    "url": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
    }
   }
  },
  "insights": [
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Trump: 'nothing imminent' on Iran strikes",
+   "line": "Trump said nothing was imminent on Iran strikes but called Tehran 'misbehaving'",
+   "more": [
+    "Oil markets were shut for New Year's Day, so the reaction will come on reopening",
+    "Brent closed at $90.33 on 31 December after a 7% jump",
+    "Iran's foreign minister said its forces were 'locked and loaded'"
+   ],
+   "src": {
+    "title": "The Company Chronicle: Trump says \"nothing imminent\" on Iran strikes, but calls Tehran \"misbehaving\" as markets stay shut",
+    "url": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
+   },
+   "thread": "crude-iran-war",
+   "date": "2027-01-01",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-26",
+    "slot": "0800"
+   }
+  },
+  {
+   "key": "us-markets",
+   "tag": "Global",
+   "impact": "watch",
+   "title": "Wall Street reopens on Monday",
+   "line": "US exchanges were closed on 1 January and resume trading at 9:30 am ET on 4 January",
+   "more": [
+    "US stocks fell on 31 December for a fourth straight session",
+    "Most Asian markets were also shut for New Year's Day"
+   ],
+   "src": {
+    "title": "Stocktwits: Is the stock market open on New Year's Eve? NYSE, Nasdaq trading hours heading into 2027",
+    "url": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd"
+   },
+   "thread": "global-markets",
+   "date": "2027-01-01",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-01",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "week-ahead",
+   "tag": "Macro",
+   "impact": "watch",
+   "title": "Data-heavy week ahead",
+   "line": "US manufacturing data on 5 Jan, India services PMI on 6 Jan and US jobs on 8 Jan",
+   "more": [
+    "These are the key dates flagged in one analyst note",
+    "Nexa Defence's SME IPO opens on 7 January"
+   ],
+   "src": {
+    "title": "Univest: TCS share price prediction for Monday, 4 Jan 2027",
+    "url": "https://univest.in/blogs/tcs-share-price-prediction-for-monday-4-january-2027"
+   },
+   "date": "2027-01-01",
+   "slot": "1800",
+   "when": "18:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-27",
+    "slot": "0800"
+   }
+  },
   {
    "key": "auto-sales",
    "tag": "Stocks",
@@ -113,7 +125,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1035"
@@ -138,7 +150,7 @@
    "slot": "1635",
    "when": "16:35",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1635"
@@ -163,35 +175,10 @@
    "slot": "1635",
    "when": "16:35",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "1135"
-   }
-  },
-  {
-   "key": "crude-iran-war",
-   "tag": "Global",
-   "impact": "neg",
-   "title": "Crude and Iran worries cap the market",
-   "line": "Elevated crude and US-Iran tensions kept pressure on energy stocks through the day",
-   "more": [
-    "Nifty Oil & Gas fell 0.92%, per Zee Business",
-    "Business Standard's close report lists oil and gas among gainers, conflicting with Zee"
-   ],
-   "src": {
-    "title": "Public TV (PTI): Sensex, Nifty erase opening losses, end flat on first trading day of 2027 amid geopolitical concerns, elevated crude",
-    "url": "https://english.publictv.in/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-day-of-2027-amid-geopolitical-concerns-elevated-crude/"
-   },
-   "thread": "crude-iran-war",
-   "date": "2027-01-01",
-   "slot": "1605",
-   "when": "16:05",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-26",
-    "slot": "0800"
    }
   },
   {
@@ -2731,32 +2718,6 @@
    "first_seen": {
     "date": "2026-12-28",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "week-ahead",
-   "tag": "Macro",
-   "impact": "watch",
-   "title": "Oil and FII flows set to drive the week",
-   "line": "Expiry, November IIP, US Fed minutes and auto sales are the week's scheduled triggers",
-   "more": [
-    "November industrial output is due Monday; October grew 13.2%",
-    "Monthly F&O contracts expire Tuesday, 29 December",
-    "US Fed minutes land at 00:30 IST on Thursday, 31 December",
-    "Monthly auto sales follow at the turn of the year"
-   ],
-   "src": {
-    "title": "Upstox: Week ahead: NIFTY50 monthly expiry, auto sales, US Fed minutes and FIIs activity among key market triggers",
-    "url": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
-   },
-   "date": "2026-12-27",
-   "slot": "outlook",
-   "when": "Sun · Outlook",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-27",
-    "slot": "0800"
    }
   },
   {
