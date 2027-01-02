@@ -1,56 +1,125 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-02T08:00:41+05:30",
+ "generated_at": "2027-01-02T14:00:16+05:30",
  "date": "2027-01-02",
- "slot": "0800",
- "slot_label": "8:00",
+ "slot": "1400",
+ "slot_label": "14:00",
  "stage": "Weekend outlook",
- "asof": "2027-01-02T08:00:00+05:30",
+ "asof": "2027-01-02T14:00:00+05:30",
  "nifty": {
   "value": 25275.5,
   "pct": -0.14,
   "chg": -34.4,
   "asof_quote": "Fri 1 Jan close"
  },
+ "metrics": {
+  "fii_net_cr": {
+   "value": -683.65,
+   "asof": "Fri 1 Jan provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII activity turns negative on day one of 2027 as both investor groups sell ₹1,899 crore in Indian equities",
+    "url": "https://www.kotakneo.com/news/market-news/fii-dii-activity-turns-negative-on-day-one-of-2027-as-both-investor-groups-sell-1899-crore-in-indian-equities/"
+   }
+  },
+  "dii_net_cr": {
+   "value": -1215.61,
+   "asof": "Fri 1 Jan provisional",
+   "approx": false,
+   "src": {
+    "title": "Kotak Neo: FII DII activity turns negative on day one of 2027 as both investor groups sell ₹1,899 crore in Indian equities",
+    "url": "https://www.kotakneo.com/news/market-news/fii-dii-activity-turns-negative-on-day-one-of-2027-as-both-investor-groups-sell-1899-crore-in-indian-equities/"
+   }
+  }
+ },
  "mood": {
   "label": "Cautious into Monday",
-  "score": -0.15,
-  "summary": "Monday's session is set up for a cautious start: strong tax and auto data support domestic demand, but fresh Hormuz tanker reports and Iran tensions threaten another crude spike.",
+  "score": -0.2,
+  "summary": "Monday's session looks set for a cautious start: strong two-wheeler and tax data support domestic demand, but institutional selling and Hormuz tensions weigh on risk appetite.",
   "detail": {
-   "leaders": "Autos and two-wheelers after strong December sales",
-   "laggards": "Oil marketers, airlines and paints if crude rises on Hormuz news",
-   "tone": "Follows a flat first session of 2027 that recovered from an oil-led slide; overnight, Iran's tanker claims have grown, keeping the crude risk front and centre. The next session is Monday 4 January.",
+   "leaders": "Two-wheeler makers after strong December sales from Hero and TVS",
+   "laggards": "Oil marketers and other crude-sensitive stocks on Hormuz risk",
+   "tone": "Slightly more cautious than this morning's note: Friday's flow data now shows both foreign and domestic institutions sold. The next session is Monday 4 January.",
    "watch": [
-    "How Brent reopens after the weekend's Hormuz reports",
-    "Outcome of Sunday's regional talks in Tehran",
-    "US manufacturing data on 5 January"
+    "How Brent reopens after the Hormuz tanker claims",
+    "Whether foreign selling continues on Monday",
+    "Sunday's regional talks in Tehran"
    ],
    "src": {
-    "title": "IBTimes Australia: Strait of Hormuz latest: Iran says 7 more tankers burned as Trump weighs new strikes",
-    "url": "https://www.ibtimes.com.au/iran-claims-more-tankers-hit-strait-hormuz-1882588"
+    "title": "Kotak Neo: FII DII activity turns negative on day one of 2027 as both investor groups sell ₹1,899 crore in Indian equities",
+    "url": "https://www.kotakneo.com/news/market-news/fii-dii-activity-turns-negative-on-day-one-of-2027-as-both-investor-groups-sell-1899-crore-in-indian-equities/"
    }
   }
  },
  "insights": [
   {
+   "key": "fii-flows",
+   "tag": "Flows",
+   "impact": "neg",
+   "title": "FIIs and DIIs both sold on 1 January",
+   "line": "FIIs sold a net ₹683.65 crore and DIIs ₹1,215.61 crore in the first session of 2027",
+   "more": [
+    "Combined net selling was ₹1,899.26 crore",
+    "Both groups had been net buyers on 31 December"
+   ],
+   "src": {
+    "title": "Kotak Neo: FII DII activity turns negative on day one of 2027 as both investor groups sell ₹1,899 crore in Indian equities",
+    "url": "https://www.kotakneo.com/news/market-news/fii-dii-activity-turns-negative-on-day-one-of-2027-as-both-investor-groups-sell-1899-crore-in-indian-equities/"
+   },
+   "thread": "fii-flows",
+   "date": "2027-01-02",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2026-12-27",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "hero-dec-sales",
+   "tag": "Stocks",
+   "impact": "pos",
+   "title": "Hero MotoCorp December sales up 19%",
+   "line": "Hero sold 5,44,625 units in December, beating a poll estimate of 5.08 lakh",
+   "more": [
+    "Vida EV sales rose to 31,462 from 13,516",
+    "Exports were 32,805 units",
+    "TVS Motor also reported a 27% rise"
+   ],
+   "src": {
+    "title": "Rushlane: Hero MotoCorp Sales Dec 2026 up 19% to 5.45 lakh units; Vida EV sales jump 133%",
+    "url": "https://www.rushlane.com/amp/hero-motocorp-sales-dec-2026-up-19-to-5-45-lakh-units-12564276.html"
+   },
+   "date": "2027-01-02",
+   "slot": "1400",
+   "when": "14:00",
+   "updated": false,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-02",
+    "slot": "1400"
+   }
+  },
+  {
    "key": "hormuz-attacks",
    "tag": "Global",
    "impact": "neg",
-   "title": "Iran says 13 tankers burned near Hormuz",
-   "line": "Iran's navy says 13 tankers burned east of the strait in two nights; unconfirmed",
+   "title": "Iran also seizes a tanker in Hormuz",
+   "line": "Iranian state media said it seized a foreign tanker carrying smuggled fuel",
    "more": [
-    "Reuters could not independently confirm the count",
-    "Shipping reports say ships were hit by projectiles, not mines",
-    "Washington says it has imposed a naval blockade on Iran"
+    "Iran separately claims 13 tankers burned east of the strait over two nights",
+    "The tanker claims have not been independently confirmed"
    ],
    "src": {
-    "title": "IBTimes Australia: Strait of Hormuz latest: Iran says 7 more tankers burned as Trump weighs new strikes",
-    "url": "https://www.ibtimes.com.au/iran-claims-more-tankers-hit-strait-hormuz-1882588"
+    "title": "Yahoo News: Iran seizes an oil tanker in the Strait of Hormuz",
+    "url": "https://www.yahoo.com/news/articles/iran-seizes-oil-tanker-strait-100642857.html"
    },
    "thread": "crude-iran-war",
    "date": "2027-01-02",
-   "slot": "0800",
-   "when": "8:00",
+   "slot": "1400",
+   "when": "14:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -77,7 +146,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-02",
     "slot": "0800"
@@ -101,7 +170,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": false,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-02",
     "slot": "0800"
@@ -126,7 +195,7 @@
    "slot": "0800",
    "when": "8:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "2100"
@@ -716,31 +785,6 @@
    "first_seen": {
     "date": "2027-01-01",
     "slot": "0845"
-   }
-  },
-  {
-   "key": "fii-flows",
-   "tag": "Flows",
-   "impact": "pos",
-   "title": "FIIs and DIIs both buy on 2026's last day",
-   "line": "FIIs bought a net ₹1,492.62 crore and DIIs ₹1,282.50 crore on 31 December",
-   "more": [
-    "FIIs had sold ₹369.08 crore on 30 December",
-    "The figures are provisional"
-   ],
-   "src": {
-    "title": "The Reader: FIIs, DIIs turn net buyers on last trading day of 2026; foreign investors pump in ₹1,493 crore",
-    "url": "https://thereader.ai/news/market/fiis-diis-turn-net-buyers-on-last-trading-day-of-2026-foreign-investors-pump-in-1493-crore-6b36714a9aad75affc07c976"
-   },
-   "thread": "fii-flows",
-   "date": "2027-01-01",
-   "slot": "0845",
-   "when": "Fri · 8:45",
-   "updated": true,
-   "is_new": false,
-   "first_seen": {
-    "date": "2026-12-27",
-    "slot": "1800"
    }
   },
   {
