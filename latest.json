@@ -1,11 +1,11 @@
 {
  "schema": "dalal-pulse/v1",
- "generated_at": "2027-01-02T18:00:26+05:30",
+ "generated_at": "2027-01-02T21:00:23+05:30",
  "date": "2027-01-02",
- "slot": "1800",
- "slot_label": "18:00",
+ "slot": "2100",
+ "slot_label": "21:00",
  "stage": "Weekend outlook",
- "asof": "2027-01-02T18:00:00+05:30",
+ "asof": "2027-01-02T21:00:00+05:30",
  "nifty": {
   "value": 25275.5,
   "pct": -0.14,
@@ -14,43 +14,68 @@
  },
  "mood": {
   "label": "Risk-off into Monday",
-  "score": -0.6,
-  "summary": "Monday's session faces a risk-off setup as renewed US-Israeli strikes on Iran and Tehran's retaliation across the Gulf threaten a sharp oil spike, outweighing solid domestic demand data.",
+  "score": -0.7,
+  "summary": "Monday's session faces a risk-off open as the widening Iran conflict threatens Gulf oil supply and a sharp crude jump, with foreign investors likely to stay cautious.",
   "detail": {
    "leaders": "Upstream oil producers could gain if crude jumps",
    "laggards": "Oil marketers, airlines, paints and other crude-sensitive stocks",
-   "tone": "A sharp turn from this afternoon's note: the US and Israel have resumed major strikes on Iran, and Iran has hit back at several Gulf states. The next session is Monday 4 January, the first chance for Indian markets to react.",
+   "tone": "More negative than the evening note: Iran now claims strikes on Saudi and UAE refineries and has ordered tankers out of Gulf ports, and analysts expect a big oil jump at the open. The next session is Monday 4 January.",
    "watch": [
-    "How far Brent jumps when oil trading reopens",
-    "Whether Iran's retaliation disrupts Gulf oil supply or shipping",
-    "Foreign investor flows on Monday"
+    "Where Brent opens, with analysts eyeing $98 to $100",
+    "Whether Iran's refinery-strike claims are confirmed",
+    "Foreign investor selling at the open"
    ],
    "src": {
-    "title": "AP (via The Hill): The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
-    "url": "https://thehill.com/homenews/ap/ap-international/ap-the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    "title": "The National: Oil prices expected to surge further after latest strikes on Iran",
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
    }
   }
  },
  "insights": [
   {
-   "key": "crude-iran-war",
+   "key": "iran-retaliation",
    "tag": "Global",
    "impact": "neg",
-   "title": "US and Israel resume major strikes on Iran",
-   "line": "Joint strikes hit top officials and military and nuclear sites, ending a months-long lull",
+   "title": "Iran claims strikes on Gulf refineries",
+   "line": "The IRGC claims it hit Saudi Arabia's Jubail and Ras Tanura and the UAE's Ruwais refinery",
    "more": [
-    "Iran's Atomic Energy Organization says Fordo was hit, with no radiation risk",
-    "Israel says it targeted Supreme Leader Mojtaba Khamenei in Mashhad",
-    "Trump cited Iran's 'increasingly brazen conduct'"
+    "It gave no evidence of damage, and no attack on a Gulf oil site has been verified",
+    "It told tankers at Gulf and Gulf of Oman ports to leave within an hour"
    ],
    "src": {
-    "title": "AP (via The Hill): The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
-    "url": "https://thehill.com/homenews/ap/ap-international/ap-the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    "title": "The Tribune: IRGC claims strikes on Saudi and UAE refineries, gives oil tankers ultimatum to clear Gulf ports",
+    "url": "https://www.tribuneindia.com/news/iran-irgc-attacks/irgc-claims-strikes-on-saudi-and-uae-refineries-gives-oil-tankers-ultimatum-to-clear-gulf-ports"
    },
    "thread": "crude-iran-war",
    "date": "2027-01-02",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
+   "updated": true,
+   "is_new": true,
+   "first_seen": {
+    "date": "2027-01-02",
+    "slot": "1800"
+   }
+  },
+  {
+   "key": "crude-iran-war",
+   "tag": "Global",
+   "impact": "neg",
+   "title": "Analysts see Brent near $98–100 on reopening",
+   "line": "Kpler sees Brent opening near $98; Eurasia Group says a spike to $100 or more is likely",
+   "more": [
+    "Brent last settled at $90.33 on 31 December",
+    "Kpler expects a first-quarter average of $95",
+    "The size of the move depends on Iran's response, analysts say"
+   ],
+   "src": {
+    "title": "The National: Oil prices expected to surge further after latest strikes on Iran",
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+   },
+   "thread": "crude-iran-war",
+   "date": "2027-01-02",
+   "slot": "2100",
+   "when": "21:00",
    "updated": true,
    "is_new": true,
    "first_seen": {
@@ -59,29 +84,28 @@
    }
   },
   {
-   "key": "iran-retaliation",
-   "tag": "Global",
+   "key": "monday-open-0104",
+   "tag": "Opening",
    "impact": "neg",
-   "title": "Iran strikes back across the Gulf",
-   "line": "Iran retaliated against targets in Saudi Arabia, the UAE, Israel, Qatar, Kuwait and Jordan",
+   "title": "Brokers flag pressure on Monday",
+   "line": "Analysts quoted by BusinessToday expect Sensex and Nifty to come under pressure on Monday",
    "more": [
-    "Iran's health ministry says at least 97 were killed and 389 wounded",
-    "The Guard says it is firing heavy missile and drone strikes",
-    "Saudi Arabia condemned the Iranian attacks on the kingdom"
+    "Higher crude could widen India's import bill and pressure the rupee",
+    "Bajaj Broking warns of risk aversion among foreign investors",
+    "FIIs and DIIs were both net sellers on 1 January"
    ],
    "src": {
-    "title": "Al Jazeera: US and Israel attack Iran again: What we know so far",
-    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    "title": "BusinessToday: US, Israel launch fresh strikes on Iran: How Sensex, Nifty may react on Monday",
+    "url": "https://www.businesstoday.in/markets/story/us-israel-launch-fresh-attacks-on-iran-how-sensex-nifty-may-react-on-monday-576815-2027-01-02"
    },
-   "thread": "crude-iran-war",
    "date": "2027-01-02",
-   "slot": "1800",
-   "when": "18:00",
+   "slot": "2100",
+   "when": "21:00",
    "updated": false,
    "is_new": true,
    "first_seen": {
     "date": "2027-01-02",
-    "slot": "1800"
+    "slot": "2100"
    }
   },
   {
@@ -103,7 +127,7 @@
    "slot": "1800",
    "when": "18:00",
    "updated": true,
-   "is_new": true,
+   "is_new": false,
    "first_seen": {
     "date": "2027-01-01",
     "slot": "2100"
